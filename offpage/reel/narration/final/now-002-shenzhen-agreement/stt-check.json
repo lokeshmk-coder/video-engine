@@ -1,0 +1,88 @@
+[
+ {
+  "line": "L1",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Three of the world's most powerful leaders, one historic meeting, and a declaration with just four main points."
+ },
+ {
+  "line": "L2",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "On November 19th, Donald Trump, Xi Jinping, and Vladimir Putin met in Shenzhen for their first-ever trilateral summit."
+ },
+ {
+  "line": "L3",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "After the talks, they issued a joint declaration"
+ },
+ {
+  "line": "L4",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "First, they called for reforming the United Nations."
+ },
+ {
+  "line": "L5",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Second, they proposed increasing the production and supply of refined petroleum products"
+ },
+ {
+  "line": "L6",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Third, they affirmed the importance of state consent and respect for the immunities of state officials. They also agreed that the International Criminal Court and similar bodies must not abuse their jurisdiction"
+ },
+ {
+  "line": "L7",
+  "take": 1,
+  "wordsOk": false,
+  "diff": [
+   "#3: \"pledged\" vs \"pledge\""
+  ],
+  "heard": "And fourth, they pledge dialogue to reduce nuclear risks and prevent nuclear proliferation"
+ },
+ {
+  "line": "L8",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "But here's what matters just as much"
+ },
+ {
+  "line": "L9",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "The declaration did not set out a detailed plan for resolving the conflicts in Ukraine or the Middle East. China's Ministry of Foreign Affairs separately reported that the leaders exchanged views on the Ukraine crisis and the Middle East situation. Neither issue appears in the four-point declaration."
+ },
+ {
+  "line": "L10",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "So, was this a breakthrough?"
+ },
+ {
+  "line": "L11",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "It was a significant diplomatic moment, but turning these statements into concrete action is another challenge entirely"
+ },
+ {
+  "line": "L12",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Three leaders met, four points were agreed. The consequences are still to come"
+ }
+]

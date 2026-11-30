@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<script type="importmap">{ "imports": { "three": "../vendor/three/build/three.module.js", "three/addons/": "../vendor/three/examples/jsm/" } }</script>
+<style>body{margin:0;background:#111;font:14px Arial;color:#fff}#g{display:grid;grid-template-columns:repeat(6,300px)}.c{position:relative}.c div{position:absolute;left:4px;top:2px}</style></head>
+<body><div id="g"></div><script type="module">
+import * as THREE from 'three'; import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+const mf = await (await fetch('../../assets/phone-02/models/manifest.json')).json();
+const L = new GLTFLoader();
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(300, 300); r.outputColorSpace = THREE.SRGBColorSpace;   // one context, copied into 2D canvases
+for (const [id, m] of Object.entries(mf)) {
+  const c = document.createElement('div'); c.className = 'c';
+  const s = new THREE.Scene(); s.background = new THREE.Color(0x2a3040);
+  s.add(new THREE.HemisphereLight(0xffffff, 0x334455, 2.2)); const d = new THREE.DirectionalLight(0xffffff, 2); d.position.set(3, 5, 4); s.add(d);
+  const g = (await L.loadAsync('../../assets/phone-02/models/' + id + '.glb')).scene; s.add(g);
+  const b = new THREE.Box3().setFromObject(g), sz = b.getSize(new THREE.Vector3()), ct = b.getCenter(new THREE.Vector3());
+  const R = Math.max(sz.x, sz.y, sz.z); const cam = new THREE.PerspectiveCamera(35, 1, R / 100, R * 20);
+  cam.position.copy(ct).add(new THREE.Vector3(R * 1.3, R * 0.9, R * 1.8)); cam.lookAt(ct); r.render(s, cam);
+  let tris = 0; g.traverse((o) => { if (o.isMesh) tris += (o.geometry.index ? o.geometry.index.count : o.geometry.attributes.position.count) / 3; });
+  const cv = document.createElement('canvas'); cv.width = cv.height = 300; cv.getContext('2d').drawImage(r.domElement, 0, 0); c.appendChild(cv); const t = document.createElement('div');
+  t.textContent = `${id} ${m.title} (${m.creator}) ${sz.x.toFixed(1)}x${sz.y.toFixed(1)}x${sz.z.toFixed(1)} ${Math.round(tris)}t`; c.appendChild(t); document.getElementById('g').appendChild(c);
+}
+window.done = true;
+</script></body></html>

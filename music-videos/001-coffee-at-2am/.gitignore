@@ -1,0 +1,6 @@
+# render outputs + review stills (frames/ and out/ are already ignored by space-shorts/.gitignore)
+frames-preview/
+review/
+*.log
+# the release master (24 MB) — copy from the release folder; its SHA-256 is in music/release.json
+audio/*.wav

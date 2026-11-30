@@ -1,0 +1,597 @@
+--- storyboard.v2.md (revision 3)
++++ storyboard.v2.md (revision 4)
+@@ -1,13 +1,7 @@
+-# OFFPAGE DISCOVER 002 — "Why do we dream?" · Storyboard v2, revision 3 (lock review)
++# OFFPAGE DISCOVER 002 — "Why do we dream?" · Storyboard v2, revision 4 (corrected for final review)
+ 
+-**Status: final lock review. Awaiting editorial sign-off. Nothing has been rendered, narrated or composed for this version.**
+-Revision 1 (concept) approved 20 Nov 2026 subject to revisions; revision 2 applied them; the editor then approved the creative direction, ending audio option A, the about-63 s runtime, and a full caption bibliography. This revision 3 records those decisions and adds the lock review at the end of this document:
+-- the verification of the 10 required checks;
+-- **proposed corrections, which are not yet applied to the shot list**;
+-- the timing and transition table;
+-- the source-to-claim map;
+-- the audio timing sheet;
+-- the risk list.
++**Status: corrected storyboard for final editorial review. Corrections C1–C11 (approved 20 Nov 2026) are applied. Nothing has been rendered, narrated or composed for this version. The six style frames wait for explicit approval of this document.**
++History: revision 1 (concept) was approved subject to revisions, which revision 2 applied. Revision 3 recorded the editor's decisions (option A, about 63 s, full bibliography) and proposed corrections C1–C11. **Revision 4 applies C1–C11 exactly as approved**, with C11 clarified by the editor: no lengthening claim and no new source. It ends with the final review ("FINAL REVIEW (revision 4)"). A unified diff against revision 3 is in `storyboard.v2.rev3-to-rev4.diff`.
+ 
+ ## Revision log (editor's decisions, 20 Nov 2026)
+ 
+@@ -57,7 +51,7 @@
+ | **Inside the head: the science chamber** | An ink-black interior space behind the eye. The brain plate hangs in it, and below it the sleep-chart plate stretches along the chamber floor. Entered through the eye; left through the crown of the head | S6–S11 |
+ | **The night sky** | Above the whole scene; holds the constellations | S12, S16 |
+ | **The lake** | Stretches from the sleeper's shore to the horizon; it reflects the sky | S13–S18 |
+-| **The door** | Fell from the folding dream island (seen in S5); stands upright in the shallows, mid-distance on the lake | S5 (falling), S14–S18 |
++| **The door** | Fell from the folding dream island (seen in S5); stands upright in the shallows, mid-distance on the lake. One constant size, about 1.5× the sleeper's height; a thin line of light under it, on from S4 to S17 (C7) | S4, S5 (falling), S13 (far off), S14–S18 |
+ 
+ **Camera path.**
+ 1. It starts at the sleeper's head.
+@@ -83,8 +77,8 @@
+ ## Source identifiers
+ 
+ - **What:** a short author-and-year line on each scene that illustrates a scientific claim, for example "Braun et al. 1998". It does not include journal names or full titles.
+-- **Style:** Inter 600, 28 px (the brand minimum). On dark backgrounds ivory at 60 % opacity; on light backgrounds ink at 55 %. Lower left, just above the subtitle zone (y ≈ 1380), inside the safe zone. It fades in with the claim and out with the shot.
+-- **Full bibliography:** all 11 sources in `research.md`, with DOIs. The caption will list the complete set (it currently lists 8; S9 Holder & Wamsley 2026, S10 Nielsen et al. 2003 and S11 Budson & Paller 2025 will be added when the caption is finalised).
++- **Style (C9):** **Inter 600, 32 px** (about 11.6 pt on a phone). On dark backgrounds **ivory at 85 %**; on light backgrounds **ink at 80 %**. Lower left, just above the subtitle zone (baseline y ≈ 1392), inside the safe zone. It never sits over the moon, a yellow light or a mixed background. It fades in with the claim and out with the shot, and stays on screen at least 1.0 s.
++- **Full bibliography (C10):** the caption lists **exactly 10 sources**, each with its DOI link: every source that supports a claim used in the episode (see the source-to-claim map). Budson & Paller 2025 supports no claim in the episode; it stays in `research.md` as background reading only.
+ 
+ | Shot | Identifier |
+ |---|---|
+@@ -94,25 +88,42 @@
+ | S9 | Braun et al. 1998 |
+ | S10 | Tsunematsu 2023 |
+ | S11 | Siclari et al. 2017 · Nielsen 2000 |
+-| S12 | Wamsley et al. 2010 |
+-| S13 | Tsunematsu 2023 · Picard-Deland et al. 2023 |
++| S12 | Wamsley et al. 2010 · Holder & Wamsley 2026 (C8) |
++| S13 | Wamsley et al. 2010 · Tsunematsu 2023 (C8) |
+ | S15 | Tsunematsu 2023 · Picard-Deland et al. 2023 |
+ 
+ No identifier appears on S1–S5, S14, S16–S18; those shots make no scientific claim.
+ 
++## Type sizes on screen (C9)
++
++The 28 px brand minimum is a floor, not a target. Every label must reach 4.5:1 contrast against what is behind it, and must stay on screen at least 1.0 s with the camera slowed under it. Phone sizes assume the 1080 px frame shown on a phone 393 pt wide.
++
++| Text | Font | Size | On a phone |
++|---|---|---|---|
++| Title (S1) | Barlow Condensed, torn-scrap letters | about 150 px | about 55 pt |
++| Subtitles (unchanged) | Inter 600 | 44 px | 16.0 pt |
++| Key tags (S15) | Space Grotesk 500 | 38 px | 13.8 pt |
++| Anatomy and chart labels (S6, S8–S11) | Space Grotesk 500 | 36 px | 13.1 pt |
++| Claim tags (LINKS, NOT PROOF · ONE POSSIBILITY · DREAMS IN NON-REM SLEEP TOO) | Space Grotesk 500 | 34 px | 12.4 pt |
++| Source identifiers | Inter 600 | 32 px | 11.6 pt |
++| OFFPAGE DISCOVER mark (S1, cover) | Space Grotesk 500 | 32 px | 11.6 pt |
++| Disclaimers (ILLUSTRATION · NOT A BRAIN SCAN / ILLUSTRATIVE NIGHT · NOT REAL DATA) | Space Grotesk 500 | 30 px | 10.9 pt (see the readability note in the final review) |
++
+ ## Subtitles
+ 
+ - **Unchanged:** typography (Inter 600, 44 px), position (bottom of the safe zone, centred in the column left of the action rail), chunking rules (≤ 30 characters, ≥ 0.8 s) and yellow highlights on key phrases.
+ - **Plate:** still fitted to each chunk of text, never a full-width or permanent box.
+   - **Standard plate** (the current opaque ink paper chip): used where the background behind the subtitle is light and plain.
+-  - **Translucent plate** (ink at about 55 % opacity, same size and torn-edge shape, slight soft edge): used where the background is dark or busy: the night sky, the lake, the science chamber, the busiest dream shots. Most of this film is dark, so this will be the common case.
++  - **Translucent plate** (same size and torn-edge shape, slight soft edge): used where the background is dark or busy: the night sky, the lake, the science chamber, the busiest dream shots. Most of this film is dark, so this will be the common case.
++    - **Opacity: ink at 55 % over dark backgrounds; raised to 70 % wherever a light or yellow area sits behind the subtitle.** These are the S17 light spill, the moon, the ivory plates and the S13 reflection highlights.
++    - Reason (from the contrast check in the final review): ivory text on a 55 % plate over ivory measures 3.82:1, which fails 4.5:1. At 70 % it measures 6.18:1. Over the yellow door light, 55 % measures 4.69:1, a narrow pass, so 70 % is used there too.
+ - **The mode is set per shot** in the shot data. QA measures text-to-background contrast on every 3rd frame and requires at least 4.5:1 everywhere.
+ 
+ ## Cover
+ 
+ - **Composition:** the lake (S13 artwork at its fullest), with the sky's constellations, the moon on the horizon, and the dream-like reflection in the water.
+ - **Headline:** **WHY DO WE DREAM?** in Barlow Condensed, about 120 px, ivory, with a restrained yellow underline under "DREAM?" (not a full highlight block). Upper third, inside the central 1080×1350 area, so the 4:5 and 3:4 grid crops keep it.
+-- **On the cover:** no subtitles, tags or source identifiers. A small "OFFPAGE DISCOVER" mark under the headline, at the brand minimum size.
++- **On the cover:** no subtitles, tags or source identifiers. A small "OFFPAGE DISCOVER" mark under the headline, 32 px (C9).
+ - It is rendered as a dedicated still from the same scene, not a frame grab, so the headline sits cleanly over the artwork.
+ 
+ ## Structure
+@@ -136,9 +147,9 @@
+ **Narration:** "Your brain **creates** (0.90) entire **worlds** (1.88) while you're **asleep** (2.69)."
+ - **Visual concept:** Night. The sleeper's head in profile, cut from ink-black paper, rim-lit by a large procedural moon. Above the head, torn paper scraps hang in the air, and they **are the title**: **WHY DO WE DREAM?** in Barlow Condensed, each letter built from torn ivory scraps, with "DREAM?" in yellow scraps. The letters drift very slightly, and a few loose scraps are still rising from the head.
+ - **Composition and camera:**
+-  - The head is in the lower 45 % of the frame, facing up and right; the moon is upper right, partly behind the letters; the title sits in the upper-middle third, comfortably inside the safe zone.
++  - The head is in the lower 45 % of the frame, facing up and right; the title sits in the upper-middle third, comfortably inside the safe zone. **The moon sits right of and below the title block, never behind a letter** (C1); the letters read against dark sky. The moon also stays clear of the subtitle zone.
+   - The camera is already moving at frame 0: a slow push and a rise.
+-- **Title timing:** the title is legible at frame 0: about 90 % of its scraps are already in place, and the last scraps settle by 0.6 s. A small "OFFPAGE DISCOVER" mark, in clean type, sits beneath the title and fades out at 2.4 s.
++- **Title timing (C1):** **the title is complete at frame 0**: every letter fully formed, with loose scraps drifting around it. Letters are about 150 px Barlow Condensed (about 55 pt on a phone) with a soft ink shadow. A small "OFFPAGE DISCOVER" mark (32 px, clean type) sits beneath the title and fades out at 2.4 s.
+ - **Animation:**
+   - **creates:** the scraps of the letters start to loosen, letter by letter, while the title is still readable.
+   - **worlds:** the letters come apart. Their scraps fly up and assemble into the dream island: hills, a house with one yellow window, a staircase, a tree.
+@@ -148,35 +159,35 @@
+ - **Assets:** procedural: silhouette, moon (procedural disc with halftone craters and torn rim), scrap letters (generated from the brand font outlines), island.
+ - **Story job:** the hook and the title in one image. The question is literally the raw material of the dream.
+ 
+-#### S2 · Flying · 3.46–5.40
++#### S2 · Flying · 3.46–4.88 (C6)
+ **Narration:** "You can **fly,** (4.33) …"
+-- **Visual concept:** Inside the island's sky at dusk: a small paper figure (same ink style as the sleeper) soars over layered paper clouds and the island's hills.
++- **Visual concept (C2):** Inside the island, **under the same night sky**; the island's paper glows warm from within (dream light), and the moon stays in the sky. A small paper figure (same ink style as the sleeper) soars over layered paper clouds and the island's hills.
+ - **Composition and camera:** a wide aerial view with five parallax planes. The camera tracks with the flyer and banks 6° into the turn.
+ - **Animation:**
+   - **fly:** the figure swoops up past the camera and the near clouds whip by.
+   - The flyer heads for the house; a photograph of that same house hangs in the air in front of it.
+-- **Transition:** the camera follows the flyer through the photograph into the house it shows (S3). The photograph is a window into the house, which really is behind it.
++- **Transition (C6):** on **revisit** (4.88) the camera follows the flyer through the photograph into the house it shows (S3), over **4.88–5.30**. The photograph is a window into the house, which really is behind it.
+ - **Scientific accuracy:** metaphor; no statistic.
+ - **Assets:** procedural.
+ - **Story job:** we are inside the dream, not watching it.
+ 
+-#### S3 · Old memories · 5.40–6.40
+-**Narration:** "… **revisit** (4.88) **old memories,** (5.43–5.75) …"
++#### S3 · Old memories · 5.30–6.60 (C6)
++**Narration:** "… [revisit (4.88): the push-through] **old memories,** (5.43–5.75) or **find** (6.40) …"
+ - **Visual concept:** Inside the house: a remembered room made of halftone paper fragments that don't quite line up. Fragments drift, swap places and re-settle.
+ - **Composition and camera:** we enter through the photograph's frame, then make a slow dolly across the room toward its yellow window.
+ - **Animation:** **memories:** the fragments re-order and the room is briefly "wrong", then holds.
+-- **Transition:** the camera passes out through the yellow window onto the staircase outside the house (S4).
+-- **Scientific accuracy:** shows dream memory as recombined fragments, without stating it (consistent with Picard-Deland 2023; hypothesis in Budson & Paller 2025). No label.
++- **Transition (C6):** on **find** (6.40–6.60) the camera passes out through the yellow window onto the staircase outside the house (S4).
++- **Scientific accuracy:** a dream metaphor, not a claim (see C10). No label and no source identifier.
+ - **Assets:** procedural; no photographs of real people or places.
+ - **Story job:** introduces memory, paid off in S12–S13.
+ 
+-#### S4 · Somewhere that doesn't exist · 6.40–8.74
++#### S4 · Somewhere that doesn't exist · 6.60–8.74 (C6)
+ **Narration:** "… or find **yourself** (6.69) **somewhere** (7.06) that **doesn't exist.** (7.53–7.85)"
+ - **Visual concept:** Outside the window, a staircase climbs from the island into open sky to a free-standing ivory door. Below the stairs, more sky: the island is upside down.
+ - **Composition and camera:** vertical. The camera climbs the stairs and **rolls 180° on "somewhere"**, so up becomes down.
+ - **Animation:** **doesn't exist:** the island begins to fold in on itself like paper. The camera pulls back as it folds, keeping it in frame.
+-- **Transition:** continuous pull-back and descent into S5.
+-- **Scientific accuracy:** metaphor. The door is plain ivory, with a thin yellow line of light under it.
++- **Transition (C3):** continuous pull-back and descent into S5. **During 7.85–9.20 s the camera rolls back to upright** as it pulls back from the folding island, so the sleeper is upright when S5 settles.
++- **Scientific accuracy:** metaphor. The door is plain ivory, with a thin yellow line of light under it. **(C7) The door keeps one constant size, about 1.5× the sleeper's height, everywhere it appears. Its thin line of light stays on, dim, from S4 to S17**: it flickers in S14, opens wide in S17 and goes out in S18.
+ - **Assets:** procedural.
+ - **Story job:** peak strangeness, and it plants the door.
+ 
+@@ -200,7 +211,7 @@
+ - **Visual concept:** Macro view of the closed eye. Under the lid, the eye darts left and right, and the lid's paper bulges as it moves. As the camera approaches, the drawing shifts from torn-paper silhouette to clean, precise linework: the start of the science language.
+ - **Composition and camera:** extreme close-up; the eye fills the frame horizontally. A slow push.
+ - **Animation:**
+-  - **vivid:** the eye movements quicken (a physical sign of REM sleep only; no dream imagery).
++  - **(C5)** the eye movements keep **a steady REM rhythm** throughout. On **vivid**, the camera's push accelerates slightly (camera emphasis, not eye behaviour). No dream imagery.
+   - **REM:** a clean label is drawn along the lid line: "REM · RAPID EYE MOVEMENT SLEEP".
+ - **Source identifier:** Tsunematsu 2023.
+ - **Transition:** the camera passes through the eyelid. Its layers part around the camera (skin, then the inner surface) and open into the ink-black science chamber inside the head (S7).
+@@ -216,7 +227,7 @@
+ - **Visual concept:** The science chamber: a precise side-view brain plate (cut ivory cortex over deeper structures, clean ink folds) hanging in black space.
+ - **Composition and camera:** the camera comes in through the eye-side of the chamber and eases back to a three-quarter view, with the plate's layers separated in depth.
+ - **Animation:**
+-  - **surprisingly:** fine ink lines light along the folds; yellow pulses travel across the whole cortex.
++  - **surprisingly (C4):** **ivory light pulses** travel along the folds of the cortex, **except the occipital pole (primary visual cortex), which stays unlit**. Yellow is reserved for the "more active" regions in S8.
+   - **active:** the cortex lifts off its shadow.
+ - **Text:** a corner tag "ILLUSTRATION · NOT A BRAIN SCAN" for the whole chamber (S7–S11).
+ - **Source identifier:** Siclari et al. 2017.
+@@ -257,20 +268,20 @@
+ 
+ #### S10 · A night of sleep · 23.34–26.25
+ **Narration:** "But here's something many people don't **know:** (25.60) …"
+-- **Visual concept:** The sleep-chart plate: one night drawn as a clean stepped line, from falling asleep (left) to morning (right), with REM periods as raised yellow bands. Small diagram-style dream icons (simple outlined clouds, not paper clouds) sit over the REM bands.
++- **Visual concept:** The sleep-chart plate: one night drawn as a clean stepped line, from falling asleep (left) to morning (right), with REM periods as raised yellow bands. **(C11) The REM bands are of similar length**; the chart makes no claim about how REM periods change across the night. Small diagram-style dream icons (simple outlined clouds, not paper clouds) sit over the REM bands.
+ - **Composition and camera:** the chart runs across the chamber floor; the camera descends to it and trucks right along it in a three-quarter view. The brain plate stays visible, out of focus, above.
+ - **Animation:** the line draws as the camera moves. On **know**, the camera eases to a stop over a REM band, its icons bright.
+ - **Text:** "REM", "NON-REM", "ILLUSTRATIVE NIGHT · NOT REAL DATA".
+ - **Source identifier:** Tsunematsu 2023.
+ - **Transition:** the camera tilts down toward the lower, non-REM stretches of the chart (S11).
+-- **Scientific accuracy:** REM recurs through the night, with periods getting longer toward morning (standard pattern; illustrative, no times or percentages).
++- **Scientific accuracy (C11):** the chart is limited to what the episode's sources support. A night contains both REM and non-REM sleep, dreams occur in both, and REM dreams are typically more vivid (Tsunematsu 2023; Siclari 2017). **No claim about the number, timing or duration of REM periods**, and no claim that they lengthen toward morning. Labelled "ILLUSTRATIVE NIGHT · NOT REAL DATA"; no times or percentages.
+ - **Assets:** procedural.
+ - **Story job:** from one moment to a whole night, setting up the surprise.
+ 
+ #### S11 · Dreams in non-REM sleep · 26.25–29.98
+ **Narration:** "… **dreams** (26.25) can also **happen** (27.30) during **non-REM** (27.93) **sleep.** (28.58)"
+ - **Visual concept:** On the non-REM stretches, smaller and fainter dream icons appear too.
+-- **Composition and camera:** low over the deepest part of the chart; the camera drops almost to the line.
++- **Composition and camera:** low over a non-REM stretch of the chart; the camera drops almost to the line. (Wording changed for C11: "deepest" could suggest a deep-sleep stage the chart doesn't show.)
+ - **Animation:** **non-REM:** the icons appear along the non-REM stretches: fewer and fainter than over REM, but clearly present. A small tag: "DREAMS IN NON-REM SLEEP TOO".
+ - **Source identifier:** Siclari et al. 2017 · Nielsen 2000.
+ - **Transition:** the camera rises straight up through the chamber, past the brain plate, and out through an opening in the crown of the head. The chamber's black gives way to the night sky above the sleeper (S12). We see the sleeper's head drop away beneath us; this is the threshold back into the dream realm.
+@@ -292,7 +303,7 @@
+   - **links:** dashed threads begin joining them; all three are joined by **processing**. The threads stay dashed and never become arrows.
+   - Tag: "LINKS, NOT PROOF".
+   - In the 1.2 s pause the stars twinkle and the sky keeps drifting.
+-- **Source identifier:** Wamsley et al. 2010.
++- **Source identifier (C8):** Wamsley et al. 2010 · Holder & Wamsley 2026.
+ - **Transition:** the camera tilts down from the sky to the horizon, where the lake lies still and reflects the constellations (S13).
+ - **Scientific accuracy:** the associations are correlational (Wamsley 2010); the dashed lines and the tag make that visible. A clearly poetic image, not a chart.
+ - **Assets:** procedural.
+@@ -307,7 +318,7 @@
+   - **reflect:** the first reflection forms.
+   - **experiences:** the reflections merge (the bus becomes a staircase, the key becomes a door).
+   - **emotions:** a warm yellow ripple spreads through the reflection only.
+-- **Source identifier:** Tsunematsu 2023 · Picard-Deland et al. 2023.
++- **Source identifier (C8):** Wamsley et al. 2010 · Tsunematsu 2023.
+ - **Transition:** the ripple calms and mist rises on the water. The camera glides low over the lake toward the distant door (S14), so the door grows from a speck to monumental within one continuous move.
+ - **Scientific accuracy:** a hypothesis, framed by the narration as "one possibility", with the tag on screen throughout. It does not suggest dreams exist to process memory or emotion.
+ - **Assets:** procedural; generic silhouettes, no brands, no identifiable people.
+@@ -318,7 +329,7 @@
+ #### S14 · The closed door · 41.79–44.61
+ **Narration:** "But that doesn't mean we've **solved** (42.85) the **mystery.** (43.32)"
+ - **Visual concept:** The door from S4, standing in the shallows in mist. It is closed, with a thin yellow line of light along its bottom edge.
+-- **Composition and camera:** the glide from S13 ends low and frontal; the door is centred and towering. A slow push-in.
++- **Composition and camera:** the glide from S13 ends low and frontal; the door is centred and feels towering because of the low camera angle; it is the same size as in S4 (C7). A slow push-in.
+ - **Animation:** **solved:** the handle turns a few degrees and stops. **mystery:** the light under the door flickers once.
+ - **Transition:** the push continues to the keyhole (S15).
+ - **Scientific accuracy:** metaphor, no label.
+@@ -338,11 +349,11 @@
+ 
+ #### S16 · The whole world · 49.59–53.68
+ **Narration:** "We **understand** (49.80) more about the **sleeping** (50.88) **brain** (51.30) than **ever before.** (51.82–52.11)"
+-- **Visual concept:** The widest view of the film: the sleeper on the near shore, the folded dream cloud above the head, the lake, the constellations overhead, the moon on the horizon, and the small dark door in the shallows.
++- **Visual concept:** The widest view of the film: the sleeper on the near shore, the folded dream cloud above the head, the lake, the constellations overhead, the moon on the horizon, and the door in the shallows, its body in shadow, only its thin line of light showing (C7).
+ - **Composition and camera:** the pull-back from S15 continues up and back over the water until the whole world is in frame, a high oblique view down the lake.
+ - **Animation:**
+   - **understand / sleeping / brain:** the world lights up in turn. The sleeper's head glows softly from within (a plain glow, not a diagram), the constellations brighten, and the lake catches the light.
+-  - **ever before:** everything is lit except the door.
++  - **ever before:** everything is lit except the door, which shows only its thin line of light (C7).
+ - **Transition:** the camera reverses and pushes back down the lake toward the door (S17).
+ - **Scientific accuracy:** no new claims. No diagrams appear in this dream-realm view, only the glow.
+ - **Assets:** reuses every element; no new ones.
+@@ -388,7 +399,7 @@
+ | S1 → S2 | Crane up from the head into the island's sky | The island is physically above the head |
+ | S2 → S3 | Follow the flyer through the photograph | The photograph hangs in front of the house it shows; we pass into that house |
+ | S3 → S4 | Out through the yellow window | The stairs are outside that window |
+-| S4 → S5 | Pull back and descend as the island folds | The island is still above the sleeper |
++| S4 → S5 | Pull back and descend as the island folds; the camera rolls back to upright, 7.85–9.20 s (C3) | The island is still above the sleeper |
+ | S5 → S6 | Move down the profile to the eye | Same head |
+ | S6 → S7 | Through the eyelid's layers into the chamber | The chamber is behind the eye |
+ | S7 → S8 | Orbit behind and below the plate | Same plate |
+@@ -415,17 +426,17 @@
+ 
+ | Shot | Text |
+ |---|---|
+-| S1 | WHY DO WE DREAM? (made of paper scraps) · OFFPAGE DISCOVER (small, until 2.4 s) |
+-| S6 | REM · RAPID EYE MOVEMENT SLEEP |
+-| S7–S11 | ILLUSTRATION · NOT A BRAIN SCAN (S7–S9) / ILLUSTRATIVE NIGHT · NOT REAL DATA (S10–S11) |
+-| S8 | VISUAL AREAS · AMYGDALA · EMOTION |
+-| S9 | PREFRONTAL CORTEX · LESS ACTIVE |
+-| S10–S11 | REM · NON-REM · DREAMS IN NON-REM SLEEP TOO |
+-| S12 | LINKS, NOT PROOF |
+-| S13 | ONE POSSIBILITY |
+-| S15 | MEMORY? · EMOTION? · SOMETHING ELSE? |
+-| S6–S13, S15 | source identifiers (see table above) |
+-| Throughout | subtitles |
++| S1 | WHY DO WE DREAM? (paper-scrap letters, about 150 px) · OFFPAGE DISCOVER (32 px, until 2.4 s) |
++| S6 | REM · RAPID EYE MOVEMENT SLEEP (36 px) |
++| S7–S11 | ILLUSTRATION · NOT A BRAIN SCAN (S7–S9) / ILLUSTRATIVE NIGHT · NOT REAL DATA (S10–S11) (30 px) |
++| S8 | VISUAL AREAS · AMYGDALA · EMOTION (36 px) |
++| S9 | PREFRONTAL CORTEX · LESS ACTIVE (36 px) |
++| S10–S11 | REM · NON-REM (36 px) · DREAMS IN NON-REM SLEEP TOO (34 px) |
++| S12 | LINKS, NOT PROOF (34 px) |
++| S13 | ONE POSSIBILITY (34 px) |
++| S15 | MEMORY? · EMOTION? · SOMETHING ELSE? (38 px) |
++| S6–S13, S15 | source identifiers (32 px; see the table above) |
++| Throughout | subtitles (44 px, unchanged) |
+ 
+ ---
+ 
+@@ -440,7 +451,7 @@
+ - **Subtitles:** the existing subtitle function, with a per-shot translucent-plate option.
+ - The masthead and ink strips are not used. DISCOVER 001 and NOW 002 code paths are not changed (verified again by re-rendering their cover frames).
+ 
+-**2. Audio.** The existing +3 dB master, with the outro segment moved to the new hit at 61.5 s. If option A is approved, the existing render's riser bar is placed after the last word. The audio step gets an option to set the hit time explicitly; the music files themselves are only read. The narration-identity and no-music-under-narration checks stay.
++**2. Audio (option A, approved).** The frozen narration with the static +3 dB gain, plus one uncut 4.5 s piece of the existing render (WAV 55.50–60.00 s) placed at 58.50–63.00 s, so its hit lands at 61.50 s. The audio step gets options for the hit time and the music start; the music file is only read. Checks: narration identical apart from the gain, no music before 58.50 s, hit on frame 1845 (see the audio timing sheet).
+ 
+ **3. Assets.** All procedural. No third-party images, textures, footage or AI imagery. The only external material is the brand fonts.
+ 
+@@ -451,8 +462,9 @@
+ 4. **Final render and QA:** everything in the previous QA, plus four new checks:
+    - **No hard cuts:** ffmpeg scene-change detection must report none except the outro tear.
+    - **Motion:** no stretch of 1.5 s or more without camera or element motion, except the S5 and S18 holds.
+-   - **Subtitle contrast:** at least 4.5:1 on every 3rd frame.
++   - **Subtitle and label contrast (C9):** at least 4.5:1 on every 3rd frame, for subtitles and every label.
+    - **Source identifiers:** present on every listed shot.
++   - **Primary visual cortex unlit:** an automated check on every frame where the brain plate is visible (the eyelid entry from 13.60 s through S10, frames 408–787). Inside the projected occipital-pole region, no pixel may carry the signal yellow, and no light pulse or lift may be drawn there. Pass condition: zero frames flagged.
+ 
+ **5. Render time.** Expect 30–45 minutes per full-resolution render; the animatic is quicker.
+ 
+@@ -460,100 +472,162 @@
+ 
+ 1. **Ending audio: option A.** Reuse the existing render's 3 s lead-in after the last word; hit at 61.5 s; no new or modified music.
+ 2. **Runtime about 63.0 s approved.** The 5.0 s closed-eye ending is preserved; the ending is not compressed.
+-3. **Caption: complete bibliography** with DOIs, every source supporting a claim actually used, and no padding. See the source-to-claim map: it recommends **10** sources, not 11 (correction C10).
++3. **Caption: complete bibliography** with DOIs, every source supporting a claim actually used, and no padding: **exactly 10 sources** (C10, approved).
++4. **C1–C11 approved** and applied. C11 is clarified: remove the lengthening claim, add no sleep-architecture source, and keep the chart to what the research supports.
+ 
+ ---
+ 
+-# LOCK REVIEW (revision 3)
++# FINAL REVIEW (revision 4)
+ 
+-## Verification of the 10 required checks
++## Change log: C1–C11 (all applied as approved)
+ 
+-| # | Check | Result | Notes |
++| # | Where it was applied | Before (revision 3) | After (revision 4) |
+ |---|---|---|---|
+-| 1 | Title legible from the first frame | **Flag: needs correction** | S1 says "about 90 % of its scraps already in place" at frame 0, and places the ivory moon "partly behind the letters": ivory letters over an ivory moon would be low-contrast. See C1 |
+-| 2 | Moon drawn procedurally | **Pass** | Every moon is procedural (S1 assets line). No third-party texture appears anywhere in the plan |
+-| 3 | Source identifiers on scientific scenes | **Pass, with two corrections** | Present on S6–S13 and S15. Two identifiers are mismatched to their claim: S13 (Picard-Deland argues *against* the idea shown) and S12 (missing the emotion evidence). See C8 |
+-| 4 | Diagrams and metaphors distinct | **Pass, with one correction** | The realms and the threshold rule hold. One leak: S6's eye movements "quicken" on "vivid", which visually implies eye-movement speed = vividness, a claim not in our sources. See C5 |
+-| 5 | Primary visual cortex never shown active | **Flag: needs correction** | S8 is correct, but **S7 sends "yellow pulses across the whole cortex"**, which includes the occipital pole. In the science language yellow means "more active", so S7 would show V1 as active. See C4 |
+-| 6 | Source labels readable on mobile | **Flag: needs correction** | Identifiers are specified at 28 px and 55–60 % opacity, the minimum on both counts, and other label sizes are unspecified. See C9 |
+-| 7 | Spatial continuity understandable | **Pass, with corrections** | All 17 transitions are physical moves. Three need specification: the 180° roll in S4 is never undone before S5 (C3); S2's "dusk" sky contradicts the single night world (C2); the S2/S3 boundary puts "revisit" in the wrong shot and leaves S3 only 1.0 s (C6) |
+-| 8 | Door consistent when revisited | **Pass, with clarification** | Path S4 → S5 (falls, lands upright mid-lake) → S13 (far off) → S14–S17 → S18 is consistent. Undefined: its size (S14 "towering") and the state of its light line (S16 "dark door"). See C7 |
+-| 9 | Breathing room for the closed eye | **Pass** | S18 = 5.0 s; 3.8 s after the last word; 1.5 s near-still hold on the eye. Risk R3 notes the lead-in music's energy against this quiet image |
+-| 10 | Hit, riser and runtime synchronised | **Pass** | Hit 61.50 s = frame 1845; end 63.00 s = frame 1890; the lead-in ends on the hit because it is the render's own pre-hit audio. Picture tear 61.20–61.50 s, as in the approved bumper. See the audio timing sheet |
++| C1 | S1 composition and title timing; type-size table | Title "about 90 %" assembled at frame 0; moon "partly behind the letters" | Title **complete at frame 0**, about 150 px Barlow Condensed with a soft ink shadow; **moon right of and below the title, never behind a letter**, and clear of the subtitle zone |
++| C2 | S2 visual concept | "Inside the island's sky at dusk" | Inside the island, **under the same night sky**; the island glows warm from within; the moon stays in the sky |
++| C3 | S4 transition; continuity table (S4 → S5) | 180° roll never undone | **Camera rolls back to upright during 7.85–9.20 s** |
++| C4 | S7 animation | "yellow pulses travel across the whole cortex" | **Ivory** light pulses along the folds, **occipital pole (V1) unlit**; yellow reserved for "more active" regions |
++| C5 | S6 animation | "the eye movements quicken" on "vivid" | **Steady REM rhythm**; on "vivid", only the camera push accelerates |
++| C6 | S2, S3, S4 headers, narration lines and transitions; timing table | S2 3.46–5.40 · S3 5.40–6.40 (1.0 s) · S4 6.40–8.74; "revisit" listed under S3 | **S2 3.46–4.88 · push-through 4.88–5.30 on "revisit" · S3 5.30–6.60 (1.3 s) · window exit on "find" 6.40–6.60 · S4 6.60–8.74** |
++| C7 | S4 accuracy note; "One world" door row; S14; S16 (two places) | Door size undefined, "towering" in S14; "small dark door" in S16 | **One constant size (about 1.5× the sleeper's height)**; S14 towering only by camera angle; **thin line of light on from S4 to S17** (flicker S14, wide S17, out S18); S16 body in shadow, line showing |
++| C8 | S12 and S13 identifiers; identifier table | S12 Wamsley 2010 · S13 Tsunematsu 2023 · Picard-Deland 2023 | **S12 Wamsley et al. 2010 · Holder & Wamsley 2026 · S13 Wamsley et al. 2010 · Tsunematsu 2023** · S15 unchanged |
++| C9 | Source-identifier style; new "Type sizes" table; text-on-screen list; cover mark; QA | Identifiers 28 px at 55–60 %; other sizes unspecified | Identifiers **32 px** at 85 % ivory / 80 % ink; anatomy and chart labels **36 px**; claim tags **34 px**; disclaimers **30 px**; key tags **38 px**; brand mark **32 px**; **4.5:1 contrast for every label**; labels at least 1.0 s with the camera slowed |
++| C10 | Bibliography statement; source map; caption; S3 accuracy note | "all 11 sources" | **Exactly 10 sources** in the caption; Budson & Paller 2025 kept in `research.md` as background only |
++| C11 | S10 visual concept and accuracy note; S11 composition wording | "REM recurs through the night, with periods getting longer toward morning" | **REM bands of similar length; no claim about number, timing or duration of REM periods; no lengthening claim; no new source**. The chart shows only what the sources support |
++
++**Consequential wording changes** (they follow directly from an approved correction; no creative decision changed):
++- **S3 accuracy note (from C10):** "consistent with Picard-Deland 2023; hypothesis in Budson & Paller 2025" became "a dream metaphor, not a claim". S3 has no identifier, as before.
++- **S11 composition (from C11):** "low over the deepest part of the chart" became "low over a non-REM stretch". "Deepest" could suggest a deep-sleep stage the chart no longer shows.
++- **Subtitle plate opacity (from the 4.5:1 requirement, check 6 below):** 55 % over dark backgrounds, 70 % where light or yellow sits behind. The approved decision (subtle translucent plates where necessary, fitted to the text) is unchanged; only the opacity value is now specified.
++- **QA list:** added the label-contrast and primary-visual-cortex checks.
++- **Implementation plan audio paragraph:** updated to the approved option A.
++
++**Not changed:** the approved script, narration and music; the 63.0 s runtime; the 5.0 s closed-eye ending; the audio plan (the uncut 4.5 s piece starting 0.78 s after the last word). The diff confirms that none of the shots' narration text was touched except S3's narration line, which only moves "revisit" to the push-through and adds "find" (C6).
+ 
+-**Also found (outside the 10 checks):** the S10 sleep chart shows REM recurring through the night and lengthening toward morning. That is a visual claim **not supported by any of our 11 sources**. See C11.
++## Diff against revision 3
+ 
+-## Proposed corrections (not yet applied; each needs approval)
++The full unified diff is in **`storyboard.v2.rev3-to-rev4.diff`**, next to this file. Revision 3 is preserved in the diff's "-" lines; summary counts are in the review report. In the shot list, the changed lines are exactly the C1–C11 targets above plus the two consequential notes.
+ 
+-| # | Shot | Current text | Proposed text | Why |
+-|---|---|---|---|---|
+-| C1 | S1 | "the title is legible at frame 0: about 90 % of its scraps are already in place, and the last scraps settle by 0.6 s" · "the moon is upper right, partly behind the letters" | "**The title is complete at frame 0**: every letter fully formed, with loose scraps drifting around it. Letters are about 150 px Barlow Condensed with a soft ink shadow. **The moon sits right of and below the title block, never behind a letter**; the letters read against dark sky" | Guarantees first-frame legibility and contrast |
+-| C2 | S2 | "Inside the island's sky at dusk" | "Inside the island, **under the same night sky**; the island's paper glows warm from within (dream light), and the moon stays in the sky" | One world with one sky; no daylight cut |
+-| C3 | S4/S5 | S4 "rolls 180° on 'somewhere'"; S5 "continuous descent" | Add: "**During 7.85–9.20 s the camera rolls back to upright** as it pulls back from the folding island, so the sleeper is upright when S5 settles" | Without it, S5 would be upside down or need a hidden reset |
+-| C4 | S7 | "yellow pulses travel across the whole cortex" | "**ivory light pulses** travel along the folds of the cortex, **except the occipital pole (primary visual cortex), which stays unlit**. Yellow is reserved for the 'more active' regions in S8" | V1 is less active in REM (Braun 1998); yellow means "more active" in the science language |
+-| C5 | S6 | "**vivid:** the eye movements quicken" | "the eye movements keep **a steady REM rhythm** throughout. On **vivid**, the camera's push accelerates slightly (camera emphasis, not eye behaviour)" | Avoids implying that faster eye movements mean more vivid dreams (unsourced) |
+-| C6 | S2/S3 | S2 3.46–5.40; S3 5.40–6.40 with "revisit (4.88)" listed under S3 | **S2 3.46–4.88** (swoop on "fly"); **push-through the photograph 4.88–5.30 on "revisit"**; **S3 5.30–6.60** (fragments re-order on "memories" 5.75; out the window on "find" 6.40–6.60); **S4 6.60–8.74** | Puts "revisit" on the push-through and gives S3 1.3 s instead of 1.0 s |
+-| C7 | S14/S16 | S14 "towering"; S16 "small dark door" | "The door keeps **one constant size** (about 1.5× the sleeper's height) everywhere; S14 feels towering because of the low camera angle, not because the door grows. **Its thin line of light stays on, dim, from S4 to S17** (it flickers in S14, opens wide in S17, and goes out in S18). In S16 the door's body is in shadow; only its light line shows" | Keeps the door the same object every time we see it |
+-| C8 | S12, S13 | S12 "Wamsley et al. 2010"; S13 "Tsunematsu 2023 · Picard-Deland et al. 2023" | S12 "**Wamsley et al. 2010 · Holder & Wamsley 2026**"; S13 "**Wamsley et al. 2010 · Tsunematsu 2023**"; S15 unchanged | Picard-Deland concludes memory reactivation is "not likely … the primary neural basis of dreaming", so it belongs on the "no accepted explanation" shot (S15), not under the hypothesis. Holder & Wamsley gives the emotion evidence for S12 |
+-| C9 | All labels | Identifiers 28 px, ivory 60 % / ink 55 %; other label sizes unspecified | **Source identifiers 32 px** Inter 600, ivory 85 % on dark / ink 80 % on light. **Anatomy and chart labels 36 px** Space Grotesk 500. **Claim tags** (LINKS, NOT PROOF; ONE POSSIBILITY; DREAMS IN NON-REM SLEEP TOO) **34 px**. **Disclaimers** (ILLUSTRATION…) **30 px**. **Key tags 38 px**. OFFPAGE DISCOVER mark 32 px. **QA requires 4.5:1 contrast for every label**, not only subtitles. Labels stay on screen at least 1.0 s with the camera slowed under them | 28 px is the floor, not the target. Moving labels need time and contrast |
+-| C10 | Caption | "all 11 sources" | **10 sources**: drop Budson & Paller 2025 | It supports no claim in the narration. It was cited only for the rejected change C, and S3's fragment imagery is a dream metaphor, not a claim. Keep it in `research.md` as background. If the editor prefers 11, it can only be listed as "background", not as support |
+-| C11 | S10 | "REM recurs through the night, with periods getting longer toward morning (standard pattern; illustrative…)" | Keep the chart's shape (REM recurring, labelled illustrative), but **remove the claim about lengthening from the accuracy note, and draw REM bands of similar length**. Optionally the editor may approve adding one peer-reviewed sleep-architecture source to support a recurring-REM chart | The chart's pattern is textbook knowledge but unsupported by our sources; the "lengthening" detail adds a second unsupported claim |
++## Final verification
++
++| # | Check | Result | Evidence |
++|---|---|---|---|
++| 1 | Title legible from the first frame | **Pass** | Complete at frame 0, about 150 px (55 pt on a phone), soft ink shadow, against dark sky; the moon never behind a letter (C1) |
++| 2 | Moon drawn procedurally | **Pass** | Procedural everywhere; no texture file is referenced anywhere in the plan |
++| 3 | Source identifiers on relevant scientific scenes | **Pass** | S6–S13 and S15, each matched to the claim on screen (C8); S1–S5, S14, S16–S18 make no claim |
++| 4 | Diagrams and metaphors distinct | **Pass** | The eye is purely observational (C5); no dream imagery inside any diagram; the realms meet only at the eyelid and the crown |
++| 5 | V1 unlit in every frame of S7 | **Pass for colour and light; one depth cue flagged (C12)** | See "Primary visual cortex" below |
++| 6 | Labels readable on mobile, 4.5:1 | **Pass, with one note (C13)** | See "Readability" below |
++| 7 | Spatial continuity understandable | **Pass** | 17 continuous transitions; roll undone (C3); one night sky (C2); S2/S3 boundaries corrected (C6). Risk R4 remains: the inside of the head must read as "inside" |
++| 8 | Door consistent | **Pass** | One size and one light state throughout (C7); path S4 → S5 (falls) → S13 (far) → S14–S17 → S18 (light out) |
++| 9 | Breathing room for the closed eye | **Pass** | S18 56.47–61.50 = 5.03 s; 3.78 s after the last word; 1.5 s near-still hold |
++| 10 | Hit, lead-in and runtime synchronised | **Pass** | Lead-in 58.50 s (frame 1755), 0.78 s after the last word; hit 61.50 s (frame 1845); end 63.00 s (frame 1890) |
++
++### Primary visual cortex (check 5)
++
++The brain is visible from the eyelid entry (13.60 s) through S10 (frames 408–787). Every instruction that changes the brain's appearance was reviewed:
+ 
+-## Shot-by-shot timing and transition table
++| Shot | Instruction | V1 |
++|---|---|---|
++| S6→S7 | the plate appears in the chamber | neutral ivory |
++| S7 | "ivory light pulses … except the occipital pole" (C4) | unlit |
++| S7 | "**active:** the cortex lifts off its shadow" | **lifts with the whole cortex. See C12** |
++| S8 | visual association areas (lower back) and amygdala rise in yellow | V1 is explicitly excluded |
++| S9 | the frontal cells dim; rear regions stay yellow | unchanged, unlit |
++| S10 | the plate stays visible, out of focus | inherits S9: unlit |
++
++**C12 (proposed, not applied).** In the science language, "lifting off the shadow" means "more active": S8's regions rise when active, and S9's region drops flat when less active. So a whole-cortex lift in S7 would show V1 as more active in depth, though not in colour.
++- **Proposed text for S7:** "**active:** the cortex lifts off its shadow, **except the occipital pole, which stays flat**".
++- Production enforces it with the per-frame check now in the QA list: no yellow, no pulse and no lift inside the V1 region on any of frames 408–787.
++
++### Readability (check 6)
++
++Contrast, computed (WCAG) from the brand colours: ink #171717, ivory #F1EDE2, signal yellow #F1CC3D.
++
++| Text on background | Contrast | Result |
++|---|---|---|
++| Source identifier, ivory 85 %, on the ink chamber | 11.28:1 | pass |
++| Source identifier, ivory 85 %, on the night sky (#2A2A33, assumed mid-tone) | 9.22:1 | pass |
++| Source identifier, ink 80 %, on ivory | 8.58:1 | pass |
++| Labels: ink on yellow | 11.48:1 | pass |
++| Labels: ivory on ink / ink on ivory | 15.33:1 | pass |
++| Subtitle on the opaque ink chip | 15.33:1 | pass |
++| Subtitle highlight: ink on yellow | 11.48:1 | pass |
++| Subtitle on a 55 % plate over ivory | 3.82:1 | **fails**: hence 70 % where light sits behind |
++| Subtitle on a 70 % plate over ivory | 6.18:1 | pass |
++| Subtitle on a 55 % plate over the yellow light | 4.69:1 | narrow pass; 70 % used |
++| Source identifier over the moon (ivory on ivory) | 1.00:1 | prevented by placement: identifiers never sit over the moon or yellow light |
++
++**Sizes on a phone 393 pt wide:**
++- Every label is at or above 11 pt (identifiers 11.6, claim tags 12.4, anatomy labels 13.1, key tags 13.8, subtitles 16.0) except the **disclaimers, at 30 px = 10.9 pt**.
++- 10.9 pt is just under 11 pt, the smallest text style in Apple's guidelines.
++- **C13 (proposed, not applied):** raise the disclaimers to **32 px** (11.6 pt), the same as the source identifiers. All disclaimer strings still fit the safe zone at 32 px. The longest, "ILLUSTRATIVE NIGHT · NOT REAL DATA", is under 700 px wide.
+ 
+-Times in seconds and frames (30 fps). The transition window is the camera move that joins a shot to the next; it overlaps the boundary. Proposed corrections C3 and C6 are shown in *italics* where they change the numbers.
++## Shot-by-shot timing and transition table (C6 applied)
++
++Seconds and frames at 30 fps. A transition window is the camera move joining two shots; it overlaps the boundary.
+ 
+ | Shot | Start–end (s) | Frames | Length (s) | Trigger words (s) | Transition to next | Window (s) |
+ |---|---|---|---|---|---|---|
+ | S1 | 0.00–3.46 | 0–103 | 3.46 | creates 0.90 · worlds 1.88 · asleep 2.69 | crane up into the island | 2.69–3.70 |
+-| S2 | 3.46–5.40 *(→4.88)* | 104–161 *(→146)* | 1.94 *(1.42)* | fly 4.33 | push through the photograph into the house | *4.88–5.30* |
+-| S3 | 5.40–6.40 *(→5.30–6.60)* | 162–191 *(159–197)* | 1.00 *(1.30)* | revisit 4.88 · memories 5.75 | out through the yellow window | *6.40–6.70* |
+-| S4 | 6.40–8.74 *(→6.60–8.74)* | 192–261 *(198–261)* | 2.34 *(2.14)* | somewhere 7.06 (roll) · doesn't exist 7.53–7.85 (fold) | pull back and descend as the island folds; *roll back to upright* | *7.85–9.20* |
++| S2 | 3.46–4.88 | 104–146 | 1.42 | fly 4.33 | push through the photograph on "revisit" | 4.88–5.30 (frames 147–158) |
++| S3 | 5.30–6.60 | 159–197 | 1.30 | old 5.43 · memories 5.75 | out through the yellow window on "find" | 6.40–6.60 |
++| S4 | 6.60–8.74 | 198–261 | 2.14 | yourself 6.69 · somewhere 7.06 (roll) · doesn't exist 7.53–7.85 (fold) | pull back and descend; roll back to upright (C3) | 7.85–9.20 |
+ | S5 | 8.74–11.59 | 262–347 | 2.85 | why 9.67 · happen 10.16 (door lands) | down the profile to the eye | 10.40–11.75 |
+ | S6 | 11.59–14.05 | 348–420 | 2.46 | vivid 12.37 · REM 13.11 | through the eyelid into the chamber | 13.60–14.40 |
+ | S7 | 14.05–16.32 | 421–489 | 2.27 | brain 14.05 · surprisingly 14.63 · active 15.34 | orbit behind and below the plate | 15.80–16.60 |
+ | S8 | 16.32–19.25 | 490–577 | 2.93 | vision 17.35 · emotion 17.86 · engaged 18.48 | glide forward to the frontal lobe | 18.80–19.50 |
+ | S9 | 19.25–23.34 | 578–700 | 4.09 | less 22.27 · active 22.51 | pull back and down to the chart | 22.90–24.00 |
+ | S10 | 23.34–26.25 | 701–787 | 2.91 | know 25.60 | tilt down along the chart | 25.80–26.40 |
+-| S11 | 26.25–29.98 | 788–899 | 3.73 | non-REM 27.93 · sleep 28.58 | rise through the chamber, out through the crown into the sky | 29.00–30.60 |
++| S11 | 26.25–29.98 | 788–899 | 3.73 | non-REM 27.93 · sleep 28.58 | rise through the chamber and out through the crown | 29.00–30.60 |
+ | S12 | 29.98–35.37 | 900–1061 | 5.39 | links 30.98 · dreaming 31.62 · memory 32.39 · emotional 33.03 · processing 33.48 (pause 34.20–35.37) | tilt down from the sky to the lake | 34.60–35.80 |
+ | S13 | 35.37–41.79 | 1062–1253 | 6.42 | possibility 35.64 · reflect 37.07 · experiences 38.59 · emotions 39.97 | glide low over the lake to the door | 40.40–42.20 |
+ | S14 | 41.79–44.61 | 1254–1338 | 2.82 | solved 42.85 · mystery 43.32 | push to the keyhole | 43.90–44.80 |
+ | S15 | 44.61–49.59 | 1339–1487 | 4.98 | no 45.27 · accepted 46.22 · why 47.49 · dream 47.99 | pull back and rise over the lake | 48.80–50.40 |
+ | S16 | 49.59–53.68 | 1488–1610 | 4.09 | understand 49.80 · sleeping 50.88 · brain 51.30 · ever before 51.82–52.11 | push back down the lake to the door | 52.98–54.00 |
+ | S17 | 53.68–56.47 | 1611–1694 | 2.79 | reason 54.02 · creates 54.41 · worlds 55.05 | door shuts; continuous into the glide home | 56.47–57.70 |
+-| S18 | 56.47–61.50 | 1695–1844 | 5.03 | still 56.77 · mystery 57.05 (door shuts); speech ends 57.72 | approved paper tear into the outro | 61.20–61.50 |
++| S18 | 56.47–61.50 | 1695–1844 | 5.03 | still 56.77 · mystery 57.05; speech ends 57.72 | approved paper tear into the outro | 61.20–61.50 |
+ | Outro | 61.50–63.00 | 1845–1889 | 1.50 | logo hit 61.50 | — | — |
+ 
+-Total: 63.00 s, 1890 frames. The shortest shot is S3 (1.0 s, or 1.3 s with C6); the longest is S13 (6.4 s), which has five timed events.
+-
+-## Source-to-claim map
++Total 63.00 s, 1890 frames. Shortest shot: S3, 1.30 s. Longest: S13, 6.42 s.
+ 
+-All quotations are from the abstracts read on 20 Nov 2026 (`research.md`). "Shot" = where the source's identifier appears on screen.
++## Source-to-claim map (10 sources, C8 and C10 applied)
+ 
+-| # | Source (DOI) | Narration claim it supports | Shot |
++| # | Source (DOI) | Narration claim it supports | On screen |
+ |---|---|---|---|
+-| 1 | Siclari F et al. "The neural correlates of dreaming." *Nature Neuroscience* 20:872–878 (2017). https://doi.org/10.1038/nn.4545 | "dreams can also happen during non-REM sleep" ("dreaming also occurs in non-REM (NREM) sleep"); "the brain becomes surprisingly active" (REM's "wake-like, globally 'activated'" activity) | S7, S11 |
+-| 2 | Tsunematsu T. "What are the neural mechanisms and physiological functions of dreams?" *Neuroscience Research* 189:54–59 (2023). https://doi.org/10.1016/j.neures.2022.12.017 | "Dreams are most vivid during REM sleep" ("longer, more vivid, more story-like, and more bizarre"); "dreams can also happen during non-REM sleep"; "links … memory and emotional processing" (hypotheses "associated with memory and emotions"); "no universally accepted explanation" ("the physiological function of dreams remains unclear"); "somewhere that doesn't exist" ("bizarre and distorted in time and space") | S6, S10, S13*, S15 |
+-| 3 | Nielsen TA. "A review of mentation in REM and NREM sleep: 'covert' REM sleep…" *Behavioral and Brain Sciences* 23:851–866 (2000). https://doi.org/10.1017/S0140525X0000399X | "dreams can also happen during non-REM sleep" ("mentation can occur in NREM sleep") | S11 |
+-| 4 | Scarpelli S et al. "What about dreams? State of the art and open questions." *Journal of Sleep Research* 31:e13609 (2022). https://doi.org/10.1111/jsr.13609 | "revisit old memories" / "experiences" ("dreaming is strictly related to waking experiences"); "doesn't mean we've solved the mystery" ("some questions are still at the centre of the debate") | caption only |
+-| 5 | Braun AR et al. "Dissociated pattern of activity in visual cortices…" *Science* 279:91–95 (1998). https://doi.org/10.1126/science.279.5347.91 | "Regions involved in vision and emotion are engaged" (extrastriate visual + limbic activation); "areas responsible for deliberate decision-making become less active" (reduced dorsolateral prefrontal activity); basis for keeping V1 unlit | S8, S9 |
+-| 6 | Maquet P et al. "Functional neuroanatomy of human rapid-eye-movement sleep and dreaming." *Nature* 383:163–166 (1996). https://doi.org/10.1038/383163a0 | "Regions involved in … emotion are engaged" (both amygdalae) | S8 |
+-| 7 | Wamsley EJ et al. "Dreaming of a learning task is associated with enhanced sleep-dependent memory consolidation." *Current Biology* 20:850–855 (2010). https://doi.org/10.1016/j.cub.2010.03.027 | "links between dreaming, memory…" (association); "One possibility is that dreams reflect how the brain works with experiences" ("dream experiences reflect this memory processing") | S12, S13* |
+-| 8 | Picard-Deland C et al. "Memory reactivations during sleep: a neural basis of dream experiences?" *Trends in Cognitive Sciences* 27:568–582 (2023). https://doi.org/10.1016/j.tics.2023.02.006 | "There is still no universally accepted explanation" (memory reactivations "not likely to be the primary neural basis of dreaming") | S15 (and S13 until C8) |
+-| 9 | Holder HS, Wamsley EJ. "Experimentally manipulating dream content by reactivating a remote emotional memory." *SLEEP Advances* 7:zpag101 (2026). https://doi.org/10.1093/sleepadvances/zpag101 | "links between dreaming, memory and emotional processing" (dream emotion followed the valence of reactivated memories); caution against "dreams regulate emotion" (no overnight appraisal effect) | S12* |
+-| 10 | Nielsen TA et al. "The typical dreams of Canadian university students." *Dreaming* 13:211–235 (2003). https://doi.org/10.1023/B:DREM.0000003144.40929.0b | "You can fly" (flying is a typical dream theme; a secondary summary reports "flying or soaring through the air" at 48 % in this sample; **the paper's own table was not read**, and no figure is shown on screen) | caption only |
+-| 11 | Budson AE, Paller KA. "Memory, sleep, dreams, and consciousness…" *Nature and Science of Sleep* 17:1957–1972 (2025). https://doi.org/10.2147/NSS.S522975 | **None in the narration.** It was cited only for the rejected change C | **recommend excluding from the caption (C10)** |
+-
+-\* = with correction C8.
+-
+-**Claims with no source in this set:** the recurring-REM pattern of the S10 chart (C11). "We understand more about the sleeping brain than ever before" is a general statement, not a measurable claim; it is framed by the reviews (1, 4).
++| 1 | Siclari F et al. "The neural correlates of dreaming." *Nature Neuroscience* 20:872–878 (2017). https://doi.org/10.1038/nn.4545 | "the brain becomes surprisingly active" ("wake-like, globally 'activated'"); "dreams can also happen during non-REM sleep" ("dreaming also occurs in non-REM (NREM) sleep") | S7, S11 |
++| 2 | Tsunematsu T. "What are the neural mechanisms and physiological functions of dreams?" *Neuroscience Research* 189:54–59 (2023). https://doi.org/10.1016/j.neures.2022.12.017 | "most vivid during REM sleep"; "also … non-REM"; "somewhere that doesn't exist" ("bizarre and distorted in time and space"); memory and emotion hypotheses; "no universally accepted explanation" ("remains unclear") | S6, S10, S13, S15 |
++| 3 | Nielsen TA. "A review of mentation in REM and NREM sleep: 'covert' REM sleep as a possible reconciliation of two opposing models." *Behavioral and Brain Sciences* 23:851–866 (2000). https://doi.org/10.1017/S0140525X0000399X | "dreams can also happen during non-REM sleep" | S11 |
++| 4 | Scarpelli S et al. "What about dreams? State of the art and open questions." *Journal of Sleep Research* 31:e13609 (2022). https://doi.org/10.1111/jsr.13609 | "revisit old memories" / "experiences" ("dreaming is strictly related to waking experiences"); "doesn't mean we've solved the mystery" ("still at the centre of the debate") | caption |
++| 5 | Braun AR et al. "Dissociated pattern of activity in visual cortices and their projections during human rapid eye movement sleep." *Science* 279:91–95 (1998). https://doi.org/10.1126/science.279.5347.91 | "regions involved in vision and emotion are engaged"; "decision-making … less active"; V1 kept unlit | S8, S9 |
++| 6 | Maquet P et al. "Functional neuroanatomy of human rapid-eye-movement sleep and dreaming." *Nature* 383:163–166 (1996). https://doi.org/10.1038/383163a0 | "regions involved in … emotion are engaged" (amygdala) | S8 |
++| 7 | Wamsley EJ et al. "Dreaming of a learning task is associated with enhanced sleep-dependent memory consolidation." *Current Biology* 20:850–855 (2010). https://doi.org/10.1016/j.cub.2010.03.027 | "links between dreaming, memory …" (association); "dreams reflect how the brain works with experiences" ("dream experiences reflect this memory processing") | S12, S13 |
++| 8 | Picard-Deland C et al. "Memory reactivations during sleep: a neural basis of dream experiences?" *Trends in Cognitive Sciences* 27:568–582 (2023). https://doi.org/10.1016/j.tics.2023.02.006 | "no universally accepted explanation" (reactivations "not likely to be the primary neural basis of dreaming") | S15 |
++| 9 | Holder HS, Wamsley EJ. "Experimentally manipulating dream content by reactivating a remote emotional memory." *SLEEP Advances* 7:zpag101 (2026). https://doi.org/10.1093/sleepadvances/zpag101 | "links between dreaming, memory and emotional processing" (dream emotion followed the reactivated memories' valence) | S12 |
++| 10 | Nielsen TA et al. "The typical dreams of Canadian university students." *Dreaming* 13:211–235 (2003). https://doi.org/10.1023/B:DREM.0000003144.40929.0b | "You can fly" (flying is a typical dream theme; a secondary summary reports 48 % in this sample. The primary table was not read, and no figure is used anywhere) | caption |
++| — | Budson AE, Paller KA (2025), *Nature and Science of Sleep* 17:1957–1972 | **Excluded (C10):** supports no claim in the episode | `research.md` only |
++
++The S10 chart now asserts only what sources 1 and 2 support (C11). No narration claim is left without a source. "We understand more about the sleeping brain than ever before" is a general statement, framed by sources 1 and 4.
++
++### Caption bibliography (exactly 10; for the final caption)
++
++```
++Sources:
++1. Siclari F. et al. (2017). The neural correlates of dreaming. Nature Neuroscience 20, 872–878. https://doi.org/10.1038/nn.4545
++2. Tsunematsu T. (2023). What are the neural mechanisms and physiological functions of dreams? Neuroscience Research 189, 54–59. https://doi.org/10.1016/j.neures.2022.12.017
++3. Nielsen T.A. (2000). A review of mentation in REM and NREM sleep. Behavioral and Brain Sciences 23, 851–866. https://doi.org/10.1017/S0140525X0000399X
++4. Scarpelli S. et al. (2022). What about dreams? State of the art and open questions. Journal of Sleep Research 31, e13609. https://doi.org/10.1111/jsr.13609
++5. Braun A.R. et al. (1998). Dissociated pattern of activity in visual cortices and their projections during human REM sleep. Science 279, 91–95. https://doi.org/10.1126/science.279.5347.91
++6. Maquet P. et al. (1996). Functional neuroanatomy of human rapid-eye-movement sleep and dreaming. Nature 383, 163–166. https://doi.org/10.1038/383163a0
++7. Wamsley E.J. et al. (2010). Dreaming of a learning task is associated with enhanced sleep-dependent memory consolidation. Current Biology 20, 850–855. https://doi.org/10.1016/j.cub.2010.03.027
++8. Picard-Deland C. et al. (2023). Memory reactivations during sleep: a neural basis of dream experiences? Trends in Cognitive Sciences 27, 568–582. https://doi.org/10.1016/j.tics.2023.02.006
++9. Holder H.S. & Wamsley E.J. (2026). Experimentally manipulating dream content by reactivating a remote emotional memory. SLEEP Advances 7, zpag101. https://doi.org/10.1093/sleepadvances/zpag101
++10. Nielsen T.A. et al. (2003). The typical dreams of Canadian university students. Dreaming 13, 211–235. https://doi.org/10.1023/B:DREM.0000003144.40929.0b
++```
+ 
+-**Caption bibliography (ready for the final caption once C10 is decided):** sources 1–10 above, each with its DOI link, ordered as in the table.
++The caption files (`caption.md` and `reels/discover-002-why-do-we-dream.caption.md`) still carry the v1 text. They will be updated with this list when the v2 caption is finalised; the v1 render they describe is superseded.
+ 
+-## Audio timing sheet
+-
+-Master = the frozen narration with one static +3 dB gain, plus one uncut 4.5 s piece of the existing Pulse render (WAV sha256 `dea1478c…`, logo hit at WAV 58.50 s). Nothing is composed or modified; only the placement, fades and gain are set.
++## Audio timing sheet (unchanged; rechecked)
+ 
+ | Program time (s) | Frames | Audio | Source | Processing |
+ |---|---|---|---|---|
+@@ -561,42 +635,60 @@
+ | 0.30–57.72 | 9–1731 | narration (11 lines and pauses) | narration.wav, sample for sample | +3 dB static |
+ | 57.72–58.12 | 1732–1743 | narration file tail (silence) | narration.wav | +3 dB static |
+ | 58.12–58.50 | 1744–1754 | silence | — | — |
+-| **58.50** | 1755 | **music lead-in starts**, 0.78 s after the last spoken word | WAV 55.50 | fade in 0.75 s (to 59.25) |
+-| 58.50–61.50 | 1755–1844 | lead-in: 3.0 s reverse swell over the end of the Build texture; riser from 60.00 | WAV 55.50–58.50 | music gain −7.3 dB (the approved outro match) + 3 dB static |
++| **58.50** | **1755** | **music lead-in starts**, 0.78 s after the last spoken word | WAV 55.50 | fade in 0.75 s (to 59.25) |
++| 58.50–61.50 | 1755–1844 | 3.0 s reverse swell over the end of the Build texture; riser from 60.00 | WAV 55.50–58.50 | −7.3 dB (the approved outro match) + 3 dB static |
+ | 60.00 | 1800 | riser begins (the Rise bar) | WAV 57.00 | as above |
+ | 61.20–61.50 | 1836–1844 | picture: paper tear into the outro | — | — |
+-| **61.50** | **1845** | **logo hit** (impact, taiko, crash, sub boom) and outro start | WAV 58.50 | as above |
++| **61.50** | **1845** | **logo hit** and outro start | WAV 58.50 | as above |
+ | 61.50–63.00 | 1845–1889 | outro music | WAV 58.50–60.00 | fade out 0.8 s (62.20–63.00) |
+ | **63.00** | **1890** | end | — | — |
+ 
+-- **Expected loudness:** about −16.4 LUFS integrated, true peak no higher than −1.5 dBTP, the same as the approved +3 dB alternate. To be measured in QA.
+-- **Checks to run:**
+-  - narration samples identical to narration.wav × (+3 dB);
+-  - zero music before 58.50 s;
+-  - the hit lands on frame 1845;
+-  - audio ends within 0.1 s of the picture.
+-- **Implementation note:** the audio step (`audio-revision.mjs`) currently assumes the plan's hit (58.5 s) and uses the music only from the hit on. It needs two options added, "place the hit at 61.5 s" and "start the music 3.0 s before the hit". This is a script change only; the music file is only read.
++**Recheck:**
++- The C6 changes affect only S2–S4 (3.46–8.74 s) and touch no audio.
++- The 4.5 s music piece is contiguous in the source (WAV 55.50–60.00), so there is no splice.
++- The plan's hit (WAV 58.50) maps to program 61.50 by a fixed +3.00 s offset, exactly one bar at 80 BPM, so the beat grid is preserved.
++- Expected loudness: about −16.4 LUFS, true peak no higher than −1.5 dBTP (to be measured in QA).
+ 
+ ## Unresolved risks
+ 
+ | # | Risk | Kind | Mitigation |
+ |---|---|---|---|
+-| R1 | Procedural art may fall short of "S-grade" in the hardest images: the lake reflection, the brain plate, the scrap-letter title | Creative | The style-frame gate exists for this: six full-resolution frames before any animation. If a frame falls short, it is redrawn before motion work |
+-| R2 | Render time and stability: layered depth, blur and 1890 frames. Expect 30–45+ min per render; one NOW 002 render previously timed out | Technical | Cache plane bitmaps; limit blur passes; lower concurrency; half-resolution animatic first |
+-| R3 | The lead-in's character: it is the render's tension-building pre-hit material (reverse swell, Build texture, riser), under the quietest image in the film (the glide home to the closed eye) | Creative | Option A is approved and is not changed. To be judged in the animatic, with the real audio. Mix-only levers if wanted: a longer fade-in or a lower level, which do not modify the music |
+-| R4 | The science chamber may read as abstract, so viewers lose the "inside the head" geography | Creative | Show the head's outline at the eyelid entry (S6→S7) and at the crown exit (S11→S12), and keep both thresholds on screen for at least 0.4 s |
+-| R5 | Labels read while the camera moves (S8–S11 labels, S15 key tags) | Readability | C9: the camera slows under any label, labels hold at least 1.0 s, and a contrast check runs in QA |
+-| R6 | Subtitle contrast over the lake reflection and the constellations (busy and dark) | Readability | Translucent plates per shot; 4.5:1 contrast check on every 3rd frame; darken the plate only where the check fails |
+-| R7 | Scrap-letter title: generating torn scraps from the brand font's outlines needs glyph outlines; Remotion/canvas has no direct outline access | Technical | Fallback: render each letter to a bitmap and cut it into torn pieces (same look, no outline parsing) |
+-| R8 | The "no hard cuts" QA check (scene-change detection) may flag the fast eyelid entry, where the frame turns black, as a cut | QA | Tune the threshold; confirm flagged moments by frame review; document each one |
+-| R9 | First-frame thumbnail: platforms may show frame 0 in feeds | Creative | C1 makes frame 0 a complete, high-contrast title image |
+-| R10 | Sleep-chart claim (C11) and the flying statistic (source 10's primary table unread) | Accuracy | C11; the flying figure stays off screen and out of the caption |
+-| R11 | Shared code: the new composition must not change DISCOVER 001 or NOW 002 | Technical | Separate composition; their cover frames re-rendered and compared byte for byte, as before |
+-
+-## Sign-off summary
+-
+-The storyboard **does not yet satisfy every requirement as written**. Eleven corrections are proposed (C1–C11):
+-- **Required checks:** C1 (title legibility), C4 (V1 shown active in S7) and C9 (label readability) fix three of the ten required checks.
+-- **Accuracy and continuity:** C2, C3, C5, C6, C7, C8, C10 and C11 fix accuracy, continuity and bibliography issues.
++| R1 | Procedural art may fall short of S-grade in the lake, the brain and the scrap-letter title | Creative | Style-frame gate before any animation |
++| R2 | Render time and stability (layers, blur, 1890 frames; 30–45+ min per render) | Technical | Cached plane bitmaps, limited blur passes, lower concurrency, half-resolution animatic first |
++| R3 | The lead-in is tension-building material under the quietest image | Creative | Option A unchanged; judged in the animatic; mix-only levers (fade length, level) if wanted |
++| R4 | The inside of the head may read as abstract space | Creative | The head's outline is visible at the eyelid entry and the crown exit for at least 0.4 s each |
++| R5 | Labels read while the camera moves | Readability | C9: the camera slows under labels; at least 1.0 s on screen; contrast check in QA |
++| R6 | Subtitles over the lake, the moon and the yellow light | Readability | **Mitigated:** 70 % plates where light sits behind; 4.5:1 check on every 3rd frame |
++| R7 | Generating scrap letters from font outlines | Technical | Fallback: render each letter to a bitmap and tear it into pieces |
++| R8 | The scene-cut detector may flag the fast eyelid entry | QA | Tune the threshold; confirm by frame review |
++| R9 | Frame 0 shown as the feed thumbnail | Creative | **Mitigated by C1** |
++| R10 | Flying statistic (source 10's primary table unread) | Accuracy | No figure is shown or captioned; the claim is only "you can fly" |
++| R11 | Shared code must not change DISCOVER 001 or NOW 002 | Technical | Separate composition; their cover frames re-rendered byte-for-byte |
++| R12 | S7's whole-cortex lift implies V1 activity in depth | Accuracy | **C12 (proposed)** |
++| R13 | 30 px disclaimers are 10.9 pt on a phone | Readability | **C13 (proposed)** |
++
++## Recheck of the deliverables
++
++- **18 shots:**
++  - Each has narration with timestamps, a concept, composition and camera, animation, transition, accuracy, assets and a story job.
++  - The C6 headers are updated.
++  - Every narration word quoted matches the frozen timing.json.
++  - The only open accuracy points are C12 and C13.
++- **17 transitions (S1→S2 … S17→S18), plus the outro tear:**
++  - All are physical camera moves in the one-world map.
++  - The C3 roll-back appears in the continuity table.
++  - The C6 windows appear in the timing table.
++- **Timing and transition table:** C6 applied, 1890 frames total, no gaps or overlaps between shots other than the defined transition windows.
++- **Source-to-claim map:** 10 sources, each tied to a narration claim. The identifiers match C8; Budson & Paller is excluded.
++- **Audio timing sheet:** rechecked; unchanged.
++- **Risk list:** updated (R6 and R9 mitigated; R12 and R13 added).
++
++## Sign-off
++
++**C1–C11 are applied exactly as approved.** Two small corrections were found in the final verification. They are proposed, not applied:
++- **C12:** keep V1 flat in S7's "lift".
++- **C13:** disclaimers at 32 px instead of 30 px.
++
++With those two decisions, the storyboard meets all ten checks without exceptions.
+ 
+-None of them changes an approved creative decision. They are listed above with exact replacement text, and **none is applied to the shot list yet**. Once they are approved, I will apply them to the shot list and present the storyboard as locked. The next stage, the six style frames, waits for that approval.
++**Gate:** the six style frames (S1 title, S4, S8, S11, S13 / cover, S18) wait for explicit editorial approval of this storyboard, including C12 and C13.

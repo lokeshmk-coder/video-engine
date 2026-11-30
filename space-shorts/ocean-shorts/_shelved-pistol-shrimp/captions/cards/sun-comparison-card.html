@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@500;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1920px;
+    background: transparent; /* composited over footage */
+  }
+
+  .panel {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 760px;
+    background: linear-gradient(180deg, rgba(30,41,59,0) 0%, rgba(30,41,59,0.92) 20%, rgba(30,41,59,0.96) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 60px;
+  }
+
+  .compare {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 36px;
+  }
+
+  .chip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 340px;
+  }
+
+  .label {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 26px;
+    color: rgba(247,245,240,0.75);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .temp {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 74px;
+    margin-top: 10px;
+    line-height: 1;
+  }
+
+  .shrimp .temp { color: #F2994A; } /* brand orange */
+  .sun .temp { color: #F2994A; }
+
+  .versus {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    color: #27AE60; /* brand green, distinct from the two heat values */
+  }
+
+  .caption {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: rgba(247,245,240,0.9);
+    text-align: center;
+    margin-top: 40px;
+    max-width: 820px;
+  }
+</style>
+</head>
+<body>
+  <div class="panel">
+    <div class="compare">
+      <div class="chip shrimp">
+        <div class="label">Shrimp's Snap</div>
+        <div class="temp">~4,700°C</div>
+      </div>
+      <div class="versus">VS</div>
+      <div class="chip sun">
+        <div class="label">Sun's Surface</div>
+        <div class="temp">~5,500°C</div>
+      </div>
+    </div>
+    <div class="caption">For a split second, the collapsing bubble gets nearly as hot as the surface of the Sun.</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "key": "pexels:6763336",
+  "source": "pexels",
+  "kind": "video",
+  "id": 6763336,
+  "sourceUrl": "https://www.pexels.com/video/customer-by-counter-paying-contactless-6763336/",
+  "downloadUrl": "https://videos.pexels.com/video-files/6763336/6763336-hd_1080_1920_25fps.mp4",
+  "author": "Pavel Danilyuk",
+  "authorUrl": "https://www.pexels.com/@pavel-danilyuk",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "duration": 23.6,
+  "searchQueries": [
+    "A: contactless payment card terminal",
+    "A: paying with card terminal close up",
+    "A: contactless card payment coffee shop",
+    "B: paying with phone contactless terminal",
+    "B: smartphone payment terminal"
+  ],
+  "shot": "B",
+  "file": "assets/footage/hidden-02/pexels-6763336.mp4",
+  "sha256": "ecd61009e0a8e04b735bb8ebd2be9dedf2e3f4e1e40a7b23186674b181c32a82",
+  "downloaded": "2026-11-12"
+}

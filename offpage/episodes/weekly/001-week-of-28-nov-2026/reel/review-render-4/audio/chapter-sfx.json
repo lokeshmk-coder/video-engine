@@ -1,0 +1,190 @@
+{
+ "source": {
+  "file": "episodes\\weekly\\001-week-of-28-nov-2026\\reel\\final-mix\\weekly-001-final-mix.wav",
+  "sha256": "e8d6b17f9f47780c82145aca5f8be18c0b9b75aa46372efb3bc4e60abf61fa3b",
+  "unchanged": true
+ },
+ "output": {
+  "file": "audio/weekly-001-review-4-mix.wav",
+  "sha256": "4de6872318ddb8fa2f6947f906c534969ad9fa33c87d826f7e40065a1ec90981",
+  "seconds": 128.0,
+  "samples": 6144000
+ },
+ "sfx": {
+  "design": "rev 4: paper impact 350-4500 Hz (3 ms attack, 45 ms decay, crackle, 7 kHz low-pass) + low body 95->82 Hz at -5 dB, 0.26 s, hard end; level set by measurement to 18 LU below the next story's speech (K-weighted momentary, mean of headphone and phone simulation)",
+  "what": "paper-slam: soft low thump (58 Hz glide, 0.30 s, hard end) + paper tick 6 dB under, synthesised like the existing WEEKLY paper SFX; no samples",
+  "level": "peak = the approved mix's own peak in the same inter-story gap minus 3 dB",
+  "windows": [
+   {
+    "chapter": "01",
+    "scene": "nepal",
+    "sfxFrom": 5.344,
+    "sfxTo": 5.604,
+    "nextWordTiming": 5.764,
+    "nextWordOnsetMeasured": 5.839,
+    "clearBeforeNextWordS": 0.235,
+    "gapPeakDbfs": -30.64,
+    "slamPeakDbfs": -13.04,
+    "vsRender3SettingDb": 20.6
+   },
+   {
+    "chapter": "02",
+    "scene": "equipment",
+    "sfxFrom": 32.058,
+    "sfxTo": 32.318,
+    "nextWordTiming": 32.578,
+    "nextWordOnsetMeasured": 32.678,
+    "clearBeforeNextWordS": 0.36,
+    "gapPeakDbfs": -25.76,
+    "slamPeakDbfs": -15.1,
+    "vsRender3SettingDb": 13.7
+   },
+   {
+    "chapter": "03",
+    "scene": "rbi",
+    "sfxFrom": 49.483,
+    "sfxTo": 49.743,
+    "nextWordTiming": 50.003,
+    "nextWordOnsetMeasured": 50.088,
+    "clearBeforeNextWordS": 0.345,
+    "gapPeakDbfs": -26.32,
+    "slamPeakDbfs": -11.65,
+    "vsRender3SettingDb": 17.7
+   },
+   {
+    "chapter": "04",
+    "scene": "cop31",
+    "sfxFrom": 77.333,
+    "sfxTo": 77.593,
+    "nextWordTiming": 77.854,
+    "nextWordOnsetMeasured": 77.913,
+    "clearBeforeNextWordS": 0.32,
+    "gapPeakDbfs": -25.58,
+    "slamPeakDbfs": -17.56,
+    "vsRender3SettingDb": 11.0
+   },
+   {
+    "chapter": "05",
+    "scene": "eu",
+    "sfxFrom": 95.503,
+    "sfxTo": 95.763,
+    "nextWordTiming": 96.022,
+    "nextWordOnsetMeasured": 96.093,
+    "clearBeforeNextWordS": 0.33,
+    "gapPeakDbfs": -26.13,
+    "slamPeakDbfs": -15.65,
+    "vsRender3SettingDb": 13.5
+   }
+  ]
+ },
+ "checks": {
+  "outsideWindowsBitIdenticalToFinalMix": true,
+  "writeReadRoundTrip": true,
+  "allClearOfNextWordsS>=0.12": true
+ },
+ "audibility": {
+  "method": "BS.1770 K-weighted momentary loudness (400 ms). Phone = mono, 4th-order high-pass 300 Hz + low-pass 10 kHz (small-speaker simulation; not a substitute for listening).",
+  "rows": [
+   {
+    "chapter": "01",
+    "listening": "headphones",
+    "speechMomentaryMaxLufs": -12.4,
+    "slamAloneLufs": -30.9,
+    "windowFinalMixLufs": -36.2,
+    "windowNewMixLufs": -29.8,
+    "windowRender3MixLufs": -36.0,
+    "slamBelowSpeechLu": 18.5
+   },
+   {
+    "chapter": "02",
+    "listening": "headphones",
+    "speechMomentaryMaxLufs": -12.4,
+    "slamAloneLufs": -31.7,
+    "windowFinalMixLufs": -30.9,
+    "windowNewMixLufs": -28.2,
+    "windowRender3MixLufs": -30.6,
+    "slamBelowSpeechLu": 19.3
+   },
+   {
+    "chapter": "03",
+    "listening": "headphones",
+    "speechMomentaryMaxLufs": -12.4,
+    "slamAloneLufs": -30.0,
+    "windowFinalMixLufs": -32.9,
+    "windowNewMixLufs": -28.2,
+    "windowRender3MixLufs": -32.6,
+    "slamBelowSpeechLu": 17.6
+   },
+   {
+    "chapter": "04",
+    "listening": "headphones",
+    "speechMomentaryMaxLufs": -14.5,
+    "slamAloneLufs": -32.3,
+    "windowFinalMixLufs": -31.6,
+    "windowNewMixLufs": -28.8,
+    "windowRender3MixLufs": -31.3,
+    "slamBelowSpeechLu": 17.8
+   },
+   {
+    "chapter": "05",
+    "listening": "headphones",
+    "speechMomentaryMaxLufs": -12.9,
+    "slamAloneLufs": -31.1,
+    "windowFinalMixLufs": -31.1,
+    "windowNewMixLufs": -28.1,
+    "windowRender3MixLufs": -30.9,
+    "slamBelowSpeechLu": 18.2
+   },
+   {
+    "chapter": "01",
+    "listening": "phone",
+    "speechMomentaryMaxLufs": -15.5,
+    "slamAloneLufs": -33.1,
+    "windowFinalMixLufs": -43.5,
+    "windowNewMixLufs": -32.7,
+    "windowRender3MixLufs": -43.3,
+    "slamBelowSpeechLu": 17.6
+   },
+   {
+    "chapter": "02",
+    "listening": "phone",
+    "speechMomentaryMaxLufs": -16.5,
+    "slamAloneLufs": -33.2,
+    "windowFinalMixLufs": -37.3,
+    "windowNewMixLufs": -31.8,
+    "windowRender3MixLufs": -37.2,
+    "slamBelowSpeechLu": 16.7
+   },
+   {
+    "chapter": "03",
+    "listening": "phone",
+    "speechMomentaryMaxLufs": -14.1,
+    "slamAloneLufs": -32.5,
+    "windowFinalMixLufs": -38.3,
+    "windowNewMixLufs": -31.5,
+    "windowRender3MixLufs": -38.2,
+    "slamBelowSpeechLu": 18.4
+   },
+   {
+    "chapter": "04",
+    "listening": "phone",
+    "speechMomentaryMaxLufs": -15.4,
+    "slamAloneLufs": -33.6,
+    "windowFinalMixLufs": -37.8,
+    "windowNewMixLufs": -32.2,
+    "windowRender3MixLufs": -37.6,
+    "slamBelowSpeechLu": 18.2
+   },
+   {
+    "chapter": "05",
+    "listening": "phone",
+    "speechMomentaryMaxLufs": -15.6,
+    "slamAloneLufs": -33.4,
+    "windowFinalMixLufs": -38.4,
+    "windowNewMixLufs": -32.2,
+    "windowRender3MixLufs": -38.2,
+    "slamBelowSpeechLu": 17.8
+   }
+  ]
+ }
+}

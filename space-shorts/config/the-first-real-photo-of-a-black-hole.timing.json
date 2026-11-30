@@ -1,0 +1,151 @@
+{
+  "id": "the-first-real-photo-of-a-black-hole",
+  "fps": 30,
+  "duration": 34.1575,
+  "frames": 1025,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 5.3155
+    },
+    "explain_1": {
+      "start": 5.6655,
+      "end": 11.1919
+    },
+    "explain_2": {
+      "start": 11.4919,
+      "end": 18.5043
+    },
+    "payoff_1": {
+      "start": 18.8543,
+      "end": 24.1949
+    },
+    "payoff_2": {
+      "start": 24.4949,
+      "end": 28.1173
+    },
+    "cta": {
+      "start": 28.5173,
+      "end": 30.8857
+    },
+    "cta_sub": {
+      "start": 31.6857,
+      "end": 33.3575
+    },
+    "explain": {
+      "start": 5.6655,
+      "end": 18.5043
+    },
+    "payoff": {
+      "start": 18.8543,
+      "end": 28.1173
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 5.3155,
+      "dur": 5.0155,
+      "chars": 77,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 5.6655,
+      "end": 11.1919,
+      "dur": 5.5264,
+      "chars": 75,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 11.4919,
+      "end": 18.5043,
+      "dur": 7.0124,
+      "chars": 78,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 18.8543,
+      "end": 24.1949,
+      "dur": 5.3406,
+      "chars": 85,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 24.4949,
+      "end": 28.1173,
+      "dur": 3.6223,
+      "chars": 58,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 28.5173,
+      "end": 30.8857,
+      "dur": 2.3684,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.8
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 31.6857,
+      "end": 33.3575,
+      "dur": 1.6719,
+      "chars": 29,
+      "gapAfter": 0,
+      "tail": 0.8
+    }
+  ],
+  "voFile": "audio/the-first-real-photo-of-a-black-hole/vo.wav",
+  "voActualDuration": 34.1575,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-06.",
+  "generatedAt": "2026-09-06T10:16:14.448Z"
+}

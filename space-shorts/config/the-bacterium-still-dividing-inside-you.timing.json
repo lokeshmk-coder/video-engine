@@ -1,0 +1,138 @@
+{
+  "id": "the-bacterium-still-dividing-inside-you",
+  "fps": 30,
+  "duration": 39.2483,
+  "frames": 1177,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 7.1982
+    },
+    "explain_1": {
+      "start": 7.4982,
+      "end": 13.814
+    },
+    "explain_2": {
+      "start": 14.094,
+      "end": 21.7566
+    },
+    "payoff_1": {
+      "start": 22.0766,
+      "end": 27.6959
+    },
+    "payoff_2": {
+      "start": 27.9559,
+      "end": 31.1138
+    },
+    "cta": {
+      "start": 31.4538,
+      "end": 35.6798
+    },
+    "cta_sub": {
+      "start": 36.2798,
+      "end": 38.6483
+    },
+    "explain": {
+      "start": 7.4982,
+      "end": 21.7566
+    },
+    "payoff": {
+      "start": 22.0766,
+      "end": 31.1138
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 7.1982,
+      "dur": 7.1982,
+      "chars": 104,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 7.4982,
+      "end": 13.814,
+      "dur": 6.3158,
+      "chars": 103,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 14.094,
+      "end": 21.7566,
+      "dur": 7.6626,
+      "chars": 125,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 22.0766,
+      "end": 27.6959,
+      "dur": 5.6192,
+      "chars": 84,
+      "gapAfter": 0.26,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 27.9559,
+      "end": 31.1138,
+      "dur": 3.1579,
+      "chars": 57,
+      "gapAfter": 0.34,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 31.4538,
+      "end": 35.6798,
+      "dur": 4.226,
+      "chars": 62,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 36.2798,
+      "end": 38.6483,
+      "dur": 2.3684,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-bacterium-still-dividing-inside-you/vo.wav",
+  "voActualDuration": 39.2483,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-20.",
+  "generatedAt": "2026-09-20T12:34:29.792Z"
+}

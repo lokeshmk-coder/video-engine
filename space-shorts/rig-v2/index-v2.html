@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Space Shorts — rig v2</title>
+<!--
+  RIG V2 — separate entry for the "Inside Your Phone" series from ep 2 on.
+  three@0.160.0 is VENDORED (rig-v2/vendor/three, MIT) and resolved through
+  the import map below; nothing loads from a CDN. The r128 rig (../index.html,
+  ../rig/) is never imported here and is not affected by anything in rig-v2/.
+
+  ?video=<config id>   config/<id>.js (classic IIFE that sets window.SR_CONFIG)
+  ?mode=render         frame-locked (capture-v2.mjs); default = preview loop
+  ?ss=2                supersampling factor (WebGL + page are rendered at ss x;
+                       capture-v2 screenshots at deviceScaleFactor ss and
+                       downscales with lanczos)
+  ?mb=0                force 1 sub-frame everywhere (motion blur off)
+-->
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three/build/three.module.js",
+    "three/addons/": "./vendor/three/examples/jsm/"
+} }
+</script>
+<style>
+  /* Series style v2 fonts (OFL, bundled in rig-v2/fonts; licences in assets/phone-02/CREDITS.md).
+     Barlow Condensed has no rupee sign / arrows: those code points come from
+     Fira Sans Condensed Bold under the same family name (unicode-range). */
+  @font-face { font-family: 'Barlow Condensed'; src: url('fonts/BarlowCondensed-Bold.ttf') format('truetype'); font-weight: 700; }
+  @font-face { font-family: 'Barlow Condensed'; src: url('fonts/BarlowCondensed-SemiBold.ttf') format('truetype'); font-weight: 600; }
+  @font-face { font-family: 'Barlow Condensed'; src: url('fonts/FiraSansCondensed-Bold.ttf') format('truetype'); font-weight: 600 700; unicode-range: U+20B9, U+2190-21FF; }
+  @font-face { font-family: 'Bebas Neue'; src: url('fonts/BebasNeue-Regular.ttf') format('truetype'); font-weight: 400; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('../assets/fonts/JetBrainsMono-Bold.woff2') format('woff2'); font-weight: 700; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('fonts/FiraSansCondensed-Bold.ttf') format('truetype'); font-weight: 700; unicode-range: U+20B9; }
+
+  html, body { margin: 0; padding: 0; background: #050914; overflow: hidden; }
+  #stage { position: absolute; top: 0; left: 0; transform-origin: top left; overflow: hidden; background: #050914; }
+  #scene { position: absolute; top: 0; left: 0; z-index: 1; display: block; }
+  #ui { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
+  #hint { position: fixed; left: 12px; bottom: 10px; z-index: 50; font: 12px/1.4 Arial, sans-serif; color: #7788aa; pointer-events: none; }
+  body.render #hint { display: none; }
+</style>
+</head>
+<body>
+  <div id="stage"><div id="ui"></div></div>
+  <div id="hint">rig v2 preview — ?video=&lt;id&gt; · ?mode=render · ?ss=2 · ?mb=0 · ?t=&lt;sec&gt; (hold)</div>
+  <script type="module">
+    import { createRig2 } from './core/rig2.js';
+
+    const params = new URLSearchParams(location.search);
+    const mode = params.get('mode') || 'preview';
+    document.body.classList.add(mode === 'render' ? 'render' : 'preview');
+    const videoId = params.get('video') || 'phone-02-upi';
+
+    await new Promise((res, rej) => {
+      const s = document.createElement('script');
+      s.src = '../config/' + videoId + '.js';
+      s.onload = res;
+      s.onerror = () => rej(new Error('config not found: ' + s.src));
+      document.head.appendChild(s);
+    });
+    const CONFIG = window.SR_CONFIG;
+
+    let timing = null;
+    try {
+      const r = await fetch('../config/' + CONFIG.meta.id + '.timing.json', { cache: 'no-store' });
+      if (r.ok) timing = await r.json();
+    } catch (e) { /* not frozen yet */ }
+    if (!timing) {
+      timing = CONFIG.estimatedTiming;
+      console.warn('[rig2] using ESTIMATED timing (VO not frozen)');
+    }
+    timing.fps = timing.fps || CONFIG.render.fps;
+    window.__rig2 = await createRig2(CONFIG, timing, { mode });
+  </script>
+</body>
+</html>

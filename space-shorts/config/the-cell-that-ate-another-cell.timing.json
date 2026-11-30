@@ -1,0 +1,157 @@
+{
+  "id": "the-cell-that-ate-another-cell",
+  "fps": 30,
+  "duration": 32.6352,
+  "frames": 979,
+  "beats": {
+    "hook_1": {
+      "start": 0,
+      "end": 5.5728
+    },
+    "hook_2": {
+      "start": 5.7928,
+      "end": 6.8609
+    },
+    "explain_1": {
+      "start": 7.1809,
+      "end": 13.6361
+    },
+    "explain_2": {
+      "start": 13.9361,
+      "end": 16.2581
+    },
+    "payoff_1": {
+      "start": 16.5781,
+      "end": 20.9899
+    },
+    "payoff_2": {
+      "start": 21.2499,
+      "end": 25.4295
+    },
+    "cta": {
+      "start": 25.7695,
+      "end": 29.0203
+    },
+    "cta_sub": {
+      "start": 29.6203,
+      "end": 32.0352
+    },
+    "hook": {
+      "start": 0,
+      "end": 6.8609
+    },
+    "explain": {
+      "start": 7.1809,
+      "end": 16.2581
+    },
+    "payoff": {
+      "start": 16.5781,
+      "end": 25.4295
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook_1",
+      "index": 1,
+      "start": 0,
+      "end": 5.5728,
+      "dur": 5.5728,
+      "chars": 84,
+      "gapAfter": 0.22,
+      "tail": 0
+    },
+    {
+      "beat": "hook",
+      "key": "hook_2",
+      "index": 2,
+      "start": 5.7928,
+      "end": 6.8609,
+      "dur": 1.0681,
+      "chars": 10,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 7.1809,
+      "end": 13.6361,
+      "dur": 6.4552,
+      "chars": 94,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 13.9361,
+      "end": 16.2581,
+      "dur": 2.322,
+      "chars": 42,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 16.5781,
+      "end": 20.9899,
+      "dur": 4.4118,
+      "chars": 70,
+      "gapAfter": 0.26,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 21.2499,
+      "end": 25.4295,
+      "dur": 4.1796,
+      "chars": 80,
+      "gapAfter": 0.34,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 25.7695,
+      "end": 29.0203,
+      "dur": 3.2508,
+      "chars": 56,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 29.6203,
+      "end": 32.0352,
+      "dur": 2.4149,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-cell-that-ate-another-cell/vo.wav",
+  "voActualDuration": 32.6352,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-20.",
+  "generatedAt": "2026-09-20T12:34:13.099Z"
+}

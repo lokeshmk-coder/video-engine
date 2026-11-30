@@ -1,0 +1,848 @@
+{
+ "reel": "discover-002-why-do-we-dream",
+ "mode": "final",
+ "createdUtc": "2026-11-20T07:31:25.007Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 0.3,
+  "tail": 0.4,
+  "sha256": "44b0915396845cb414069c5d6dc91904df7ba3df14cd0898f48342cb6a9a06f0"
+ },
+ "duration": 58.12,
+ "sha256": "814b0a61d9c05b53c8c0397d542293e75fc85716355a76c749f5b17805fcd251",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "hook",
+   "text": "Your brain creates entire worlds while you're asleep.",
+   "take": 1,
+   "requestId": "savYwqBk5fb1dhgeNlP2",
+   "clipStart": 0.3,
+   "clipDuration": 3.158,
+   "start": 0.3,
+   "end": 3.458,
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.3,
+     "end": 0.555
+    },
+    {
+     "w": "brain",
+     "start": 0.602,
+     "end": 0.846
+    },
+    {
+     "w": "creates",
+     "start": 0.904,
+     "end": 1.24
+    },
+    {
+     "w": "entire",
+     "start": 1.298,
+     "end": 1.833
+    },
+    {
+     "w": "worlds",
+     "start": 1.879,
+     "end": 2.216
+    },
+    {
+     "w": "while",
+     "start": 2.25,
+     "end": 2.425
+    },
+    {
+     "w": "you're",
+     "start": 2.448,
+     "end": 2.657
+    },
+    {
+     "w": "asleep.",
+     "start": 2.692,
+     "end": 3.458
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "hook",
+   "text": "You can fly, revisit old memories, or find yourself somewhere that doesn't exist.",
+   "take": 1,
+   "requestId": "gumt1P7nMG18UtxjEdSP",
+   "clipStart": 3.958,
+   "clipDuration": 4.783,
+   "start": 3.958,
+   "end": 8.741,
+   "words": [
+    {
+     "w": "You",
+     "start": 3.958,
+     "end": 4.121
+    },
+    {
+     "w": "can",
+     "start": 4.155,
+     "end": 4.271
+    },
+    {
+     "w": "fly,",
+     "start": 4.33,
+     "end": 4.794
+    },
+    {
+     "w": "revisit",
+     "start": 4.875,
+     "end": 5.363
+    },
+    {
+     "w": "old",
+     "start": 5.432,
+     "end": 5.676
+    },
+    {
+     "w": "memories,",
+     "start": 5.746,
+     "end": 6.152
+    },
+    {
+     "w": "or",
+     "start": 6.199,
+     "end": 6.315
+    },
+    {
+     "w": "find",
+     "start": 6.396,
+     "end": 6.64
+    },
+    {
+     "w": "yourself",
+     "start": 6.686,
+     "end": 7
+    },
+    {
+     "w": "somewhere",
+     "start": 7.058,
+     "end": 7.348
+    },
+    {
+     "w": "that",
+     "start": 7.371,
+     "end": 7.487
+    },
+    {
+     "w": "doesn't",
+     "start": 7.534,
+     "end": 7.801
+    },
+    {
+     "w": "exist.",
+     "start": 7.847,
+     "end": 8.741
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "hook",
+   "text": "But why does it happen?",
+   "take": 1,
+   "requestId": "2I978Up6z6l3GudBaf3s",
+   "clipStart": 9.441,
+   "clipDuration": 1.347,
+   "start": 9.441,
+   "end": 10.788,
+   "words": [
+    {
+     "w": "But",
+     "start": 9.441,
+     "end": 9.627
+    },
+    {
+     "w": "why",
+     "start": 9.673,
+     "end": 9.824
+    },
+    {
+     "w": "does",
+     "start": 9.871,
+     "end": 10.01
+    },
+    {
+     "w": "it",
+     "start": 10.045,
+     "end": 10.114
+    },
+    {
+     "w": "happen?",
+     "start": 10.161,
+     "end": 10.788
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "rem",
+   "text": "Dreams are most vivid during REM sleep, when the brain becomes surprisingly active. Regions involved in vision and emotion are engaged, while some areas responsible for deliberate decision-making become less active.",
+   "take": 1,
+   "requestId": "zYYC3icE1Jy2182rIP9H",
+   "clipStart": 11.588,
+   "clipDuration": 11.749,
+   "start": 11.588,
+   "end": 23.337,
+   "words": [
+    {
+     "w": "Dreams",
+     "start": 11.588,
+     "end": 11.983
+    },
+    {
+     "w": "are",
+     "start": 12.018,
+     "end": 12.099
+    },
+    {
+     "w": "most",
+     "start": 12.122,
+     "end": 12.296
+    },
+    {
+     "w": "vivid",
+     "start": 12.366,
+     "end": 12.691
+    },
+    {
+     "w": "during",
+     "start": 12.737,
+     "end": 13.028
+    },
+    {
+     "w": "REM",
+     "start": 13.109,
+     "end": 13.329
+    },
+    {
+     "w": "sleep,",
+     "start": 13.411,
+     "end": 13.747
+    },
+    {
+     "w": "when",
+     "start": 13.771,
+     "end": 13.91
+    },
+    {
+     "w": "the",
+     "start": 13.945,
+     "end": 14.014
+    },
+    {
+     "w": "brain",
+     "start": 14.049,
+     "end": 14.27
+    },
+    {
+     "w": "becomes",
+     "start": 14.316,
+     "end": 14.607
+    },
+    {
+     "w": "surprisingly",
+     "start": 14.63,
+     "end": 15.268
+    },
+    {
+     "w": "active.",
+     "start": 15.338,
+     "end": 15.988
+    },
+    {
+     "w": "Regions",
+     "start": 16.325,
+     "end": 16.72
+    },
+    {
+     "w": "involved",
+     "start": 16.778,
+     "end": 17.184
+    },
+    {
+     "w": "in",
+     "start": 17.219,
+     "end": 17.288
+    },
+    {
+     "w": "vision",
+     "start": 17.347,
+     "end": 17.625
+    },
+    {
+     "w": "and",
+     "start": 17.695,
+     "end": 17.799
+    },
+    {
+     "w": "emotion",
+     "start": 17.857,
+     "end": 18.241
+    },
+    {
+     "w": "are",
+     "start": 18.299,
+     "end": 18.449
+    },
+    {
+     "w": "engaged,",
+     "start": 18.484,
+     "end": 19.123
+    },
+    {
+     "w": "while",
+     "start": 19.251,
+     "end": 19.471
+    },
+    {
+     "w": "some",
+     "start": 19.506,
+     "end": 19.703
+    },
+    {
+     "w": "areas",
+     "start": 19.727,
+     "end": 20.017
+    },
+    {
+     "w": "responsible",
+     "start": 20.075,
+     "end": 20.609
+    },
+    {
+     "w": "for",
+     "start": 20.644,
+     "end": 20.737
+    },
+    {
+     "w": "deliberate",
+     "start": 20.783,
+     "end": 21.166
+    },
+    {
+     "w": "decision-making",
+     "start": 21.201,
+     "end": 21.851
+    },
+    {
+     "w": "become",
+     "start": 21.921,
+     "end": 22.223
+    },
+    {
+     "w": "less",
+     "start": 22.269,
+     "end": 22.467
+    },
+    {
+     "w": "active.",
+     "start": 22.513,
+     "end": 23.337
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "nrem",
+   "text": "But here's something many people don't know: dreams can also happen during non-REM sleep.",
+   "take": 1,
+   "requestId": "yxBIHDjbkgMlERiDRsN2",
+   "clipStart": 24.037,
+   "clipDuration": 5.248,
+   "start": 24.037,
+   "end": 29.285,
+   "words": [
+    {
+     "w": "But",
+     "start": 24.037,
+     "end": 24.223
+    },
+    {
+     "w": "here's",
+     "start": 24.269,
+     "end": 24.455
+    },
+    {
+     "w": "something",
+     "start": 24.478,
+     "end": 24.757
+    },
+    {
+     "w": "many",
+     "start": 24.803,
+     "end": 24.977
+    },
+    {
+     "w": "people",
+     "start": 25.024,
+     "end": 25.291
+    },
+    {
+     "w": "don't",
+     "start": 25.337,
+     "end": 25.558
+    },
+    {
+     "w": "know:",
+     "start": 25.604,
+     "end": 26.034
+    },
+    {
+     "w": "dreams",
+     "start": 26.255,
+     "end": 26.638
+    },
+    {
+     "w": "can",
+     "start": 26.684,
+     "end": 26.812
+    },
+    {
+     "w": "also",
+     "start": 26.893,
+     "end": 27.23
+    },
+    {
+     "w": "happen",
+     "start": 27.299,
+     "end": 27.532
+    },
+    {
+     "w": "during",
+     "start": 27.578,
+     "end": 27.845
+    },
+    {
+     "w": "non-REM",
+     "start": 27.926,
+     "end": 28.484
+    },
+    {
+     "w": "sleep.",
+     "start": 28.577,
+     "end": 29.285
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "links",
+   "text": "Scientists have found links between dreaming, memory and emotional processing. One possibility is that dreams reflect how the brain works with experiences and emotions.",
+   "take": 1,
+   "requestId": "qHfZk8TYM5zq9mhwk2KO",
+   "clipStart": 29.985,
+   "clipDuration": 11.006,
+   "start": 29.985,
+   "end": 40.991,
+   "words": [
+    {
+     "w": "Scientists",
+     "start": 29.985,
+     "end": 30.496
+    },
+    {
+     "w": "have",
+     "start": 30.531,
+     "end": 30.647
+    },
+    {
+     "w": "found",
+     "start": 30.682,
+     "end": 30.914
+    },
+    {
+     "w": "links",
+     "start": 30.983,
+     "end": 31.239
+    },
+    {
+     "w": "between",
+     "start": 31.274,
+     "end": 31.564
+    },
+    {
+     "w": "dreaming,",
+     "start": 31.622,
+     "end": 32.226
+    },
+    {
+     "w": "memory",
+     "start": 32.388,
+     "end": 32.76
+    },
+    {
+     "w": "and",
+     "start": 32.841,
+     "end": 32.969
+    },
+    {
+     "w": "emotional",
+     "start": 33.027,
+     "end": 33.422
+    },
+    {
+     "w": "processing.",
+     "start": 33.48,
+     "end": 34.199
+    },
+    {
+     "w": "One",
+     "start": 35.372,
+     "end": 35.604
+    },
+    {
+     "w": "possibility",
+     "start": 35.639,
+     "end": 36.243
+    },
+    {
+     "w": "is",
+     "start": 36.312,
+     "end": 36.417
+    },
+    {
+     "w": "that",
+     "start": 36.463,
+     "end": 36.568
+    },
+    {
+     "w": "dreams",
+     "start": 36.626,
+     "end": 37.009
+    },
+    {
+     "w": "reflect",
+     "start": 37.067,
+     "end": 37.404
+    },
+    {
+     "w": "how",
+     "start": 37.45,
+     "end": 37.566
+    },
+    {
+     "w": "the",
+     "start": 37.613,
+     "end": 37.682
+    },
+    {
+     "w": "brain",
+     "start": 37.74,
+     "end": 38.031
+    },
+    {
+     "w": "works",
+     "start": 38.1,
+     "end": 38.391
+    },
+    {
+     "w": "with",
+     "start": 38.414,
+     "end": 38.53
+    },
+    {
+     "w": "experiences",
+     "start": 38.588,
+     "end": 39.505
+    },
+    {
+     "w": "and",
+     "start": 39.668,
+     "end": 39.9
+    },
+    {
+     "w": "emotions.",
+     "start": 39.97,
+     "end": 40.991
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "mystery",
+   "text": "But that doesn't mean we've solved the mystery.",
+   "take": 1,
+   "requestId": "f9UpC21HVzL0n2sr1xyp",
+   "clipStart": 41.791,
+   "clipDuration": 2.322,
+   "start": 41.791,
+   "end": 44.113,
+   "words": [
+    {
+     "w": "But",
+     "start": 41.791,
+     "end": 41.965
+    },
+    {
+     "w": "that",
+     "start": 42,
+     "end": 42.116
+    },
+    {
+     "w": "doesn't",
+     "start": 42.163,
+     "end": 42.383
+    },
+    {
+     "w": "mean",
+     "start": 42.418,
+     "end": 42.58
+    },
+    {
+     "w": "we've",
+     "start": 42.627,
+     "end": 42.813
+    },
+    {
+     "w": "solved",
+     "start": 42.848,
+     "end": 43.184
+    },
+    {
+     "w": "the",
+     "start": 43.207,
+     "end": 43.277
+    },
+    {
+     "w": "mystery.",
+     "start": 43.324,
+     "end": 44.113
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "scene": "mystery",
+   "text": "There is still no universally accepted explanation for why we dream.",
+   "take": 1,
+   "requestId": "aiUvAiyY7nhQaBqoFgCU",
+   "clipStart": 44.613,
+   "clipDuration": 4.18,
+   "start": 44.613,
+   "end": 48.793,
+   "words": [
+    {
+     "w": "There",
+     "start": 44.613,
+     "end": 44.822
+    },
+    {
+     "w": "is",
+     "start": 44.857,
+     "end": 44.915
+    },
+    {
+     "w": "still",
+     "start": 44.95,
+     "end": 45.182
+    },
+    {
+     "w": "no",
+     "start": 45.275,
+     "end": 45.507
+    },
+    {
+     "w": "universally",
+     "start": 45.635,
+     "end": 46.18
+    },
+    {
+     "w": "accepted",
+     "start": 46.215,
+     "end": 46.61
+    },
+    {
+     "w": "explanation",
+     "start": 46.656,
+     "end": 47.237
+    },
+    {
+     "w": "for",
+     "start": 47.307,
+     "end": 47.434
+    },
+    {
+     "w": "why",
+     "start": 47.492,
+     "end": 47.736
+    },
+    {
+     "w": "we",
+     "start": 47.806,
+     "end": 47.922
+    },
+    {
+     "w": "dream.",
+     "start": 47.992,
+     "end": 48.793
+    }
+   ]
+  },
+  {
+   "key": "L9",
+   "scene": "close",
+   "text": "We understand more about the sleeping brain than ever before.",
+   "take": 1,
+   "requestId": "lmr6uEm35DiZnr0OGR07",
+   "clipStart": 49.593,
+   "clipDuration": 3.39,
+   "start": 49.593,
+   "end": 52.983,
+   "words": [
+    {
+     "w": "We",
+     "start": 49.593,
+     "end": 49.756
+    },
+    {
+     "w": "understand",
+     "start": 49.802,
+     "end": 50.173
+    },
+    {
+     "w": "more",
+     "start": 50.255,
+     "end": 50.499
+    },
+    {
+     "w": "about",
+     "start": 50.533,
+     "end": 50.731
+    },
+    {
+     "w": "the",
+     "start": 50.766,
+     "end": 50.835
+    },
+    {
+     "w": "sleeping",
+     "start": 50.882,
+     "end": 51.253
+    },
+    {
+     "w": "brain",
+     "start": 51.3,
+     "end": 51.555
+    },
+    {
+     "w": "than",
+     "start": 51.602,
+     "end": 51.729
+    },
+    {
+     "w": "ever",
+     "start": 51.822,
+     "end": 52.054
+    },
+    {
+     "w": "before.",
+     "start": 52.112,
+     "end": 52.983
+    }
+   ]
+  },
+  {
+   "key": "L10",
+   "scene": "close",
+   "text": "But the reason it creates these worlds?",
+   "take": 1,
+   "requestId": "niVjkiDZamjwAPNIDj1u",
+   "clipStart": 53.683,
+   "clipDuration": 2.183,
+   "start": 53.683,
+   "end": 55.866,
+   "words": [
+    {
+     "w": "But",
+     "start": 53.683,
+     "end": 53.857
+    },
+    {
+     "w": "the",
+     "start": 53.892,
+     "end": 53.962
+    },
+    {
+     "w": "reason",
+     "start": 54.02,
+     "end": 54.275
+    },
+    {
+     "w": "it",
+     "start": 54.322,
+     "end": 54.38
+    },
+    {
+     "w": "creates",
+     "start": 54.414,
+     "end": 54.786
+    },
+    {
+     "w": "these",
+     "start": 54.821,
+     "end": 55.007
+    },
+    {
+     "w": "worlds?",
+     "start": 55.053,
+     "end": 55.866
+    }
+   ]
+  },
+  {
+   "key": "L11",
+   "scene": "close",
+   "text": "That's still a mystery.",
+   "take": 1,
+   "requestId": "laGbYEVL3J8LyocynoXk",
+   "clipStart": 56.466,
+   "clipDuration": 1.254,
+   "start": 56.466,
+   "end": 57.72,
+   "words": [
+    {
+     "w": "That's",
+     "start": 56.466,
+     "end": 56.745
+    },
+    {
+     "w": "still",
+     "start": 56.768,
+     "end": 56.942
+    },
+    {
+     "w": "a",
+     "start": 56.977,
+     "end": 57.012
+    },
+    {
+     "w": "mystery.",
+     "start": 57.046,
+     "end": 57.72
+    }
+   ]
+  }
+ ]
+}

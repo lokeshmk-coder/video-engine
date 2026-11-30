@@ -1,0 +1,94 @@
+{
+ "createdUtc": "2026-11-28T12:34:34.456Z",
+ "status": "REVIEW RENDER — not final, not locked",
+ "files": {
+  "review": {
+   "file": "weekly-001-review.mp4",
+   "sha256": "4eec2f289431d3a2f629d094efa76a201ecdd9314262573c3364d7c34a46d6bf",
+   "bytes": 31895010
+  },
+  "half": {
+   "file": "weekly-001-review-540x960.mp4",
+   "sha256": "6887995c6e519b0b7865690a6cfe7ea5b440f927f333d7558726271c3739071a",
+   "bytes": 5464846
+  },
+  "srt": "weekly-001-review.srt"
+ },
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "frames": 3840,
+  "expectedFrames": 3840,
+  "framesOk": true,
+  "codec": "h264 High yuv420p",
+  "crf": 16,
+  "seconds": 128
+ },
+ "audio": {
+  "codec": "aac 48000 Hz 2 ch 272 kb/s",
+  "seconds": 128,
+  "masterSeconds": 128,
+  "masterSha256": "e8d6b17f9f47780c82145aca5f8be18c0b9b75aa46372efb3bc4e60abf61fa3b",
+  "lufs": -16,
+  "truePeakDbtp": -2.3
+ },
+ "sync": {
+  "avDurationDifferenceMs": 0,
+  "audioOffsetVsMasterMs": 0,
+  "method": "cross-correlation of the decoded AAC with the master, first 10 s, 8 kHz (±10 ms search)"
+ },
+ "timeline": {
+  "end": 128,
+  "outroFrom": 126.667,
+  "scenes": [
+   {
+    "scene": "open",
+    "from": 0,
+    "to": 5.764
+   },
+   {
+    "scene": "nepal",
+    "from": 5.764,
+    "to": 32.578
+   },
+   {
+    "scene": "equipment",
+    "from": 32.578,
+    "to": 50.003
+   },
+   {
+    "scene": "rbi",
+    "from": 50.003,
+    "to": 77.854
+   },
+   {
+    "scene": "cop31",
+    "from": 77.854,
+    "to": 96.022
+   },
+   {
+    "scene": "eu",
+    "from": 96.022,
+    "to": 121.668
+   },
+   {
+    "scene": "close",
+    "from": 121.668,
+    "to": 126.667
+   }
+  ]
+ },
+ "subtitles": {
+  "chunks": 80,
+  "textMatchesScript": true,
+  "overlaps": 0,
+  "shortestSeconds": 0.8,
+  "longestChars": 30
+ },
+ "blackFrames": [],
+ "stt": {
+  "wordForWord": true,
+  "diff": []
+ }
+}

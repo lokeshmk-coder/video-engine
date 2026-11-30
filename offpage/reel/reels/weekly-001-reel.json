@@ -1,0 +1,442 @@
+{
+ "id": "weekly-001-reel",
+ "category": "weekly",
+ "format": "9x16",
+ "fps": 30,
+ "mode": "explainer",
+ "sceneSet": "w1.",
+ "status": "review render — frozen narration rev 4 (George) + approved final mix; figures per verification.md Rev 3 + Reel addendum; RBI chips match the approved L4 wording",
+ "title": "OFFPAGE WEEKLY — Issue 001",
+ "masthead": {
+  "badge": "OFFPAGE WEEKLY",
+  "issue": "ISSUE 001"
+ },
+ "images": [
+  {
+   "key": "weeklyBadge",
+   "src": "weekly-001-reel/badge-weekly-on-light.png",
+   "from": "brand/identity-kit/logos/png/offpage-badge-weekly-on-light-600.png"
+  }
+ ],
+ "narration": {
+  "script": "narration/weekly-001-reel.script.json",
+  "voices": "narration/voices.json",
+  "draft": "offpage/episodes/weekly/001-week-of-28-nov-2026/reel/narration.draft.json"
+ },
+ "audio": {
+  "voice": "george",
+  "palette": "a-r2",
+  "musicUnderNarration": true,
+  "master": "offpage/episodes/weekly/001-week-of-28-nov-2026/reel/final-mix/weekly-001-final-mix.wav"
+ },
+ "portraits": [],
+ "qaKeys": [
+  [
+   "open",
+   "L1",
+   0.6
+  ],
+  [
+   "nepal",
+   "L2",
+   -0.2
+  ],
+  [
+   "equipment",
+   "L3",
+   -0.2
+  ],
+  [
+   "rbi",
+   "L4",
+   -0.2
+  ],
+  [
+   "cop31",
+   "L5",
+   -0.2
+  ],
+  [
+   "eu",
+   "L6",
+   -0.2
+  ],
+  [
+   "close",
+   "L7",
+   -0.2
+  ]
+ ],
+ "coverAt": 2.6,
+ "camera": {
+  "startScale": 1
+ },
+ "subtitles": {
+  "maxChars": 30,
+  "maxWords": 6,
+  "minSeconds": 0.8,
+  "px": 44,
+  "keepTogether": [
+   "OFFPAGE Weekly.",
+   "thousand crore",
+   "five hundred crore",
+   "Prime Minister",
+   "Balendra Shah",
+   "line of credit",
+   "post-disaster reconstruction",
+   "new infrastructure",
+   "energy projects",
+   "Union Cabinet",
+   "construction equipment",
+   "budget ceiling",
+   "money spent",
+   "twenty twenty-eight",
+   "per cent",
+   "two-week average",
+   "daily maintenance requirement",
+   "first of December,",
+   "twenty twenty-six.",
+   "COP thirty-one",
+   "COP thirty-two.",
+   "negotiating issues.",
+   "cover decision",
+   "just transition mechanism",
+   "European Council President",
+   "António Costa",
+   "member states",
+   "forty-five billion euros",
+   "twenty twenty-seven.",
+   "long-term budget,",
+   "not delivered.",
+   "prescribed CRR rate.",
+   "lower loan rates.",
+   "Support is not approval.",
+   "will return"
+  ],
+  "highlight": []
+ },
+ "scenes": {
+  "open": {
+   "title": [
+    "Announced.",
+    "Approved.",
+    "Deferred."
+   ],
+   "titleCues": [
+    [
+     "L1",
+     "Announced."
+    ],
+    [
+     "L1",
+     "Approved."
+    ],
+    [
+     "L1",
+     "Deferred."
+    ]
+   ],
+   "strap": "THE WEEK, IN PERSPECTIVE · 21–28 NOV 2026",
+   "strapCue": [
+    "L1",
+    "Weekly."
+   ]
+  },
+  "nepal": {
+   "geo": "INDIA × WORLD",
+   "story": "STORY 01 / 05",
+   "headline": [
+    "₹15,000 crore for Nepal.",
+    "Most of it is credit."
+   ],
+   "highlight": "Most of it is credit.",
+   "highlightCue": [
+    "L2",
+    "Most"
+   ],
+   "bar": {
+    "total": 15000,
+    "segments": [
+     {
+      "key": "grant",
+      "value": 3500,
+      "label": "₹3,500 CR · GRANTS",
+      "sub": "NOT REPAID",
+      "fill": "signal",
+      "cue": [
+       "L2",
+       "Three"
+      ]
+     },
+     {
+      "key": "credit",
+      "value": 11500,
+      "label": "₹11,500 CR · LINE OF CREDIT",
+      "sub": "REPAID · IN RUPEES",
+      "fill": "ink",
+      "cue": [
+       "L2",
+       "Eleven"
+      ]
+     }
+    ]
+   },
+   "tag": "PROJECTS STILL TO BE AGREED",
+   "tagCue": [
+    "L2",
+    "agreed."
+   ],
+   "sources": [
+    "SOURCES: INDIA–NEPAL JOINT STATEMENT (PIB),",
+    "23 NOV 2026 · THE WIRE, 24 NOV 2026"
+   ]
+  },
+  "equipment": {
+   "geo": "INDIA",
+   "story": "STORY 02 / 05",
+   "headline": [
+    "Building the machines",
+    "that build India"
+   ],
+   "figure": "₹11,000 CR",
+   "figureSub": "SCHEME OUTLAY · FY2026–27 TO FY2033–34",
+   "figureCue": [
+    "L3",
+    "eleven"
+   ],
+   "stamp": "BUDGET CEILING · NOT MONEY SPENT",
+   "stampCue": [
+    "L3",
+    "ceiling"
+   ],
+   "timeline": {
+    "segments": [
+     {
+      "key": "setup",
+      "value": 2,
+      "label": "SET-UP",
+      "years": "2026–28"
+     },
+     {
+      "key": "incentives",
+      "value": 5,
+      "label": "INCENTIVES PAID",
+      "years": "2028–33"
+     },
+     {
+      "key": "settle",
+      "value": 1,
+      "label": "SETTLE",
+      "years": "2033–34"
+     }
+    ],
+    "cue": [
+     "L3",
+     "eight"
+    ],
+    "litCue": [
+     "L3",
+     "Incentives"
+    ],
+    "caption": "FISCAL YEARS · 8-YEAR SCHEME"
+   },
+   "tag": "IMPORTS: TO BE MEASURED",
+   "tagCue": [
+    "L3",
+    "measure"
+   ],
+   "sources": [
+    "SOURCES: PIB / MINISTRY OF HEAVY INDUSTRIES,",
+    "25 NOV 2026, 3:35 PM IST · AKASHVANI"
+   ]
+  },
+  "rbi": {
+   "geo": "INDIA",
+   "story": "STORY 03 / 05",
+   "headline": [
+    "The RBI eases",
+    "a daily rule"
+   ],
+   "gauge": {
+    "from": 99,
+    "to": 90,
+    "fromLabel": "BEFORE",
+    "toLabel": "FROM 1 DEC",
+    "cue": [
+     "L4",
+     "ninety"
+    ],
+    "caption": "DAILY MINIMUM · SHARE OF FULL REQUIREMENT"
+   },
+   "average": "TWO-WEEK AVERAGE: STILL REQUIRED",
+   "averageCue": [
+    "L4",
+    "twoweek"
+   ],
+   "dateChip": "FROM THE FORTNIGHT BEGINNING 1 DEC 2026",
+   "dateCue": [
+    "L4",
+    "takes"
+   ],
+   "nots": [
+    {
+     "t": "NOT THE PRESCRIBED CRR RATE",
+     "cue": [
+      "L4",
+      "prescribed"
+     ]
+    },
+    {
+     "t": "NOT AUTOMATICALLY LOWER LOAN RATES",
+     "cue": [
+      "L4",
+      "automatically"
+     ]
+    }
+   ],
+   "sources": [
+    "SOURCE: RBI CIRCULAR RBI/2026-27/310,",
+    "27 NOV 2026"
+   ]
+  },
+  "cop31": {
+   "geo": "GLOBAL",
+   "story": "STORY 04 / 05",
+   "headline": [
+    "COP31: progress,",
+    "but no overarching deal"
+   ],
+   "ledger": [
+    {
+     "tag": "PROGRESS",
+     "text": [
+      "Selected negotiating issues"
+     ],
+     "style": "adopted",
+     "cue": [
+      "L5",
+      "progress"
+     ]
+    },
+    {
+     "tag": "NOT AGREED",
+     "text": [
+      "The overarching cover decision",
+      "led by the presidency"
+     ],
+     "style": "open",
+     "strike": true,
+     "cue": [
+      "L5",
+      "agree"
+     ]
+    },
+    {
+     "tag": "PHASED · ADOPTION EXPECTED AT COP32",
+     "text": [
+      "Just transition mechanism"
+     ],
+     "style": "phased",
+     "cue": [
+      "L5",
+      "phased"
+     ]
+    }
+   ],
+   "sources": [
+    "SOURCE: UNFCCC, 23 NOV 2026"
+   ]
+  },
+  "eu": {
+   "geo": "GLOBAL",
+   "story": "STORY 05 / 05",
+   "headline": [
+    "Europe’s Ukraine loan:",
+    "24 yes, not yet a decision"
+   ],
+   "grid": {
+    "n": 27,
+    "k": 24,
+    "cols": 9,
+    "cue": [
+     "L6",
+     "twentyfour"
+    ],
+    "count": "24 / 27",
+    "countSub": [
+     "MEMBER STATES",
+     "SUPPORTED"
+    ],
+    "caption": "ILLUSTRATION · ONE SQUARE PER MEMBER STATE"
+   },
+   "loan": {
+    "date": "COMMISSION PROPOSAL · 18 NOV 2026",
+    "amount": "UP TO €45 BN",
+    "line": "PROPOSED EXTRA LOAN · 2027",
+    "status": "PROPOSAL · NOT APPROVED",
+    "cue": [
+     "L6",
+     "Support"
+    ]
+   },
+   "tag": "BACK IN DECEMBER",
+   "tagCue": [
+    "L6",
+    "December."
+   ],
+   "budget": {
+    "t": "EU BUDGET 2028–2034",
+    "sub": "SEPARATE DECISION · NOT SETTLED",
+    "cue": [
+     "L6",
+     "budget"
+    ]
+   },
+   "sources": [
+    "SOURCES: EUROPEAN COUNCIL, 27 NOV 2026 ·",
+    "EUROPEAN COMMISSION, 18 NOV 2026"
+   ]
+  },
+  "close": {
+   "rows": [
+    {
+     "t": "NEPAL",
+     "s": "PROJECTS STILL TO BE AGREED"
+    },
+    {
+     "t": "EQUIPMENT",
+     "s": "INCENTIVES FROM 2028"
+    },
+    {
+     "t": "RBI",
+     "s": "FROM 1 DEC 2026"
+    },
+    {
+     "t": "COP31",
+     "s": "JUST TRANSITION → COP32"
+    },
+    {
+     "t": "EU",
+     "s": "BACK IN DECEMBER"
+    }
+   ],
+   "rowsCue": [
+    "L7",
+    "Five"
+   ],
+   "few": "Few are finished.",
+   "fewCue": [
+    "L7",
+    "Few"
+   ],
+   "headline": [
+    "Announced is",
+    "not delivered."
+   ],
+   "headCue": [
+    "L7",
+    "Announced"
+   ]
+  }
+ }
+}

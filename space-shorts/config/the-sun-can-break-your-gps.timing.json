@@ -1,0 +1,166 @@
+{
+  "id": "the-sun-can-break-your-gps",
+  "fps": 30,
+  "duration": 36.5124,
+  "frames": 1095,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.5
+    },
+    "question": {
+      "start": 0.5,
+      "end": 3.0078
+    },
+    "explain_1": {
+      "start": 3.2878,
+      "end": 8.164
+    },
+    "explain_2": {
+      "start": 8.444,
+      "end": 13.7381
+    },
+    "explain_3": {
+      "start": 14.0181,
+      "end": 19.8231
+    },
+    "payoff_1": {
+      "start": 20.1831,
+      "end": 24.92
+    },
+    "payoff_2": {
+      "start": 25.2,
+      "end": 28.9617
+    },
+    "cta": {
+      "start": 29.3217,
+      "end": 31.5508
+    },
+    "cta_sub": {
+      "start": 32.1008,
+      "end": 35.8624
+    },
+    "explain": {
+      "start": 3.2878,
+      "end": 19.8231
+    },
+    "payoff": {
+      "start": 20.1831,
+      "end": 28.9617
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.5,
+      "dur": 0.5
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.5,
+      "end": 3.0078,
+      "dur": 2.5078,
+      "chars": 38,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 3.2878,
+      "end": 8.164,
+      "dur": 4.8762,
+      "chars": 84,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 8.444,
+      "end": 13.7381,
+      "dur": 5.2942,
+      "chars": 87,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 14.0181,
+      "end": 19.8231,
+      "dur": 5.805,
+      "chars": 85,
+      "gapAfter": 0.36,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 20.1831,
+      "end": 24.92,
+      "dur": 4.7369,
+      "chars": 78,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 25.2,
+      "end": 28.9617,
+      "dur": 3.7616,
+      "chars": 56,
+      "gapAfter": 0.36,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 29.3217,
+      "end": 31.5508,
+      "dur": 2.2291,
+      "chars": 36,
+      "gapAfter": 0,
+      "tail": 0.55
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 32.1008,
+      "end": 35.8624,
+      "dur": 3.7616,
+      "chars": 62,
+      "gapAfter": 0,
+      "tail": 0.65
+    }
+  ],
+  "voFile": "audio/the-sun-can-break-your-gps/vo.wav",
+  "voActualDuration": 36.5124,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-09.",
+  "generatedAt": "2026-09-09T17:05:30.664Z"
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "line": "L1",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "seventy four",
+  "numbersHeard": "seventy four",
+  "stt": "This week, people in at least seventy-four countries opened Outlook and got nothing. No new mail, nothing sending, and no, it wasn't your Wi-Fi"
+ },
+ {
+  "line": "L2",
+  "take": 1,
+  "wordsOk": false,
+  "diff": [
+   "#1: \"a\" vs \"people\"",
+   "#2: \"and\" vs \"reported\"",
+   "#3: \"people\" vs \"it\"",
+   "#4: \"reported\" vs \"within\"",
+   "#5: \"it\" vs \"hours\""
+  ],
+  "numbersScript": "hundred thirty thousand",
+  "numbersHeard": "130 000",
+  "stt": "Over 130,000 people reported it within hours. So what actually broke?"
+ },
+ {
+  "line": "L3",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "Picture Microsoft's email system as a giant restaurant kitchen with thousands of cooks"
+ },
+ {
+  "line": "L4",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "A supervisor keeps checking every cook. Are you okay? Fail the check and you're sent home"
+ },
+ {
+  "line": "L5",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one one",
+  "numbersHeard": "one one",
+  "stt": "On Thursday, cooks started failing that check, a lot of them, and one by one, they were sent home"
+ },
+ {
+  "line": "L6",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "The cooks still working had to handle every single order, and it was too much. Even the front door, where every order gets checked in securely, got jammed."
+ },
+ {
+  "line": "L7",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "And it got worse. Every cook they brought back was instantly buried in orders and went down again"
+ },
+ {
+  "line": "L8",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "Microsoft says it wasn't a hack. It traced the trouble to an earlier network upgrade, rolled back a recent change, and brought the kitchen back a little at a time."
+ },
+ {
+  "line": "L9",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "It took almost a day, and your emails, they weren't deleted. Most were just stuck in line waiting for a cook"
+ },
+ {
+  "line": "L10",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "stt": "This is Hidden Tech. Follow for the tech you use every day, especially when it breaks"
+ }
+]

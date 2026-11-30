@@ -1,0 +1,143 @@
+[
+ {
+  "scene": "nepal",
+  "n": "01",
+  "title": [
+   "INDIA & NEPAL"
+  ],
+  "still": "nepal-reception",
+  "side": "left",
+  "of": "05",
+  "caption": [
+   "RASHTRAPATI BHAVAN, NEW DELHI · 23 NOV 2026"
+  ],
+  "credit": [
+   "PHOTO: PRIME MINISTER’S OFFICE, INDIA · GODL-INDIA"
+  ],
+  "from": 5.064,
+  "land": 5.364,
+  "outFrom": 6.314,
+  "to": 6.664,
+  "seed": 1100,
+  "sfx": {
+   "from": 5.344,
+   "to": 5.604
+  },
+  "nextWord": 5.764,
+  "prevWordEnd": 5.064,
+  "opener": "nepal-meeting",
+  "seconds": 1.6
+ },
+ {
+  "scene": "equipment",
+  "n": "02",
+  "title": [
+   "THE INDUSTRIAL",
+   "SHIFT"
+  ],
+  "still": "machining-f5",
+  "side": "right",
+  "of": "05",
+  "caption": [
+   "FILE FOOTAGE · ILLUSTRATIVE"
+  ],
+  "credit": null,
+  "from": 31.778,
+  "land": 32.078,
+  "outFrom": 33.128,
+  "to": 33.478,
+  "seed": 1137,
+  "sfx": {
+   "from": 32.058,
+   "to": 32.318
+  },
+  "nextWord": 32.578,
+  "prevWordEnd": 31.778,
+  "opener": "pb-india-construction",
+  "seconds": 1.7
+ },
+ {
+  "scene": "rbi",
+  "n": "03",
+  "title": [
+   "THE BANKING",
+   "SHIFT"
+  ],
+  "still": "counting-f5",
+  "side": "left",
+  "of": "05",
+  "caption": [
+   "FILE FOOTAGE · ILLUSTRATIVE"
+  ],
+  "credit": null,
+  "from": 49.203,
+  "land": 49.503,
+  "outFrom": 50.553,
+  "to": 50.903,
+  "seed": 1174,
+  "sfx": {
+   "from": 49.483,
+   "to": 49.743
+  },
+  "nextWord": 50.003,
+  "prevWordEnd": 49.203,
+  "opener": "rbi-mumbai",
+  "seconds": 1.7
+ },
+ {
+  "scene": "cop31",
+  "n": "04",
+  "title": [
+   "THE CLIMATE",
+   "TALKS"
+  ],
+  "still": "wind-f5",
+  "side": "right",
+  "of": "05",
+  "caption": [
+   "FILE FOOTAGE · ILLUSTRATIVE"
+  ],
+  "credit": null,
+  "from": 77.053,
+  "land": 77.353,
+  "outFrom": 78.404,
+  "to": 78.754,
+  "seed": 1211,
+  "sfx": {
+   "from": 77.333,
+   "to": 77.593
+  },
+  "nextWord": 77.854,
+  "prevWordEnd": 77.053,
+  "opener": "cop31-plenary",
+  "seconds": 1.701
+ },
+ {
+  "scene": "eu",
+  "n": "05",
+  "title": [
+   "EUROPE &",
+   "UKRAINE"
+  ],
+  "still": "pb-berlaymont",
+  "side": "left",
+  "of": "05",
+  "caption": [
+   "EUROPEAN COMMISSION, BRUSSELS · FILE PHOTO"
+  ],
+  "credit": null,
+  "from": 95.223,
+  "land": 95.523,
+  "outFrom": 96.572,
+  "to": 96.922,
+  "seed": 1248,
+  "sfx": {
+   "from": 95.503,
+   "to": 95.763
+  },
+  "nextWord": 96.022,
+  "prevWordEnd": 95.223,
+  "opener": "pb-eu-flags-brussels",
+  "seconds": 1.699
+ }
+]

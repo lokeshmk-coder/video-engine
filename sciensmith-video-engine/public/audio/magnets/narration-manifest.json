@@ -1,0 +1,59 @@
+{
+  "video": "magnets",
+  "fps": 30,
+  "generatedAt": "2026-08-25T13:53:16.563Z",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "modelId": "eleven_multilingual_v2",
+  "totalSeconds": 73.76979591836735,
+  "totalFrames": 2213,
+  "scenes": [
+    {
+      "id": "intro",
+      "characters": 88,
+      "durationSeconds": 5.929795918367347,
+      "durationFrames": 178,
+      "audioPath": "public/audio/magnets/intro-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "domains",
+      "characters": 231,
+      "durationSeconds": 16.979591836734695,
+      "durationFrames": 509,
+      "audioPath": "public/audio/magnets/domains-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "field",
+      "characters": 244,
+      "durationSeconds": 17.162448979591836,
+      "durationFrames": 515,
+      "audioPath": "public/audio/magnets/field-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "poles",
+      "characters": 252,
+      "durationSeconds": 16.979591836734695,
+      "durationFrames": 509,
+      "audioPath": "public/audio/magnets/poles-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "realWorld",
+      "characters": 219,
+      "durationSeconds": 14.393469387755102,
+      "durationFrames": 432,
+      "audioPath": "public/audio/magnets/realWorld-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "outro",
+      "characters": 32,
+      "durationSeconds": 2.3248979591836734,
+      "durationFrames": 70,
+      "audioPath": "public/audio/magnets/outro-narration.mp3",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "now-002-shenzhen-agreement",
+  "category": "now",
+  "format": "9x16",
+  "fps": 30,
+  "mode": "explainer",
+  "sceneSet": "n2.",
+  "status": "final",
+  "title": "Shenzhen: what did they actually agree on?",
+  "masthead": { "badge": "OFFPAGE NOW", "issue": "002 · FOLLOW-UP" },
+  "narration": { "script": "narration/now-002-shenzhen-agreement.script.json", "voices": "narration/voices.json", "draft": "offpage/episodes/now/002-shenzhen-what-did-they-agree/script.draft02.txt" },
+  "audio": { "voice": "alistair", "palette": "pulse", "buildAt": "declaration", "musicUnderNarration": false },
+  "portraits": [
+    { "key": "trump", "country": "UNITED STATES", "name": "DONALD TRUMP", "source": "assets/imagery/news/trump-official-portrait-2025.jpg", "sha256": "6da6d96e6c4441b60b51ac22b2e534faa98186c99d61148ebd7aa92b4f2c1fa0", "crop": [0, 200, 1638, 1260], "tone": { "contrast": 1.2, "gamma": 0.72 } },
+    { "key": "xi", "country": "CHINA · HOST", "name": "XI JINPING", "source": "assets/imagery/news/xi-sco-banquet-2025-08-31-maldives-presidency.jpg", "sha256": "6e4d43321714349293d71b70649b776450c9aea07c77d324228acefb8bf28a94", "crop": [3533, 1520, 780, 600], "tone": { "contrast": 1.3, "gamma": 1 } },
+    { "key": "putin", "country": "RUSSIA", "name": "VLADIMIR PUTIN", "source": "assets/imagery/news/putin-kremlin-2025-07-16.jpg", "sha256": "1b3a28b979a0f8a6a6b1226ee2563aa2d7799cceb0eb15df63faa54ebf18ec28", "crop": [0, 40, 1692, 1300], "tone": { "contrast": 1.25, "gamma": 0.85 } }
+  ],
+  "photoTag": "FILE PHOTO",
+  "photoNote": "FILE PHOTOS (2025) · NOT FROM THE SUMMIT",
+  "credits": "Photos: White House (Trump); President's Office, Maldives (Xi); Kremlin.ru (Putin). CC BY 4.0 (Xi, Putin). Modified.",
+  "scenes": {
+    "hook": {
+      "portraitCues": [["L1", "Three"], ["L1", "world's"], ["L1", "most"]],
+      "headline": "One historic meeting.", "headlineCue": ["L1", "One"], "headlineHighlight": "historic",
+      "declChip": "ONE DECLARATION", "declCue": ["L1", "declaration"],
+      "count": "4", "countLabel": "MAIN POINTS", "countCue": ["L1", "four"]
+    },
+    "meeting": {
+      "kicker": "THE MEETING", "head": "Shenzhen, 19 November",
+      "rowCues": [["L2", "Donald"], ["L2", "Xi"], ["L2", "Vladimir"]],
+      "first": "FIRST-EVER", "firstLabel": "TRILATERAL SUMMIT", "firstCue": ["L2", "first-ever"],
+      "source": "SOURCE: CHINA MFA READOUT, 19 NOV 2026"
+    },
+    "declaration": {
+      "kicker": "AFTER THE TALKS", "head": "A joint declaration",
+      "docDate": "SHENZHEN · 19 NOVEMBER 2026",
+      "docTitle": "China-Russia-U.S. Heads of State Declaration toward Peace",
+      "stamp": "JOINT DECLARATION", "stampCue": ["L3", "joint"],
+      "source": "TEXT: XINHUA / GOV.CN, 19 NOV 2026"
+    },
+    "p1": {
+      "n": 1, "kicker": "THE DECLARATION · POINT 1 OF 4", "head": "Reform the UN",
+      "chips": [{ "t": "UNITED NATIONS REFORM", "cue": ["L4", "United"] }],
+      "quote": "“...committed to reform the U.N. so that the U.N. can respond more effectively to global challenges...”", "quoteCue": ["L4", "reforming"],
+      "source": "DECLARATION, POINT 1 · XINHUA / GOV.CN"
+    },
+    "p2": {
+      "n": 2, "kicker": "THE DECLARATION · POINT 2 OF 4", "head": "More refined fuel",
+      "chips": [{ "t": "REFINED PETROLEUM PRODUCTS", "cue": ["L5", "refined"] }],
+      "quote": "“...plan to increase the production and supply of refined petroleum products for the benefit of all nations.”", "quoteCue": ["L5", "increasing"],
+      "source": "DECLARATION, POINT 2 · XINHUA / GOV.CN"
+    },
+    "p3": {
+      "n": 3, "kicker": "THE DECLARATION · POINT 3 OF 4", "head": "Immunities and courts",
+      "chips": [{ "t": "STATE CONSENT", "cue": ["L6", "consent"] }, { "t": "IMMUNITIES OF OFFICIALS", "cue": ["L6", "immunities"] }, { "t": "ICC: NO ABUSE OF JURISDICTION", "cue": ["L6", "International"] }],
+      "quote": "“...the principle of state consent and respect for immunities of State officials are of paramount importance, and concurred that the International Criminal Court and other similar bodies must not abuse their jurisdiction.”", "quoteCue": ["L6", "affirmed"],
+      "source": "DECLARATION, POINT 3 · XINHUA / GOV.CN"
+    },
+    "p4": {
+      "n": 4, "kicker": "THE DECLARATION · POINT 4 OF 4", "head": "Nuclear risk dialogue",
+      "chips": [{ "t": "REDUCE NUCLEAR RISKS", "cue": ["L7", "reduce"] }, { "t": "PREVENT PROLIFERATION", "cue": ["L7", "prevent"] }],
+      "quote": "“The three countries will conduct a dialogue on reducing nuclear risks and preventing the proliferation of nuclear weapons.”", "quoteCue": ["L7", "dialogue"],
+      "source": "DECLARATION, POINT 4 · XINHUA / GOV.CN"
+    },
+    "pivot": {
+      "lines": ["But here's what", "matters just", "as much."], "highlight": "as much.", "highlightCue": ["L8", "much."]
+    },
+    "missing": {
+      "kicker": "WHAT THE TEXT LEAVES OUT", "head": "Declaration vs readout",
+      "declLabel": "THE JOINT DECLARATION · 4 POINTS",
+      "rows": [{ "t": "UKRAINE", "cue": ["L9", "Ukraine"] }, { "t": "MIDDLE EAST", "cue": ["L9", "Middle"] }],
+      "absent": "NOT MENTIONED",
+      "readoutLabel": "CHINA'S FOREIGN MINISTRY · READOUT", "readoutCue": ["L9", "Ministry"],
+      "readout": "“The three heads of state also exchanged views on major regional and international issues, including the Ukraine crisis, preventing the proliferation of nuclear weapons, the Middle East situation, and the Korean Peninsula.”",
+      "readoutHl": [{ "t": "the Ukraine crisis,", "cue": ["L9", "crisis"] }, { "t": "the Middle East situation,", "cue": ["L9", "situation."] }],
+      "neither": "NOT IN THE FOUR-POINT DECLARATION", "neitherCue": ["L9", "Neither"],
+      "source": "SOURCES: XINHUA / GOV.CN · CHINA MFA"
+    },
+    "question": {
+      "lines": ["So, was this a", "breakthrough?"], "highlight": "breakthrough?", "highlightCue": ["L10", "breakthrough?"]
+    },
+    "verdict": {
+      "kicker": "OUR READING", "head": "Statements vs action",
+      "paperLabel": "ON PAPER", "points": ["UN REFORM", "REFINED PETROLEUM", "IMMUNITIES · ICC", "NUCLEAR DIALOGUE"],
+      "moment": "A SIGNIFICANT DIPLOMATIC MOMENT", "momentCue": ["L11", "significant"],
+      "arrowCue": ["L11", "turning"],
+      "actionLabel": "CONCRETE ACTION", "actionCue": ["L11", "concrete"],
+      "challenge": "ANOTHER CHALLENGE", "challengeCue": ["L11", "challenge"]
+    },
+    "close": {
+      "lines": [
+        { "t": "Three leaders met.", "cue": ["L12", "Three"] },
+        { "t": "Four points were agreed.", "cue": ["L12", "Four"] },
+        { "t": "The consequences", "cue": ["L12", "consequences"] },
+        { "t": "are still to come.", "cue": ["L12", "still"] }
+      ],
+      "highlight": "are still to come.", "highlightCue": ["L12", "come."]
+    }
+  },
+  "qaKeys": [["hook", "L1", 0.6], ["meeting", "L2", -0.2], ["p3", "L6", -0.3], ["missing", "L9", -0.3]],
+  "camera": { "startScale": 1.0 },
+  "subtitles": { "maxChars": 30, "maxWords": 6, "minSeconds": 0.8, "px": 44,
+    "keepTogether": ["Donald Trump", "Xi Jinping", "Vladimir Putin", "United Nations", "refined petroleum products", "state consent", "state officials", "International Criminal Court", "nuclear risks", "nuclear proliferation", "Ukraine crisis", "Middle East", "Middle East situation", "China's Ministry", "Foreign Affairs", "called for reforming", "four-point declaration", "first-ever trilateral summit", "joint declaration", "concrete action"],
+    "highlight": [] }
+}

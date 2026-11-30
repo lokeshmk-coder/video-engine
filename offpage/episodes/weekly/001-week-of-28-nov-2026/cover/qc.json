@@ -1,0 +1,188 @@
+{
+ "instagram": {
+  "svg": "offpage-weekly-001-instagram-cover.svg",
+  "png": "offpage-weekly-001-instagram-cover.png",
+  "size": [
+   1080,
+   1920
+  ],
+  "hookFontPx": 145,
+  "hookCapPx": 101.5,
+  "safeArea": {
+   "x0": 64,
+   "x1": 1016,
+   "y0": 300,
+   "y1": 1498
+  },
+  "outsideSafe": [],
+  "clipped": [],
+  "overlaps": [],
+  "wordmarkScale": "0.051975052",
+  "wordmarkUniform": true,
+  "boxes": [
+   {
+    "id": "wordmark",
+    "x0": 64,
+    "x1": 293.9,
+    "y0": 344,
+    "y1": 394,
+    "cy0": 344,
+    "cy1": 394,
+    "font": "artwork"
+   },
+   {
+    "id": "series-masthead",
+    "x0": 62.9,
+    "x1": 570,
+    "y0": 420,
+    "y1": 538,
+    "cy0": 420,
+    "cy1": 538,
+    "font": "artwork"
+   },
+   {
+    "id": "issue",
+    "x0": 834.5,
+    "x1": 1016,
+    "y0": 358,
+    "y1": 395,
+    "cy0": 358,
+    "cy1": 395,
+    "font": "\"IBM Plex Mono\""
+   },
+   {
+    "id": "hook-1",
+    "x0": 73.9,
+    "x1": 967.9,
+    "y0": 693.7,
+    "y1": 900.3,
+    "cy0": 732.2568603515625,
+    "cy1": 839.5568603515625,
+    "font": "\"Space Grotesk\""
+   },
+   {
+    "id": "hook-2",
+    "x0": 96.6,
+    "x1": 861.2,
+    "y0": 886,
+    "y1": 1083,
+    "cy0": 924.6284423828125,
+    "cy1": 1031.9284423828126,
+    "font": "\"Space Grotesk\""
+   },
+   {
+    "id": "hook-3",
+    "x0": 82.9,
+    "x1": 820.6,
+    "y0": 1075,
+    "y1": 1269,
+    "cy0": 1113.6140380859374,
+    "cy1": 1220.9140380859376,
+    "font": "\"Space Grotesk\""
+   },
+   {
+    "id": "edition",
+    "x0": 64,
+    "x1": 604,
+    "y0": 1345.5,
+    "y1": 1384.5,
+    "cy0": 1345.5,
+    "cy1": 1384.5,
+    "font": "\"IBM Plex Mono\""
+   },
+   {
+    "id": "tagline",
+    "x0": 64,
+    "x1": 668.8,
+    "y0": 1404.5,
+    "y1": 1476.5,
+    "cy0": 1404.5,
+    "cy1": 1476.5,
+    "font": "\"Playfair Display\""
+   }
+  ]
+ },
+ "youtube": {
+  "svg": "offpage-weekly-001-youtube-thumbnail.svg",
+  "png": "offpage-weekly-001-youtube-thumbnail.png",
+  "size": [
+   1080,
+   1920
+  ],
+  "hookFontPx": 153,
+  "hookCapPx": 107.1,
+  "safeArea": {
+   "x0": 40,
+   "x1": 1040,
+   "y0": 200,
+   "y1": 1440
+  },
+  "outsideSafe": [],
+  "clipped": [],
+  "overlaps": [],
+  "wordmarkScale": "0.06029106",
+  "wordmarkUniform": true,
+  "boxes": [
+   {
+    "id": "wordmark",
+    "x0": 56,
+    "x1": 322.7,
+    "y0": 280,
+    "y1": 338,
+    "cy0": 280,
+    "cy1": 338,
+    "font": "artwork"
+   },
+   {
+    "id": "series-masthead",
+    "x0": 55.6,
+    "x1": 697.5,
+    "y0": 368,
+    "y1": 518,
+    "cy0": 368,
+    "cy1": 518,
+    "font": "artwork"
+   },
+   {
+    "id": "hook-1",
+    "x0": 65,
+    "x1": 1008.3,
+    "y0": 626.7,
+    "y1": 845.5,
+    "cy0": 667.500302734375,
+    "cy1": 780.720302734375,
+    "font": "\"Space Grotesk\""
+   },
+   {
+    "id": "hook-2",
+    "x0": 87.7,
+    "x1": 894.6,
+    "y0": 832.9,
+    "y1": 1041.5,
+    "cy0": 873.7392187500001,
+    "cy1": 986.95921875,
+    "font": "\"Space Grotesk\""
+   },
+   {
+    "id": "hook-3",
+    "x0": 74,
+    "x1": 852.4,
+    "y0": 1035.6,
+    "y1": 1241,
+    "cy0": 1076.4067236328124,
+    "cy1": 1189.6267236328124,
+    "font": "\"Space Grotesk\""
+   },
+   {
+    "id": "edition",
+    "x0": 56,
+    "x1": 668,
+    "y0": 1320.3,
+    "y1": 1364.3,
+    "cy0": 1320.300048828125,
+    "cy1": 1364.300048828125,
+    "font": "\"IBM Plex Mono\""
+   }
+  ]
+ }
+}

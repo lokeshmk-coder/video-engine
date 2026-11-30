@@ -1,0 +1,90 @@
+[
+ {
+  "line": "L1",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Five stories, one minute. Here's what matters today."
+ },
+ {
+  "line": "L2",
+  "take": 1,
+  "wordsOk": false,
+  "diff": [
+   "#18: \"authorised\" vs \"authorized\""
+  ],
+  "heard": "India's Supreme Court has put banks on a 48-hour deadline to release frozen cyber fraud funds once an authorized refund order reaches them."
+ },
+ {
+  "line": "L3",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Banks delaying release must explain why in writing."
+ },
+ {
+  "line": "L4",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "A major Tata Group development."
+ },
+ {
+  "line": "L5",
+  "take": 2,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Tata Sons board has approved a plan to move towards a potential stock market listing, despite opposition from Noel Tata."
+ },
+ {
+  "line": "L6",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Legal proceedings could still affect the outcome."
+ },
+ {
+  "line": "L7",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "India's economy grew 7.9% between July and September, beating market expectations."
+ },
+ {
+  "line": "L8",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Manufacturing, consumer spending, and investment helped drive the expansion."
+ },
+ {
+  "line": "L9",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Congo's Ebola outbreak has crossed 6,000 reported deaths."
+ },
+ {
+  "line": "L10",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Violence against healthcare workers and misinformation are making the response even harder."
+ },
+ {
+  "line": "L11",
+  "take": 1,
+  "wordsOk": false,
+  "diff": [
+   "#19: \"prioritise\" vs \"prioritize\""
+  ],
+  "heard": "And in cricket, South African all-rounder Marco Jansen has announced his immediate retirement from the IPL, choosing to prioritize his well-being and international commitments."
+ },
+ {
+  "line": "L12",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Five stories, one world. Stay informed."
+ }
+]

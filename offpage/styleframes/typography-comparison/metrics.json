@@ -1,0 +1,35 @@
+{
+ "headline": [
+  "OUTLOOK",
+  "IS DOWN."
+ ],
+ "sizePx": 204,
+ "lineHeightPx": 216,
+ "trackingPx": -4,
+ "originPx": [
+  76,
+  470
+ ],
+ "frame": [
+  1080,
+  1920
+ ],
+ "variants": {
+  "A": {
+   "face": "Space Grotesk 700",
+   "lineWidthsPx": [
+    876,
+    851
+   ],
+   "widestShareOfFrame": 0.811
+  },
+  "B": {
+   "face": "Barlow Condensed 800",
+   "lineWidthsPx": [
+    653,
+    643
+   ],
+   "widestShareOfFrame": 0.605
+  }
+ }
+}

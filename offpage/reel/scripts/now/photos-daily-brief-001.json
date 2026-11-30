@@ -1,0 +1,9 @@
+{
+ "note": "OFFPAGE NOW DAILY BRIEF 001 economy plates. Pexels photos (Pexels License: free to use, no attribution required; https://www.pexels.com/license/). Downloaded at 2000 px wide by scripts/now/fetch-photos.mjs. Inspected 2026-11-30 for logos, legible text and identifiable people. Rejected: 11959308 (TATA-branded crane), 2570241 (identifiable faces, legible shop sign), 38815111 (legible signage).",
+ "dir": "assets/imagery/daily-brief-001",
+ "photos": [
+  { "key": "factory", "pexels": 29452331, "photographer": "Deepanshu Gautam", "subject": "Factory interior, Unnao, Uttar Pradesh (no people)", "use": "Story 03 manufacturing" },
+  { "key": "welder", "pexels": 14265845, "photographer": "binary Ego", "subject": "Welder at work, sparks (face not visible)", "use": "Story 03 manufacturing / investment" },
+  { "key": "market", "pexels": 40004835, "photographer": "Aditya Oberai", "subject": "Street market, Bengaluru (shopper in profile)", "use": "Story 03 consumer spending" }
+ ]
+}

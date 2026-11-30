@@ -1,0 +1,27 @@
+{
+  "phone-buzz": {
+    "prompt": "smartphone vibrating on a table, two short buzzes, close, realistic",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  },
+  "char-tick": {
+    "prompt": "rapid soft digital ticking like characters being checked one by one, steady about 10 ticks per second, clean, quiet",
+    "duration_seconds": 2.4,
+    "prompt_influence": 0.5
+  },
+  "block-buzzer": {
+    "prompt": "short low electronic rejection buzzer, one firm tone, not harsh",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "block-stamp": {
+    "prompt": "heavy rubber stamp slammed down on paper, single solid thud with a tiny paper slap",
+    "duration_seconds": 0.7,
+    "prompt_influence": 0.5
+  },
+  "approve-chime": {
+    "prompt": "warm bright two-note approval chime, positive, clean, modern banking app style",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  }
+}

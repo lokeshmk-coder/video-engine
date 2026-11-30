@@ -1,0 +1,67 @@
+{
+  "video": "generators",
+  "fps": 30,
+  "generatedAt": "2026-08-26T07:01:21.620Z",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "modelId": "eleven_multilingual_v2",
+  "totalSeconds": 78.23673469387757,
+  "totalFrames": 2348,
+  "scenes": [
+    {
+      "id": "intro",
+      "characters": 142,
+      "durationSeconds": 8.96,
+      "durationFrames": 269,
+      "audioPath": "public/audio/generators/intro-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "bridge",
+      "characters": 175,
+      "durationSeconds": 13.740408163265306,
+      "durationFrames": 412,
+      "audioPath": "public/audio/generators/bridge-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "spinningInField",
+      "characters": 137,
+      "durationSeconds": 11.363265306122448,
+      "durationFrames": 341,
+      "audioPath": "public/audio/generators/spinningInField-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "currentAppears",
+      "characters": 159,
+      "durationSeconds": 11.598367346938776,
+      "durationFrames": 348,
+      "audioPath": "public/audio/generators/currentAppears-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "commutatorRole",
+      "characters": 161,
+      "durationSeconds": 10.997551020408164,
+      "durationFrames": 330,
+      "audioPath": "public/audio/generators/commutatorRole-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "realWorld",
+      "characters": 230,
+      "durationSeconds": 16.718367346938777,
+      "durationFrames": 502,
+      "audioPath": "public/audio/generators/realWorld-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "outro",
+      "characters": 66,
+      "durationSeconds": 4.858775510204081,
+      "durationFrames": 146,
+      "audioPath": "public/audio/generators/outro-narration.mp3",
+      "error": null
+    }
+  ]
+}

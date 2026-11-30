@@ -1,0 +1,136 @@
+{
+  "id": "why-doesnt-a-black-hole-suck-you-in",
+  "fps": 30,
+  "duration": 23.8445,
+  "frames": 715,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 2.7613
+    },
+    "explain_1": {
+      "start": 3.1113,
+      "end": 7.8482
+    },
+    "explain_2": {
+      "start": 8.1482,
+      "end": 13.7674
+    },
+    "payoff_1": {
+      "start": 14.1674,
+      "end": 16.443
+    },
+    "payoff_2": {
+      "start": 16.793,
+      "end": 20.4153
+    },
+    "cta": {
+      "start": 20.8153,
+      "end": 23.0445
+    },
+    "explain": {
+      "start": 3.1113,
+      "end": 13.7674
+    },
+    "payoff": {
+      "start": 14.1674,
+      "end": 20.4153
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 2.7613,
+      "dur": 2.4613,
+      "chars": 39,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 3.1113,
+      "end": 7.8482,
+      "dur": 4.7369,
+      "chars": 65,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 8.1482,
+      "end": 13.7674,
+      "dur": 5.6192,
+      "chars": 94,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 14.1674,
+      "end": 16.443,
+      "dur": 2.2756,
+      "chars": 38,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 16.793,
+      "end": 20.4153,
+      "dur": 3.6223,
+      "chars": 70,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 20.8153,
+      "end": 23.0445,
+      "dur": 2.2291,
+      "chars": 35,
+      "gapAfter": 0,
+      "tail": 0.8
+    }
+  ],
+  "voFile": "audio/why-doesnt-a-black-hole-suck-you-in/vo.wav",
+  "voActualDuration": 23.8445,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-09.",
+  "generatedAt": "2026-09-09T15:47:26.452Z"
+}

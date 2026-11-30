@@ -1,0 +1,48 @@
+{
+ "downloadedUtc": "2026-11-30T16:36:57.627Z",
+ "note": "OFFPAGE NOW DAILY BRIEF 001 economy plates. Pexels photos (Pexels License: free to use, no attribution required; https://www.pexels.com/license/). Downloaded at 2000 px wide by scripts/now/fetch-photos.mjs. Inspected 2026-11-30 for logos, legible text and identifiable people. Rejected: 11959308 (TATA-branded crane), 2570241 (identifiable faces, legible shop sign), 38815111 (legible signage).",
+ "photos": [
+  {
+   "key": "factory",
+   "pexels": 29452331,
+   "photographer": "Deepanshu Gautam",
+   "subject": "Factory interior, Unnao, Uttar Pradesh (no people)",
+   "use": "Story 03 manufacturing",
+   "source": "https://www.pexels.com/photo/29452331/",
+   "licence": "Pexels License (free to use, attribution not required)",
+   "download": "https://images.pexels.com/photos/29452331/pexels-photo-29452331.jpeg?auto=compress&cs=tinysrgb&w=2000",
+   "file": "assets/imagery/daily-brief-001/factory-pexels-29452331.jpg",
+   "width": 2000,
+   "height": 2667,
+   "sha256": "c0f22cbe9f48f9585a5a4c823f4cd9b43fefd9c9a9dc1d5b3575ce2dd0784ce2"
+  },
+  {
+   "key": "welder",
+   "pexels": 14265845,
+   "photographer": "binary Ego",
+   "subject": "Welder at work, sparks (face not visible)",
+   "use": "Story 03 manufacturing / investment",
+   "source": "https://www.pexels.com/photo/14265845/",
+   "licence": "Pexels License (free to use, attribution not required)",
+   "download": "https://images.pexels.com/photos/14265845/pexels-photo-14265845.jpeg?auto=compress&cs=tinysrgb&w=2000",
+   "file": "assets/imagery/daily-brief-001/welder-pexels-14265845.jpg",
+   "width": 2000,
+   "height": 3799,
+   "sha256": "04e339b5afa97d4c70522e3988aa98ce68eeeab75ae8b0106c5576fbebc5aa3b"
+  },
+  {
+   "key": "market",
+   "pexels": 40004835,
+   "photographer": "Aditya Oberai",
+   "subject": "Street market, Bengaluru (shopper in profile)",
+   "use": "Story 03 consumer spending",
+   "source": "https://www.pexels.com/photo/40004835/",
+   "licence": "Pexels License (free to use, attribution not required)",
+   "download": "https://images.pexels.com/photos/40004835/pexels-photo-40004835.jpeg?auto=compress&cs=tinysrgb&w=2000",
+   "file": "assets/imagery/daily-brief-001/market-pexels-40004835.jpg",
+   "width": 2000,
+   "height": 2665,
+   "sha256": "f25221d2a3316faacffcc08a88c52b1c56d0f1baffe0b1a3a71c7892ac6f2604"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "discover-001-internet-down",
+  "category": "discover",
+  "format": "9x16",
+  "fps": 30,
+  "mode": "explainer",
+  "status": "final",
+  "title": "What happens when the internet goes down?",
+  "masthead": { "badge": "OFFPAGE DISCOVER", "issue": "001 · EXPLAINER" },
+  "narration": { "script": "narration/discover-001-internet-down.script.json", "voices": "narration/voices.json" },
+  "audio": { "voice": "alistair", "palette": "pulse", "buildAt": "cables" },
+  "portraits": [],
+  "scenes": {
+    "hook": {
+      "title": ["What happens", "when the internet", "goes down?"], "titleHighlight": "goes down?",
+      "cards": [
+        { "label": "MESSAGES", "icon": "bubble", "cue": ["L1", "messages."] },
+        { "label": "PAYMENTS", "icon": "card", "cue": ["L1", "payments."] },
+        { "label": "FEEDS", "icon": "feed", "cue": ["L1", "feeds."] }
+      ],
+      "offline": "OFFLINE"
+    },
+    "networks": {
+      "kicker": "01 · ONE INTERNET?", "head": "A network of networks",
+      "linksCue": ["L2", "network"], "chip": "TENS OF THOUSANDS OF NETWORKS", "chipCue": ["L2", "tens"],
+      "tags": [ { "t": "COMPANIES", "cue": ["L2", "companies"] }, { "t": "COUNTRIES", "cue": ["L2", "countries,"] } ],
+      "packetsCue": ["L2", "pass"]
+    },
+    "cables": {
+      "kicker": "02 · THE PHYSICAL INTERNET", "head": "Light under the sea",
+      "pulsesCue": ["L3", "pulses"], "chip": "ALMOST ALL TRAFFIC BETWEEN CONTINENTS", "chipCue": ["L3", "almost"],
+      "note": "ILLUSTRATIVE ROUTES · SOURCE: TELEGEOGRAPHY", "map": "MAP DATA: NATURAL EARTH"
+    },
+    "dns": {
+      "kicker": "03 · DNS", "head": "The internet's address book",
+      "name": "example.com", "address": "203.0.113.7", "lookupCue": ["L4", "looks"], "addressCue": ["L4", "numeric"],
+      "failCue": ["L4", "fails,"], "online": "SITE ONLINE", "lost": "CAN'T BE FOUND", "lostCue": ["L4", "impossible"]
+    },
+    "bgp": {
+      "kicker": "04 · ROUTING (BGP)", "head": "Routes can vanish",
+      "announceCue": ["L5", "announce"], "focus": "FACEBOOK", "dateChip": "4 OCTOBER 2021", "dateCue": ["L5", "October"],
+      "withdrawCue": ["L5", "faulty"], "apps": ["FACEBOOK", "INSTAGRAM", "WHATSAPP"], "appsCue": ["L5", "Facebook,"],
+      "hoursChip": "ABOUT 6 HOURS", "hoursCue": ["L5", "six"], "source": "SOURCES: META · CLOUDFLARE"
+    },
+    "cut": {
+      "kicker": "05 · PHYSICAL DAMAGE", "head": "When cables break",
+      "cutCue": ["L6", "cut,"], "rerouteCue": ["L6", "rerouted"], "slowCue": ["L6", "slow"],
+      "slow": "SLOWER", "note": "ILLUSTRATIVE · CF. WEST AFRICA, MARCH 2024", "map": "MAP DATA: NATURAL EARTH"
+    },
+    "resilience": {
+      "kicker": "06 · RESILIENCE", "head": "Built to route around damage",
+      "damageCue": ["L7", "damage,"], "stamps": [ { "t": "LOCAL", "cue": ["L7", "local,"] }, { "t": "PARTIAL", "cue": ["L7", "partial"] }, { "t": "TEMPORARY", "cue": ["L7", "temporary."] } ],
+      "source": "SOURCE: RAND · PAUL BARAN"
+    },
+    "close": {
+      "lines": ["The internet doesn't", "really go down.", "Parts of it do."], "highlight": "Parts of it do.", "highlightCue": ["L8", "Parts"]
+    }
+  },
+  "camera": { "startScale": 1.0 },
+  "subtitles": { "maxChars": 30, "maxWords": 6, "minSeconds": 0.8, "px": 44,
+    "keepTogether": ["network of networks", "tens of thousands", "sea floor", "configuration change", "six hours", "undersea cables", "route around damage"],
+    "highlight": ["network of networks", "DNS", "BGP", "six hours", "route around damage"] }
+}

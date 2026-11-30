@@ -1,0 +1,188 @@
+{
+  "release": {
+    "number": 1,
+    "id": "001-coffee-at-2am",
+    "title": "Coffee at 2AM",
+    "date": "2026-10-02"
+  },
+  "status": "dirty",
+  "reproducible_from_git": false,
+  "engine_version": "2.0.dev4",
+  "package_version": "0.2.0.dev1",
+  "git": {
+    "commit": "946d81bac5453dbde423f18aac0f92d86921c93a",
+    "dirty": true,
+    "modified_files": [
+      "README.md",
+      "docs/architecture.md",
+      "docs/presets.md",
+      "instruments.example.toml",
+      "src/musical/audio/oscillator.py",
+      "src/musical/audio/renderer.py",
+      "src/musical/audio/sources/builtin.py",
+      "src/musical/audio/synthesizer.py",
+      "src/musical/cli/main.py",
+      "src/musical/composition/arrangement.py",
+      "src/musical/composition/phrase_melody.py",
+      "src/musical/domain/chord.py",
+      "src/musical/metadata.py",
+      "src/musical/presets/model.py",
+      "src/musical/presets/resolve.py",
+      "src/musical/theory/harmony.py",
+      "src/musical/theory/melody.py",
+      "src/musical/version.py",
+      "tests/cli/test_cli.py",
+      "tests/composition/test_phrase_melody.py",
+      "tests/domain/test_chord.py",
+      "tests/presets/test_presets.py",
+      "tests/test_metadata.py",
+      "tests/theory/test_theory.py"
+    ],
+    "untracked_files": [
+      "presets/coffee_2am.toml",
+      "presets/coffee_2am_v1.toml",
+      "presets/coffee_2am_v2.toml",
+      "presets/releases/001-coffee-at-2am.toml",
+      "src/musical/audio/effects.py",
+      "src/musical/audio/measure.py",
+      "src/musical/cli/analyze.py",
+      "src/musical/cli/release.py",
+      "src/musical/composition/patterns.py",
+      "src/musical/composition/performance.py",
+      "src/musical/composition/written_melody.py",
+      "src/musical/domain/mix.py",
+      "tests/audio/test_effects.py",
+      "tests/audio/test_measure.py",
+      "tests/composition/test_patterns.py",
+      "tests/composition/test_performance.py",
+      "tests/composition/test_written_melody.py",
+      "tests/presets/test_coffee_2am.py",
+      "tests/presets/test_coffee_2am_v1.py",
+      "tests/presets/test_coffee_2am_v2.py",
+      "tests/presets/test_coffee_2am_v2_music.py"
+    ]
+  },
+  "preset": {
+    "path": "presets/releases/001-coffee-at-2am.toml",
+    "name": "coffee_2am",
+    "sha256": "caaa92a5a8408271c3eda79c5c3366f4d60d624a7a95751aee23231f83b3d46c"
+  },
+  "seed": 2048,
+  "key": "A minor",
+  "tempo_bpm": 66.0,
+  "time_signature": "4/4",
+  "melody": {
+    "source": "written",
+    "written_sections": [
+      "Theme",
+      "Variation",
+      "Return"
+    ],
+    "generated_sections": []
+  },
+  "duration_seconds": 80.0,
+  "audio_seconds": 83.0,
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -3.23,
+    "loudness_range_lu": 8.96,
+    "render": {
+      "target_lufs": -14.0,
+      "integrated_lufs": -14.0,
+      "true_peak_dbtp": -3.23,
+      "gain_db": -4.8,
+      "limiter_max_reduction_db": 0.0,
+      "limiter_mean_reduction_db": 0.0,
+      "limiter_active_percent": 0.0
+    }
+  },
+  "formats": {
+    "001-coffee-at-2am.wav": {
+      "sample_rate": 48000,
+      "subtype": "PCM_24"
+    },
+    "001-coffee-at-2am.mp3": {
+      "sample_rate": 48000,
+      "bitrate_kbps": 320
+    }
+  },
+  "sources": [
+    {
+      "track": "Keys",
+      "slot": "keys.lofi_clear",
+      "type": "builtin",
+      "sound": "built-in clear_ep (synthesised by the engine)",
+      "licence": "part of this work (no samples)"
+    },
+    {
+      "track": "Bass",
+      "slot": "bass.lofi_warm",
+      "type": "builtin",
+      "sound": "built-in warm_bass (synthesised by the engine)",
+      "licence": "part of this work (no samples)"
+    },
+    {
+      "track": "Drums",
+      "slot": "kit.lofi_dusty",
+      "type": "kit",
+      "packs": [
+        "virtuosity-lofi",
+        "virtuosity-percussion"
+      ],
+      "sound": "Virtuosity Drums by Versilian Studios (Sam Gossner) and Karoryfer Samples",
+      "licence": "CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+      "files_played": 37
+    },
+    {
+      "track": "Melody",
+      "slot": "lead.lofi_round",
+      "type": "builtin",
+      "sound": "built-in round_lead (synthesised by the engine)",
+      "licence": "part of this work (no samples)"
+    },
+    {
+      "track": "Vinyl",
+      "slot": "texture.vinyl",
+      "type": "builtin",
+      "sound": "built-in vinyl_crackle (synthesised by the engine)",
+      "licence": "part of this work (no samples)"
+    },
+    {
+      "track": "Tape",
+      "slot": "texture.tape",
+      "type": "builtin",
+      "sound": "built-in tape_hiss (synthesised by the engine)",
+      "licence": "part of this work (no samples)"
+    }
+  ],
+  "outputs": {
+    "001-coffee-at-2am.wav": {
+      "sha256": "87b6ca16827d31eeaa5dc0c18aff8e5c3712441cd7a36893e7ce94edc02b643e",
+      "bytes": 23904044
+    },
+    "001-coffee-at-2am.mp3": {
+      "sha256": "67216eca5752d14c436c57c5b8f48144699c3774d541e739788fc39f7991931c",
+      "bytes": 3322560
+    },
+    "001-coffee-at-2am.mid": {
+      "sha256": "39a1b74ad30e2f0d1d874488153bbe1428511924441b13305239d0b96e16e786",
+      "bytes": 4147
+    },
+    "score.txt": {
+      "sha256": "f9160368fa3a4e0c1c3bc42f26ee7b10266cc9bd553edff62e8b7bc4563fb5c6",
+      "bytes": 1939
+    },
+    "analysis.json": {
+      "sha256": "38a83e9d5bc73015b30cb2ac42fb3331ff1ca7960865c3cb80548f368fc80f3d",
+      "bytes": 1372
+    },
+    "analysis.txt": {
+      "sha256": "3c05e5cd48854e3f4bb6a0bd7d2a052f5d6fdd3ddd2b182af92074b7ae9d91f1",
+      "bytes": 631
+    },
+    "CREDITS.md": {
+      "sha256": "ab90f645dcbd26637b1540d16c9204993a2eab93aedb99ab71f176fdbc245e64",
+      "bytes": 1198
+    }
+  }
+}

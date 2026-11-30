@@ -1,0 +1,126 @@
+{
+ "reel": "weekly-001-reel",
+ "status": "rev 4 — L6 future tense approved by the editor (28 Nov); L4 approved RBI wording; voice George provisional; nothing frozen",
+ "basis": "manuscript.md Rev 3 + verification.md Rev 3 (episodes/weekly/001-week-of-28-nov-2026). No claim here is outside the Rev 3 claim matrix.",
+ "voice": "alistair (proposed; voices.json primary for OFFPAGE NOW — WEEKLY use needs editor confirmation)",
+ "paceWpm": 161,
+ "paceNote": "Measured: Alistair, eleven_multilingual_v2, speed 0.95, NOW 003 final narration (626 words of speech, 116.6 s incl. pauses → 161 wpm).",
+ "pre": 0.4,
+ "outro": 2.2,
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "open",
+   "pauseAfter": 0.7,
+   "text": "Announced. Approved. Deferred. This is OFFPAGE Weekly.",
+   "display": "Announced. Approved. Deferred. This is OFFPAGE Weekly.",
+   "claims": []
+  },
+  {
+   "key": "L2",
+   "scene": "nepal",
+   "pauseAfter": 0.8,
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "display": "India has announced ₹15,000 crore for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. ₹3,500 crore is in grants, for post-disaster reconstruction and new infrastructure. ₹11,500 crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "claims": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "1.6",
+    "1.8"
+   ],
+   "sources": [
+    "S1 PIB joint statement, 23 Nov 2026",
+    "S4 The Wire, 24 Nov 2026"
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "equipment",
+   "pauseAfter": 0.8,
+   "text": "The Union Cabinet approved an eleven thousand crore rupee scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from twenty twenty-eight. Whether imports fall is something to measure later.",
+   "display": "The Union Cabinet approved an ₹11,000 crore scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from 2028. Whether imports fall is something to measure later.",
+   "claims": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.8"
+   ],
+   "sources": [
+    "S10 PIB / Ministry of Heavy Industries, 25 Nov 2026, 3:35 PM IST",
+    "S11 Akashvani, 25 Nov 2026"
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "rbi",
+   "pauseAfter": 0.8,
+   "text": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to ninety per cent of the required amount, down from ninety-nine per cent, provided the two-week average is met. This takes effect from the fortnight beginning the first of December, twenty twenty-six. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates.",
+   "display": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to 90% of the required amount, down from 99%, provided the two-week average is met. This takes effect from the fortnight beginning 1 December 2026. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates.",
+   "claims": [
+    "3.2",
+    "3.3",
+    "3.7",
+    "3.8"
+   ],
+   "sources": [
+    "S12 RBI/2026-27/310, 27 Nov 2026",
+    "S13 RBI/2026-27/290, 9 Oct 2026"
+   ],
+   "approved": "2026-11-28 editor: final RBI wording (sentence split, absolute date, daily requirement vs prescribed CRR rate)"
+  },
+  {
+   "key": "L5",
+   "scene": "cop31",
+   "pauseAfter": 0.8,
+   "text": "At the COP thirty-one climate talks in Antalya, countries made progress on selected negotiating issues. But they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP thirty-two.",
+   "display": "At the COP31 climate talks in Antalya, countries made progress on selected negotiating issues. But they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP32.",
+   "claims": [
+    "4.2",
+    "4.5",
+    "UNFCCC: progress on selected negotiating issues (editor, S15)"
+   ],
+   "sources": [
+    "S15 UNFCCC, 23 Nov 2026"
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "eu",
+   "pauseAfter": 0.8,
+   "text": "European Council President António Costa said twenty-four of the EU's twenty-seven member states supported a proposed extra loan of up to forty-five billion euros for Ukraine in twenty twenty-seven. Support is not approval. The summit did not approve it, and leaders will return to it in December. The EU's next long-term budget, a separate question, was not settled either.",
+   "display": "European Council President António Costa said 24 of the EU's 27 member states supported a proposed extra loan of up to €45 billion for Ukraine in 2027. Support is not approval. The summit did not approve it, and leaders will return to it in December. The EU's next long-term budget, a separate question, was not settled either.",
+   "claims": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.5",
+    "5.8",
+    "5.9"
+   ],
+   "sources": [
+    "S18 European Council, 27 Nov 2026",
+    "S24 European Commission, 18 Nov 2026 (https://enlargement.ec.europa.eu/news/commission-proposes-eur45-billion-additional-financial-support-ukraine-2027-2026-11-18_en)"
+   ],
+   "approved": "2026-11-28 editor: 'will return' (future tense; 'return to it' was heard as 'returned' in 3/3 George takes)"
+  },
+  {
+   "key": "L7",
+   "scene": "close",
+   "pauseAfter": 0.6,
+   "text": "Five decisions. Few are finished. Announced is not delivered.",
+   "display": "Five decisions. Few are finished. Announced is not delivered.",
+   "claims": [],
+   "sources": [
+    "\"Few are finished\": approved carousel editor-note wording"
+   ]
+  }
+ ],
+ "beats": {
+  "L1": "0.45 s between Announced / Approved / Deferred; 0.55 s before 'This is OFFPAGE Weekly.'",
+  "L2": "0.65 s after 'Most of it is credit.'",
+  "L4": "0.84 s before 'It does not automatically mean lower loan rates.'",
+  "L7": "0.75 s before 'Announced is not delivered.'"
+ }
+}

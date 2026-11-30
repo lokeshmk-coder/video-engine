@@ -1,0 +1,83 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@500;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1920px;
+    background: transparent; /* composited over footage — only the panel below is opaque */
+  }
+
+  /* Top occlusion bar — NOT decorative. NOAA's own burned-in "1,200
+     meters (3,940 feet) depth" caption sits at source y=0-~280px (of
+     1080), left-anchored, growing to ~77% width as it reveals. Our crop
+     preserves 100% of source height, so that band survives untouched
+     unless we cover it. 1080-source-px -> our 1920 output is a 1.778x
+     scale (1920/1080), so 280px * 1.778 ~= 498px; sized to 560px for
+     margin. MUST be fully opaque (not a fade) — a translucent gradient
+     would still let NOAA's white text show through. Full-width so exact
+     horizontal position doesn't matter. */
+  .top-occlude {
+    position: absolute;
+    left: 0; right: 0; top: 0;
+    height: 560px;
+    background: #1E293B; /* solid ink — full occlusion */
+    border-bottom: 6px solid #F2994A;
+  }
+
+  /* Bottom-third opaque panel — same footprint convention as the
+     shelved pistol-shrimp video's decibel-card.html. */
+  .panel {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 640px;
+    background: linear-gradient(180deg, rgba(15,110,140,0) 0%, rgba(15,110,140,0.92) 22%, rgba(15,110,140,0.96) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 60px;
+  }
+
+  .stat {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 128px;
+    line-height: 1;
+    color: #F2994A; /* brand orange */
+    text-shadow: 0 4px 24px rgba(0,0,0,0.35);
+  }
+
+  .unit {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    color: #F7F5F0; /* warm paper */
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-top: 8px;
+  }
+
+  .context {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: rgba(247,245,240,0.85);
+    margin-top: 28px;
+    max-width: 800px;
+  }
+</style>
+</head>
+<body>
+  <div class="top-occlude"></div>
+  <div class="panel">
+    <div class="stat">7,000+</div>
+    <div class="unit">meters down</div>
+    <div class="context">Most submarines can't follow it this deep.</div>
+  </div>
+</body>
+</html>

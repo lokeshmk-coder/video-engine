@@ -1,0 +1,200 @@
+{
+  "id": "why-doesnt-moon-fall",
+  "fps": 30,
+  "duration": 39.3264,
+  "frames": 1180,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.4
+    },
+    "question": {
+      "start": 0.4,
+      "end": 2.9542
+    },
+    "explain_1": {
+      "start": 3.3042,
+      "end": 5.5798
+    },
+    "explain_2": {
+      "start": 5.8798,
+      "end": 9.4092
+    },
+    "explain_3": {
+      "start": 9.7592,
+      "end": 13.7066
+    },
+    "explain_4": {
+      "start": 14.0566,
+      "end": 16.0535
+    },
+    "payoff_1": {
+      "start": 16.5535,
+      "end": 18.922
+    },
+    "payoff_2": {
+      "start": 19.272,
+      "end": 25.82
+    },
+    "payoff_3": {
+      "start": 26.17,
+      "end": 30.4425
+    },
+    "cta_1": {
+      "start": 30.9425,
+      "end": 33.9146
+    },
+    "cta_2": {
+      "start": 34.2146,
+      "end": 38.6264
+    },
+    "explain": {
+      "start": 3.3042,
+      "end": 16.0535
+    },
+    "payoff": {
+      "start": 16.5535,
+      "end": 30.4425
+    },
+    "cta": {
+      "start": 30.9425,
+      "end": 38.6264
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.4,
+      "dur": 0.4
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.4,
+      "end": 2.9542,
+      "dur": 2.5542,
+      "chars": 44,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 3.3042,
+      "end": 5.5798,
+      "dur": 2.2756,
+      "chars": 36,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 5.8798,
+      "end": 9.4092,
+      "dur": 3.5294,
+      "chars": 54,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 9.7592,
+      "end": 13.7066,
+      "dur": 3.9474,
+      "chars": 63,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_4",
+      "index": 4,
+      "start": 14.0566,
+      "end": 16.0535,
+      "dur": 1.9969,
+      "chars": 33,
+      "gapAfter": 0.5,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 16.5535,
+      "end": 18.922,
+      "dur": 2.3684,
+      "chars": 40,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 19.272,
+      "end": 25.82,
+      "dur": 6.548,
+      "chars": 108,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_3",
+      "index": 3,
+      "start": 26.17,
+      "end": 30.4425,
+      "dur": 4.2725,
+      "chars": 72,
+      "gapAfter": 0.5,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_1",
+      "index": 1,
+      "start": 30.9425,
+      "end": 33.9146,
+      "dur": 2.9722,
+      "chars": 49,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_2",
+      "index": 2,
+      "start": 34.2146,
+      "end": 38.6264,
+      "dur": 4.4118,
+      "chars": 79,
+      "gapAfter": 0,
+      "tail": 0.7
+    }
+  ],
+  "voFile": "audio/why-doesnt-moon-fall/vo.wav",
+  "voActualDuration": 39.3264,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-01.",
+  "generatedAt": "2026-09-01T16:09:57.822Z"
+}

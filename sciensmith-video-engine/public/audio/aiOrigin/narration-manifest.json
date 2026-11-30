@@ -1,0 +1,83 @@
+{
+  "video": "aiOrigin",
+  "fps": 30,
+  "generatedAt": "2026-08-26T16:29:31.492Z",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "modelId": "eleven_multilingual_v2",
+  "totalSeconds": 128.9142857142857,
+  "totalFrames": 3868,
+  "scenes": [
+    {
+      "id": "intro",
+      "characters": 122,
+      "durationSeconds": 8.019591836734694,
+      "durationFrames": 241,
+      "audioPath": "public/audio/aiOrigin/intro-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "turingQuestion",
+      "characters": 270,
+      "durationSeconds": 21.577142857142857,
+      "durationFrames": 647,
+      "audioPath": "public/audio/aiOrigin/turingQuestion-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "dartmouth",
+      "characters": 178,
+      "durationSeconds": 13.557551020408162,
+      "durationFrames": 407,
+      "audioPath": "public/audio/aiOrigin/dartmouth-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "firstPrograms",
+      "characters": 187,
+      "durationSeconds": 15.22938775510204,
+      "durationFrames": 457,
+      "audioPath": "public/audio/aiOrigin/firstPrograms-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "winterScene",
+      "characters": 205,
+      "durationSeconds": 19.408979591836733,
+      "durationFrames": 582,
+      "audioPath": "public/audio/aiOrigin/winterScene-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "reboot",
+      "characters": 280,
+      "durationSeconds": 18.62530612244898,
+      "durationFrames": 559,
+      "audioPath": "public/audio/aiOrigin/reboot-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "breakthrough",
+      "characters": 181,
+      "durationSeconds": 14.158367346938775,
+      "durationFrames": 425,
+      "audioPath": "public/audio/aiOrigin/breakthrough-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "transformerBridge",
+      "characters": 163,
+      "durationSeconds": 13.374693877551021,
+      "durationFrames": 401,
+      "audioPath": "public/audio/aiOrigin/transformerBridge-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "outro",
+      "characters": 66,
+      "durationSeconds": 4.963265306122449,
+      "durationFrames": 149,
+      "audioPath": "public/audio/aiOrigin/outro-narration.mp3",
+      "error": null
+    }
+  ]
+}

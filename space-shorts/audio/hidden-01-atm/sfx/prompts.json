@@ -1,0 +1,32 @@
+{
+  "card-insert": {
+    "prompt": "plastic bank card sliding into an ATM card reader slot, short smooth slide ending in a soft mechanical click and motor catch",
+    "duration_seconds": 1.2,
+    "prompt_influence": 0.5
+  },
+  "keypad-beep": {
+    "prompt": "single metal ATM keypad button press with a short clean electronic beep, dry and close",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5
+  },
+  "note-feed": {
+    "prompt": "banknote feed mechanism inside a cash machine, fast rubber rollers whirring and paper flicking through, mechanical, continuous",
+    "duration_seconds": 3,
+    "prompt_influence": 0.5
+  },
+  "sensor-tick": {
+    "prompt": "tiny precise electronic sensor tick, one very short high click, clean and digital",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5
+  },
+  "reject-clunk": {
+    "prompt": "small metal flap flipping then paper dropping into a metal bin, short mechanical clunk, close",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  },
+  "cash-present": {
+    "prompt": "ATM cash presenter motor, short electric whirr pushing a stack of paper out of a slot, ending with a soft stop",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  }
+}

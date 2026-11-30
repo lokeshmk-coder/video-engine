@@ -1,0 +1,291 @@
+{
+ "concept": "A",
+ "title": "Understated cinematic documentary",
+ "bpm": 72,
+ "bar": 3.3333,
+ "mode": "natabhairavi",
+ "tonic": "D",
+ "narration": {
+  "file": "reel/narration/final/weekly-001-reel/narration.wav",
+  "sha256": "b7e5e7694e2b537b610c1880866de1b397b9c18e8420467e4028a02127c46f12",
+  "spokenEnd": 126.017
+ },
+ "hit": 126.667,
+ "hitBar": 39,
+ "end": 128,
+ "totalBars": 39,
+ "sections": [
+  {
+   "label": "Open - the WEEKLY signature on the three words",
+   "type": "open",
+   "startBar": 1,
+   "bars": 2,
+   "from": 0,
+   "to": 6.67,
+   "chords": "i",
+   "layers": [
+    "drone",
+    "chords/bass808"
+   ]
+  },
+  {
+   "label": "Nepal - the bed settles; pad and heartbeat",
+   "type": "nepal",
+   "startBar": 3,
+   "bars": 8,
+   "from": 6.67,
+   "to": 33.33,
+   "chords": "i VI",
+   "layers": [
+    "drone",
+    "chords",
+    "chords/bass808",
+    "drone/strings"
+   ]
+  },
+  {
+   "label": "Equipment - harmony moves (VI to VII), same bed",
+   "type": "equipment",
+   "startBar": 11,
+   "bars": 5,
+   "from": 33.33,
+   "to": 50,
+   "chords": "VI VII",
+   "layers": [
+    "drone",
+    "chords",
+    "chords/bass808",
+    "drone/strings"
+   ]
+  },
+  {
+   "label": "RBI - thinner under the technical explanation (no upper pad)",
+   "type": "rbi",
+   "startBar": 16,
+   "bars": 8,
+   "from": 50,
+   "to": 76.67,
+   "chords": "i iv",
+   "layers": [
+    "drone",
+    "chords/bass808"
+   ]
+  },
+  {
+   "label": "COP31 - wider, open voicing (VI to III)",
+   "type": "cop31",
+   "startBar": 24,
+   "bars": 6,
+   "from": 76.67,
+   "to": 96.67,
+   "chords": "VI III",
+   "layers": [
+    "drone",
+    "chords",
+    "chords/bass808",
+    "drone/strings"
+   ]
+  },
+  {
+   "label": "EU - unresolved (iv to VII), heading home",
+   "type": "eu",
+   "startBar": 30,
+   "bars": 8,
+   "from": 96.67,
+   "to": 123.33,
+   "chords": "iv VII",
+   "layers": [
+    "drone",
+    "chords",
+    "chords/bass808",
+    "drone/strings"
+   ]
+  },
+  {
+   "label": "Close - the heartbeat stops; only the bed, leaving space for 'Announced is not delivered'",
+   "type": "close",
+   "startBar": 38,
+   "bars": 1,
+   "from": 123.33,
+   "to": 126.67,
+   "chords": "VII i",
+   "layers": [
+    "drone",
+    "drone/strings"
+   ]
+  },
+  {
+   "label": "OFFPAGE WEEKLY signature returns and resolves on the tonic",
+   "type": "outro",
+   "startBar": 39,
+   "bars": 1,
+   "from": 126.67,
+   "to": 130,
+   "chords": "i",
+   "layers": [
+    "drone",
+    "chords",
+    "chords/bass808"
+   ]
+  }
+ ],
+ "excerpts": {
+  "open": [
+   0,
+   36.667
+  ],
+  "close": [
+   106.667,
+   128
+  ]
+ },
+ "events": [
+  {
+   "label": "signature 1 on \"Announced.\"",
+   "at": 0.417,
+   "wanted": 0.4,
+   "position": "1:3/16",
+   "section": "open"
+  },
+  {
+   "label": "signature 2 on \"Approved.\"",
+   "at": 1.25,
+   "wanted": 1.321,
+   "position": "1:7/16",
+   "section": "open"
+  },
+  {
+   "label": "signature 3 on \"Deferred.\"",
+   "at": 2.292,
+   "wanted": 2.257,
+   "position": "1:12/16",
+   "section": "open"
+  },
+  {
+   "label": "transition into nepal",
+   "at": 5.208,
+   "wanted": 5.204,
+   "position": "2:10/16",
+   "section": "open"
+  },
+  {
+   "label": "transition into equipment",
+   "at": 31.875,
+   "wanted": 31.918,
+   "position": "10:10/16",
+   "section": "nepal"
+  },
+  {
+   "label": "transition into rbi",
+   "at": 49.375,
+   "wanted": 49.343,
+   "position": "15:14/16",
+   "section": "equipment"
+  },
+  {
+   "label": "transition into cop31",
+   "at": 77.292,
+   "wanted": 77.193,
+   "position": "24:4/16",
+   "section": "cop31"
+  },
+  {
+   "label": "transition into eu",
+   "at": 95.417,
+   "wanted": 95.363,
+   "position": "29:11/16",
+   "section": "cop31"
+  },
+  {
+   "label": "transition into close",
+   "at": 121.042,
+   "wanted": 121.007,
+   "position": "37:6/16",
+   "section": "eu"
+  },
+  {
+   "label": "closing signature 1",
+   "at": 126.667,
+   "wanted": 126.667,
+   "position": "39:1/16",
+   "section": "outro"
+  },
+  {
+   "label": "closing signature 2",
+   "at": 127.083,
+   "wanted": 127.083,
+   "position": "39:3/16",
+   "section": "outro"
+  },
+  {
+   "label": "closing signature 3",
+   "at": 127.5,
+   "wanted": 127.5,
+   "position": "39:5/16",
+   "section": "outro"
+  }
+ ],
+ "arrangement": {
+  "file": "music/arrangements/weekly-001-audition-a-r2.json",
+  "sha256": "725ec11eb4dfdb289d28e3c1bd750db452c100aed2881d60e2881f88b43a6768"
+ },
+ "base": {
+  "file": "music/presets/weekly-a-r2.base.toml",
+  "sha256": "30f2f0cae5b026f882b4d1760ef56b9237d38785603d367f879c8e449aff6708"
+ },
+ "engine": "02b5535",
+ "seed": 1,
+ "renders": {
+  "full": {
+   "bars": [
+    1,
+    39
+   ],
+   "startsAt": 0,
+   "wav": "reel/music/renders/weekly-001-audition/a-r2/weekly-001-audition-a-r2-full-s1/weekly-001-audition-a-r2-full-s1-weekly-sample-free.wav",
+   "sha256": "8ff0a096466ad792198aad77eff061f76ab7d9f3143bb0077e93ad1c5cd30a64",
+   "preset": "reel/music/presets/weekly-001-audition-a-r2-full.toml",
+   "presetSha256": "4802a52e488f31686f5e4b27a46bb01da336b6be604567a01e1e50123a65bb9f",
+   "analysis": [
+    "-14.0 LUFS, true peak -8.3 dBTP, 130.0 s",
+    "PASS integrated loudness: -14.0 (target -14.0)",
+    "PASS true peak: -8.3 (target -2.0)",
+    "MISS phone loudness loss: 6.6 (target <= 6.0)"
+   ]
+  },
+  "bed": {
+   "bars": [
+    1,
+    39
+   ],
+   "startsAt": 0,
+   "wav": "reel/music/renders/weekly-001-audition/a-r2/weekly-001-audition-a-r2-bed-s1/weekly-001-audition-a-r2-bed-s1-weekly-sample-free.wav",
+   "sha256": "86c0ef9ad2ecc7b28c54284501824c78ffad957bee47a2ad91ef43820ecc66bf",
+   "preset": "reel/music/presets/weekly-001-audition-a-r2-bed.toml",
+   "presetSha256": "1c7bb25132ac27e5a53a7105822da9bfb248b8df324500fd7c93b0a0cc533f8f",
+   "analysis": [
+    "-14.0 LUFS, true peak -8.61 dBTP, 130.0 s",
+    "PASS integrated loudness: -14.0 (target -14.0)",
+    "PASS true peak: -8.61 (target -2.0)",
+    "MISS phone loudness loss: 6.67 (target <= 6.0)"
+   ]
+  },
+  "lead": {
+   "bars": [
+    1,
+    39
+   ],
+   "startsAt": 0,
+   "wav": "reel/music/renders/weekly-001-audition/a-r2/weekly-001-audition-a-r2-lead-s1/weekly-001-audition-a-r2-lead-s1-weekly-sample-free.wav",
+   "sha256": "8b68dba211ba4377e15dd816f804d140518177640c6bd54954a5543199be9d63",
+   "preset": "reel/music/presets/weekly-001-audition-a-r2-lead.toml",
+   "presetSha256": "8683c656e43642ce101d58dd8f58aeafd2ada4316e1af2f107a742dd21de04c2",
+   "analysis": [
+    "-13.74 LUFS, true peak -4.52 dBTP, 130.0 s",
+    "PASS integrated loudness: -13.74 (target -14.0)",
+    "PASS true peak: -4.52 (target -2.0)",
+    "PASS phone loudness loss: 1.04 (target <= 6.0)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,891 @@
+{
+ "reel": "now-daily-brief-001",
+ "mode": "final",
+ "createdUtc": "2026-11-30T16:35:13.951Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 0.3,
+  "tail": 0.4,
+  "sha256": "05d810e34c6d7210fa5ee809c0d4eddd07b88e6d6352326b2355a9d1b7f1f22a"
+ },
+ "duration": 62.946,
+ "sha256": "cc1c79364f8071232738f6414d085161aaeb4491ebe4c81de077530393ecc29c",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "opening",
+   "text": "Five stories. One minute. Here's what matters today.",
+   "take": 1,
+   "requestId": "w1BdI4ydMaReYgkMStUd",
+   "clipStart": 0.3,
+   "clipDuration": 2.926,
+   "start": 0.3,
+   "end": 3.226,
+   "words": [
+    {
+     "w": "Five",
+     "start": 0.3,
+     "end": 0.648
+    },
+    {
+     "w": "stories.",
+     "start": 0.672,
+     "end": 1.194
+    },
+    {
+     "w": "One",
+     "start": 1.252,
+     "end": 1.473
+    },
+    {
+     "w": "minute.",
+     "start": 1.507,
+     "end": 1.809
+    },
+    {
+     "w": "Here's",
+     "start": 1.856,
+     "end": 2.076
+    },
+    {
+     "w": "what",
+     "start": 2.1,
+     "end": 2.204
+    },
+    {
+     "w": "matters",
+     "start": 2.25,
+     "end": 2.494
+    },
+    {
+     "w": "today.",
+     "start": 2.529,
+     "end": 3.226
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "india",
+   "text": "India's Supreme Court has put banks on a 48-hour deadline to release frozen cyber-fraud funds — once an authorised refund order reaches them.",
+   "take": 1,
+   "requestId": "i38eRobV53X5LIvM5LNI",
+   "clipStart": 3.776,
+   "clipDuration": 8.591,
+   "start": 3.776,
+   "end": 12.367,
+   "words": [
+    {
+     "w": "India's",
+     "start": 3.776,
+     "end": 4.148
+    },
+    {
+     "w": "Supreme",
+     "start": 4.171,
+     "end": 4.519
+    },
+    {
+     "w": "Court",
+     "start": 4.554,
+     "end": 4.798
+    },
+    {
+     "w": "has",
+     "start": 4.833,
+     "end": 4.937
+    },
+    {
+     "w": "put",
+     "start": 4.995,
+     "end": 5.169
+    },
+    {
+     "w": "banks",
+     "start": 5.239,
+     "end": 5.552
+    },
+    {
+     "w": "on",
+     "start": 5.599,
+     "end": 5.668
+    },
+    {
+     "w": "a",
+     "start": 5.703,
+     "end": 5.726
+    },
+    {
+     "w": "48-hour",
+     "start": 5.819,
+     "end": 6.632
+    },
+    {
+     "w": "deadline",
+     "start": 6.713,
+     "end": 7.166
+    },
+    {
+     "w": "to",
+     "start": 7.201,
+     "end": 7.259
+    },
+    {
+     "w": "release",
+     "start": 7.329,
+     "end": 7.642
+    },
+    {
+     "w": "frozen",
+     "start": 7.689,
+     "end": 8.083
+    },
+    {
+     "w": "cyber-fraud",
+     "start": 8.153,
+     "end": 8.757
+    },
+    {
+     "w": "funds",
+     "start": 8.803,
+     "end": 9.175
+    },
+    {
+     "w": "—",
+     "start": 9.314,
+     "end": 9.36
+    },
+    {
+     "w": "once",
+     "start": 9.697,
+     "end": 10.011
+    },
+    {
+     "w": "an",
+     "start": 10.057,
+     "end": 10.15
+    },
+    {
+     "w": "authorised",
+     "start": 10.231,
+     "end": 10.742
+    },
+    {
+     "w": "refund",
+     "start": 10.788,
+     "end": 11.148
+    },
+    {
+     "w": "order",
+     "start": 11.206,
+     "end": 11.404
+    },
+    {
+     "w": "reaches",
+     "start": 11.462,
+     "end": 11.775
+    },
+    {
+     "w": "them.",
+     "start": 11.822,
+     "end": 12.367
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "india",
+   "text": "Banks delaying release must explain why in writing.",
+   "take": 1,
+   "requestId": "Oy7s1yxYC8C4t6NLvNDa",
+   "clipStart": 12.667,
+   "clipDuration": 3.111,
+   "start": 12.667,
+   "end": 15.778,
+   "words": [
+    {
+     "w": "Banks",
+     "start": 12.667,
+     "end": 13.015
+    },
+    {
+     "w": "delaying",
+     "start": 13.062,
+     "end": 13.41
+    },
+    {
+     "w": "release",
+     "start": 13.456,
+     "end": 13.735
+    },
+    {
+     "w": "must",
+     "start": 13.77,
+     "end": 13.944
+    },
+    {
+     "w": "explain",
+     "start": 13.991,
+     "end": 14.397
+    },
+    {
+     "w": "why",
+     "start": 14.455,
+     "end": 14.676
+    },
+    {
+     "w": "in",
+     "start": 14.768,
+     "end": 14.896
+    },
+    {
+     "w": "writing.",
+     "start": 14.943,
+     "end": 15.778
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "business",
+   "text": "A major Tata Group development.",
+   "take": 1,
+   "requestId": "CN8DXnZIhdhU1MSkqEDV",
+   "clipStart": 16.329,
+   "clipDuration": 1.997,
+   "start": 16.329,
+   "end": 18.326,
+   "words": [
+    {
+     "w": "A",
+     "start": 16.329,
+     "end": 16.422
+    },
+    {
+     "w": "major",
+     "start": 16.515,
+     "end": 16.805
+    },
+    {
+     "w": "Tata",
+     "start": 16.851,
+     "end": 17.107
+    },
+    {
+     "w": "Group",
+     "start": 17.153,
+     "end": 17.339
+    },
+    {
+     "w": "development.",
+     "start": 17.397,
+     "end": 18.326
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "business",
+   "text": "Tata Sons' board has approved a plan to move towards a potential stock-market listing, despite opposition from Noel Tata.",
+   "take": 2,
+   "requestId": "3V77iMUuS7VW93d5N9L1",
+   "clipStart": 18.576,
+   "clipDuration": 6.734,
+   "start": 18.576,
+   "end": 25.31,
+   "words": [
+    {
+     "w": "Tata",
+     "start": 18.576,
+     "end": 18.924
+    },
+    {
+     "w": "Sons'",
+     "start": 18.971,
+     "end": 19.215
+    },
+    {
+     "w": "board",
+     "start": 19.238,
+     "end": 19.447
+    },
+    {
+     "w": "has",
+     "start": 19.482,
+     "end": 19.586
+    },
+    {
+     "w": "approved",
+     "start": 19.621,
+     "end": 20.004
+    },
+    {
+     "w": "a",
+     "start": 20.039,
+     "end": 20.062
+    },
+    {
+     "w": "plan",
+     "start": 20.109,
+     "end": 20.329
+    },
+    {
+     "w": "to",
+     "start": 20.387,
+     "end": 20.445
+    },
+    {
+     "w": "move",
+     "start": 20.526,
+     "end": 20.735
+    },
+    {
+     "w": "towards",
+     "start": 20.77,
+     "end": 21.095
+    },
+    {
+     "w": "a",
+     "start": 21.119,
+     "end": 21.142
+    },
+    {
+     "w": "potential",
+     "start": 21.188,
+     "end": 21.664
+    },
+    {
+     "w": "stock-market",
+     "start": 21.734,
+     "end": 22.314
+    },
+    {
+     "w": "listing,",
+     "start": 22.372,
+     "end": 22.883
+    },
+    {
+     "w": "despite",
+     "start": 23.104,
+     "end": 23.533
+    },
+    {
+     "w": "opposition",
+     "start": 23.557,
+     "end": 24.009
+    },
+    {
+     "w": "from",
+     "start": 24.056,
+     "end": 24.195
+    },
+    {
+     "w": "Noel",
+     "start": 24.253,
+     "end": 24.462
+    },
+    {
+     "w": "Tata.",
+     "start": 24.52,
+     "end": 25.31
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "business",
+   "text": "Legal proceedings could still affect the outcome.",
+   "take": 1,
+   "requestId": "jaaM1LbyM2iZ3YIwi4jb",
+   "clipStart": 25.609,
+   "clipDuration": 2.508,
+   "start": 25.609,
+   "end": 28.117,
+   "words": [
+    {
+     "w": "Legal",
+     "start": 25.609,
+     "end": 25.922
+    },
+    {
+     "w": "proceedings",
+     "start": 25.957,
+     "end": 26.422
+    },
+    {
+     "w": "could",
+     "start": 26.468,
+     "end": 26.607
+    },
+    {
+     "w": "still",
+     "start": 26.642,
+     "end": 26.874
+    },
+    {
+     "w": "affect",
+     "start": 26.921,
+     "end": 27.176
+    },
+    {
+     "w": "the",
+     "start": 27.2,
+     "end": 27.281
+    },
+    {
+     "w": "outcome.",
+     "start": 27.339,
+     "end": 28.117
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "economy",
+   "text": "India's economy grew 7.9 percent between July and September, beating market expectations.",
+   "take": 1,
+   "requestId": "36UNns9g42ZyeNkk5pHQ",
+   "clipStart": 28.667,
+   "clipDuration": 6.223,
+   "start": 28.667,
+   "end": 34.89,
+   "words": [
+    {
+     "w": "India's",
+     "start": 28.667,
+     "end": 29.027
+    },
+    {
+     "w": "economy",
+     "start": 29.073,
+     "end": 29.41
+    },
+    {
+     "w": "grew",
+     "start": 29.491,
+     "end": 29.712
+    },
+    {
+     "w": "7.9",
+     "start": 29.793,
+     "end": 30.536
+    },
+    {
+     "w": "percent",
+     "start": 30.606,
+     "end": 30.954
+    },
+    {
+     "w": "between",
+     "start": 31.012,
+     "end": 31.302
+    },
+    {
+     "w": "July",
+     "start": 31.361,
+     "end": 31.755
+    },
+    {
+     "w": "and",
+     "start": 31.848,
+     "end": 31.987
+    },
+    {
+     "w": "September,",
+     "start": 32.057,
+     "end": 32.696
+    },
+    {
+     "w": "beating",
+     "start": 32.916,
+     "end": 33.265
+    },
+    {
+     "w": "market",
+     "start": 33.334,
+     "end": 33.624
+    },
+    {
+     "w": "expectations.",
+     "start": 33.671,
+     "end": 34.89
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "scene": "economy",
+   "text": "Manufacturing, consumer spending and investment helped drive the expansion.",
+   "take": 1,
+   "requestId": "Uoze2ZQPsVDVsXmziOod",
+   "clipStart": 35.19,
+   "clipDuration": 4.226,
+   "start": 35.19,
+   "end": 39.416,
+   "words": [
+    {
+     "w": "Manufacturing,",
+     "start": 35.19,
+     "end": 35.956
+    },
+    {
+     "w": "consumer",
+     "start": 35.979,
+     "end": 36.467
+    },
+    {
+     "w": "spending",
+     "start": 36.49,
+     "end": 36.862
+    },
+    {
+     "w": "and",
+     "start": 36.931,
+     "end": 37.048
+    },
+    {
+     "w": "investment",
+     "start": 37.106,
+     "end": 37.628
+    },
+    {
+     "w": "helped",
+     "start": 37.686,
+     "end": 37.953
+    },
+    {
+     "w": "drive",
+     "start": 38.011,
+     "end": 38.325
+    },
+    {
+     "w": "the",
+     "start": 38.348,
+     "end": 38.418
+    },
+    {
+     "w": "expansion.",
+     "start": 38.452,
+     "end": 39.416
+    }
+   ]
+  },
+  {
+   "key": "L9",
+   "scene": "world",
+   "text": "Congo's Ebola outbreak has crossed 6,000 reported deaths.",
+   "take": 1,
+   "requestId": "VpIIIxRtY4kSH3qhDZXZ",
+   "clipStart": 39.966,
+   "clipDuration": 3.901,
+   "start": 39.966,
+   "end": 43.867,
+   "words": [
+    {
+     "w": "Congo's",
+     "start": 39.966,
+     "end": 40.407
+    },
+    {
+     "w": "Ebola",
+     "start": 40.5,
+     "end": 40.941
+    },
+    {
+     "w": "outbreak",
+     "start": 41.011,
+     "end": 41.394
+    },
+    {
+     "w": "has",
+     "start": 41.44,
+     "end": 41.533
+    },
+    {
+     "w": "crossed",
+     "start": 41.591,
+     "end": 41.858
+    },
+    {
+     "w": "6,000",
+     "start": 41.916,
+     "end": 42.613
+    },
+    {
+     "w": "reported",
+     "start": 42.671,
+     "end": 43.077
+    },
+    {
+     "w": "deaths.",
+     "start": 43.124,
+     "end": 43.867
+    }
+   ]
+  },
+  {
+   "key": "L10",
+   "scene": "world",
+   "text": "Violence against healthcare workers and misinformation are making the response even harder.",
+   "take": 1,
+   "requestId": "3CrewmtTyxZziYxz5N1a",
+   "clipStart": 44.167,
+   "clipDuration": 4.83,
+   "start": 44.167,
+   "end": 48.997,
+   "words": [
+    {
+     "w": "Violence",
+     "start": 44.167,
+     "end": 44.678
+    },
+    {
+     "w": "against",
+     "start": 44.701,
+     "end": 44.956
+    },
+    {
+     "w": "healthcare",
+     "start": 45.015,
+     "end": 45.421
+    },
+    {
+     "w": "workers",
+     "start": 45.456,
+     "end": 45.769
+    },
+    {
+     "w": "and",
+     "start": 45.804,
+     "end": 45.874
+    },
+    {
+     "w": "misinformation",
+     "start": 45.92,
+     "end": 46.675
+    },
+    {
+     "w": "are",
+     "start": 46.744,
+     "end": 46.872
+    },
+    {
+     "w": "making",
+     "start": 46.907,
+     "end": 47.139
+    },
+    {
+     "w": "the",
+     "start": 47.174,
+     "end": 47.244
+    },
+    {
+     "w": "response",
+     "start": 47.278,
+     "end": 47.685
+    },
+    {
+     "w": "even",
+     "start": 47.813,
+     "end": 48.138
+    },
+    {
+     "w": "harder.",
+     "start": 48.219,
+     "end": 48.997
+    }
+   ]
+  },
+  {
+   "key": "L11",
+   "scene": "sports",
+   "text": "And in cricket, South African all-rounder Marco Jansen has announced his immediate retirement from the IPL, choosing to prioritise his well-being and international commitments.",
+   "take": 1,
+   "requestId": "FO2KtcsBVfp3tawEstxH",
+   "clipStart": 49.547,
+   "clipDuration": 9.938,
+   "start": 49.547,
+   "end": 59.485,
+   "words": [
+    {
+     "w": "And",
+     "start": 49.547,
+     "end": 49.71
+    },
+    {
+     "w": "in",
+     "start": 49.768,
+     "end": 49.814
+    },
+    {
+     "w": "cricket,",
+     "start": 49.872,
+     "end": 50.22
+    },
+    {
+     "w": "South",
+     "start": 50.278,
+     "end": 50.534
+    },
+    {
+     "w": "African",
+     "start": 50.58,
+     "end": 50.894
+    },
+    {
+     "w": "all-rounder",
+     "start": 50.963,
+     "end": 51.532
+    },
+    {
+     "w": "Marco",
+     "start": 51.602,
+     "end": 51.927
+    },
+    {
+     "w": "Jansen",
+     "start": 51.997,
+     "end": 52.449
+    },
+    {
+     "w": "has",
+     "start": 52.519,
+     "end": 52.635
+    },
+    {
+     "w": "announced",
+     "start": 52.67,
+     "end": 53.007
+    },
+    {
+     "w": "his",
+     "start": 53.042,
+     "end": 53.146
+    },
+    {
+     "w": "immediate",
+     "start": 53.193,
+     "end": 53.645
+    },
+    {
+     "w": "retirement",
+     "start": 53.68,
+     "end": 54.156
+    },
+    {
+     "w": "from",
+     "start": 54.191,
+     "end": 54.307
+    },
+    {
+     "w": "the",
+     "start": 54.342,
+     "end": 54.412
+    },
+    {
+     "w": "IPL,",
+     "start": 54.481,
+     "end": 55.213
+    },
+    {
+     "w": "choosing",
+     "start": 55.549,
+     "end": 55.874
+    },
+    {
+     "w": "to",
+     "start": 55.921,
+     "end": 55.967
+    },
+    {
+     "w": "prioritise",
+     "start": 56.025,
+     "end": 56.664
+    },
+    {
+     "w": "his",
+     "start": 56.699,
+     "end": 56.803
+    },
+    {
+     "w": "well-being",
+     "start": 56.873,
+     "end": 57.395
+    },
+    {
+     "w": "and",
+     "start": 57.477,
+     "end": 57.72
+    },
+    {
+     "w": "international",
+     "start": 57.86,
+     "end": 58.487
+    },
+    {
+     "w": "commitments.",
+     "start": 58.533,
+     "end": 59.485
+    }
+   ]
+  },
+  {
+   "key": "L12",
+   "scene": "closing",
+   "text": "Five stories. One world. Stay informed.",
+   "take": 1,
+   "requestId": "9ObFu5xVGP6PPTdK88ck",
+   "clipStart": 60.085,
+   "clipDuration": 2.461,
+   "start": 60.085,
+   "end": 62.546,
+   "words": [
+    {
+     "w": "Five",
+     "start": 60.085,
+     "end": 60.41
+    },
+    {
+     "w": "stories.",
+     "start": 60.433,
+     "end": 60.805
+    },
+    {
+     "w": "One",
+     "start": 60.84,
+     "end": 61.025
+    },
+    {
+     "w": "world.",
+     "start": 61.06,
+     "end": 61.397
+    },
+    {
+     "w": "Stay",
+     "start": 61.42,
+     "end": 61.629
+    },
+    {
+     "w": "informed.",
+     "start": 61.676,
+     "end": 62.546
+    }
+   ]
+  }
+ ]
+}

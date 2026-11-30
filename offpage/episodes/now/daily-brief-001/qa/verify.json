@@ -1,0 +1,29 @@
+{
+  "file": "<repo>/offpage/reel/out/daily-brief-001/final/offpage-now-daily-brief-001.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1935,
+  "videoSeconds": 64.5,
+  "container": 64.5,
+  "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "seconds": 64.5
+  },
+  "lufs": -16,
+  "truePeakDb": -2,
+  "silences": [],
+  "checks": {
+    "video 1080x1920": true,
+    "frame rate 30": true,
+    "frames 1935 (64.5 s, from the narration)": true,
+    "H.264, yuv420p": true,
+    "audio present (AAC, 48 kHz)": true,
+    "audio ends within 0.1 s of the picture": true,
+    "integrated loudness -14 ± 0.5 LU": false,
+    "true peak <= -1 dBTP": true,
+    "no silence of 0.4 s or more": true
+  },
+  "pass": false
+}

@@ -1,0 +1,200 @@
+{
+  "id": "what-if-sun-disappeared",
+  "fps": 30,
+  "duration": 37.376,
+  "frames": 1121,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.4
+    },
+    "question": {
+      "start": 0.4,
+      "end": 2.6291
+    },
+    "explain_1": {
+      "start": 2.9791,
+      "end": 5.3011
+    },
+    "explain_2": {
+      "start": 5.6511,
+      "end": 8.1589
+    },
+    "explain_3": {
+      "start": 8.4589,
+      "end": 12.1277
+    },
+    "explain_4": {
+      "start": 12.4777,
+      "end": 14.7997
+    },
+    "payoff_1": {
+      "start": 15.2997,
+      "end": 18.922
+    },
+    "payoff_2": {
+      "start": 19.272,
+      "end": 24.0553
+    },
+    "payoff_3": {
+      "start": 24.4053,
+      "end": 27.5632
+    },
+    "cta_1": {
+      "start": 28.0632,
+      "end": 30.8961
+    },
+    "cta_2": {
+      "start": 31.1961,
+      "end": 36.676
+    },
+    "explain": {
+      "start": 2.9791,
+      "end": 14.7997
+    },
+    "payoff": {
+      "start": 15.2997,
+      "end": 27.5632
+    },
+    "cta": {
+      "start": 28.0632,
+      "end": 36.676
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.4,
+      "dur": 0.4
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.4,
+      "end": 2.6291,
+      "dur": 2.2291,
+      "chars": 44,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 2.9791,
+      "end": 5.3011,
+      "dur": 2.322,
+      "chars": 35,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 5.6511,
+      "end": 8.1589,
+      "dur": 2.5078,
+      "chars": 44,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 8.4589,
+      "end": 12.1277,
+      "dur": 3.6688,
+      "chars": 59,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_4",
+      "index": 4,
+      "start": 12.4777,
+      "end": 14.7997,
+      "dur": 2.322,
+      "chars": 32,
+      "gapAfter": 0.5,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 15.2997,
+      "end": 18.922,
+      "dur": 3.6223,
+      "chars": 62,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 19.272,
+      "end": 24.0553,
+      "dur": 4.7833,
+      "chars": 85,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_3",
+      "index": 3,
+      "start": 24.4053,
+      "end": 27.5632,
+      "dur": 3.1579,
+      "chars": 54,
+      "gapAfter": 0.5,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_1",
+      "index": 1,
+      "start": 28.0632,
+      "end": 30.8961,
+      "dur": 2.8329,
+      "chars": 46,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_2",
+      "index": 2,
+      "start": 31.1961,
+      "end": 36.676,
+      "dur": 5.4799,
+      "chars": 94,
+      "gapAfter": 0,
+      "tail": 0.7
+    }
+  ],
+  "voFile": "audio/what-if-sun-disappeared/vo.wav",
+  "voActualDuration": 37.376,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-08-31.",
+  "generatedAt": "2026-08-31T08:03:37.181Z"
+}

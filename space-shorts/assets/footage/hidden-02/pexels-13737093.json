@@ -1,0 +1,23 @@
+{
+  "key": "pexels:13737093",
+  "source": "pexels",
+  "kind": "video",
+  "id": 13737093,
+  "sourceUrl": "https://www.pexels.com/video/a-person-holding-a-coffee-in-a-cup-13737093/",
+  "downloadUrl": "https://videos.pexels.com/video-files/13737093/13737093-uhd_2160_3840_24fps.mp4",
+  "author": "Mizuno K",
+  "authorUrl": "https://www.pexels.com/@mizunokozuki",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2160,
+  "height": 3840,
+  "fps": 23.98,
+  "duration": 10.01,
+  "searchQueries": [
+    "C: barista handing coffee"
+  ],
+  "shot": "C",
+  "file": "assets/footage/hidden-02/pexels-13737093.mp4",
+  "sha256": "7b55e13bf2a07bd115c72c8414f266d27fb92eaf9955bbdbf9e986d735a81c61",
+  "downloaded": "2026-11-12"
+}

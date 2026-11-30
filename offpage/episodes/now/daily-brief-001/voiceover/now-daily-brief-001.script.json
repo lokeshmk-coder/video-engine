@@ -1,0 +1,26 @@
+{
+  "reel": "now-daily-brief-001",
+  "status": "final",
+  "approved": "2026-11-30 (editor: approved five-story narration script supplied in conversation)",
+  "source": {
+    "file": "offpage/episodes/now/daily-brief-001/script.txt",
+    "sha256": "cd2b822951d887bb60a92645884ad10d080bf87e8a7424bead25ffe955cefc42",
+    "version": "approved"
+  },
+  "pre": 0.3,
+  "tail": 0.4,
+  "lines": [
+    { "key": "L1", "scene": "opening", "pauseAfter": 0.55, "text": "Five stories. One minute. Here's what matters today." },
+    { "key": "L2", "scene": "india", "pauseAfter": 0.3, "text": "India's Supreme Court has put banks on a 48-hour deadline to release frozen cyber-fraud funds — once an authorised refund order reaches them." },
+    { "key": "L3", "scene": "india", "pauseAfter": 0.55, "text": "Banks delaying release must explain why in writing." },
+    { "key": "L4", "scene": "business", "pauseAfter": 0.25, "text": "A major Tata Group development." },
+    { "key": "L5", "scene": "business", "pauseAfter": 0.3, "text": "Tata Sons' board has approved a plan to move towards a potential stock-market listing, despite opposition from Noel Tata." },
+    { "key": "L6", "scene": "business", "pauseAfter": 0.55, "text": "Legal proceedings could still affect the outcome." },
+    { "key": "L7", "scene": "economy", "pauseAfter": 0.3, "text": "India's economy grew 7.9 percent between July and September, beating market expectations." },
+    { "key": "L8", "scene": "economy", "pauseAfter": 0.55, "text": "Manufacturing, consumer spending and investment helped drive the expansion." },
+    { "key": "L9", "scene": "world", "pauseAfter": 0.3, "text": "Congo's Ebola outbreak has crossed 6,000 reported deaths." },
+    { "key": "L10", "scene": "world", "pauseAfter": 0.55, "text": "Violence against healthcare workers and misinformation are making the response even harder." },
+    { "key": "L11", "scene": "sports", "pauseAfter": 0.6, "text": "And in cricket, South African all-rounder Marco Jansen has announced his immediate retirement from the IPL, choosing to prioritise his well-being and international commitments." },
+    { "key": "L12", "scene": "closing", "pauseAfter": 0, "text": "Five stories. One world. Stay informed." }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "key": "pexels:7252272",
+  "source": "pexels",
+  "kind": "video",
+  "id": 7252272,
+  "sourceUrl": "https://www.pexels.com/video/close-up-video-of-a-ticket-machine-7252272/",
+  "downloadUrl": "https://videos.pexels.com/video-files/7252272/7252272-uhd_3840_2160_25fps.mp4",
+  "author": "MART  PRODUCTION",
+  "authorUrl": "https://www.pexels.com/@mart-production",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 3840,
+  "height": 2160,
+  "fps": 25,
+  "duration": 9.16,
+  "searchQueries": [
+    "A: atm card insert",
+    "A: inserting card atm machine",
+    "C: atm cash withdrawal",
+    "C: cash dispenser",
+    "D: atm machine outside",
+    "D: atm machine",
+    "D: automated teller machine",
+    "D: cashpoint",
+    "D: atm neon",
+    "D: 24 hour atm"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-01/pexels-7252272.mp4",
+  "sha256": "79249ef389cb80a4efaa959825197479df977f8412395a82fb37d3431f9bbea5",
+  "downloaded": "2026-11-05"
+}

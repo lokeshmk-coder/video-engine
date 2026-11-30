@@ -1,0 +1,25 @@
+{
+  "key": "pexels:6650785",
+  "source": "pexels",
+  "kind": "video",
+  "id": 6650785,
+  "sourceUrl": "https://www.pexels.com/video/person-holding-a-blue-credit-card-6650785/",
+  "downloadUrl": "https://videos.pexels.com/video-files/6650785/6650785-uhd_2160_3840_30fps.mp4",
+  "author": "Anna Shvets",
+  "authorUrl": "https://www.pexels.com/@shvetsa",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2160,
+  "height": 3840,
+  "fps": 29.97,
+  "duration": 7.47,
+  "searchQueries": [
+    "A: hand card atm",
+    "E: chip card",
+    "E: debit card close up"
+  ],
+  "shot": "E",
+  "file": "assets/footage/hidden-01/pexels-6650785.mp4",
+  "sha256": "b2164a5fc72bb8971556d8fe40bb6dc9bc5e1065469fee1530abef9433198dc4",
+  "downloaded": "2026-11-05"
+}

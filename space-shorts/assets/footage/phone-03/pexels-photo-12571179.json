@@ -1,0 +1,23 @@
+{
+  "key": "pexels-photo:12571179",
+  "source": "pexels",
+  "kind": "photo",
+  "id": 12571179,
+  "sourceUrl": "https://www.pexels.com/photo/a-silhouette-of-a-cell-tower-during-the-golden-hour-12571179/",
+  "downloadUrl": "https://images.pexels.com/photos/12571179/pexels-photo-12571179.jpeg",
+  "author": "Umang & Meet",
+  "authorUrl": "https://www.pexels.com/@umang-meet-44056995",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 3456,
+  "height": 5184,
+  "fps": null,
+  "duration": null,
+  "searchQueries": [
+    "E: cell tower dusk"
+  ],
+  "shot": "E",
+  "file": "assets/footage/phone-03/pexels-photo-12571179.jpg",
+  "sha256": "1526151f253f37b97b3fe8b981ff4ec430960a4c9b278b389bbfb9042ee8f43c",
+  "downloaded": "2026-11-03"
+}

@@ -1,0 +1,38 @@
+{
+ "input": {
+  "file": "<repo>\\offpage\\reel\\out\\audio\\now-daily-brief-001\\alistair\\ambient\\mix-prenorm.wav",
+  "sha256": "8240929e54fba95d81202513918f34c177a28700a22ac6f559df233a4b79436e",
+  "I": -19.4,
+  "LRA": 2.9,
+  "TP": -4
+ },
+ "output": {
+  "file": "<repo>\\offpage\\reel\\out\\audio\\now-daily-brief-001\\alistair\\ambient\\master-16.wav",
+  "sha256": "992ff340a78ccedda588d39794eae7c4dba1fcfbf7154a236a02887cd85b0bac",
+  "duration": 64.5,
+  "format": "PCM 24-bit 48 kHz stereo",
+  "I": -16,
+  "LRA": 2.9,
+  "TP": -2,
+  "clippedSamples": 0
+ },
+ "processing": {
+  "staticGainDb": 3.4,
+  "limiter": {
+   "ceilingDbfs": -2,
+   "oversampling": "4x (192 kHz)",
+   "attackMs": 3,
+   "releaseMs": 60,
+   "samplesOverCeilingBeforeLimiting": 609,
+   "shareOfSamples": "0.0025%",
+   "maxReductionDb": 1.4
+  },
+  "padTo": 64.5,
+  "notUsed": "no compression, no EQ, no loudnorm"
+ },
+ "target": {
+  "integratedLUFS": -16,
+  "truePeakMax": -1
+ },
+ "inputUnchanged": true
+}

@@ -1,0 +1,1712 @@
+{
+ "reel": "now-003-world-in-five-001",
+ "mode": "final",
+ "createdUtc": "2026-11-21T14:43:08.728Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 0.3,
+  "tail": 0.4,
+  "sha256": "7b57eb19896ea50ff69e8918c5e9be1d699926440fd1dd0637b15c480e4ab27c"
+ },
+ "duration": 123.064,
+ "sha256": "e326ba6b1631bf3eb81839d6c720a88af5ab56c3f1055b48121b5acafcbc9db2",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "opening",
+   "text": "Five stories. One world. Here's what mattered this week.",
+   "take": 1,
+   "requestId": "Si1O4bgW91GXfXFALfXr",
+   "clipStart": 0.3,
+   "clipDuration": 3.204,
+   "start": 0.3,
+   "end": 3.504,
+   "words": [
+    {
+     "w": "Five",
+     "start": 0.3,
+     "end": 0.637
+    },
+    {
+     "w": "stories.",
+     "start": 0.672,
+     "end": 1.171
+    },
+    {
+     "w": "One",
+     "start": 1.24,
+     "end": 1.473
+    },
+    {
+     "w": "world.",
+     "start": 1.507,
+     "end": 1.949
+    },
+    {
+     "w": "Here's",
+     "start": 2.007,
+     "end": 2.216
+    },
+    {
+     "w": "what",
+     "start": 2.239,
+     "end": 2.355
+    },
+    {
+     "w": "mattered",
+     "start": 2.401,
+     "end": 2.668
+    },
+    {
+     "w": "this",
+     "start": 2.692,
+     "end": 2.819
+    },
+    {
+     "w": "week.",
+     "start": 2.877,
+     "end": 3.504
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "ukraine",
+   "text": "Russia launched one of the largest missile and drone attacks of the war on Ukraine, with Ukrainian officials reporting more than 400 drones and around a hundred missiles. Three bridges in Kyiv were damaged. The prime minister initially reported eight deaths nationwide, including six in Kyiv. Kyiv's mayor later raised the capital's toll to seven, bringing the combined reported toll to at least nine. As diplomatic efforts continue, the attacks show how far the conflict remains from resolution.",
+   "take": 1,
+   "requestId": "NFVfH7q0z6kfl4jMaRgX",
+   "clipStart": 4.204,
+   "clipDuration": 28.979,
+   "start": 4.204,
+   "end": 33.182,
+   "words": [
+    {
+     "w": "Russia",
+     "start": 4.204,
+     "end": 4.494
+    },
+    {
+     "w": "launched",
+     "start": 4.541,
+     "end": 4.784
+    },
+    {
+     "w": "one",
+     "start": 4.831,
+     "end": 4.924
+    },
+    {
+     "w": "of",
+     "start": 4.947,
+     "end": 4.993
+    },
+    {
+     "w": "the",
+     "start": 5.04,
+     "end": 5.11
+    },
+    {
+     "w": "largest",
+     "start": 5.168,
+     "end": 5.528
+    },
+    {
+     "w": "missile",
+     "start": 5.586,
+     "end": 5.945
+    },
+    {
+     "w": "and",
+     "start": 5.98,
+     "end": 6.05
+    },
+    {
+     "w": "drone",
+     "start": 6.12,
+     "end": 6.422
+    },
+    {
+     "w": "attacks",
+     "start": 6.445,
+     "end": 6.77
+    },
+    {
+     "w": "of",
+     "start": 6.816,
+     "end": 6.874
+    },
+    {
+     "w": "the",
+     "start": 6.921,
+     "end": 6.99
+    },
+    {
+     "w": "war",
+     "start": 7.048,
+     "end": 7.292
+    },
+    {
+     "w": "on",
+     "start": 7.374,
+     "end": 7.455
+    },
+    {
+     "w": "Ukraine,",
+     "start": 7.536,
+     "end": 8.198
+    },
+    {
+     "w": "with",
+     "start": 8.384,
+     "end": 8.546
+    },
+    {
+     "w": "Ukrainian",
+     "start": 8.593,
+     "end": 9.15
+    },
+    {
+     "w": "officials",
+     "start": 9.196,
+     "end": 9.591
+    },
+    {
+     "w": "reporting",
+     "start": 9.637,
+     "end": 10.009
+    },
+    {
+     "w": "more",
+     "start": 10.055,
+     "end": 10.183
+    },
+    {
+     "w": "than",
+     "start": 10.206,
+     "end": 10.334
+    },
+    {
+     "w": "400",
+     "start": 10.462,
+     "end": 11.089
+    },
+    {
+     "w": "drones",
+     "start": 11.147,
+     "end": 11.565
+    },
+    {
+     "w": "and",
+     "start": 11.588,
+     "end": 11.658
+    },
+    {
+     "w": "around",
+     "start": 11.692,
+     "end": 11.901
+    },
+    {
+     "w": "a",
+     "start": 11.948,
+     "end": 11.971
+    },
+    {
+     "w": "hundred",
+     "start": 12.052,
+     "end": 12.377
+    },
+    {
+     "w": "missiles.",
+     "start": 12.424,
+     "end": 13.213
+    },
+    {
+     "w": "Three",
+     "start": 13.434,
+     "end": 13.689
+    },
+    {
+     "w": "bridges",
+     "start": 13.724,
+     "end": 14.026
+    },
+    {
+     "w": "in",
+     "start": 14.072,
+     "end": 14.142
+    },
+    {
+     "w": "Kyiv",
+     "start": 14.212,
+     "end": 14.502
+    },
+    {
+     "w": "were",
+     "start": 14.56,
+     "end": 14.665
+    },
+    {
+     "w": "damaged.",
+     "start": 14.688,
+     "end": 15.257
+    },
+    {
+     "w": "The",
+     "start": 15.442,
+     "end": 15.547
+    },
+    {
+     "w": "prime",
+     "start": 15.582,
+     "end": 15.814
+    },
+    {
+     "w": "minister",
+     "start": 15.837,
+     "end": 16.174
+    },
+    {
+     "w": "initially",
+     "start": 16.255,
+     "end": 16.731
+    },
+    {
+     "w": "reported",
+     "start": 16.789,
+     "end": 17.196
+    },
+    {
+     "w": "eight",
+     "start": 17.358,
+     "end": 17.602
+    },
+    {
+     "w": "deaths",
+     "start": 17.66,
+     "end": 17.973
+    },
+    {
+     "w": "nationwide,",
+     "start": 18.043,
+     "end": 18.786
+    },
+    {
+     "w": "including",
+     "start": 18.821,
+     "end": 19.239
+    },
+    {
+     "w": "six",
+     "start": 19.32,
+     "end": 19.61
+    },
+    {
+     "w": "in",
+     "start": 19.68,
+     "end": 19.738
+    },
+    {
+     "w": "Kyiv.",
+     "start": 19.819,
+     "end": 20.47
+    },
+    {
+     "w": "Kyiv's",
+     "start": 21.839,
+     "end": 22.223
+    },
+    {
+     "w": "mayor",
+     "start": 22.281,
+     "end": 22.524
+    },
+    {
+     "w": "later",
+     "start": 22.583,
+     "end": 22.838
+    },
+    {
+     "w": "raised",
+     "start": 22.884,
+     "end": 23.163
+    },
+    {
+     "w": "the",
+     "start": 23.186,
+     "end": 23.256
+    },
+    {
+     "w": "capital's",
+     "start": 23.291,
+     "end": 23.674
+    },
+    {
+     "w": "toll",
+     "start": 23.72,
+     "end": 23.953
+    },
+    {
+     "w": "to",
+     "start": 24.011,
+     "end": 24.08
+    },
+    {
+     "w": "seven,",
+     "start": 24.161,
+     "end": 24.626
+    },
+    {
+     "w": "bringing",
+     "start": 24.788,
+     "end": 25.067
+    },
+    {
+     "w": "the",
+     "start": 25.102,
+     "end": 25.172
+    },
+    {
+     "w": "combined",
+     "start": 25.206,
+     "end": 25.659
+    },
+    {
+     "w": "reported",
+     "start": 25.694,
+     "end": 26.089
+    },
+    {
+     "w": "toll",
+     "start": 26.124,
+     "end": 26.402
+    },
+    {
+     "w": "to",
+     "start": 26.472,
+     "end": 26.542
+    },
+    {
+     "w": "at",
+     "start": 26.611,
+     "end": 26.669
+    },
+    {
+     "w": "least",
+     "start": 26.716,
+     "end": 26.925
+    },
+    {
+     "w": "nine.",
+     "start": 27.018,
+     "end": 27.586
+    },
+    {
+     "w": "As",
+     "start": 27.993,
+     "end": 28.144
+    },
+    {
+     "w": "diplomatic",
+     "start": 28.213,
+     "end": 28.713
+    },
+    {
+     "w": "efforts",
+     "start": 28.759,
+     "end": 28.991
+    },
+    {
+     "w": "continue,",
+     "start": 29.026,
+     "end": 29.537
+    },
+    {
+     "w": "the",
+     "start": 29.56,
+     "end": 29.641
+    },
+    {
+     "w": "attacks",
+     "start": 29.688,
+     "end": 30.059
+    },
+    {
+     "w": "show",
+     "start": 30.106,
+     "end": 30.303
+    },
+    {
+     "w": "how",
+     "start": 30.384,
+     "end": 30.57
+    },
+    {
+     "w": "far",
+     "start": 30.698,
+     "end": 30.988
+    },
+    {
+     "w": "the",
+     "start": 31.046,
+     "end": 31.116
+    },
+    {
+     "w": "conflict",
+     "start": 31.174,
+     "end": 31.557
+    },
+    {
+     "w": "remains",
+     "start": 31.603,
+     "end": 32.033
+    },
+    {
+     "w": "from",
+     "start": 32.068,
+     "end": 32.196
+    },
+    {
+     "w": "resolution.",
+     "start": 32.254,
+     "end": 33.182
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "markets",
+   "text": "Nearly nine trillion dollars in global stock-market value has been wiped off since August's peak. Taiwan's market fell seventeen and a half per cent this week — its worst week in more than thirty years. Fears over AI valuations and worries about US interest rates are shaking investor confidence.",
+   "take": 1,
+   "requestId": "ZOUis3QEDMXwbYMKfWkh",
+   "clipStart": 33.983,
+   "clipDuration": 16.904,
+   "start": 33.983,
+   "end": 50.887,
+   "words": [
+    {
+     "w": "Nearly",
+     "start": 33.983,
+     "end": 34.273
+    },
+    {
+     "w": "nine",
+     "start": 34.355,
+     "end": 34.622
+    },
+    {
+     "w": "trillion",
+     "start": 34.668,
+     "end": 35.098
+    },
+    {
+     "w": "dollars",
+     "start": 35.156,
+     "end": 35.446
+    },
+    {
+     "w": "in",
+     "start": 35.492,
+     "end": 35.562
+    },
+    {
+     "w": "global",
+     "start": 35.632,
+     "end": 36.003
+    },
+    {
+     "w": "stock-market",
+     "start": 36.061,
+     "end": 36.607
+    },
+    {
+     "w": "value",
+     "start": 36.665,
+     "end": 36.978
+    },
+    {
+     "w": "has",
+     "start": 37.002,
+     "end": 37.094
+    },
+    {
+     "w": "been",
+     "start": 37.141,
+     "end": 37.28
+    },
+    {
+     "w": "wiped",
+     "start": 37.338,
+     "end": 37.617
+    },
+    {
+     "w": "off",
+     "start": 37.663,
+     "end": 37.803
+    },
+    {
+     "w": "since",
+     "start": 37.861,
+     "end": 38.116
+    },
+    {
+     "w": "August's",
+     "start": 38.174,
+     "end": 38.604
+    },
+    {
+     "w": "peak.",
+     "start": 38.65,
+     "end": 39.196
+    },
+    {
+     "w": "Taiwan's",
+     "start": 39.416,
+     "end": 39.892
+    },
+    {
+     "w": "market",
+     "start": 39.939,
+     "end": 40.241
+    },
+    {
+     "w": "fell",
+     "start": 40.299,
+     "end": 40.485
+    },
+    {
+     "w": "seventeen",
+     "start": 40.612,
+     "end": 41.053
+    },
+    {
+     "w": "and",
+     "start": 41.088,
+     "end": 41.158
+    },
+    {
+     "w": "a",
+     "start": 41.193,
+     "end": 41.216
+    },
+    {
+     "w": "half",
+     "start": 41.286,
+     "end": 41.471
+    },
+    {
+     "w": "per",
+     "start": 41.518,
+     "end": 41.622
+    },
+    {
+     "w": "cent",
+     "start": 41.657,
+     "end": 41.866
+    },
+    {
+     "w": "this",
+     "start": 41.913,
+     "end": 42.052
+    },
+    {
+     "w": "week",
+     "start": 42.122,
+     "end": 42.365
+    },
+    {
+     "w": "—",
+     "start": 42.586,
+     "end": 42.632
+    },
+    {
+     "w": "its",
+     "start": 42.714,
+     "end": 42.876
+    },
+    {
+     "w": "worst",
+     "start": 42.934,
+     "end": 43.201
+    },
+    {
+     "w": "week",
+     "start": 43.248,
+     "end": 43.468
+    },
+    {
+     "w": "in",
+     "start": 43.631,
+     "end": 43.759
+    },
+    {
+     "w": "more",
+     "start": 43.805,
+     "end": 43.921
+    },
+    {
+     "w": "than",
+     "start": 43.944,
+     "end": 44.06
+    },
+    {
+     "w": "thirty",
+     "start": 44.13,
+     "end": 44.478
+    },
+    {
+     "w": "years.",
+     "start": 44.536,
+     "end": 45.187
+    },
+    {
+     "w": "Fears",
+     "start": 45.407,
+     "end": 45.709
+    },
+    {
+     "w": "over",
+     "start": 45.767,
+     "end": 45.93
+    },
+    {
+     "w": "AI",
+     "start": 46.011,
+     "end": 46.29
+    },
+    {
+     "w": "valuations",
+     "start": 46.359,
+     "end": 47.044
+    },
+    {
+     "w": "and",
+     "start": 47.091,
+     "end": 47.172
+    },
+    {
+     "w": "worries",
+     "start": 47.218,
+     "end": 47.485
+    },
+    {
+     "w": "about",
+     "start": 47.52,
+     "end": 47.706
+    },
+    {
+     "w": "US",
+     "start": 47.787,
+     "end": 48.078
+    },
+    {
+     "w": "interest",
+     "start": 48.159,
+     "end": 48.495
+    },
+    {
+     "w": "rates",
+     "start": 48.53,
+     "end": 48.762
+    },
+    {
+     "w": "are",
+     "start": 48.809,
+     "end": 48.902
+    },
+    {
+     "w": "shaking",
+     "start": 48.948,
+     "end": 49.343
+    },
+    {
+     "w": "investor",
+     "start": 49.436,
+     "end": 49.889
+    },
+    {
+     "w": "confidence.",
+     "start": 49.935,
+     "end": 50.887
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "anthropic",
+   "text": "AI company Anthropic has completed a record-breaking public offering. Its IPO generated approximately ninety-three and a half billion dollars in gross proceeds. A separate private placement brought the combined total to around one hundred and nineteen and a half billion. The scale reveals just how much capital is chasing artificial intelligence.",
+   "take": 1,
+   "requestId": "HDrFbTXLVAeuFM4ziVMk",
+   "clipStart": 51.687,
+   "clipDuration": 19.783,
+   "start": 51.687,
+   "end": 71.47,
+   "words": [
+    {
+     "w": "AI",
+     "start": 51.687,
+     "end": 52.012
+    },
+    {
+     "w": "company",
+     "start": 52.082,
+     "end": 52.372
+    },
+    {
+     "w": "Anthropic",
+     "start": 52.418,
+     "end": 52.871
+    },
+    {
+     "w": "has",
+     "start": 52.929,
+     "end": 53.034
+    },
+    {
+     "w": "completed",
+     "start": 53.08,
+     "end": 53.533
+    },
+    {
+     "w": "a",
+     "start": 53.568,
+     "end": 53.603
+    },
+    {
+     "w": "record-breaking",
+     "start": 53.672,
+     "end": 54.334
+    },
+    {
+     "w": "public",
+     "start": 54.404,
+     "end": 54.694
+    },
+    {
+     "w": "offering.",
+     "start": 54.752,
+     "end": 55.263
+    },
+    {
+     "w": "Its",
+     "start": 55.6,
+     "end": 55.774
+    },
+    {
+     "w": "IPO",
+     "start": 55.82,
+     "end": 56.227
+    },
+    {
+     "w": "generated",
+     "start": 56.308,
+     "end": 56.761
+    },
+    {
+     "w": "approximately",
+     "start": 56.784,
+     "end": 57.318
+    },
+    {
+     "w": "ninety-three",
+     "start": 57.411,
+     "end": 57.922
+    },
+    {
+     "w": "and",
+     "start": 57.956,
+     "end": 58.026
+    },
+    {
+     "w": "a",
+     "start": 58.049,
+     "end": 58.084
+    },
+    {
+     "w": "half",
+     "start": 58.142,
+     "end": 58.328
+    },
+    {
+     "w": "billion",
+     "start": 58.409,
+     "end": 58.769
+    },
+    {
+     "w": "dollars",
+     "start": 58.827,
+     "end": 59.117
+    },
+    {
+     "w": "in",
+     "start": 59.164,
+     "end": 59.233
+    },
+    {
+     "w": "gross",
+     "start": 59.315,
+     "end": 59.57
+    },
+    {
+     "w": "proceeds.",
+     "start": 59.628,
+     "end": 60.499
+    },
+    {
+     "w": "A",
+     "start": 61.672,
+     "end": 61.753
+    },
+    {
+     "w": "separate",
+     "start": 61.834,
+     "end": 62.171
+    },
+    {
+     "w": "private",
+     "start": 62.194,
+     "end": 62.519
+    },
+    {
+     "w": "placement",
+     "start": 62.542,
+     "end": 62.949
+    },
+    {
+     "w": "brought",
+     "start": 62.984,
+     "end": 63.181
+    },
+    {
+     "w": "the",
+     "start": 63.204,
+     "end": 63.274
+    },
+    {
+     "w": "combined",
+     "start": 63.309,
+     "end": 63.703
+    },
+    {
+     "w": "total",
+     "start": 63.738,
+     "end": 64.04
+    },
+    {
+     "w": "to",
+     "start": 64.086,
+     "end": 64.156
+    },
+    {
+     "w": "around",
+     "start": 64.226,
+     "end": 64.481
+    },
+    {
+     "w": "one",
+     "start": 64.55,
+     "end": 64.69
+    },
+    {
+     "w": "hundred",
+     "start": 64.713,
+     "end": 64.957
+    },
+    {
+     "w": "and",
+     "start": 64.98,
+     "end": 65.05
+    },
+    {
+     "w": "nineteen",
+     "start": 65.096,
+     "end": 65.456
+    },
+    {
+     "w": "and",
+     "start": 65.491,
+     "end": 65.561
+    },
+    {
+     "w": "a",
+     "start": 65.595,
+     "end": 65.619
+    },
+    {
+     "w": "half",
+     "start": 65.688,
+     "end": 65.862
+    },
+    {
+     "w": "billion.",
+     "start": 65.955,
+     "end": 66.524
+    },
+    {
+     "w": "The",
+     "start": 66.931,
+     "end": 67.047
+    },
+    {
+     "w": "scale",
+     "start": 67.093,
+     "end": 67.395
+    },
+    {
+     "w": "reveals",
+     "start": 67.43,
+     "end": 67.755
+    },
+    {
+     "w": "just",
+     "start": 67.813,
+     "end": 67.987
+    },
+    {
+     "w": "how",
+     "start": 68.057,
+     "end": 68.254
+    },
+    {
+     "w": "much",
+     "start": 68.347,
+     "end": 68.579
+    },
+    {
+     "w": "capital",
+     "start": 68.637,
+     "end": 69.009
+    },
+    {
+     "w": "is",
+     "start": 69.078,
+     "end": 69.183
+    },
+    {
+     "w": "chasing",
+     "start": 69.264,
+     "end": 69.74
+    },
+    {
+     "w": "artificial",
+     "start": 69.833,
+     "end": 70.414
+    },
+    {
+     "w": "intelligence.",
+     "start": 70.46,
+     "end": 71.47
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "myanmar",
+   "text": "The International Court of Justice has found that Myanmar committed genocide against the Rohingya. The ruling was decided by nine votes to six — the first time in the Court's history that it has held a state responsible for genocide. It marks a major moment for international justice, but accountability and protection for the Rohingya remain difficult challenges.",
+   "take": 1,
+   "requestId": "o81PhpOuhA6bZ4DbQt6M",
+   "clipStart": 72.27,
+   "clipDuration": 21.316,
+   "start": 72.27,
+   "end": 93.586,
+   "words": [
+    {
+     "w": "The",
+     "start": 72.27,
+     "end": 73.257
+    },
+    {
+     "w": "International",
+     "start": 73.327,
+     "end": 73.872
+    },
+    {
+     "w": "Court",
+     "start": 73.93,
+     "end": 74.128
+    },
+    {
+     "w": "of",
+     "start": 74.162,
+     "end": 74.209
+    },
+    {
+     "w": "Justice",
+     "start": 74.255,
+     "end": 74.65
+    },
+    {
+     "w": "has",
+     "start": 74.685,
+     "end": 74.801
+    },
+    {
+     "w": "found",
+     "start": 74.859,
+     "end": 75.068
+    },
+    {
+     "w": "that",
+     "start": 75.103,
+     "end": 75.207
+    },
+    {
+     "w": "Myanmar",
+     "start": 75.289,
+     "end": 75.741
+    },
+    {
+     "w": "committed",
+     "start": 75.799,
+     "end": 76.136
+    },
+    {
+     "w": "genocide",
+     "start": 76.206,
+     "end": 76.833
+    },
+    {
+     "w": "against",
+     "start": 76.868,
+     "end": 77.181
+    },
+    {
+     "w": "the",
+     "start": 77.216,
+     "end": 77.286
+    },
+    {
+     "w": "Rohingya.",
+     "start": 77.344,
+     "end": 78.133
+    },
+    {
+     "w": "The",
+     "start": 78.597,
+     "end": 78.725
+    },
+    {
+     "w": "ruling",
+     "start": 78.783,
+     "end": 79.073
+    },
+    {
+     "w": "was",
+     "start": 79.108,
+     "end": 79.213
+    },
+    {
+     "w": "decided",
+     "start": 79.259,
+     "end": 79.666
+    },
+    {
+     "w": "by",
+     "start": 79.7,
+     "end": 79.805
+    },
+    {
+     "w": "nine",
+     "start": 79.933,
+     "end": 80.234
+    },
+    {
+     "w": "votes",
+     "start": 80.292,
+     "end": 80.56
+    },
+    {
+     "w": "to",
+     "start": 80.606,
+     "end": 80.676
+    },
+    {
+     "w": "six",
+     "start": 80.757,
+     "end": 81.094
+    },
+    {
+     "w": "—",
+     "start": 81.314,
+     "end": 81.361
+    },
+    {
+     "w": "the",
+     "start": 81.523,
+     "end": 81.616
+    },
+    {
+     "w": "first",
+     "start": 81.662,
+     "end": 81.883
+    },
+    {
+     "w": "time",
+     "start": 81.906,
+     "end": 82.069
+    },
+    {
+     "w": "in",
+     "start": 82.092,
+     "end": 82.138
+    },
+    {
+     "w": "the",
+     "start": 82.162,
+     "end": 82.231
+    },
+    {
+     "w": "Court's",
+     "start": 82.266,
+     "end": 82.498
+    },
+    {
+     "w": "history",
+     "start": 82.533,
+     "end": 82.835
+    },
+    {
+     "w": "that",
+     "start": 82.963,
+     "end": 83.125
+    },
+    {
+     "w": "it",
+     "start": 83.16,
+     "end": 83.218
+    },
+    {
+     "w": "has",
+     "start": 83.253,
+     "end": 83.334
+    },
+    {
+     "w": "held",
+     "start": 83.381,
+     "end": 83.543
+    },
+    {
+     "w": "a",
+     "start": 83.578,
+     "end": 83.601
+    },
+    {
+     "w": "state",
+     "start": 83.648,
+     "end": 83.961
+    },
+    {
+     "w": "responsible",
+     "start": 84.008,
+     "end": 84.565
+    },
+    {
+     "w": "for",
+     "start": 84.6,
+     "end": 84.681
+    },
+    {
+     "w": "genocide.",
+     "start": 84.728,
+     "end": 85.575
+    },
+    {
+     "w": "It",
+     "start": 86.434,
+     "end": 86.562
+    },
+    {
+     "w": "marks",
+     "start": 86.608,
+     "end": 86.841
+    },
+    {
+     "w": "a",
+     "start": 86.876,
+     "end": 86.899
+    },
+    {
+     "w": "major",
+     "start": 86.992,
+     "end": 87.305
+    },
+    {
+     "w": "moment",
+     "start": 87.352,
+     "end": 87.63
+    },
+    {
+     "w": "for",
+     "start": 87.665,
+     "end": 87.769
+    },
+    {
+     "w": "international",
+     "start": 87.828,
+     "end": 88.338
+    },
+    {
+     "w": "justice,",
+     "start": 88.396,
+     "end": 88.977
+    },
+    {
+     "w": "but",
+     "start": 89.07,
+     "end": 89.209
+    },
+    {
+     "w": "accountability",
+     "start": 89.232,
+     "end": 89.906
+    },
+    {
+     "w": "and",
+     "start": 89.987,
+     "end": 90.161
+    },
+    {
+     "w": "protection",
+     "start": 90.219,
+     "end": 90.73
+    },
+    {
+     "w": "for",
+     "start": 90.788,
+     "end": 90.869
+    },
+    {
+     "w": "the",
+     "start": 90.904,
+     "end": 90.974
+    },
+    {
+     "w": "Rohingya",
+     "start": 91.009,
+     "end": 91.543
+    },
+    {
+     "w": "remain",
+     "start": 91.728,
+     "end": 92.019
+    },
+    {
+     "w": "difficult",
+     "start": 92.1,
+     "end": 92.518
+    },
+    {
+     "w": "challenges.",
+     "start": 92.564,
+     "end": 93.586
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "gaza",
+   "text": "Winter is deepening Gaza's humanitarian emergency. UN agencies warn that funding shortages and access restrictions are limiting food and shelter assistance. More than one point seven million people remain displaced, while heavy rain has damaged already fragile shelters.",
+   "take": 1,
+   "requestId": "po2E4FRjkQbBs5MJPLVm",
+   "clipStart": 94.386,
+   "clipDuration": 17.09,
+   "start": 94.386,
+   "end": 111.476,
+   "words": [
+    {
+     "w": "Winter",
+     "start": 94.386,
+     "end": 94.746
+    },
+    {
+     "w": "is",
+     "start": 94.816,
+     "end": 94.943
+    },
+    {
+     "w": "deepening",
+     "start": 95.071,
+     "end": 95.535
+    },
+    {
+     "w": "Gaza's",
+     "start": 95.617,
+     "end": 96.023
+    },
+    {
+     "w": "humanitarian",
+     "start": 96.069,
+     "end": 96.801
+    },
+    {
+     "w": "emergency.",
+     "start": 96.836,
+     "end": 97.683
+    },
+    {
+     "w": "UN",
+     "start": 98.217,
+     "end": 98.473
+    },
+    {
+     "w": "agencies",
+     "start": 98.508,
+     "end": 98.926
+    },
+    {
+     "w": "warn",
+     "start": 98.984,
+     "end": 99.274
+    },
+    {
+     "w": "that",
+     "start": 99.32,
+     "end": 99.436
+    },
+    {
+     "w": "funding",
+     "start": 99.494,
+     "end": 99.843
+    },
+    {
+     "w": "shortages",
+     "start": 99.901,
+     "end": 100.435
+    },
+    {
+     "w": "and",
+     "start": 100.504,
+     "end": 100.667
+    },
+    {
+     "w": "access",
+     "start": 100.795,
+     "end": 101.259
+    },
+    {
+     "w": "restrictions",
+     "start": 101.306,
+     "end": 101.886
+    },
+    {
+     "w": "are",
+     "start": 101.956,
+     "end": 102.165
+    },
+    {
+     "w": "limiting",
+     "start": 102.211,
+     "end": 102.583
+    },
+    {
+     "w": "food",
+     "start": 102.676,
+     "end": 103.035
+    },
+    {
+     "w": "and",
+     "start": 103.105,
+     "end": 103.233
+    },
+    {
+     "w": "shelter",
+     "start": 103.302,
+     "end": 103.651
+    },
+    {
+     "w": "assistance.",
+     "start": 103.697,
+     "end": 104.452
+    },
+    {
+     "w": "More",
+     "start": 105.183,
+     "end": 105.311
+    },
+    {
+     "w": "than",
+     "start": 105.334,
+     "end": 105.45
+    },
+    {
+     "w": "one",
+     "start": 105.508,
+     "end": 105.683
+    },
+    {
+     "w": "point",
+     "start": 105.729,
+     "end": 105.938
+    },
+    {
+     "w": "seven",
+     "start": 106.008,
+     "end": 106.263
+    },
+    {
+     "w": "million",
+     "start": 106.321,
+     "end": 106.6
+    },
+    {
+     "w": "people",
+     "start": 106.658,
+     "end": 106.96
+    },
+    {
+     "w": "remain",
+     "start": 107.018,
+     "end": 107.273
+    },
+    {
+     "w": "displaced,",
+     "start": 107.331,
+     "end": 108.028
+    },
+    {
+     "w": "while",
+     "start": 108.155,
+     "end": 108.376
+    },
+    {
+     "w": "heavy",
+     "start": 108.422,
+     "end": 108.631
+    },
+    {
+     "w": "rain",
+     "start": 108.701,
+     "end": 108.933
+    },
+    {
+     "w": "has",
+     "start": 109.003,
+     "end": 109.119
+    },
+    {
+     "w": "damaged",
+     "start": 109.189,
+     "end": 109.56
+    },
+    {
+     "w": "already",
+     "start": 109.618,
+     "end": 109.967
+    },
+    {
+     "w": "fragile",
+     "start": 110.048,
+     "end": 110.535
+    },
+    {
+     "w": "shelters.",
+     "start": 110.582,
+     "end": 111.476
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "close",
+   "text": "Five stories. Five reminders that what happens in one part of the world can affect us all.",
+   "take": 1,
+   "requestId": "J3ASmITd02GwzEGx6PkB",
+   "clipStart": 112.276,
+   "clipDuration": 5.016,
+   "start": 112.276,
+   "end": 117.292,
+   "words": [
+    {
+     "w": "Five",
+     "start": 112.276,
+     "end": 112.636
+    },
+    {
+     "w": "stories.",
+     "start": 112.659,
+     "end": 113.17
+    },
+    {
+     "w": "Five",
+     "start": 113.391,
+     "end": 113.681
+    },
+    {
+     "w": "reminders",
+     "start": 113.716,
+     "end": 114.099
+    },
+    {
+     "w": "that",
+     "start": 114.122,
+     "end": 114.226
+    },
+    {
+     "w": "what",
+     "start": 114.273,
+     "end": 114.424
+    },
+    {
+     "w": "happens",
+     "start": 114.494,
+     "end": 114.795
+    },
+    {
+     "w": "in",
+     "start": 114.842,
+     "end": 114.911
+    },
+    {
+     "w": "one",
+     "start": 114.993,
+     "end": 115.19
+    },
+    {
+     "w": "part",
+     "start": 115.237,
+     "end": 115.457
+    },
+    {
+     "w": "of",
+     "start": 115.492,
+     "end": 115.55
+    },
+    {
+     "w": "the",
+     "start": 115.585,
+     "end": 115.655
+    },
+    {
+     "w": "world",
+     "start": 115.689,
+     "end": 115.945
+    },
+    {
+     "w": "can",
+     "start": 115.991,
+     "end": 116.107
+    },
+    {
+     "w": "affect",
+     "start": 116.142,
+     "end": 116.456
+    },
+    {
+     "w": "us",
+     "start": 116.514,
+     "end": 116.595
+    },
+    {
+     "w": "all.",
+     "start": 116.653,
+     "end": 117.292
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "scene": "signoff",
+   "text": "This was THE WORLD IN FIVE — BY OFFPAGE.",
+   "take": 1,
+   "requestId": "chDKmpslqHZK34H1cMc0",
+   "clipStart": 117.892,
+   "clipDuration": 2.694,
+   "start": 117.892,
+   "end": 120.586,
+   "words": [
+    {
+     "w": "This",
+     "start": 117.892,
+     "end": 118.101
+    },
+    {
+     "w": "was",
+     "start": 118.147,
+     "end": 118.24
+    },
+    {
+     "w": "THE",
+     "start": 118.287,
+     "end": 118.356
+    },
+    {
+     "w": "WORLD",
+     "start": 118.403,
+     "end": 118.658
+    },
+    {
+     "w": "IN",
+     "start": 118.693,
+     "end": 118.751
+    },
+    {
+     "w": "FIVE",
+     "start": 118.832,
+     "end": 119.308
+    },
+    {
+     "w": "—",
+     "start": 119.332,
+     "end": 119.39
+    },
+    {
+     "w": "BY",
+     "start": 119.436,
+     "end": 119.575
+    },
+    {
+     "w": "OFFPAGE.",
+     "start": 119.645,
+     "end": 120.586
+    }
+   ]
+  },
+  {
+   "key": "L9",
+   "scene": "tagline",
+   "text": "OFFPAGE. Beyond the Obvious.",
+   "take": 1,
+   "requestId": "k8BGGDKzzcXIdcRDUCxr",
+   "clipStart": 121.085,
+   "clipDuration": 1.579,
+   "start": 121.085,
+   "end": 122.664,
+   "words": [
+    {
+     "w": "OFFPAGE.",
+     "start": 121.085,
+     "end": 121.747
+    },
+    {
+     "w": "Beyond",
+     "start": 121.793,
+     "end": 122.049
+    },
+    {
+     "w": "the",
+     "start": 122.083,
+     "end": 122.153
+    },
+    {
+     "w": "Obvious.",
+     "start": 122.2,
+     "end": 122.664
+    }
+   ]
+  }
+ ]
+}

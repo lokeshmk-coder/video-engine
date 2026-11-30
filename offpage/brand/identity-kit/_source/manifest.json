@@ -1,0 +1,1139 @@
+[
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-primary.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-primary-4000.png",
+    "w": 4000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-primary-2000.png",
+    "w": 2000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-primary-800.png",
+    "w": 800
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-reverse.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-reverse-4000.png",
+    "w": 4000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-reverse-2000.png",
+    "w": 2000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-reverse-800.png",
+    "w": 800
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-mono-black.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-mono-black-4000.png",
+    "w": 4000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-mono-black-2000.png",
+    "w": 2000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-mono-black-800.png",
+    "w": 800
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-mono-ivory.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-mono-ivory-4000.png",
+    "w": 4000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-mono-ivory-2000.png",
+    "w": 2000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-mono-ivory-800.png",
+    "w": 800
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-tagline-primary.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-primary-3000.png",
+    "w": 3000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-primary-1200.png",
+    "w": 1200
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-tagline-reverse.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-reverse-3000.png",
+    "w": 3000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-reverse-1200.png",
+    "w": 1200
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-tagline-mono-black.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-mono-black-3000.png",
+    "w": 3000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-mono-black-1200.png",
+    "w": 1200
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-horizontal-tagline-mono-ivory.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-mono-ivory-3000.png",
+    "w": 3000
+   },
+   {
+    "out": "logos/png/offpage-logo-horizontal-tagline-mono-ivory-1200.png",
+    "w": 1200
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-primary.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-primary-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-primary-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-reverse.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-reverse-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-reverse-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-mono-black.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-mono-black-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-mono-black-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-mono-ivory.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-mono-ivory-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-mono-ivory-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-compact-primary.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-primary-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-primary-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-compact-reverse.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-reverse-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-reverse-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-compact-mono-black.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-mono-black-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-mono-black-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-logo-stacked-compact-mono-ivory.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-mono-ivory-2400.png",
+    "w": 2400
+   },
+   {
+    "out": "logos/png/offpage-logo-stacked-compact-mono-ivory-1000.png",
+    "w": 1000
+   }
+  ],
+  "group": "logo",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-mark-odot-primary.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-odot-primary-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-primary-512.png",
+    "w": 512
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-primary-256.png",
+    "w": 256
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-primary-128.png",
+    "w": 128
+   }
+  ],
+  "group": "mark",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-mark-odot-reverse.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-odot-reverse-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-reverse-512.png",
+    "w": 512
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-reverse-256.png",
+    "w": 256
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-reverse-128.png",
+    "w": 128
+   }
+  ],
+  "group": "mark",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-mark-odot-mono-black.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-odot-mono-black-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-mono-black-512.png",
+    "w": 512
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-mono-black-256.png",
+    "w": 256
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-mono-black-128.png",
+    "w": 128
+   }
+  ],
+  "group": "mark",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-mark-odot-mono-ivory.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-odot-mono-ivory-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-mono-ivory-512.png",
+    "w": 512
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-mono-ivory-256.png",
+    "w": 256
+   },
+   {
+    "out": "logos/png/offpage-mark-odot-mono-ivory-128.png",
+    "w": 128
+   }
+  ],
+  "group": "mark",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-mark-folded-paper-primary.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-folded-paper-primary-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-folded-paper-primary-256.png",
+    "w": 256
+   }
+  ],
+  "group": "mark",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-mark-folded-paper-reverse.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-folded-paper-reverse-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-folded-paper-reverse-256.png",
+    "w": 256
+   }
+  ],
+  "group": "mark",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-mark-folded-paper-primary-dimensional.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-mark-folded-paper-primary-dimensional-1024.png",
+    "w": 1024
+   },
+   {
+    "out": "logos/png/offpage-mark-folded-paper-primary-dimensional-256.png",
+    "w": 256
+   }
+  ],
+  "group": "mark",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-badge-now-on-light.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-now-on-light-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-now-on-light-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-badge-now-on-dark.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-now-on-dark-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-now-on-dark-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-badge-discover-on-light.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-discover-on-light-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-discover-on-light-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-badge-discover-on-dark.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-discover-on-dark-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-discover-on-dark-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-badge-files-on-light.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-files-on-light-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-files-on-light-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-badge-files-on-dark.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-files-on-dark-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-files-on-dark-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": true
+ },
+ {
+  "svg": "logos/svg/offpage-badge-weekly-on-light.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-weekly-on-light-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-weekly-on-light-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": false
+ },
+ {
+  "svg": "logos/svg/offpage-badge-weekly-on-dark.svg",
+  "renders": [
+   {
+    "out": "logos/png/offpage-badge-weekly-on-dark-1200.png",
+    "w": 1200
+   },
+   {
+    "out": "logos/png/offpage-badge-weekly-on-dark-600.png",
+    "w": 600
+   }
+  ],
+  "group": "badge",
+  "dark": true
+ },
+ {
+  "svg": "avatars/svg/offpage-avatar-instagram.svg",
+  "renders": [
+   {
+    "out": "avatars/png/offpage-avatar-instagram-1080.png",
+    "w": 1080,
+    "opaque": true
+   },
+   {
+    "out": "avatars/png/offpage-avatar-instagram-320.png",
+    "w": 320,
+    "opaque": true
+   }
+  ],
+  "group": "avatar"
+ },
+ {
+  "svg": "avatars/svg/offpage-avatar-instagram-wordmark.svg",
+  "renders": [
+   {
+    "out": "avatars/png/offpage-avatar-instagram-wordmark-1080.png",
+    "w": 1080,
+    "opaque": true
+   },
+   {
+    "out": "avatars/png/offpage-avatar-instagram-wordmark-320.png",
+    "w": 320,
+    "opaque": true
+   }
+  ],
+  "group": "avatar"
+ },
+ {
+  "svg": "avatars/svg/offpage-avatar-youtube.svg",
+  "renders": [
+   {
+    "out": "avatars/png/offpage-avatar-youtube-800.png",
+    "w": 800,
+    "opaque": true
+   },
+   {
+    "out": "avatars/png/offpage-avatar-youtube-320.png",
+    "w": 320,
+    "opaque": true
+   }
+  ],
+  "group": "avatar"
+ },
+ {
+  "svg": "favicon/favicon.svg",
+  "renders": [
+   {
+    "out": "favicon/favicon-16.png",
+    "w": 16
+   },
+   {
+    "out": "favicon/favicon-32.png",
+    "w": 32
+   },
+   {
+    "out": "favicon/favicon-48.png",
+    "w": 48
+   },
+   {
+    "out": "favicon/favicon-64.png",
+    "w": 64
+   },
+   {
+    "out": "favicon/favicon-96.png",
+    "w": 96
+   }
+  ],
+  "group": "favicon"
+ },
+ {
+  "svg": "favicon/offpage-icon-tile.svg",
+  "renders": [
+   {
+    "out": "favicon/apple-touch-icon.png",
+    "w": 180,
+    "opaque": true
+   },
+   {
+    "out": "favicon/android-chrome-192.png",
+    "w": 192,
+    "opaque": true
+   },
+   {
+    "out": "favicon/android-chrome-512.png",
+    "w": 512,
+    "opaque": true
+   }
+  ],
+  "group": "favicon"
+ },
+ {
+  "svg": "favicon/offpage-icon-maskable.svg",
+  "renders": [
+   {
+    "out": "favicon/maskable-512.png",
+    "w": 512,
+    "opaque": true
+   }
+  ],
+  "group": "favicon"
+ },
+ {
+  "svg": "favicon/offpage-icon-small.svg",
+  "renders": [
+   {
+    "out": "favicon/favicon-small-16.png",
+    "w": 16
+   },
+   {
+    "out": "favicon/favicon-small-32.png",
+    "w": 32
+   }
+  ],
+  "group": "favicon"
+ },
+ {
+  "svg": "social/svg/offpage-reel-cover-now-9x16.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-reel-cover-now-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "reel"
+ },
+ {
+  "svg": "social/svg/offpage-reel-cover-discover-9x16.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-reel-cover-discover-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "reel"
+ },
+ {
+  "svg": "social/svg/offpage-reel-cover-files-9x16.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-reel-cover-files-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "reel"
+ },
+ {
+  "svg": "social/svg/offpage-ig-carousel-cover-4x5.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-carousel-cover-4x5.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "feed45",
+  "cover": true
+ },
+ {
+  "svg": "social/svg/offpage-ig-carousel-slide-4x5.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-carousel-slide-4x5.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "feed45"
+ },
+ {
+  "svg": "social/svg/offpage-ig-carousel-cover-3x4.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-carousel-cover-3x4.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "feed34",
+  "cover": true
+ },
+ {
+  "svg": "social/svg/offpage-ig-carousel-slide-3x4.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-carousel-slide-3x4.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "feed34"
+ },
+ {
+  "svg": "social/svg/offpage-ig-carousel-cover-1x1.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-carousel-cover-1x1.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "feed11",
+  "cover": true
+ },
+ {
+  "svg": "social/svg/offpage-ig-carousel-slide-1x1.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-carousel-slide-1x1.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "feed11"
+ },
+ {
+  "svg": "social/svg/offpage-ig-story-9x16.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-ig-story-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "story"
+ },
+ {
+  "svg": "social/svg/offpage-yt-thumbnail-16x9.svg",
+  "renders": [
+   {
+    "out": "social/png/offpage-yt-thumbnail-16x9.png",
+    "w": 1280,
+    "opaque": true
+   }
+  ],
+  "group": "social",
+  "safe": "thumb"
+ },
+ {
+  "svg": "web/svg/offpage-og-default-1200x630.svg",
+  "renders": [
+   {
+    "out": "web/png/offpage-og-default-1200x630.png",
+    "w": 1200,
+    "opaque": true
+   }
+  ],
+  "group": "web",
+  "safe": "og",
+  "ogSite": true
+ },
+ {
+  "svg": "web/svg/offpage-og-article-1200x630.svg",
+  "renders": [
+   {
+    "out": "web/png/offpage-og-article-1200x630.png",
+    "w": 1200,
+    "opaque": true
+   }
+  ],
+  "group": "web",
+  "safe": "og"
+ },
+ {
+  "svg": "editorial/svg/offpage-weekly-cover-4x5.svg",
+  "renders": [
+   {
+    "out": "editorial/png/offpage-weekly-cover-4x5.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "editorial",
+  "safe": "feed45"
+ },
+ {
+  "svg": "video/svg/offpage-intro-frame-1-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-intro-frame-1-16x9.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "video",
+  "safe": "video"
+ },
+ {
+  "svg": "video/svg/offpage-intro-frame-2-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-intro-frame-2-16x9.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "video",
+  "safe": "video"
+ },
+ {
+  "svg": "video/svg/offpage-intro-frame-3-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-intro-frame-3-16x9.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "video",
+  "safe": "video"
+ },
+ {
+  "svg": "video/svg/offpage-outro-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-outro-16x9.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "video",
+  "safe": "video"
+ },
+ {
+  "svg": "video/svg/offpage-outro-9x16.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-outro-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "video",
+  "safe": "reel"
+ },
+ {
+  "svg": "video/svg/offpage-watermark-overlay-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-watermark-overlay-16x9.png",
+    "w": 1920
+   }
+  ],
+  "group": "video",
+  "transparent": true,
+  "safe": "video"
+ },
+ {
+  "svg": "video/svg/offpage-watermark-wordmark.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-watermark-wordmark-600.png",
+    "w": 600
+   },
+   {
+    "out": "video/png/offpage-watermark-wordmark-300.png",
+    "w": 300
+   }
+  ],
+  "group": "video",
+  "transparent": true
+ },
+ {
+  "svg": "video/svg/offpage-watermark-odot.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-watermark-odot-160.png",
+    "w": 160
+   }
+  ],
+  "group": "video",
+  "transparent": true
+ },
+ {
+  "svg": "video/svg/offpage-lower-third-title-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-lower-third-title-16x9.png",
+    "w": 1920
+   }
+  ],
+  "group": "video",
+  "transparent": true,
+  "safe": "video"
+ },
+ {
+  "svg": "video/svg/offpage-label-breaking-news.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-label-breaking-news.png",
+    "w": 852
+   }
+  ],
+  "group": "video",
+  "transparent": true
+ },
+ {
+  "svg": "video/svg/offpage-label-explainer.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-label-explainer.png",
+    "w": 622
+   }
+  ],
+  "group": "video",
+  "transparent": true
+ },
+ {
+  "svg": "video/svg/offpage-label-deep-dive.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-label-deep-dive.png",
+    "w": 622
+   }
+  ],
+  "group": "video",
+  "transparent": true
+ },
+ {
+  "svg": "video/svg/offpage-label-source.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-label-source.png",
+    "w": 1492
+   }
+  ],
+  "group": "video",
+  "transparent": true
+ },
+ {
+  "svg": "video/svg/offpage-documentary-title-card-16x9.svg",
+  "renders": [
+   {
+    "out": "video/png/offpage-documentary-title-card-16x9.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "video",
+  "safe": "video"
+ },
+ {
+  "svg": "elements/svg/offpage-torn-strip-ivory.svg",
+  "renders": [
+   {
+    "out": "elements/png/offpage-torn-strip-ivory-2000.png",
+    "w": 2000
+   }
+  ],
+  "group": "element",
+  "transparent": true
+ },
+ {
+  "svg": "elements/svg/offpage-torn-strip-signal.svg",
+  "renders": [
+   {
+    "out": "elements/png/offpage-torn-strip-signal-2000.png",
+    "w": 2000
+   }
+  ],
+  "group": "element",
+  "transparent": true
+ },
+ {
+  "svg": "elements/svg/offpage-torn-strip-ink.svg",
+  "renders": [
+   {
+    "out": "elements/png/offpage-torn-strip-ink-2000.png",
+    "w": 2000
+   }
+  ],
+  "group": "element",
+  "transparent": true
+ },
+ {
+  "svg": "elements/svg/offpage-paper-crumpled-ivory.svg",
+  "renders": [
+   {
+    "out": "elements/png/offpage-paper-crumpled-ivory-1080.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "element"
+ },
+ {
+  "svg": "elements/svg/offpage-paper-ground-ivory.svg",
+  "renders": [
+   {
+    "out": "elements/png/offpage-paper-ground-ivory-1080.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "element"
+ },
+ {
+  "svg": "elements/svg/offpage-paper-ground-ink.svg",
+  "renders": [
+   {
+    "out": "elements/png/offpage-paper-ground-ink-1080.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "element"
+ },
+ {
+  "svg": "exports/previews/svg/offpage-video-overlays-preview.svg",
+  "renders": [
+   {
+    "out": "exports/previews/offpage-video-overlays-preview.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "preview",
+  "safe": "video"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-reel-9x16.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-reel-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-story-9x16.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-story-9x16.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-feed-4x5.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-feed-4x5.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-feed-3x4.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-feed-3x4.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-feed-1x1.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-feed-1x1.png",
+    "w": 1080,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-video-16x9.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-video-16x9.png",
+    "w": 1920,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-thumbnail-16x9.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-thumbnail-16x9.png",
+    "w": 1280,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ },
+ {
+  "svg": "exports/guides/svg/offpage-guide-og-1200x630.svg",
+  "renders": [
+   {
+    "out": "exports/guides/offpage-guide-og-1200x630.png",
+    "w": 1200,
+    "opaque": true
+   }
+  ],
+  "group": "guide"
+ }
+]

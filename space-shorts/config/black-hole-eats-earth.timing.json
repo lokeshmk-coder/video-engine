@@ -1,0 +1,200 @@
+{
+  "id": "black-hole-eats-earth",
+  "fps": 30,
+  "duration": 36.4401,
+  "frames": 1093,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 3.7366
+    },
+    "explain_1": {
+      "start": 4.0866,
+      "end": 7.3838
+    },
+    "explain_2": {
+      "start": 7.6838,
+      "end": 10.7953
+    },
+    "explain_3": {
+      "start": 11.1453,
+      "end": 13.4209
+    },
+    "explain_4": {
+      "start": 13.7709,
+      "end": 15.9535
+    },
+    "payoff_1": {
+      "start": 16.4535,
+      "end": 19.7508
+    },
+    "payoff_2": {
+      "start": 20.1008,
+      "end": 24.0018
+    },
+    "payoff_3": {
+      "start": 24.3518,
+      "end": 28.2063
+    },
+    "cta_1": {
+      "start": 28.7063,
+      "end": 32.375
+    },
+    "cta_2": {
+      "start": 32.675,
+      "end": 35.7401
+    },
+    "explain": {
+      "start": 4.0866,
+      "end": 15.9535
+    },
+    "payoff": {
+      "start": 16.4535,
+      "end": 28.2063
+    },
+    "cta": {
+      "start": 28.7063,
+      "end": 35.7401
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 3.7366,
+      "dur": 3.4366,
+      "chars": 52,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 4.0866,
+      "end": 7.3838,
+      "dur": 3.2973,
+      "chars": 51,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 7.6838,
+      "end": 10.7953,
+      "dur": 3.1115,
+      "chars": 54,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 11.1453,
+      "end": 13.4209,
+      "dur": 2.2756,
+      "chars": 40,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_4",
+      "index": 4,
+      "start": 13.7709,
+      "end": 15.9535,
+      "dur": 2.1827,
+      "chars": 35,
+      "gapAfter": 0.5,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 16.4535,
+      "end": 19.7508,
+      "dur": 3.2973,
+      "chars": 54,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 20.1008,
+      "end": 24.0018,
+      "dur": 3.901,
+      "chars": 64,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_3",
+      "index": 3,
+      "start": 24.3518,
+      "end": 28.2063,
+      "dur": 3.8545,
+      "chars": 62,
+      "gapAfter": 0.5,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_1",
+      "index": 1,
+      "start": 28.7063,
+      "end": 32.375,
+      "dur": 3.6688,
+      "chars": 53,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_2",
+      "index": 2,
+      "start": 32.675,
+      "end": 35.7401,
+      "dur": 3.065,
+      "chars": 59,
+      "gapAfter": 0,
+      "tail": 0.7
+    }
+  ],
+  "voFile": "audio/black-hole-eats-earth/vo.wav",
+  "voActualDuration": 36.4401,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-02.",
+  "generatedAt": "2026-09-02T15:11:44.549Z"
+}

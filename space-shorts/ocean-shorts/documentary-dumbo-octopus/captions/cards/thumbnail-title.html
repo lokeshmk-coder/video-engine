@@ -1,0 +1,89 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&display=swap');
+
+  /* Locked one-off text ("MEET THE DUMBO OCTOPUS FAMILY") for
+     thumbnail/dumbo-documentary-thumb.jpg — the Stepping Stones
+     candidate (t=55s of stepping-stones-2021-dumbo.mp4), composited
+     separately (thumbnails aren't part of the beat/assemble pipeline).
+     Rendered via the EXISTING render-card.mjs, unmodified — canvas is
+     1920x1080 like every other card in this (already-landscape)
+     project.
+       node scripts/render-card.mjs thumbnail-title.html
+
+     TEXT: "4 OCEANS. 1 STRANGE FAMILY." (one of the brief's two
+     suggestions) was NOT used — the documentary's four sites (Arctic,
+     Gulf of Mexico, North Atlantic, SE-US coast) are only genuinely
+     TWO oceans (Arctic + Atlantic; Gulf/North Atlantic/SE-US are all
+     Atlantic-basin) — "4 oceans" would be a factual overclaim. Used
+     "MEET THE DUMBO OCTOPUS FAMILY" instead: accurate, and matches
+     this channel's "MEET THE X" thumbnail pattern from the other two
+     videos in this vertical.
+
+     PLACEMENT: verified against the actual chosen frame with a 160px
+     reference grid, not eyeballed. The octopus's body runs as a
+     diagonal band from bottom-left (tail) to upper-right (head/fins,
+     eye at approx (1225,305)) — the only genuinely clear block is
+     top-left, roughly x:0-950 y:0-320. Banner confined to that corner
+     as a soft radial glow (same brand-glow motif as the other two
+     videos' thumbnails), nowhere near the eye or fins.
+
+     CONTRAST CHECK (WCAG relative-luminance formula, computed — same
+     numbers as both prior videos' thumbnails, same two colors on the
+     same teal): paper (#F7F5F0) on teal (#0F6E8C) = 5.31:1 — passes AA.
+     Orange (#F2994A) on teal = 2.60:1 — under the AA large-text floor
+     (3:1); same dark-ink stroke fix recovers edge definition without
+     changing the locked hex. */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1920px; height: 1080px;
+    background: transparent; /* composited over the still separately */
+  }
+
+  .banner {
+    position: absolute;
+    left: 0; top: 0;
+    width: 950px; height: 620px;
+    background: radial-gradient(ellipse 780px 620px at 0% 0%, #0F6E8C 0%, #0F6E8C 45%, rgba(15, 110, 140, 0.82) 62%, rgba(15, 110, 140, 0) 82%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0 0 90px 64px;
+  }
+
+  .headline {
+    font-family: 'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 82px;
+    line-height: 1.12;
+    letter-spacing: 0.005em;
+    text-align: left;
+  }
+
+  .headline .paper {
+    color: #F7F5F0;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+  }
+
+  .headline .orange {
+    color: #F2994A;
+    -webkit-text-stroke: 2.5px rgba(30, 41, 59, 0.6);
+    paint-order: stroke fill;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.55), 0 0 2px rgba(30, 41, 59, 0.5);
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="headline">
+      <span class="paper">MEET THE DUMBO</span><br>
+      <span class="orange">OCTOPUS FAMILY</span>
+    </div>
+  </div>
+</body>
+</html>

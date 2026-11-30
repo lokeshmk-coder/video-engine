@@ -1,0 +1,135 @@
+{
+ "reel": "now-daily-brief-001",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/now-daily-brief-001/timing.json",
+  "sha256": "cc1c79364f8071232738f6414d085161aaeb4491ebe4c81de077530393ecc29c",
+  "spokenEnd": 62.546
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 63,
+ "end": 64.5,
+ "outroSeconds": 1.5,
+ "arrangement": {
+  "file": "music/arrangements/now-daily-brief-001.json",
+  "sha256": "0652778bb353c99afd4741d9934a7f62130038b07441536850bce43a682d38be",
+  "sections": [
+   {
+    "label": "Opening - pulse starts on the title",
+    "type": "opening",
+    "startBar": 1,
+    "bars": 1,
+    "from": 0,
+    "to": 3,
+    "chords": "i"
+   },
+   {
+    "label": "01 India - steady pulse",
+    "type": "india",
+    "startBar": 2,
+    "bars": 4,
+    "from": 3,
+    "to": 15,
+    "chords": "i i VI VII"
+   },
+   {
+    "label": "02 Business - pad warms",
+    "type": "business",
+    "startBar": 6,
+    "bars": 5,
+    "from": 15,
+    "to": 30,
+    "chords": "VI VII i i"
+   },
+   {
+    "label": "03 Economy - restrained lift, one note on 7.9",
+    "type": "economy",
+    "startBar": 11,
+    "bars": 3,
+    "from": 30,
+    "to": 39,
+    "chords": "III VII i VI"
+   },
+   {
+    "label": "04 World - thinner and darker, no rhythm accent",
+    "type": "world",
+    "startBar": 14,
+    "bars": 4,
+    "from": 39,
+    "to": 51,
+    "chords": "i VI"
+   },
+   {
+    "label": "05 Sports - movement returns",
+    "type": "sports",
+    "startBar": 18,
+    "bars": 3,
+    "from": 51,
+    "to": 60,
+    "chords": "VI VII i"
+   },
+   {
+    "label": "Closing - the pulse stops, the pad resolves on i",
+    "type": "closing",
+    "startBar": 21,
+    "bars": 1,
+    "from": 60,
+    "to": 63,
+    "chords": "VII i"
+   },
+   {
+    "label": "OFFPAGE signature - D A D' A' on felt piano and bell over the tonic",
+    "type": "outro",
+    "startBar": 22,
+    "bars": 1,
+    "from": 63,
+    "to": 66,
+    "chords": "i"
+   }
+  ],
+  "accents": [
+   {
+    "section": "03 Economy - restrained lift, one note on 7.9",
+    "cue": [
+     "L7",
+     "7.9"
+    ],
+    "word": 29.793,
+    "at": 30,
+    "position": "11:1",
+    "part": "chords"
+   }
+  ]
+ },
+ "sections": {
+  "opening": 1,
+  "india": 4,
+  "business": 5,
+  "economy": 3,
+  "world": 4,
+  "sports": 3,
+  "closing": 1,
+  "outro": 1
+ },
+ "hitBar": 22,
+ "hitBeat": 1,
+ "seed": 1,
+ "preset": "reel/music/presets/now-ambient-now-daily-brief-001-alistair.toml",
+ "presetSha256": "346ddbe688cc89545de10b780448f4359e5c313886c4fb20ba3024cdbf4702e1",
+ "engine": "02b5535",
+ "renders": {
+  "ambient": {
+   "wav": "reel/music/renders/now-daily-brief-001/alistair/now-ambient-now-daily-brief-001-alistair-s1/now-ambient-now-daily-brief-001-alistair-s1-ambient-sample-free.wav",
+   "sha256": "7fa0b098dc1fc93245cfeefa9fd0add65bf4845ffcc32b3105c567ee139c600b",
+   "analysis": [
+    "-14.0 LUFS, true peak -7.0 dBTP, 66.0 s",
+    "63.00 s OFFPAGE signature - D A D' A' on felt piano and bell over the tonic  -13.0 LUFS  centroid   309/  838 Hz  low  69%  1-4k  2.8%  >4k 0.06%",
+    "hit 63.00 s: logo hit",
+    "PASS integrated loudness: -14.0 (target -14.0)",
+    "PASS true peak: -7.0 (target -2.0)",
+    "MISS phone loudness loss: 6.26 (target <= 4.0)"
+   ]
+  }
+ }
+}

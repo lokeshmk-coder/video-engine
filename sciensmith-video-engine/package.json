@@ -1,0 +1,28 @@
+{
+  "name": "sciensmith-video-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Programmatic video engine for Sciensmith science explainer videos (React + Remotion + TypeScript).",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render HowElectricityFlows out/electricity-demo.mp4",
+    "upgrade": "remotion upgrade",
+    "lint": "tsc -noEmit",
+    "narrate": "node scripts/generate-narration.mjs",
+    "scene-plan": "node scripts/generate-scene-plan.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.516",
+    "@remotion/google-fonts": "4.0.516",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.516"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "music-metadata": "^11.15.0",
+    "typescript": "5.5.4"
+  }
+}

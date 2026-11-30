@@ -1,0 +1,58 @@
+[
+ {
+  "line": "L1",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Imagine waking up to find parts of the internet have stopped working. No messages, no payments, no feeds."
+ },
+ {
+  "line": "L2",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "But the internet isn't one giant machine. It's a network of networks, tens of thousands of them run by different companies and countries agreeing to pass data to one another"
+ },
+ {
+  "line": "L3",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "That data travels as pulses of light through cables, many of them on the sea floor. Together, they carry almost all the traffic between continents."
+ },
+ {
+  "line": "L4",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "When you type a website's name, a system called DNS looks up its numeric address. If DNS fails, a site can be running perfectly and still be impossible to find"
+ },
+ {
+  "line": "L5",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Networks also announce how to reach them using a protocol called BGP. In October 2021, a faulty configuration change cut Facebook's network off from the rest of the internet. Facebook, Instagram, and WhatsApp disappeared for about six hours"
+ },
+ {
+  "line": "L6",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Physical damage works differently. When undersea cables are cut, traffic is rerouted along longer paths, and whole regions can slow down"
+ },
+ {
+  "line": "L7",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "That's why the internet almost never fails everywhere at once. It was designed to route around damage, and most outages are local, partial, and temporary."
+ },
+ {
+  "line": "L8",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "The internet doesn't really go down. Parts of it do, and now you know which parts"
+ }
+]

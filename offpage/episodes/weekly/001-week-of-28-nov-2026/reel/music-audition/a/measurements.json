@@ -1,0 +1,148 @@
+{
+ "concept": "A",
+ "title": "Understated cinematic documentary",
+ "frozenNarrationSha256": "b7e5e7694e2b537b610c1880866de1b397b9c18e8420467e4028a02127c46f12",
+ "musicRenderSha256": "24907cc8218d329d0364a752d12aeb7cc20003b01faba3cd5b2abf67b8140823",
+ "settings": {
+  "bedUnderVoiceDuringSpeechDb": 20,
+  "duckDb": 4,
+  "speechBandCutDb": 4,
+  "speechBandCutHz": 2800,
+  "speechBandCutQ": 0.9,
+  "mergeGapS": 0.6,
+  "rampS": 0.12,
+  "wordPadS": 0.08,
+  "bedStaticGainDb": -25.69,
+  "listeningLevelLufs": -21,
+  "voiceProcessing": "none (one overall gain per excerpt; no EQ, compression or limiting)",
+  "sfxLevel": "loudest SFX peak 18 dB below the voice's speech loudness"
+ },
+ "sfx": [
+  {
+   "t": 0.02,
+   "what": "opening: soft low thump (58 Hz glide, 0.45 s) + paper tick"
+  },
+  {
+   "t": 5.168,
+   "what": "paper slide (transition into nepal)"
+  },
+  {
+   "t": 31.835,
+   "what": "paper slide (transition into equipment)"
+  },
+  {
+   "t": 49.335,
+   "what": "paper slide (transition into rbi)"
+  },
+  {
+   "t": 77.252,
+   "what": "paper slide (transition into cop31)"
+  },
+  {
+   "t": 95.377,
+   "what": "paper slide (transition into eu)"
+  },
+  {
+   "t": 121.002,
+   "what": "paper slide (transition into close)"
+  },
+  {
+   "t": 127.48,
+   "what": "paper tick with the closing signature"
+  }
+ ],
+ "levels": {
+  "mix-open": {
+   "window": [
+    0,
+    36.667
+   ],
+   "gainAppliedDb": 2.1,
+   "integratedLufs": -21,
+   "lra": 1.8,
+   "truePeakDbtp": -4.8,
+   "peakToLoudnessDb": 16.2,
+   "limitingNeededFor_-14LUFS_dB": 4.2,
+   "limitingNeededFor_-16LUFS_dB": 2.2
+  },
+  "music-open": {
+   "window": [
+    0,
+    36.667
+   ],
+   "gainAppliedDb": -7.3,
+   "integratedLufs": -21,
+   "lra": 1.4,
+   "truePeakDbtp": -14.1,
+   "peakToLoudnessDb": 6.9,
+   "limitingNeededFor_-14LUFS_dB": 0,
+   "limitingNeededFor_-16LUFS_dB": 0
+  },
+  "mix-close": {
+   "window": [
+    106.667,
+    129.7
+   ],
+   "gainAppliedDb": 2.2,
+   "integratedLufs": -21,
+   "lra": 8.1,
+   "truePeakDbtp": -3.9,
+   "peakToLoudnessDb": 17.1,
+   "limitingNeededFor_-14LUFS_dB": 5.1,
+   "limitingNeededFor_-16LUFS_dB": 3.1
+  },
+  "music-close": {
+   "window": [
+    106.667,
+    129.7
+   ],
+   "gainAppliedDb": -7.4,
+   "integratedLufs": -21,
+   "lra": 2.6,
+   "truePeakDbtp": -14.2,
+   "peakToLoudnessDb": 6.8,
+   "limitingNeededFor_-14LUFS_dB": 0,
+   "limitingNeededFor_-16LUFS_dB": 0
+  }
+ },
+ "intelligibility": {
+  "open": {
+   "voiceOverBedDuringSpeechDb_K": 19.6,
+   "speechBand1to4kHzVoiceOverBedDb": 34.7,
+   "phoneSpeakerSim300to7kHzVoiceOverBedDb": 23.3,
+   "bedStereoCorrelation": 0.832,
+   "bedMonoSumChangeDb": -0.63,
+   "mixMonoSumChangeDb": -0.01,
+   "speechSeconds": 35.7,
+   "stt_mix": {
+    "scriptWords": 82,
+    "recovered": 82,
+    "recallPct": 100
+   },
+   "stt_phone": {
+    "scriptWords": 82,
+    "recovered": 82,
+    "recallPct": 100
+   }
+  },
+  "close": {
+   "voiceOverBedDuringSpeechDb_K": 19.6,
+   "speechBand1to4kHzVoiceOverBedDb": 39.6,
+   "phoneSpeakerSim300to7kHzVoiceOverBedDb": 23.9,
+   "bedStereoCorrelation": 0.826,
+   "bedMonoSumChangeDb": -0.6,
+   "mixMonoSumChangeDb": -0.01,
+   "speechSeconds": 18.8,
+   "stt_mix": {
+    "scriptWords": 44,
+    "recovered": 44,
+    "recallPct": 100
+   },
+   "stt_phone": {
+    "scriptWords": 44,
+    "recovered": 44,
+    "recallPct": 100
+   }
+  }
+ }
+}

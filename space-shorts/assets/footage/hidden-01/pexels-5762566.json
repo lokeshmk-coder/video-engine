@@ -1,0 +1,27 @@
+{
+  "key": "pexels:5762566",
+  "source": "pexels",
+  "kind": "video",
+  "id": 5762566,
+  "sourceUrl": "https://www.pexels.com/video/automated-teller-machines-5762566/",
+  "downloadUrl": "https://videos.pexels.com/video-files/5762566/5762566-hd_1366_586_30fps.mp4",
+  "author": "Please donation",
+  "authorUrl": "https://www.pexels.com/@life",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1366,
+  "height": 586,
+  "fps": 29.97,
+  "duration": 8.68,
+  "searchQueries": [
+    "D: atm night city",
+    "D: atm street night",
+    "D: atm machine",
+    "D: automated teller machine",
+    "D: street atm night"
+  ],
+  "shot": "D",
+  "file": "assets/footage/hidden-01/pexels-5762566.mp4",
+  "sha256": "d4fdcb0641b75d4bab30267b1102dca9a09f7535c388c7738399010beac43ab6",
+  "downloaded": "2026-11-05"
+}

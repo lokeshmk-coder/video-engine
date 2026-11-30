@@ -1,0 +1,62 @@
+[
+ {
+  "slide": 1,
+  "title": "Breaking",
+  "headlinePx": 72,
+  "clearance": 103,
+  "photo": "hero cutout + stands",
+  "safeAreaViolations": 0,
+  "textOverlaps": 0,
+  "minTextPx": 15
+ },
+ {
+  "slide": 2,
+  "title": "What happened",
+  "headlinePx": 124,
+  "clearance": 50,
+  "photo": "pitch",
+  "safeAreaViolations": 0,
+  "textOverlaps": 0,
+  "minTextPx": 15
+ },
+ {
+  "slide": 3,
+  "title": "Why",
+  "headlinePx": 104,
+  "clearance": 32,
+  "photo": "bowling cutout + stands",
+  "safeAreaViolations": 0,
+  "textOverlaps": 0,
+  "minTextPx": 15
+ },
+ {
+  "slide": 4,
+  "title": "Journey",
+  "headlinePx": 104,
+  "clearance": 10,
+  "photo": "batting cutout",
+  "safeAreaViolations": 0,
+  "textOverlaps": 0,
+  "minTextPx": 15
+ },
+ {
+  "slide": 5,
+  "title": "Next",
+  "headlinePx": 112,
+  "clearance": 76,
+  "photo": "mcg card + stands",
+  "safeAreaViolations": 0,
+  "textOverlaps": 0,
+  "minTextPx": 15
+ },
+ {
+  "slide": 6,
+  "title": "Beyond cricket",
+  "headlinePx": 118,
+  "clearance": 24,
+  "photo": "pitch strip",
+  "safeAreaViolations": 0,
+  "textOverlaps": 0,
+  "minTextPx": 15
+ }
+]

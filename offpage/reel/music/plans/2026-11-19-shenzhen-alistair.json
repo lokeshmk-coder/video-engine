@@ -1,0 +1,39 @@
+{
+ "reel": "2026-11-19-shenzhen",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/2026-11-19-shenzhen/timing.json",
+  "sha256": "41d885d1879154a7a2f393f9331888666ff8c1cb12485b8184d09921800ad7a7",
+  "spokenEnd": 28.578
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 29.25,
+ "end": 30.766666666666666,
+ "outroSeconds": 1.517,
+ "sections": {
+  "pulse": 4,
+  "build": 5,
+  "rise": 1,
+  "tail": 1
+ },
+ "hitBar": 10,
+ "hitBeat": 4,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-2026-11-19-shenzhen-alistair.toml",
+ "presetSha256": "86446568830449fbd101b5f8899f8ca7aac64ed06fb49590b9406f5c646eb340",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/2026-11-19-shenzhen/alistair/now-tension-2026-11-19-shenzhen-alistair-s1/now-tension-2026-11-19-shenzhen-alistair-s1-pulse-sample-free.wav",
+   "sha256": "dcb52cbc301cc4836771a94c4816743282581b5cf956620d5a823f992b6000fe",
+   "analysis": [
+    "-14.0 LUFS, true peak -2.03 dBTP, 33.0 s",
+    "hit 29.25 s: logo hit",
+    "PASS integrated loudness: -14.0 (target -14.0)",
+    "PASS true peak: -2.03 (target -2.0)",
+    "MISS phone loudness loss: 4.05 (target <= 4.0)"
+   ]
+  }
+ }
+}

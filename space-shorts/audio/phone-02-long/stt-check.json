@@ -1,0 +1,334 @@
+[
+ {
+  "beat": "p1",
+  "take": 1,
+  "stt": "You scan a QR code, type four digits, and two seconds later, the speaker at the chai shop says, \"20 rupees received.\"",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "four two twenty",
+  "numbersHeard": "four two 20",
+  "numbersOk": false
+ },
+ {
+  "beat": "p2",
+  "take": 1,
+  "stt": "In those two seconds, your ₹20 passed through four different organizations, crossed the city as light, and got checked, debited, and credited. Today, we'll freeze those two seconds and follow your money all the way, and by the end, you'll know why some payments fail, what happens to your money when they do, and the one rule that keeps scammers away from your account",
+  "wordsOk": false,
+  "diff": [
+   "#4: \"rupees\" vs \"passed\"",
+   "#5: \"passed\" vs \"through\"",
+   "#6: \"through\" vs \"different\"",
+   "#7: \"different\" vs \"organisations\"",
+   "#8: \"organisations\" vs \"crossed\""
+  ],
+  "numbersScript": "two twenty four two one",
+  "numbersHeard": "two 20 four two one",
+  "numbersOk": false
+ },
+ {
+  "beat": "p3",
+  "take": 1,
+  "stt": "It starts with that black and white square. A QR code isn't a picture. It's text written in a pattern your camera can read. Scan a shop's UPI code, and that text says something like, \"Pay Murugan.t@bank. Name, Murugan Tea Stall.\"",
+  "wordsOk": false,
+  "diff": [
+   "#37: \"dot\" vs \"t\"",
+   "#38: \"tea\" vs \"bank\"",
+   "#39: \"at\" vs \"name\"",
+   "#40: \"bank\" vs \"murugan\"",
+   "#41: \"name\" vs \"tea\""
+  ],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p4",
+  "take": 1,
+  "stt": "That's the shopkeeper's UPI ID. Think of it as an address, not an account number. His account number and bank details stay hidden. The ID only points to them. That's the first clever idea in UPI. You can pay anyone without knowing anything private about them.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p5",
+  "take": 1,
+  "stt": "Then you type your UPI pin. This is the most important moment of the whole journey",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p6",
+  "take": 1,
+  "stt": "Your PIN never travels as plain numbers. Before it leaves your phone, it's encrypted by a secure module built by NPCI, the organization that runs UPI. The payment app you're using can't read it. The networks in between can't read it. Only one place in the world can unlock it, your own bank",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "p7",
+  "take": 1,
+  "stt": "Keep that in mind. It'll matter later",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p8",
+  "take": 1,
+  "stt": "Now your request leaves the phone. It goes out as radio waves to a mobile tower, usually just a few hundred meters away. At the tower, it becomes pulses of light and races through fiber optic cable, glass strands thinner than a hair across the city",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "hundred",
+  "numbersHeard": "hundred",
+  "numbersOk": true
+ },
+ {
+  "beat": "p9",
+  "take": 1,
+  "stt": "Its first stop is your payment app's bank. Every UPI app works through a partner bank. That bank checks that the request is properly formed and comes from your registered phone, then sends it on to the heart of the system",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p10",
+  "take": 1,
+  "stt": "That heart is NPCI's central switch. NPCI, the National Payments Corporation of India, isn't a bank, and it doesn't hold anyone's money. It was set up by the Reserve Bank and India's banks as a not-for-profit to run the rails that money moves on",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p11",
+  "take": 1,
+  "stt": "Its switch is like a giant traffic junction. Requests from every app and every bank in the country pour into it, and each one has to be routed correctly.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "p12",
+  "take": 1,
+  "stt": "First, it looks up the shopkeeper's UPI ID in a directory and finds out which bank he uses. Now it knows both ends of the journey, your bank and his",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p13",
+  "take": 1,
+  "stt": "Here's where the order matters. The switch doesn't touch the shopkeeper's account yet. First, it goes to your bank and asks two questions: Is this really you? And do you have twenty rupees?",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "two twenty",
+  "numbersHeard": "two twenty",
+  "numbersOk": true
+ },
+ {
+  "beat": "p14",
+  "take": 1,
+  "stt": "Your bank unlocks your PIN, the only place that can, and checks it. It checks your balance, then it takes out 20 rupees",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "twenty",
+  "numbersHeard": "20",
+  "numbersOk": false
+ },
+ {
+  "beat": "p15",
+  "take": 1,
+  "stt": "Only after your bank confirms the debit does the switch go to the shopkeeper's bank and say, \"Add 20 rupees.\"",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "twenty",
+  "numbersHeard": "20",
+  "numbersOk": false
+ },
+ {
+  "beat": "p16",
+  "take": 1,
+  "stt": "Debit first, credit second. That order means money is never added on one side before it's actually taken from the other",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "p17",
+  "take": 1,
+  "stt": "Now, the confirmation races back along the same path. Your phone shows payment successful",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p18",
+  "take": 1,
+  "stt": "And the little speaker on the counter, it has its own SIM card. A message reaches it over the mobile network, and it reads it out loud",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p18b",
+  "take": "soundbox",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "twenty",
+  "numbersHeard": "twenty",
+  "numbersOk": true,
+  "stt": "Twenty rupees received"
+ },
+ {
+  "beat": "p19",
+  "take": 3,
+  "stt": "That's the whole journey. Phone, tower, fiber, your app's bank, NPCI's switch, your bank, the shop's bank, and back in about two seconds",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "two",
+  "numbersHeard": "two",
+  "numbersOk": true
+ },
+ {
+  "beat": "p20",
+  "take": 1,
+  "stt": "But sometimes it doesn't work. You've probably seen it, money cut from your account, but the shop never got it",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p21",
+  "take": 1,
+  "stt": "Remember the order: debit first, credit second. A failure in between is exactly when this happens. Your bank took the money out, but the credit on the other side failed or timed out",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p22",
+  "take": 1,
+  "stt": "Your money isn't lost. It's stuck in the middle, and the rules say it has to come back. Under the Reserve Bank's rules, a failed UPI payment like this must be reversed automatically by the next day. If it isn't, the bank has to pay you one hundred rupees for every extra day of delay.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one hundred",
+  "numbersHeard": "one hundred",
+  "numbersOk": true
+ },
+ {
+  "beat": "p23",
+  "take": 1,
+  "stt": "So if it happens, don't panic. If the shop didn't get the money, you may need to pay again. But the first twenty rupees will come back to you. Check the status in your app, and if it hasn't returned by the next day, raise a complaint right there in the app",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "twenty",
+  "numbersHeard": "twenty",
+  "numbersOk": true
+ },
+ {
+  "beat": "p24",
+  "take": 1,
+  "stt": "Now back to the PIN. Remember, it only unlocks your bank to take money out",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p25",
+  "take": 1,
+  "stt": "That gives you one simple rule. You never need to enter your UPI PIN to receive money. Never. If anyone asks you to enter your PIN or scan a QR code so they can send you money, a refund, a prize, or cashback, it's a scam. Entering your PIN sends money from your account",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "p26",
+  "take": 1,
+  "stt": "This trick was so common that in October 2025, NPCI shut down person-to-person collect requests, the feature scammers used to send fake payment requests",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "2025",
+  "numbersHeard": "2025",
+  "numbersOk": true
+ },
+ {
+  "beat": "p27",
+  "take": 4,
+  "stt": "Pin means paying always",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "p28",
+  "take": 1,
+  "stt": "And this happens at an unbelievable scale. In September 2026, India made more than eight hundred million UPI payments every single day. That's over nine thousand every second, each one making that same journey.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "2026 eight hundred million nine thousand one",
+  "numbersHeard": "2026 eight hundred million nine thousand one",
+  "numbersOk": true
+ },
+ {
+  "beat": "p29",
+  "take": 1,
+  "stt": "In its first year, 2016 to 2017, UPI handled under two crore payments in total. Today, it handles that many in about half an hour.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "2016 2017 two crore",
+  "numbersHeard": "2016 2017 two crore",
+  "numbersOk": true
+ },
+ {
+  "beat": "p30",
+  "take": 1,
+  "stt": "So the next time you pay twenty rupees for chai, remember, your money just crossed the city as light, passed through a giant switch, got checked by your bank, and landed in the shop's account, all before you put your phone back in your pocket.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "twenty",
+  "numbersHeard": "twenty",
+  "numbersOk": true
+ },
+ {
+  "beat": "p31",
+  "take": 1,
+  "stt": "There's a whole world inside your phone. Subscribe and we'll open up the next part of it",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ }
+]

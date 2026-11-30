@@ -1,0 +1,94 @@
+{
+ "subtitles": {
+  "chunks": 44,
+  "textMatchesScript": true,
+  "shortestSeconds": 0.58,
+  "longestChars": 30,
+  "overlaps": 0
+ },
+ "stt": {
+  "heard": "Five stories, one minute. Here's what matters today. India's Supreme Court has put banks on a 48-hour deadline to release frozen cyber fraud funds once an authorized refund order reaches them. Banks delaying release must explain why in writing. A major Tata Group development. Tata Sons board has approved a plan to move towards a potential stock market listing, despite opposition from Noel Tata. Legal proceedings could still affect the outcome. India's economy grew 7.9% between July and September, beating market expectations. Manufacturing, consumer spending, and investment helped drive the expansion. Congo's Ebola outbreak has crossed 6,000 reported deaths. Violence against healthcare workers and misinformation are making the response even harder. And in cricket, South African all-rounder Marco Jansen has announced his immediate retirement from the IPL, choosing to prioritize his well-being and international commitments. Five stories, one world. Stay informed. [music]",
+  "soundTags": [
+   "[music]"
+  ],
+  "wordsOk": false,
+  "diff": [
+   "#24: \"authorised\" vs \"authorized\"",
+   "#72: \"percent\" vs \"between\"",
+   "#73: \"between\" vs \"july\"",
+   "#74: \"july\" vs \"and\"",
+   "#75: \"and\" vs \"september\""
+  ]
+ },
+ "black": [],
+ "freezes": [],
+ "sheets": 22,
+ "cover": {
+  "seconds": 3.73,
+  "frame": 112,
+  "gridCrops": [
+   "4:5 (1080x1350)",
+   "3:4 (1080x1440)"
+  ]
+ },
+ "audio": {
+  "mix": {
+   "integrated": -14,
+   "lra": 2.8,
+   "truePeak": -2,
+   "loudnormSecondPass": "dynamic"
+  },
+  "bedUnderVoiceDb": [
+   {
+    "line": "L1",
+    "db": 21
+   },
+   {
+    "line": "L2",
+    "db": 21
+   },
+   {
+    "line": "L3",
+    "db": 21
+   },
+   {
+    "line": "L4",
+    "db": 21
+   },
+   {
+    "line": "L5",
+    "db": 21
+   },
+   {
+    "line": "L6",
+    "db": 21
+   },
+   {
+    "line": "L7",
+    "db": 21
+   },
+   {
+    "line": "L8",
+    "db": 21
+   },
+   {
+    "line": "L9",
+    "db": 21
+   },
+   {
+    "line": "L10",
+    "db": 21
+   },
+   {
+    "line": "L11",
+    "db": 21
+   },
+   {
+    "line": "L12",
+    "db": 21
+   }
+  ],
+  "minBedUnderVoiceDb": 21,
+  "target": 18
+ }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "what-happens-if-you-fall-into-a-black-hole",
+  "fps": 30,
+  "duration": 43.031,
+  "frames": 1291,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 4.3867
+    },
+    "explain_1": {
+      "start": 4.7367,
+      "end": 8.5448
+    },
+    "explain_2": {
+      "start": 8.8448,
+      "end": 13.0709
+    },
+    "explain_3": {
+      "start": 13.4709,
+      "end": 16.3501
+    },
+    "explain_4": {
+      "start": 16.6501,
+      "end": 20.7369
+    },
+    "payoff_1": {
+      "start": 21.1869,
+      "end": 24.577
+    },
+    "payoff_2": {
+      "start": 24.927,
+      "end": 30.2676
+    },
+    "payoff_3": {
+      "start": 30.6176,
+      "end": 35.5403
+    },
+    "cta_1": {
+      "start": 35.9403,
+      "end": 38.866
+    },
+    "cta_2": {
+      "start": 39.166,
+      "end": 42.231
+    },
+    "explain": {
+      "start": 4.7367,
+      "end": 20.7369
+    },
+    "payoff": {
+      "start": 21.1869,
+      "end": 35.5403
+    },
+    "cta": {
+      "start": 35.9403,
+      "end": 42.231
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 4.3867,
+      "dur": 4.0867,
+      "chars": 64,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 4.7367,
+      "end": 8.5448,
+      "dur": 3.8081,
+      "chars": 69,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 8.8448,
+      "end": 13.0709,
+      "dur": 4.226,
+      "chars": 66,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 13.4709,
+      "end": 16.3501,
+      "dur": 2.8793,
+      "chars": 49,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_4",
+      "index": 4,
+      "start": 16.6501,
+      "end": 20.7369,
+      "dur": 4.0867,
+      "chars": 65,
+      "gapAfter": 0.45,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 21.1869,
+      "end": 24.577,
+      "dur": 3.3901,
+      "chars": 59,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 24.927,
+      "end": 30.2676,
+      "dur": 5.3406,
+      "chars": 70,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_3",
+      "index": 3,
+      "start": 30.6176,
+      "end": 35.5403,
+      "dur": 4.9226,
+      "chars": 70,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_1",
+      "index": 1,
+      "start": 35.9403,
+      "end": 38.866,
+      "dur": 2.9257,
+      "chars": 46,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_2",
+      "index": 2,
+      "start": 39.166,
+      "end": 42.231,
+      "dur": 3.065,
+      "chars": 52,
+      "gapAfter": 0,
+      "tail": 0.8
+    }
+  ],
+  "voFile": "audio/what-happens-if-you-fall-into-a-black-hole/vo.wav",
+  "voActualDuration": 43.031,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-03.",
+  "generatedAt": "2026-09-03T16:02:10.267Z"
+}

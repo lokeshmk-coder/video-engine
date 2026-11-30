@@ -1,0 +1,146 @@
+# OFFPAGE NOW tension bed: the fixed part of the cue (sound, key, tempo, rhythms, mix, palettes).
+# scripts/fit-music.mjs appends [[sections]] and [reel] sized to a narration timing, and writes
+# the result next to mass_bgm.toml (the engine resolves "extends" in the preset's own folder).
+# Derived from offpage-shenzhen-tension.toml (the 18 s music-only cue, kept for the record).
+schema = 1
+extends = "mass_bgm"
+name = "now-tension-now-004-ai-borrowed-money-alistair"
+description = "OFFPAGE NOW bed: restrained tension under narration, one decisive hit on the outro (80 BPM; length fitted to the narration)."
+
+[tempo]
+range = [80, 80]
+feel = "straight"
+
+[key]
+mode = "hanumatodi"          # phrygian: the flat 2nd gives the unresolved, watchful colour
+tonics = ["D"]
+transpose = [0]
+transpose_weights = [1.0]
+
+[rhythms.clock]              # a quiet tick on the eighths, the rim on the off-beat of 2 and 4
+hat = "x.o.x.o.x.o.x.o."
+thavil = "......o.......o."
+
+[rhythms.clock_dense]        # the build: sixteenth ticks, accents on the beats
+hat = "X.x.X.x.X.x.X.xx"
+thavil = "....x.......x.o."
+
+[mix]
+lufs = -14.0
+true_peak_db = -2.0          # headroom for AAC: a -1.0 dBTP master measured -0.1 dBTP after encoding
+highpass_hz = 35
+section_gain_db = { intro = -2.0, build = 0.0, rise = 1.0 }
+sidechain = { trigger = "kit", notes = [36], depth_db = 0.0, release = 0.16 }
+eq = [{ hz = 2800, db = 3.5, q = 0.8 }, { hz = 9000, db = 2.0, q = 0.7 }]   # presence for phone speakers
+end_after_seconds = 0.0      # the engine ends with the last bar; the mix trims to the reel length
+end_fade_seconds = 0.4       # ... the hit's ring fading over the last 0.4 s
+
+[mix.targets]
+lufs = -14.0
+true_peak_db = -2.0
+max_phone_loss_db = 4.0      # most Reels are heard on a phone speaker
+
+# Shared levels (all candidates)
+[mix.tracks.drone]
+highpass_hz = 70
+presence = { hz = 1800, db = 3.0, q = 0.8 }
+
+[mix.tracks.bass808]
+gain_db = -5
+
+[mix.tracks.hats]
+gain_db = 2
+sweep = { section = "rise", from_hz = 2500 }
+
+[mix.tracks.thappu]
+gain_db = -2
+
+# ---- Candidates: same notes and timing; palettes change only instruments and levels ----
+# A "clock"   the tick leads; strings stay underneath
+[palettes.clock.mix.tracks.hats]
+gain_db = 4
+lowpass_hz = 9000
+[palettes.clock.mix.tracks.bass808]
+gain_db = -13
+[palettes.clock.mix.tracks.ostinato]
+gain_db = -8
+[palettes.clock.mix.tracks.strings]
+gain_db = -8
+
+# B "strings" the low-string figure and the rising b2 tension lead; the tick sits back
+[palettes.strings.mix.tracks.ostinato]
+gain_db = -1
+presence = { hz = 2200, db = 4.0, q = 0.9 }
+swell = { attack_ms = 180, depth_db = 6 }
+[palettes.strings.mix.tracks.strings]
+gain_db = -2
+presence = { hz = 2500, db = 3.0, q = 0.9 }
+[palettes.strings.mix.tracks.hats]
+gain_db = -1
+
+# C "pulse"   darker: drone and taiko forward, strings and tick restrained
+[palettes.pulse.mix.tracks.drone]
+gain_db = -2
+sound = [{ patch = "drone" }, { patch = "low_strings", gain_db = -1 }]
+presence = { hz = 1600, db = 6.0, q = 0.8 }
+[palettes.pulse.mix.tracks.bass808]
+gain_db = -14
+[palettes.pulse.mix.tracks.taiko]
+gain_db = -2
+[palettes.pulse.mix.tracks.hats]
+gain_db = 0
+[palettes.pulse.mix.tracks.ostinato]
+gain_db = -6
+
+# ---- fitted by scripts/fit-music.mjs to reel/narration/final/now-004-ai-borrowed-money/timing.json ----
+# narration ends 67.00 s; hit 67.50 s (bar 23 beat 3); reel ends 69.000 s
+[[sections]]
+type = "intro"
+label = "Pulse"
+bars = 7
+energy = 0.2
+chords = "i"
+layers = [
+  { part = "sub_boom", at = ["1:1"], beats = 7, level = 112, mark = "open" },
+  { part = "drone", degrees = [0, 4], octave = 3, level = 64 },
+  { part = "pattern", rhythm = "clock" },
+]
+
+[[sections]]
+type = "build"
+label = "Build"
+bars = 15
+energy = 0.5
+chords = "i i II i"
+layers = [
+  { part = "hits", voice = "taiko", at = ["1:1"], level = 96, mark = "build" },
+  { part = "drone", degrees = [0, 4], octave = 3, level = 70 },
+  { part = "ostinato", octave = 3 },
+  { part = "tension", notes = ["b2"], every = 2, octave = 4, from = 55, to = 80 },
+  { part = "pattern", rhythm = "clock_dense" },
+]
+
+[[sections]]
+type = "rise"
+label = "Rise"
+bars = 1
+energy = 0.85
+chords = "II i"
+gap = { beats = 2, keep = ["fx", "taiko", "bass808", "kit"] }
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 74 },
+  { part = "ostinato", octave = 3 },
+  { part = "tension", notes = ["b2", "7"], every = 1, octave = 4, from = 80, to = 100 },
+  { part = "pattern", rhythm = "clock_dense" },
+  { part = "riser", octave = 4, from = 55, to = 112, stop_beats = 2 },
+  { part = "fx", reverse_end = ["1:3"], reverse_beats = 4, level = 96 },
+  { part = "fx", impact_at = ["1:3"], level = 118, mark = "logo hit" },
+  { part = "hits", voice = "taiko", at = ["1:3"], level = 120 },
+  { part = "hits", voice = "crash", at = ["1:3"], level = 92 },
+  { part = "sub_boom", at = ["1:3"], beats = 2, level = 124 },
+]
+
+[reel]
+from_bar = 1
+to_bar = 23
+tail_bars = 0

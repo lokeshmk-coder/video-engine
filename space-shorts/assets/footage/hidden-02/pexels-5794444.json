@@ -1,0 +1,29 @@
+{
+  "key": "pexels:5794444",
+  "source": "pexels",
+  "kind": "video",
+  "id": 5794444,
+  "sourceUrl": "https://www.pexels.com/video/a-person-holding-an-electronic-device-5794444/",
+  "downloadUrl": "https://videos.pexels.com/video-files/5794444/5794444-uhd_2160_3840_25fps.mp4",
+  "author": "Tima Miroshnichenko",
+  "authorUrl": "https://www.pexels.com/@tima-miroshnichenko",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2160,
+  "height": 3840,
+  "fps": 25,
+  "duration": 9.4,
+  "searchQueries": [
+    "A: contactless payment card terminal",
+    "A: tap card payment",
+    "A: card payment cafe",
+    "A: paying with card terminal close up",
+    "A: contactless card payment coffee shop",
+    "B: paying with phone contactless terminal",
+    "B: smartphone payment terminal"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-02/pexels-5794444.mp4",
+  "sha256": "b38bbced8ead49913a7eccd8b6f549472f083171e2dab57f96417322976b324f",
+  "downloaded": "2026-11-12"
+}

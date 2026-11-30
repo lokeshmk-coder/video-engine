@@ -1,0 +1,4 @@
+{
+  "modulesFrom": "../space-shorts",
+  "note": "Temporary reuse approved 2026-11-15 after tools/verify-env.mjs passed. Set to null once offpage/ has its own npm install."
+}

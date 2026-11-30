@@ -1,0 +1,43 @@
+{
+  "id": "why-space-is-silent",
+  "fps": 30,
+  "duration": 33.2679,
+  "frames": 998,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 2
+    },
+    "question": {
+      "start": 2,
+      "end": 4.1363
+    },
+    "explain": {
+      "start": 4.5863,
+      "end": 16.7535
+    },
+    "payoff": {
+      "start": 17.2535,
+      "end": 24.6839
+    },
+    "cta": {
+      "start": 25.1839,
+      "end": 32.5679
+    }
+  },
+  "voFile": "audio/why-space-is-silent/vo.wav",
+  "voActualDuration": 33.2679,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-08-30.",
+  "generatedAt": "2026-08-30T14:12:18.113Z"
+}

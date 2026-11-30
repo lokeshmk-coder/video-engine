@@ -1,0 +1,40 @@
+{
+ "reel": "now-003-world-in-five-001",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/now-003-world-in-five-001/timing.json",
+  "sha256": "e326ba6b1631bf3eb81839d6c720a88af5ab56c3f1055b48121b5acafcbc9db2",
+  "spokenEnd": 122.664
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 123.75,
+ "end": 125.26666666666667,
+ "outroSeconds": 1.517,
+ "sections": {
+  "pulse": 1,
+  "build": 39,
+  "rise": 2,
+  "tail": 0
+ },
+ "buildAt": "ukraine",
+ "hitBar": 42,
+ "hitBeat": 2,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-now-003-world-in-five-001-alistair.toml",
+ "presetSha256": "7ea044fb1be30f74d802c50e7f957b6b851d00ad8f8f30313c6406d82ad5c922",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/now-003-world-in-five-001/alistair/now-tension-now-003-world-in-five-001-alistair-s1/now-tension-now-003-world-in-five-001-alistair-s1-pulse-sample-free.wav",
+   "sha256": "059d36190285318bff820683a7575ae493a15f86821ec532fed0c6d5c3428192",
+   "analysis": [
+    "-14.0 LUFS, true peak -2.73 dBTP, 126.0 s",
+    "hit 123.75 s: logo hit",
+    "PASS integrated loudness: -14.0 (target -14.0)",
+    "PASS true peak: -2.73 (target -2.0)",
+    "PASS phone loudness loss: 3.72 (target <= 4.0)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "key": "pexels:34672583",
+  "source": "pexels",
+  "kind": "video",
+  "id": 34672583,
+  "sourceUrl": "https://www.pexels.com/video/driving-through-toll-plaza-on-sunny-day-34672583/",
+  "downloadUrl": "https://videos.pexels.com/video-files/34672583/14696107_1080_1920_30fps.mp4",
+  "author": "Gentayangan",
+  "authorUrl": "https://www.pexels.com/@gentayangan-5999942",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 54.67,
+  "searchQueries": [
+    "A: toll plaza india",
+    "B: toll plaza",
+    "B: toll booth highway",
+    "B: boom barrier car"
+  ],
+  "shot": "B",
+  "file": "assets/footage/phone-04/pexels-34672583.mp4",
+  "sha256": "5fc480d30614537e547036b9d30f63f10de6a4253b93a8e32a6089e99598e526",
+  "downloaded": "2026-11-04"
+}

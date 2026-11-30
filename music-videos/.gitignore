@@ -1,0 +1,9 @@
+node_modules/
+.env
+# per-release render outputs (each release's own .gitignore covers the rest:
+# plates, footage cache, review stills, logs, the release master WAV)
+frames/
+out/
+# branding: regenerated on every `node branding/scripts/render.mjs`
+branding/source/
+branding/previews/

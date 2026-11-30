@@ -1,0 +1,29 @@
+{
+  "key": "pexels:8657611",
+  "source": "pexels",
+  "kind": "video",
+  "id": 8657611,
+  "sourceUrl": "https://www.pexels.com/video/close-up-video-of-a-person-buying-a-medicine-8657611/",
+  "downloadUrl": "https://videos.pexels.com/video-files/8657611/8657611-uhd_2160_4096_25fps.mp4",
+  "author": "cottonbro studio",
+  "authorUrl": "https://www.pexels.com/@cottonbro",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1440,
+  "height": 2732,
+  "fps": 25,
+  "duration": 17.48,
+  "searchQueries": [
+    "A: contactless payment card terminal",
+    "A: tap card payment",
+    "A: card payment cafe",
+    "A: paying with card terminal close up",
+    "A: contactless card payment coffee shop",
+    "B: paying with phone contactless terminal",
+    "B: smartphone payment terminal"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-02/pexels-8657611.mp4",
+  "sha256": "f1e0f1892411f35380fe0b303fd2f5a63a3a5f259a9522a9da58e519db5192ab",
+  "downloaded": "2026-11-12"
+}

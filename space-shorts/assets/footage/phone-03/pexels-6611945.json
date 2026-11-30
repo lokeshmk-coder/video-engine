@@ -1,0 +1,23 @@
+{
+  "key": "pexels:6611945",
+  "source": "pexels",
+  "kind": "video",
+  "id": 6611945,
+  "sourceUrl": "https://www.pexels.com/video/female-hand-scrolling-mobile-phone-6611945/",
+  "downloadUrl": "https://videos.pexels.com/video-files/6611945/6611945-uhd_2160_3840_25fps.mp4",
+  "author": "Tima Miroshnichenko",
+  "authorUrl": "https://www.pexels.com/@tima-miroshnichenko",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2160,
+  "height": 3840,
+  "fps": 25,
+  "duration": 12.88,
+  "searchQueries": [
+    "A: smartphone screen lights up dark"
+  ],
+  "shot": "A",
+  "file": "assets/footage/phone-03/pexels-6611945.mp4",
+  "sha256": "9ce751ee01514cf62b5bf49124ebaaff6fbbaf7a2fd2635d811b83be495e0950",
+  "downloaded": "2026-11-03"
+}

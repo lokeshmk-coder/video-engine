@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap');
+
+  /* Inter, not Space Grotesk, for the caption body — Space Grotesk's
+     geometric/display letterforms (used for the depth-card stat and
+     card headlines) get harder to read at this size across a full
+     sentence; Inter is the brand's designated body font and holds up
+     better for continuous reading. */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1920px;
+    background: transparent; /* composited over footage/stills */
+  }
+
+  /* Deliberately NOT the stat beat's full-width bottom-gradient-panel
+     language (that's reserved for the data-card treatment) — a
+     floating rounded bar reads as "captions," not "another stat card".
+     Positioned well above the very bottom edge (160px margin) to clear
+     the platform-UI safe zone on Shorts (captions/buttons/description
+     typically sit in the bottom ~200-250px). */
+  .caption-bar {
+    position: absolute;
+    left: 64px; right: 64px; bottom: 160px;
+    background: rgba(30, 41, 59, 0.78); /* ink, semi-transparent — legible over both bright sand and dark water footage */
+    border-radius: 22px;
+    padding: 30px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .caption-text {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 42px;
+    line-height: 1.4;
+    color: #F7F5F0; /* warm paper */
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="caption-bar">
+    <div class="caption-text" id="caption-text">Caption text goes here.</div>
+  </div>
+</body>
+</html>

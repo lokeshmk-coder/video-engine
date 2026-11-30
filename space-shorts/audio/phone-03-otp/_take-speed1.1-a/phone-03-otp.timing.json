@@ -1,0 +1,1198 @@
+{
+ "fps": 30,
+ "duration": 71.252,
+ "placeholder": false,
+ "frozenAt": "2026-11-03T23:56:09.893Z",
+ "voice": {
+  "name": "Varsha - Warm and Clear",
+  "voiceId": "kL06KYMvPY56NluIQ72m",
+  "modelId": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1.1
+  }
+ },
+ "sha256": "ff2f8ea71161069697c3f8f95263109d700d0599527bcd9a28dbbcec6e3ed381",
+ "beats": {
+  "hook": {
+   "start": 0.15,
+   "end": 7.209
+  },
+  "pay": {
+   "start": 7.559,
+   "end": 13.41
+  },
+  "relay": {
+   "start": 13.76,
+   "end": 18.311
+  },
+  "dlt": {
+   "start": 18.661,
+   "end": 33.197
+  },
+  "sender": {
+   "start": 33.547,
+   "end": 36.658
+  },
+  "tower": {
+   "start": 37.009,
+   "end": 39.935
+  },
+  "name": {
+   "start": 40.284,
+   "end": 50.083
+  },
+  "back": {
+   "start": 50.433,
+   "end": 57.353
+  },
+  "scam": {
+   "start": 57.703,
+   "end": 64.808
+  },
+  "signature": {
+   "start": 65.158,
+   "end": 70.452
+  }
+ },
+ "lines": [
+  {
+   "beat": "hook",
+   "text": "Before this O T P reached your phone, a telecom company checked it letter by letter. Here's why.",
+   "script": "Before this OTP reached your phone, a telecom company checked it letter by letter. Here's why.",
+   "clipStart": 0.15,
+   "clipDuration": 7.059,
+   "start": 0.15,
+   "end": 7.209,
+   "spoken": 7.059,
+   "words": [
+    {
+     "w": "Before",
+     "start": 0.15,
+     "end": 0.522
+    },
+    {
+     "w": "this",
+     "start": 0.58,
+     "end": 0.754
+    },
+    {
+     "w": "O",
+     "start": 0.87,
+     "end": 1.009
+    },
+    {
+     "w": "T",
+     "start": 1.148,
+     "end": 1.207
+    },
+    {
+     "w": "P",
+     "start": 1.369,
+     "end": 1.415
+    },
+    {
+     "w": "reached",
+     "start": 1.961,
+     "end": 2.263
+    },
+    {
+     "w": "your",
+     "start": 2.309,
+     "end": 2.449
+    },
+    {
+     "w": "phone,",
+     "start": 2.484,
+     "end": 2.844
+    },
+    {
+     "w": "a",
+     "start": 3.029,
+     "end": 3.087
+    },
+    {
+     "w": "telecom",
+     "start": 3.145,
+     "end": 3.517
+    },
+    {
+     "w": "company",
+     "start": 3.587,
+     "end": 3.981
+    },
+    {
+     "w": "checked",
+     "start": 4.039,
+     "end": 4.364
+    },
+    {
+     "w": "it",
+     "start": 4.411,
+     "end": 4.527
+    },
+    {
+     "w": "letter",
+     "start": 4.643,
+     "end": 4.922
+    },
+    {
+     "w": "by",
+     "start": 4.98,
+     "end": 5.073
+    },
+    {
+     "w": "letter.",
+     "start": 5.131,
+     "end": 5.572
+    },
+    {
+     "w": "Here's",
+     "start": 6.315,
+     "end": 6.617
+    },
+    {
+     "w": "why.",
+     "start": 6.675,
+     "end": 7.209
+    }
+   ]
+  },
+  {
+   "beat": "pay",
+   "text": "You tap pay. Your bank's server makes up a random code, and remembers it for just a few minutes.",
+   "script": "You tap pay. Your bank's server makes up a random code, and remembers it for just a few minutes.",
+   "clipStart": 7.559,
+   "clipDuration": 5.851,
+   "start": 7.559,
+   "end": 13.41,
+   "spoken": 5.851,
+   "words": [
+    {
+     "w": "You",
+     "start": 7.559,
+     "end": 7.733
+    },
+    {
+     "w": "tap",
+     "start": 7.814,
+     "end": 8.012
+    },
+    {
+     "w": "pay.",
+     "start": 8.081,
+     "end": 8.453
+    },
+    {
+     "w": "Your",
+     "start": 8.801,
+     "end": 8.964
+    },
+    {
+     "w": "bank's",
+     "start": 9.022,
+     "end": 9.335
+    },
+    {
+     "w": "server",
+     "start": 9.382,
+     "end": 9.753
+    },
+    {
+     "w": "makes",
+     "start": 9.811,
+     "end": 10.032
+    },
+    {
+     "w": "up",
+     "start": 10.078,
+     "end": 10.16
+    },
+    {
+     "w": "a",
+     "start": 10.218,
+     "end": 10.241
+    },
+    {
+     "w": "random",
+     "start": 10.287,
+     "end": 10.624
+    },
+    {
+     "w": "code,",
+     "start": 10.705,
+     "end": 11.054
+    },
+    {
+     "w": "and",
+     "start": 11.1,
+     "end": 11.239
+    },
+    {
+     "w": "remembers",
+     "start": 11.297,
+     "end": 11.727
+    },
+    {
+     "w": "it",
+     "start": 11.785,
+     "end": 11.866
+    },
+    {
+     "w": "for",
+     "start": 11.913,
+     "end": 12.04
+    },
+    {
+     "w": "just",
+     "start": 12.099,
+     "end": 12.307
+    },
+    {
+     "w": "a",
+     "start": 12.366,
+     "end": 12.4
+    },
+    {
+     "w": "few",
+     "start": 12.505,
+     "end": 12.679
+    },
+    {
+     "w": "minutes.",
+     "start": 12.737,
+     "end": 13.41
+    }
+   ]
+  },
+  {
+   "beat": "relay",
+   "text": "It hands the message to an S M S company, which passes it to your mobile operator.",
+   "script": "It hands the message to an SMS company, which passes it to your mobile operator.",
+   "clipStart": 13.76,
+   "clipDuration": 4.551,
+   "start": 13.76,
+   "end": 18.311,
+   "spoken": 4.551,
+   "words": [
+    {
+     "w": "It",
+     "start": 13.76,
+     "end": 13.899
+    },
+    {
+     "w": "hands",
+     "start": 13.957,
+     "end": 14.178
+    },
+    {
+     "w": "the",
+     "start": 14.213,
+     "end": 14.282
+    },
+    {
+     "w": "message",
+     "start": 14.34,
+     "end": 14.7
+    },
+    {
+     "w": "to",
+     "start": 14.735,
+     "end": 14.805
+    },
+    {
+     "w": "an",
+     "start": 14.863,
+     "end": 14.933
+    },
+    {
+     "w": "S",
+     "start": 15.014,
+     "end": 15.153
+    },
+    {
+     "w": "M",
+     "start": 15.258,
+     "end": 15.362
+    },
+    {
+     "w": "S",
+     "start": 15.42,
+     "end": 15.467
+    },
+    {
+     "w": "company,",
+     "start": 15.536,
+     "end": 16.036
+    },
+    {
+     "w": "which",
+     "start": 16.059,
+     "end": 16.268
+    },
+    {
+     "w": "passes",
+     "start": 16.326,
+     "end": 16.674
+    },
+    {
+     "w": "it",
+     "start": 16.732,
+     "end": 16.802
+    },
+    {
+     "w": "to",
+     "start": 16.848,
+     "end": 16.906
+    },
+    {
+     "w": "your",
+     "start": 16.953,
+     "end": 17.069
+    },
+    {
+     "w": "mobile",
+     "start": 17.115,
+     "end": 17.452
+    },
+    {
+     "w": "operator.",
+     "start": 17.498,
+     "end": 18.311
+    }
+   ]
+  },
+  {
+   "beat": "dlt",
+   "text": "And here's the step most people don't know. In India, every business S M S must match a template registered in advance. The operator compares it character by character. One extra space, and it's blocked.",
+   "script": "And here's the step most people don't know. In India, every business SMS must match a template registered in advance. The operator compares it character by character. One extra space, and it's blocked.",
+   "clipStart": 18.661,
+   "clipDuration": 14.536,
+   "start": 18.661,
+   "end": 33.197,
+   "spoken": 14.536,
+   "words": [
+    {
+     "w": "And",
+     "start": 18.661,
+     "end": 18.824
+    },
+    {
+     "w": "here's",
+     "start": 18.882,
+     "end": 19.172
+    },
+    {
+     "w": "the",
+     "start": 19.218,
+     "end": 19.3
+    },
+    {
+     "w": "step",
+     "start": 19.346,
+     "end": 19.578
+    },
+    {
+     "w": "most",
+     "start": 19.636,
+     "end": 19.81
+    },
+    {
+     "w": "people",
+     "start": 19.845,
+     "end": 20.147
+    },
+    {
+     "w": "don't",
+     "start": 20.194,
+     "end": 20.414
+    },
+    {
+     "w": "know.",
+     "start": 20.461,
+     "end": 20.832
+    },
+    {
+     "w": "In",
+     "start": 21.378,
+     "end": 21.505
+    },
+    {
+     "w": "India,",
+     "start": 21.575,
+     "end": 22.167
+    },
+    {
+     "w": "every",
+     "start": 22.307,
+     "end": 22.585
+    },
+    {
+     "w": "business",
+     "start": 22.643,
+     "end": 23.119
+    },
+    {
+     "w": "S",
+     "start": 23.305,
+     "end": 23.491
+    },
+    {
+     "w": "M",
+     "start": 23.653,
+     "end": 23.793
+    },
+    {
+     "w": "S",
+     "start": 23.874,
+     "end": 24.013
+    },
+    {
+     "w": "must",
+     "start": 24.199,
+     "end": 24.42
+    },
+    {
+     "w": "match",
+     "start": 24.489,
+     "end": 24.756
+    },
+    {
+     "w": "a",
+     "start": 24.791,
+     "end": 24.814
+    },
+    {
+     "w": "template",
+     "start": 24.872,
+     "end": 25.36
+    },
+    {
+     "w": "registered",
+     "start": 25.418,
+     "end": 25.894
+    },
+    {
+     "w": "in",
+     "start": 25.929,
+     "end": 25.987
+    },
+    {
+     "w": "advance.",
+     "start": 26.045,
+     "end": 26.637
+    },
+    {
+     "w": "The",
+     "start": 27.508,
+     "end": 27.636
+    },
+    {
+     "w": "operator",
+     "start": 27.694,
+     "end": 28.146
+    },
+    {
+     "w": "compares",
+     "start": 28.204,
+     "end": 28.692
+    },
+    {
+     "w": "it",
+     "start": 28.797,
+     "end": 28.971
+    },
+    {
+     "w": "character",
+     "start": 29.156,
+     "end": 29.609
+    },
+    {
+     "w": "by",
+     "start": 29.667,
+     "end": 29.76
+    },
+    {
+     "w": "character.",
+     "start": 29.818,
+     "end": 30.434
+    },
+    {
+     "w": "One",
+     "start": 30.782,
+     "end": 31.002
+    },
+    {
+     "w": "extra",
+     "start": 31.06,
+     "end": 31.397
+    },
+    {
+     "w": "space,",
+     "start": 31.455,
+     "end": 31.954
+    },
+    {
+     "w": "and",
+     "start": 32.059,
+     "end": 32.268
+    },
+    {
+     "w": "it's",
+     "start": 32.326,
+     "end": 32.477
+    },
+    {
+     "w": "blocked.",
+     "start": 32.535,
+     "end": 33.197
+    }
+   ]
+  },
+  {
+   "beat": "sender",
+   "text": "It's also why a random sender can't use your bank's name.",
+   "script": "It's also why a random sender can't use your bank's name.",
+   "clipStart": 33.547,
+   "clipDuration": 3.111,
+   "start": 33.547,
+   "end": 36.658,
+   "spoken": 3.111,
+   "words": [
+    {
+     "w": "It's",
+     "start": 33.547,
+     "end": 33.768
+    },
+    {
+     "w": "also",
+     "start": 33.802,
+     "end": 34.046
+    },
+    {
+     "w": "why",
+     "start": 34.104,
+     "end": 34.267
+    },
+    {
+     "w": "a",
+     "start": 34.325,
+     "end": 34.348
+    },
+    {
+     "w": "random",
+     "start": 34.395,
+     "end": 34.708
+    },
+    {
+     "w": "sender",
+     "start": 34.778,
+     "end": 35.126
+    },
+    {
+     "w": "can't",
+     "start": 35.184,
+     "end": 35.428
+    },
+    {
+     "w": "use",
+     "start": 35.486,
+     "end": 35.672
+    },
+    {
+     "w": "your",
+     "start": 35.706,
+     "end": 35.823
+    },
+    {
+     "w": "bank's",
+     "start": 35.869,
+     "end": 36.159
+    },
+    {
+     "w": "name.",
+     "start": 36.206,
+     "end": 36.658
+    }
+   ]
+  },
+  {
+   "beat": "tower",
+   "text": "Then it goes out from a tower near you, and your phone buzzes.",
+   "script": "Then it goes out from a tower near you, and your phone buzzes.",
+   "clipStart": 37.009,
+   "clipDuration": 2.926,
+   "start": 37.009,
+   "end": 39.935,
+   "spoken": 2.926,
+   "words": [
+    {
+     "w": "Then",
+     "start": 37.009,
+     "end": 37.206
+    },
+    {
+     "w": "it",
+     "start": 37.253,
+     "end": 37.311
+    },
+    {
+     "w": "goes",
+     "start": 37.369,
+     "end": 37.555
+    },
+    {
+     "w": "out",
+     "start": 37.601,
+     "end": 37.752
+    },
+    {
+     "w": "from",
+     "start": 37.798,
+     "end": 37.938
+    },
+    {
+     "w": "a",
+     "start": 37.996,
+     "end": 38.019
+    },
+    {
+     "w": "tower",
+     "start": 38.077,
+     "end": 38.321
+    },
+    {
+     "w": "near",
+     "start": 38.379,
+     "end": 38.542
+    },
+    {
+     "w": "you,",
+     "start": 38.6,
+     "end": 38.739
+    },
+    {
+     "w": "and",
+     "start": 38.762,
+     "end": 38.867
+    },
+    {
+     "w": "your",
+     "start": 38.913,
+     "end": 39.029
+    },
+    {
+     "w": "phone",
+     "start": 39.064,
+     "end": 39.285
+    },
+    {
+     "w": "buzzes.",
+     "start": 39.319,
+     "end": 39.935
+    }
+   ]
+  },
+  {
+   "beat": "name",
+   "text": "Look at the sender name. The letter at the end tells you what it is: T for transactions, S for service, P for promotions, G for government.",
+   "script": "Look at the sender name. The letter at the end tells you what it is: T for transactions, S for service, P for promotions, G for government.",
+   "clipStart": 40.284,
+   "clipDuration": 9.799,
+   "start": 40.284,
+   "end": 50.083,
+   "spoken": 9.799,
+   "words": [
+    {
+     "w": "Look",
+     "start": 40.284,
+     "end": 40.516
+    },
+    {
+     "w": "at",
+     "start": 40.574,
+     "end": 40.644
+    },
+    {
+     "w": "the",
+     "start": 40.679,
+     "end": 40.748
+    },
+    {
+     "w": "sender",
+     "start": 40.795,
+     "end": 41.085
+    },
+    {
+     "w": "name.",
+     "start": 41.12,
+     "end": 41.468
+    },
+    {
+     "w": "The",
+     "start": 41.654,
+     "end": 41.77
+    },
+    {
+     "w": "letter",
+     "start": 41.828,
+     "end": 42.118
+    },
+    {
+     "w": "at",
+     "start": 42.176,
+     "end": 42.258
+    },
+    {
+     "w": "the",
+     "start": 42.293,
+     "end": 42.374
+    },
+    {
+     "w": "end",
+     "start": 42.443,
+     "end": 42.664
+    },
+    {
+     "w": "tells",
+     "start": 42.745,
+     "end": 43.036
+    },
+    {
+     "w": "you",
+     "start": 43.094,
+     "end": 43.198
+    },
+    {
+     "w": "what",
+     "start": 43.245,
+     "end": 43.395
+    },
+    {
+     "w": "it",
+     "start": 43.454,
+     "end": 43.546
+    },
+    {
+     "w": "is:",
+     "start": 43.604,
+     "end": 43.93
+    },
+    {
+     "w": "T",
+     "start": 44.336,
+     "end": 44.452
+    },
+    {
+     "w": "for",
+     "start": 44.638,
+     "end": 44.777
+    },
+    {
+     "w": "transactions,",
+     "start": 44.824,
+     "end": 45.659
+    },
+    {
+     "w": "S",
+     "start": 45.88,
+     "end": 46.019
+    },
+    {
+     "w": "for",
+     "start": 46.101,
+     "end": 46.205
+    },
+    {
+     "w": "service,",
+     "start": 46.263,
+     "end": 46.797
+    },
+    {
+     "w": "P",
+     "start": 47.053,
+     "end": 47.157
+    },
+    {
+     "w": "for",
+     "start": 47.296,
+     "end": 47.401
+    },
+    {
+     "w": "promotions,",
+     "start": 47.447,
+     "end": 48.248
+    },
+    {
+     "w": "G",
+     "start": 48.434,
+     "end": 48.597
+    },
+    {
+     "w": "for",
+     "start": 49.061,
+     "end": 49.224
+    },
+    {
+     "w": "government.",
+     "start": 49.282,
+     "end": 50.083
+    }
+   ]
+  },
+  {
+   "beat": "back",
+   "text": "You type the code, it races back to your bank, and the bank checks: same code, still in time? Payment approved.",
+   "script": "You type the code, it races back to your bank, and the bank checks: same code, still in time? Payment approved.",
+   "clipStart": 50.433,
+   "clipDuration": 6.92,
+   "start": 50.433,
+   "end": 57.353,
+   "spoken": 6.92,
+   "words": [
+    {
+     "w": "You",
+     "start": 50.433,
+     "end": 50.607
+    },
+    {
+     "w": "type",
+     "start": 50.677,
+     "end": 50.909
+    },
+    {
+     "w": "the",
+     "start": 50.944,
+     "end": 51.013
+    },
+    {
+     "w": "code,",
+     "start": 51.072,
+     "end": 51.513
+    },
+    {
+     "w": "it",
+     "start": 51.675,
+     "end": 51.791
+    },
+    {
+     "w": "races",
+     "start": 51.849,
+     "end": 52.128
+    },
+    {
+     "w": "back",
+     "start": 52.186,
+     "end": 52.337
+    },
+    {
+     "w": "to",
+     "start": 52.383,
+     "end": 52.43
+    },
+    {
+     "w": "your",
+     "start": 52.488,
+     "end": 52.604
+    },
+    {
+     "w": "bank,",
+     "start": 52.662,
+     "end": 53.01
+    },
+    {
+     "w": "and",
+     "start": 53.057,
+     "end": 53.196
+    },
+    {
+     "w": "the",
+     "start": 53.243,
+     "end": 53.312
+    },
+    {
+     "w": "bank",
+     "start": 53.382,
+     "end": 53.603
+    },
+    {
+     "w": "checks:",
+     "start": 53.661,
+     "end": 54.125
+    },
+    {
+     "w": "same",
+     "start": 54.346,
+     "end": 54.578
+    },
+    {
+     "w": "code,",
+     "start": 54.636,
+     "end": 54.996
+    },
+    {
+     "w": "still",
+     "start": 55.1,
+     "end": 55.344
+    },
+    {
+     "w": "in",
+     "start": 55.39,
+     "end": 55.46
+    },
+    {
+     "w": "time?",
+     "start": 55.518,
+     "end": 55.901
+    },
+    {
+     "w": "Payment",
+     "start": 56.157,
+     "end": 56.528
+    },
+    {
+     "w": "approved.",
+     "start": 56.586,
+     "end": 57.353
+    }
+   ]
+  },
+  {
+   "beat": "scam",
+   "text": "And remember, that code is the key to your account. No bank will ever ask you for it. Anyone who does is a scammer.",
+   "script": "And remember, that code is the key to your account. No bank will ever ask you for it. Anyone who does is a scammer.",
+   "clipStart": 57.703,
+   "clipDuration": 7.105,
+   "start": 57.703,
+   "end": 64.808,
+   "spoken": 7.105,
+   "words": [
+    {
+     "w": "And",
+     "start": 57.703,
+     "end": 57.866
+    },
+    {
+     "w": "remember,",
+     "start": 57.924,
+     "end": 58.434
+    },
+    {
+     "w": "that",
+     "start": 58.516,
+     "end": 58.701
+    },
+    {
+     "w": "code",
+     "start": 58.76,
+     "end": 59.038
+    },
+    {
+     "w": "is",
+     "start": 59.085,
+     "end": 59.189
+    },
+    {
+     "w": "the",
+     "start": 59.236,
+     "end": 59.305
+    },
+    {
+     "w": "key",
+     "start": 59.363,
+     "end": 59.526
+    },
+    {
+     "w": "to",
+     "start": 59.584,
+     "end": 59.653
+    },
+    {
+     "w": "your",
+     "start": 59.712,
+     "end": 59.828
+    },
+    {
+     "w": "account.",
+     "start": 59.874,
+     "end": 60.385
+    },
+    {
+     "w": "No",
+     "start": 61.023,
+     "end": 61.174
+    },
+    {
+     "w": "bank",
+     "start": 61.244,
+     "end": 61.476
+    },
+    {
+     "w": "will",
+     "start": 61.523,
+     "end": 61.65
+    },
+    {
+     "w": "ever",
+     "start": 61.697,
+     "end": 61.836
+    },
+    {
+     "w": "ask",
+     "start": 61.894,
+     "end": 62.068
+    },
+    {
+     "w": "you",
+     "start": 62.115,
+     "end": 62.184
+    },
+    {
+     "w": "for",
+     "start": 62.243,
+     "end": 62.382
+    },
+    {
+     "w": "it.",
+     "start": 62.44,
+     "end": 62.695
+    },
+    {
+     "w": "Anyone",
+     "start": 62.986,
+     "end": 63.427
+    },
+    {
+     "w": "who",
+     "start": 63.45,
+     "end": 63.566
+    },
+    {
+     "w": "does",
+     "start": 63.624,
+     "end": 63.833
+    },
+    {
+     "w": "is",
+     "start": 63.891,
+     "end": 63.984
+    },
+    {
+     "w": "a",
+     "start": 64.03,
+     "end": 64.054
+    },
+    {
+     "w": "scammer.",
+     "start": 64.1,
+     "end": 64.808
+    }
+   ]
+  },
+  {
+   "beat": "signature",
+   "text": "There's a whole world inside your phone. Send this to someone who shares O T Ps too easily.",
+   "script": "There's a whole world inside your phone. Send this to someone who shares OTPs too easily.",
+   "clipStart": 65.158,
+   "clipDuration": 5.294,
+   "start": 65.158,
+   "end": 70.452,
+   "spoken": 5.294,
+   "words": [
+    {
+     "w": "There's",
+     "start": 65.158,
+     "end": 65.413
+    },
+    {
+     "w": "a",
+     "start": 65.448,
+     "end": 65.471
+    },
+    {
+     "w": "whole",
+     "start": 65.518,
+     "end": 65.738
+    },
+    {
+     "w": "world",
+     "start": 65.773,
+     "end": 65.994
+    },
+    {
+     "w": "inside",
+     "start": 66.04,
+     "end": 66.319
+    },
+    {
+     "w": "your",
+     "start": 66.354,
+     "end": 66.482
+    },
+    {
+     "w": "phone.",
+     "start": 66.516,
+     "end": 66.888
+    },
+    {
+     "w": "Send",
+     "start": 67.178,
+     "end": 67.399
+    },
+    {
+     "w": "this",
+     "start": 67.434,
+     "end": 67.573
+    },
+    {
+     "w": "to",
+     "start": 67.619,
+     "end": 67.689
+    },
+    {
+     "w": "someone",
+     "start": 67.759,
+     "end": 68.107
+    },
+    {
+     "w": "who",
+     "start": 68.142,
+     "end": 68.269
+    },
+    {
+     "w": "shares",
+     "start": 68.328,
+     "end": 68.641
+    },
+    {
+     "w": "O",
+     "start": 68.745,
+     "end": 68.85
+    },
+    {
+     "w": "T",
+     "start": 68.954,
+     "end": 69.013
+    },
+    {
+     "w": "Ps",
+     "start": 69.129,
+     "end": 69.338
+    },
+    {
+     "w": "too",
+     "start": 69.477,
+     "end": 69.674
+    },
+    {
+     "w": "easily.",
+     "start": 69.756,
+     "end": 70.452
+    }
+   ]
+  }
+ ]
+}

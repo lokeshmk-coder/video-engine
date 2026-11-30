@@ -1,0 +1,67 @@
+{
+  "video": "aiMlDl",
+  "fps": 30,
+  "generatedAt": "2026-08-27T13:41:13.012Z",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "modelId": "eleven_multilingual_v2",
+  "totalSeconds": 232.5942857142857,
+  "totalFrames": 6977,
+  "scenes": [
+    {
+      "id": "intro",
+      "characters": 281,
+      "durationSeconds": 22.230204081632653,
+      "durationFrames": 667,
+      "audioPath": "public/audio/aiMlDl/intro-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "aiOuter",
+      "characters": 481,
+      "durationSeconds": 37.61632653061225,
+      "durationFrames": 1128,
+      "audioPath": "public/audio/aiMlDl/aiOuter-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "machineLearning",
+      "characters": 608,
+      "durationSeconds": 46.81142857142857,
+      "durationFrames": 1404,
+      "audioPath": "public/audio/aiMlDl/machineLearning-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "deepLearning",
+      "characters": 710,
+      "durationSeconds": 52.42775510204082,
+      "durationFrames": 1573,
+      "audioPath": "public/audio/aiMlDl/deepLearning-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "nesting",
+      "characters": 527,
+      "durationSeconds": 41.19510204081632,
+      "durationFrames": 1236,
+      "audioPath": "public/audio/aiMlDl/nesting-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "whyItMatters",
+      "characters": 369,
+      "durationSeconds": 27.533061224489796,
+      "durationFrames": 826,
+      "audioPath": "public/audio/aiMlDl/whyItMatters-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "outro",
+      "characters": 66,
+      "durationSeconds": 4.780408163265306,
+      "durationFrames": 143,
+      "audioPath": "public/audio/aiMlDl/outro-narration.mp3",
+      "error": null
+    }
+  ]
+}

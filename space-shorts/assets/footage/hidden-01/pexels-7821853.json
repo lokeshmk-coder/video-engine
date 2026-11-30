@@ -1,0 +1,25 @@
+{
+  "key": "pexels:7821853",
+  "source": "pexels",
+  "kind": "video",
+  "id": 7821853,
+  "sourceUrl": "https://www.pexels.com/video/woman-holding-card-7821853/",
+  "downloadUrl": "https://videos.pexels.com/video-files/7821853/7821853-hd_1920_1080_30fps.mp4",
+  "author": "RDNE Stock project",
+  "authorUrl": "https://www.pexels.com/@rdne",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 6,
+  "searchQueries": [
+    "E: bank card chip close up",
+    "E: credit card close up",
+    "E: debit card close up"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-01/pexels-7821853.mp4",
+  "sha256": "94b1046f50d801035733ed6eee8f37cb709c3d9b2d513c6549ee0116324d2604",
+  "downloaded": "2026-11-05"
+}

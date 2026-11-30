@@ -1,0 +1,210 @@
+[
+ {
+  "file": "offpage-reel-cover-now-9x16.svg",
+  "kind": "badge",
+  "X": 41.9,
+  "edge": 1.53,
+  "near": 1.43,
+  "pass": true
+ },
+ {
+  "file": "offpage-reel-cover-discover-9x16.svg",
+  "kind": "badge",
+  "X": 41.9,
+  "edge": 1.53,
+  "near": 1.43,
+  "pass": true
+ },
+ {
+  "file": "offpage-reel-cover-files-9x16.svg",
+  "kind": "badge",
+  "X": 41.9,
+  "edge": 1.53,
+  "near": 1.43,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-carousel-cover-4x5.svg",
+  "kind": "wordmark",
+  "X": 45.9,
+  "edge": 1.39,
+  "near": 0.85,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-carousel-slide-4x5.svg",
+  "kind": "wordmark",
+  "X": 29.9,
+  "edge": 2.14,
+  "near": 3.37,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-carousel-cover-3x4.svg",
+  "kind": "wordmark",
+  "X": 45.9,
+  "edge": 1.39,
+  "near": 0.85,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-carousel-slide-3x4.svg",
+  "kind": "wordmark",
+  "X": 29.9,
+  "edge": 2.14,
+  "near": 3.86,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-carousel-cover-1x1.svg",
+  "kind": "wordmark",
+  "X": 45.9,
+  "edge": 1.57,
+  "near": 0.85,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-carousel-slide-1x1.svg",
+  "kind": "wordmark",
+  "X": 29.9,
+  "edge": 2.14,
+  "near": 1.9,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-story-9x16.svg",
+  "kind": "wordmark",
+  "X": 51.9,
+  "edge": 1.23,
+  "near": 10.74,
+  "pass": true
+ },
+ {
+  "file": "offpage-ig-story-9x16.svg",
+  "kind": "badge",
+  "X": 37.9,
+  "edge": 3.16,
+  "near": 1.71,
+  "pass": true
+ },
+ {
+  "file": "offpage-yt-thumbnail-16x9.svg",
+  "kind": "wordmark",
+  "X": 43.9,
+  "edge": 1.14,
+  "near": 0.96,
+  "pass": true
+ },
+ {
+  "file": "offpage-og-default-1200x630.svg",
+  "kind": "wordmark",
+  "X": 130.2,
+  "edge": 1.15,
+  "near": 0.83,
+  "pass": true
+ },
+ {
+  "file": "offpage-og-article-1200x630.svg",
+  "kind": "badge",
+  "X": 29.9,
+  "edge": 2.14,
+  "near": 2.17,
+  "pass": true
+ },
+ {
+  "file": "offpage-og-article-1200x630.svg",
+  "kind": "wordmark",
+  "X": 33.9,
+  "edge": 1.89,
+  "near": 0.83,
+  "pass": true
+ },
+ {
+  "file": "offpage-weekly-cover-4x5.svg",
+  "kind": "wordmark",
+  "X": 59.9,
+  "edge": 1.17,
+  "near": 1.27,
+  "pass": true
+ },
+ {
+  "file": "offpage-weekly-cover-4x5.svg",
+  "kind": "badge",
+  "X": 25.9,
+  "edge": 4.24,
+  "near": 1.19,
+  "pass": true
+ },
+ {
+  "file": "offpage-weekly-cover-4x5.svg",
+  "kind": "badge",
+  "X": 25.9,
+  "edge": 4.24,
+  "near": 1.19,
+  "pass": true
+ },
+ {
+  "file": "offpage-weekly-cover-4x5.svg",
+  "kind": "badge",
+  "X": 25.9,
+  "edge": 4.24,
+  "near": 1.19,
+  "pass": true
+ },
+ {
+  "file": "offpage-intro-frame-2-16x9.svg",
+  "kind": "wordmark",
+  "X": 149.7,
+  "edge": 2.14,
+  "near": null,
+  "pass": true
+ },
+ {
+  "file": "offpage-intro-frame-3-16x9.svg",
+  "kind": "wordmark",
+  "X": 149.7,
+  "edge": 1.85,
+  "near": null,
+  "pass": true
+ },
+ {
+  "file": "offpage-outro-16x9.svg",
+  "kind": "wordmark",
+  "X": 149.7,
+  "edge": 1.71,
+  "near": 2.18,
+  "pass": true
+ },
+ {
+  "file": "offpage-outro-9x16.svg",
+  "kind": "wordmark",
+  "X": 149.7,
+  "edge": 1.3,
+  "near": 2.18,
+  "pass": true
+ },
+ {
+  "file": "offpage-watermark-overlay-16x9.svg",
+  "kind": "wordmark",
+  "X": 39.9,
+  "edge": 1.5,
+  "near": null,
+  "pass": true
+ },
+ {
+  "file": "offpage-documentary-title-card-16x9.svg",
+  "kind": "badge",
+  "X": 39.9,
+  "edge": 2.4,
+  "near": 2,
+  "pass": true
+ },
+ {
+  "file": "offpage-video-overlays-preview.svg",
+  "kind": "wordmark",
+  "X": 39.9,
+  "edge": 1.5,
+  "near": 21.91,
+  "pass": true
+ }
+]

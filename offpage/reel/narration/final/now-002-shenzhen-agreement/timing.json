@@ -1,0 +1,1176 @@
+{
+ "reel": "now-002-shenzhen-agreement",
+ "mode": "final",
+ "createdUtc": "2026-11-19T17:14:35.690Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 0.3,
+  "tail": 0.4,
+  "sha256": "8a42ff5073ed08281e921c635a97b04659eeb127451e27d0c3edbd9364f9b565"
+ },
+ "duration": 80.479,
+ "sha256": "672920af6e956ae40fb02921be2a80d83ff21a23302a0574d296f81881e433ca",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "hook",
+   "text": "Three of the world's most powerful leaders. One historic meeting. And a declaration with just four main points.",
+   "take": 1,
+   "requestId": "jmRyRuQlRVEgwowSWB8n",
+   "clipStart": 0.3,
+   "clipDuration": 6.827,
+   "start": 0.3,
+   "end": 7.127,
+   "words": [
+    {
+     "w": "Three",
+     "start": 0.3,
+     "end": 0.579
+    },
+    {
+     "w": "of",
+     "start": 0.613,
+     "end": 0.66
+    },
+    {
+     "w": "the",
+     "start": 0.706,
+     "end": 0.776
+    },
+    {
+     "w": "world's",
+     "start": 0.822,
+     "end": 1.159
+    },
+    {
+     "w": "most",
+     "start": 1.217,
+     "end": 1.403
+    },
+    {
+     "w": "powerful",
+     "start": 1.473,
+     "end": 1.96
+    },
+    {
+     "w": "leaders.",
+     "start": 2.03,
+     "end": 2.529
+    },
+    {
+     "w": "One",
+     "start": 2.785,
+     "end": 3.017
+    },
+    {
+     "w": "historic",
+     "start": 3.063,
+     "end": 3.446
+    },
+    {
+     "w": "meeting.",
+     "start": 3.504,
+     "end": 3.922
+    },
+    {
+     "w": "And",
+     "start": 4.108,
+     "end": 4.282
+    },
+    {
+     "w": "a",
+     "start": 4.34,
+     "end": 4.375
+    },
+    {
+     "w": "declaration",
+     "start": 4.456,
+     "end": 5.037
+    },
+    {
+     "w": "with",
+     "start": 5.083,
+     "end": 5.211
+    },
+    {
+     "w": "just",
+     "start": 5.257,
+     "end": 5.432
+    },
+    {
+     "w": "four",
+     "start": 5.513,
+     "end": 5.861
+    },
+    {
+     "w": "main",
+     "start": 5.942,
+     "end": 6.175
+    },
+    {
+     "w": "points.",
+     "start": 6.268,
+     "end": 7.127
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "meeting",
+   "text": "On November 19, Donald Trump, Xi Jinping and Vladimir Putin met in Shenzhen for their first-ever trilateral summit.",
+   "take": 1,
+   "requestId": "UIi9Jvom8525fUBfAbyM",
+   "clipStart": 7.727,
+   "clipDuration": 7.105,
+   "start": 7.727,
+   "end": 14.832,
+   "words": [
+    {
+     "w": "On",
+     "start": 7.727,
+     "end": 7.866
+    },
+    {
+     "w": "November",
+     "start": 7.901,
+     "end": 8.203
+    },
+    {
+     "w": "19,",
+     "start": 8.238,
+     "end": 8.807
+    },
+    {
+     "w": "Donald",
+     "start": 8.969,
+     "end": 9.306
+    },
+    {
+     "w": "Trump,",
+     "start": 9.341,
+     "end": 9.712
+    },
+    {
+     "w": "Xi",
+     "start": 9.782,
+     "end": 9.921
+    },
+    {
+     "w": "Jinping",
+     "start": 9.979,
+     "end": 10.409
+    },
+    {
+     "w": "and",
+     "start": 10.49,
+     "end": 10.595
+    },
+    {
+     "w": "Vladimir",
+     "start": 10.641,
+     "end": 11.071
+    },
+    {
+     "w": "Putin",
+     "start": 11.117,
+     "end": 11.465
+    },
+    {
+     "w": "met",
+     "start": 11.535,
+     "end": 11.709
+    },
+    {
+     "w": "in",
+     "start": 11.767,
+     "end": 11.837
+    },
+    {
+     "w": "Shenzhen",
+     "start": 11.907,
+     "end": 12.348
+    },
+    {
+     "w": "for",
+     "start": 12.417,
+     "end": 12.51
+    },
+    {
+     "w": "their",
+     "start": 12.534,
+     "end": 12.684
+    },
+    {
+     "w": "first-ever",
+     "start": 12.754,
+     "end": 13.323
+    },
+    {
+     "w": "trilateral",
+     "start": 13.381,
+     "end": 14.008
+    },
+    {
+     "w": "summit.",
+     "start": 14.078,
+     "end": 14.832
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "declaration",
+   "text": "After the talks, they issued a joint declaration.",
+   "take": 1,
+   "requestId": "6mRz0jFhHHKURx9JHgbg",
+   "clipStart": 15.332,
+   "clipDuration": 2.833,
+   "start": 15.332,
+   "end": 18.165,
+   "words": [
+    {
+     "w": "After",
+     "start": 15.332,
+     "end": 15.587
+    },
+    {
+     "w": "the",
+     "start": 15.634,
+     "end": 15.704
+    },
+    {
+     "w": "talks,",
+     "start": 15.738,
+     "end": 16.063
+    },
+    {
+     "w": "they",
+     "start": 16.087,
+     "end": 16.238
+    },
+    {
+     "w": "issued",
+     "start": 16.307,
+     "end": 16.621
+    },
+    {
+     "w": "a",
+     "start": 16.656,
+     "end": 16.69
+    },
+    {
+     "w": "joint",
+     "start": 16.772,
+     "end": 17.039
+    },
+    {
+     "w": "declaration.",
+     "start": 17.097,
+     "end": 18.165
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "p1",
+   "text": "First, they called for reforming the United Nations.",
+   "take": 1,
+   "requestId": "DBNTwIOJA88ZLXWQQD3d",
+   "clipStart": 18.715,
+   "clipDuration": 3.019,
+   "start": 18.715,
+   "end": 21.734,
+   "words": [
+    {
+     "w": "First,",
+     "start": 18.715,
+     "end": 19.098
+    },
+    {
+     "w": "they",
+     "start": 19.121,
+     "end": 19.249
+    },
+    {
+     "w": "called",
+     "start": 19.307,
+     "end": 19.528
+    },
+    {
+     "w": "for",
+     "start": 19.551,
+     "end": 19.655
+    },
+    {
+     "w": "reforming",
+     "start": 19.702,
+     "end": 20.189
+    },
+    {
+     "w": "the",
+     "start": 20.236,
+     "end": 20.306
+    },
+    {
+     "w": "United",
+     "start": 20.387,
+     "end": 20.782
+    },
+    {
+     "w": "Nations.",
+     "start": 20.84,
+     "end": 21.734
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "p2",
+   "text": "Second, they proposed increasing the production and supply of refined petroleum products.",
+   "take": 1,
+   "requestId": "Z6JkTN5b0tpjoGgy3gpq",
+   "clipStart": 22.183,
+   "clipDuration": 4.969,
+   "start": 22.183,
+   "end": 27.152,
+   "words": [
+    {
+     "w": "Second,",
+     "start": 22.183,
+     "end": 22.636
+    },
+    {
+     "w": "they",
+     "start": 22.659,
+     "end": 22.787
+    },
+    {
+     "w": "proposed",
+     "start": 22.845,
+     "end": 23.216
+    },
+    {
+     "w": "increasing",
+     "start": 23.251,
+     "end": 23.716
+    },
+    {
+     "w": "the",
+     "start": 23.75,
+     "end": 23.82
+    },
+    {
+     "w": "production",
+     "start": 23.855,
+     "end": 24.238
+    },
+    {
+     "w": "and",
+     "start": 24.284,
+     "end": 24.354
+    },
+    {
+     "w": "supply",
+     "start": 24.412,
+     "end": 24.911
+    },
+    {
+     "w": "of",
+     "start": 25.051,
+     "end": 25.144
+    },
+    {
+     "w": "refined",
+     "start": 25.202,
+     "end": 25.701
+    },
+    {
+     "w": "petroleum",
+     "start": 25.747,
+     "end": 26.27
+    },
+    {
+     "w": "products.",
+     "start": 26.316,
+     "end": 27.152
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "p3",
+   "text": "Third, they affirmed the importance of state consent and respect for the immunities of state officials. They also agreed that the International Criminal Court and similar bodies must not abuse their jurisdiction.",
+   "take": 1,
+   "requestId": "TTdaD64MpGAP3FvRZtD1",
+   "clipStart": 27.603,
+   "clipDuration": 10.82,
+   "start": 27.603,
+   "end": 38.423,
+   "words": [
+    {
+     "w": "Third,",
+     "start": 27.603,
+     "end": 28.009
+    },
+    {
+     "w": "they",
+     "start": 28.033,
+     "end": 28.149
+    },
+    {
+     "w": "affirmed",
+     "start": 28.195,
+     "end": 28.567
+    },
+    {
+     "w": "the",
+     "start": 28.59,
+     "end": 28.66
+    },
+    {
+     "w": "importance",
+     "start": 28.706,
+     "end": 29.228
+    },
+    {
+     "w": "of",
+     "start": 29.263,
+     "end": 29.31
+    },
+    {
+     "w": "state",
+     "start": 29.379,
+     "end": 29.67
+    },
+    {
+     "w": "consent",
+     "start": 29.704,
+     "end": 30.157
+    },
+    {
+     "w": "and",
+     "start": 30.227,
+     "end": 30.366
+    },
+    {
+     "w": "respect",
+     "start": 30.413,
+     "end": 30.831
+    },
+    {
+     "w": "for",
+     "start": 30.877,
+     "end": 30.958
+    },
+    {
+     "w": "the",
+     "start": 30.993,
+     "end": 31.063
+    },
+    {
+     "w": "immunities",
+     "start": 31.098,
+     "end": 31.585
+    },
+    {
+     "w": "of",
+     "start": 31.632,
+     "end": 31.678
+    },
+    {
+     "w": "state",
+     "start": 31.736,
+     "end": 32.003
+    },
+    {
+     "w": "officials.",
+     "start": 32.026,
+     "end": 32.781
+    },
+    {
+     "w": "They",
+     "start": 33.002,
+     "end": 33.164
+    },
+    {
+     "w": "also",
+     "start": 33.199,
+     "end": 33.396
+    },
+    {
+     "w": "agreed",
+     "start": 33.466,
+     "end": 33.756
+    },
+    {
+     "w": "that",
+     "start": 33.78,
+     "end": 33.884
+    },
+    {
+     "w": "the",
+     "start": 33.919,
+     "end": 33.988
+    },
+    {
+     "w": "International",
+     "start": 34.058,
+     "end": 34.604
+    },
+    {
+     "w": "Criminal",
+     "start": 34.662,
+     "end": 34.952
+    },
+    {
+     "w": "Court",
+     "start": 35.01,
+     "end": 35.242
+    },
+    {
+     "w": "and",
+     "start": 35.289,
+     "end": 35.382
+    },
+    {
+     "w": "similar",
+     "start": 35.451,
+     "end": 35.776
+    },
+    {
+     "w": "bodies",
+     "start": 35.823,
+     "end": 36.136
+    },
+    {
+     "w": "must",
+     "start": 36.357,
+     "end": 36.554
+    },
+    {
+     "w": "not",
+     "start": 36.612,
+     "end": 36.728
+    },
+    {
+     "w": "abuse",
+     "start": 36.775,
+     "end": 37.135
+    },
+    {
+     "w": "their",
+     "start": 37.17,
+     "end": 37.332
+    },
+    {
+     "w": "jurisdiction.",
+     "start": 37.39,
+     "end": 38.423
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "p4",
+   "text": "And fourth, they pledged dialogue to reduce nuclear risks and prevent nuclear proliferation.",
+   "take": 1,
+   "requestId": "wytxdHao0R01RGnzPuIM",
+   "clipStart": 38.923,
+   "clipDuration": 5.387,
+   "start": 38.923,
+   "end": 44.31,
+   "words": [
+    {
+     "w": "And",
+     "start": 38.923,
+     "end": 39.097
+    },
+    {
+     "w": "fourth,",
+     "start": 39.19,
+     "end": 39.608
+    },
+    {
+     "w": "they",
+     "start": 39.631,
+     "end": 39.782
+    },
+    {
+     "w": "pledged",
+     "start": 39.829,
+     "end": 40.13
+    },
+    {
+     "w": "dialogue",
+     "start": 40.165,
+     "end": 40.606
+    },
+    {
+     "w": "to",
+     "start": 40.63,
+     "end": 40.688
+    },
+    {
+     "w": "reduce",
+     "start": 40.757,
+     "end": 41.233
+    },
+    {
+     "w": "nuclear",
+     "start": 41.28,
+     "end": 41.64
+    },
+    {
+     "w": "risks",
+     "start": 41.675,
+     "end": 42.046
+    },
+    {
+     "w": "and",
+     "start": 42.093,
+     "end": 42.22
+    },
+    {
+     "w": "prevent",
+     "start": 42.255,
+     "end": 42.615
+    },
+    {
+     "w": "nuclear",
+     "start": 42.696,
+     "end": 43.079
+    },
+    {
+     "w": "proliferation.",
+     "start": 43.114,
+     "end": 44.31
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "scene": "pivot",
+   "text": "But here's what matters just as much.",
+   "take": 1,
+   "requestId": "ygzO1NUkfeuQoiIp1L6F",
+   "clipStart": 44.91,
+   "clipDuration": 2.322,
+   "start": 44.91,
+   "end": 47.232,
+   "words": [
+    {
+     "w": "But",
+     "start": 44.91,
+     "end": 45.107
+    },
+    {
+     "w": "here's",
+     "start": 45.177,
+     "end": 45.432
+    },
+    {
+     "w": "what",
+     "start": 45.467,
+     "end": 45.607
+    },
+    {
+     "w": "matters",
+     "start": 45.688,
+     "end": 46.025
+    },
+    {
+     "w": "just",
+     "start": 46.094,
+     "end": 46.338
+    },
+    {
+     "w": "as",
+     "start": 46.384,
+     "end": 46.466
+    },
+    {
+     "w": "much.",
+     "start": 46.535,
+     "end": 47.232
+    }
+   ]
+  },
+  {
+   "key": "L9",
+   "scene": "missing",
+   "text": "The declaration did not set out a detailed plan for resolving the conflicts in Ukraine or the Middle East. China's Ministry of Foreign Affairs separately reported that the leaders exchanged views on the Ukraine crisis and the Middle East situation. Neither issue appears in the four-point declaration.",
+   "take": 1,
+   "requestId": "47w9oqdZEj0CoaCGM78u",
+   "clipStart": 47.682,
+   "clipDuration": 17.787,
+   "start": 47.682,
+   "end": 65.469,
+   "words": [
+    {
+     "w": "The",
+     "start": 47.682,
+     "end": 47.833
+    },
+    {
+     "w": "declaration",
+     "start": 47.879,
+     "end": 48.367
+    },
+    {
+     "w": "did",
+     "start": 48.413,
+     "end": 48.541
+    },
+    {
+     "w": "not",
+     "start": 48.599,
+     "end": 48.739
+    },
+    {
+     "w": "set",
+     "start": 48.797,
+     "end": 48.971
+    },
+    {
+     "w": "out",
+     "start": 49.029,
+     "end": 49.168
+    },
+    {
+     "w": "a",
+     "start": 49.215,
+     "end": 49.249
+    },
+    {
+     "w": "detailed",
+     "start": 49.319,
+     "end": 49.749
+    },
+    {
+     "w": "plan",
+     "start": 49.783,
+     "end": 50.085
+    },
+    {
+     "w": "for",
+     "start": 50.155,
+     "end": 50.259
+    },
+    {
+     "w": "resolving",
+     "start": 50.306,
+     "end": 50.712
+    },
+    {
+     "w": "the",
+     "start": 50.747,
+     "end": 50.817
+    },
+    {
+     "w": "conflicts",
+     "start": 50.852,
+     "end": 51.246
+    },
+    {
+     "w": "in",
+     "start": 51.281,
+     "end": 51.351
+    },
+    {
+     "w": "Ukraine",
+     "start": 51.432,
+     "end": 51.885
+    },
+    {
+     "w": "or",
+     "start": 51.92,
+     "end": 51.989
+    },
+    {
+     "w": "the",
+     "start": 52.036,
+     "end": 52.105
+    },
+    {
+     "w": "Middle",
+     "start": 52.129,
+     "end": 52.338
+    },
+    {
+     "w": "East.",
+     "start": 52.384,
+     "end": 52.848
+    },
+    {
+     "w": "China's",
+     "start": 54.218,
+     "end": 54.59
+    },
+    {
+     "w": "Ministry",
+     "start": 54.636,
+     "end": 54.961
+    },
+    {
+     "w": "of",
+     "start": 55.008,
+     "end": 55.054
+    },
+    {
+     "w": "Foreign",
+     "start": 55.112,
+     "end": 55.379
+    },
+    {
+     "w": "Affairs",
+     "start": 55.403,
+     "end": 55.739
+    },
+    {
+     "w": "separately",
+     "start": 55.809,
+     "end": 56.227
+    },
+    {
+     "w": "reported",
+     "start": 56.285,
+     "end": 56.703
+    },
+    {
+     "w": "that",
+     "start": 56.726,
+     "end": 56.842
+    },
+    {
+     "w": "the",
+     "start": 56.865,
+     "end": 56.935
+    },
+    {
+     "w": "leaders",
+     "start": 57.005,
+     "end": 57.295
+    },
+    {
+     "w": "exchanged",
+     "start": 57.341,
+     "end": 57.957
+    },
+    {
+     "w": "views",
+     "start": 58.015,
+     "end": 58.328
+    },
+    {
+     "w": "on",
+     "start": 58.386,
+     "end": 58.456
+    },
+    {
+     "w": "the",
+     "start": 58.491,
+     "end": 58.561
+    },
+    {
+     "w": "Ukraine",
+     "start": 58.642,
+     "end": 59.071
+    },
+    {
+     "w": "crisis",
+     "start": 59.118,
+     "end": 59.571
+    },
+    {
+     "w": "and",
+     "start": 59.652,
+     "end": 59.78
+    },
+    {
+     "w": "the",
+     "start": 59.826,
+     "end": 59.896
+    },
+    {
+     "w": "Middle",
+     "start": 59.942,
+     "end": 60.151
+    },
+    {
+     "w": "East",
+     "start": 60.186,
+     "end": 60.326
+    },
+    {
+     "w": "situation.",
+     "start": 60.36,
+     "end": 61.208
+    },
+    {
+     "w": "Neither",
+     "start": 62.578,
+     "end": 62.88
+    },
+    {
+     "w": "issue",
+     "start": 62.949,
+     "end": 63.251
+    },
+    {
+     "w": "appears",
+     "start": 63.286,
+     "end": 63.646
+    },
+    {
+     "w": "in",
+     "start": 63.692,
+     "end": 63.751
+    },
+    {
+     "w": "the",
+     "start": 63.774,
+     "end": 63.843
+    },
+    {
+     "w": "four-point",
+     "start": 63.901,
+     "end": 64.377
+    },
+    {
+     "w": "declaration.",
+     "start": 64.436,
+     "end": 65.469
+    }
+   ]
+  },
+  {
+   "key": "L10",
+   "scene": "question",
+   "text": "So, was this a breakthrough?",
+   "take": 1,
+   "requestId": "Nh3SFot0Ngb9uiZqj6JK",
+   "clipStart": 66.069,
+   "clipDuration": 1.672,
+   "start": 66.069,
+   "end": 67.741,
+   "words": [
+    {
+     "w": "So,",
+     "start": 66.069,
+     "end": 66.406
+    },
+    {
+     "w": "was",
+     "start": 66.441,
+     "end": 66.591
+    },
+    {
+     "w": "this",
+     "start": 66.638,
+     "end": 66.777
+    },
+    {
+     "w": "a",
+     "start": 66.835,
+     "end": 66.858
+    },
+    {
+     "w": "breakthrough?",
+     "start": 66.905,
+     "end": 67.741
+    }
+   ]
+  },
+  {
+   "key": "L11",
+   "scene": "verdict",
+   "text": "It was a significant diplomatic moment. But turning these statements into concrete action is another challenge entirely.",
+   "take": 1,
+   "requestId": "hHinumT1mmU1UdcqUucG",
+   "clipStart": 68.29,
+   "clipDuration": 6.455,
+   "start": 68.29,
+   "end": 74.745,
+   "words": [
+    {
+     "w": "It",
+     "start": 68.29,
+     "end": 68.429
+    },
+    {
+     "w": "was",
+     "start": 68.464,
+     "end": 68.569
+    },
+    {
+     "w": "a",
+     "start": 68.603,
+     "end": 68.638
+    },
+    {
+     "w": "significant",
+     "start": 68.685,
+     "end": 69.288
+    },
+    {
+     "w": "diplomatic",
+     "start": 69.335,
+     "end": 69.857
+    },
+    {
+     "w": "moment.",
+     "start": 69.927,
+     "end": 70.368
+    },
+    {
+     "w": "But",
+     "start": 70.554,
+     "end": 70.705
+    },
+    {
+     "w": "turning",
+     "start": 70.74,
+     "end": 71.03
+    },
+    {
+     "w": "these",
+     "start": 71.065,
+     "end": 71.204
+    },
+    {
+     "w": "statements",
+     "start": 71.227,
+     "end": 71.61
+    },
+    {
+     "w": "into",
+     "start": 71.657,
+     "end": 71.808
+    },
+    {
+     "w": "concrete",
+     "start": 71.889,
+     "end": 72.261
+    },
+    {
+     "w": "action",
+     "start": 72.295,
+     "end": 72.644
+    },
+    {
+     "w": "is",
+     "start": 72.83,
+     "end": 73.004
+    },
+    {
+     "w": "another",
+     "start": 73.05,
+     "end": 73.352
+    },
+    {
+     "w": "challenge",
+     "start": 73.398,
+     "end": 73.758
+    },
+    {
+     "w": "entirely.",
+     "start": 73.793,
+     "end": 74.745
+    }
+   ]
+  },
+  {
+   "key": "L12",
+   "scene": "close",
+   "text": "Three leaders met. Four points were agreed. The consequences are still to come.",
+   "take": 1,
+   "requestId": "isCMu3WAy2X7BJNdmTp4",
+   "clipStart": 75.296,
+   "clipDuration": 4.783,
+   "start": 75.296,
+   "end": 80.079,
+   "words": [
+    {
+     "w": "Three",
+     "start": 75.296,
+     "end": 75.598
+    },
+    {
+     "w": "leaders",
+     "start": 75.644,
+     "end": 75.911
+    },
+    {
+     "w": "met.",
+     "start": 75.958,
+     "end": 76.294
+    },
+    {
+     "w": "Four",
+     "start": 76.48,
+     "end": 76.736
+    },
+    {
+     "w": "points",
+     "start": 76.805,
+     "end": 77.107
+    },
+    {
+     "w": "were",
+     "start": 77.154,
+     "end": 77.293
+    },
+    {
+     "w": "agreed.",
+     "start": 77.328,
+     "end": 77.769
+    },
+    {
+     "w": "The",
+     "start": 77.862,
+     "end": 77.966
+    },
+    {
+     "w": "consequences",
+     "start": 78.024,
+     "end": 78.698
+    },
+    {
+     "w": "are",
+     "start": 78.767,
+     "end": 78.918
+    },
+    {
+     "w": "still",
+     "start": 78.953,
+     "end": 79.197
+    },
+    {
+     "w": "to",
+     "start": 79.255,
+     "end": 79.313
+    },
+    {
+     "w": "come.",
+     "start": 79.394,
+     "end": 80.079
+    }
+   ]
+  }
+ ]
+}

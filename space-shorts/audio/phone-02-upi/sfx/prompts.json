@@ -1,0 +1,77 @@
+{
+  "qr-beep": {
+    "prompt": "short clean digital scanner beep, single soft high tone, modern phone UI",
+    "duration_seconds": 0.6,
+    "prompt_influence": 0.5
+  },
+  "pin-tap": {
+    "prompt": "single soft glassy touchscreen tap, close, dry, very short",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5
+  },
+  "lock-click": {
+    "prompt": "small precise metal lock clicking shut, satisfying, close-up",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "radio-whoosh": {
+    "prompt": "fast airy whoosh rising into a faint radio crackle",
+    "duration_seconds": 2,
+    "prompt_influence": 0.5
+  },
+  "fibre-zip": {
+    "prompt": "bright light-speed zip, thin laser sweep travelling away, very short",
+    "duration_seconds": 1.2,
+    "prompt_influence": 0.5
+  },
+  "hub-hum": {
+    "prompt": "deep warm electronic hum of a huge data hub, slow pulsing, low end, seamless",
+    "duration_seconds": 8,
+    "prompt_influence": 0.5
+  },
+  "directory-ticks": {
+    "prompt": "rapid soft digital ticking that slows down and stops with a confirm blip",
+    "duration_seconds": 3,
+    "prompt_influence": 0.5
+  },
+  "vault-clunk": {
+    "prompt": "heavy vault bolt release clunk with short reverb",
+    "duration_seconds": 1.5,
+    "prompt_influence": 0.5
+  },
+  "debit-tone": {
+    "prompt": "short low descending two-note alert, soft, not harsh",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "credit-tone": {
+    "prompt": "short bright ascending two-note chime, positive",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "return-whoosh": {
+    "prompt": "two quick overlapping whooshes travelling away",
+    "duration_seconds": 2,
+    "prompt_influence": 0.5
+  },
+  "soundbox-chime": {
+    "prompt": "small plastic speaker notification chime, two notes, slightly lo-fi",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  },
+  "scale-shimmer": {
+    "prompt": "wide sparkling shimmer of thousands of tiny lights, airy, continuous",
+    "duration_seconds": 8,
+    "prompt_influence": 0.5
+  },
+  "gate-scan": {
+    "prompt": "short electronic scanner sweep with a soft confirm tone",
+    "duration_seconds": 1.2,
+    "prompt_influence": 0.5
+  },
+  "freeze-hit": {
+    "prompt": "cinematic time-freeze hit, soft impact with a quick reversed swell, airy",
+    "duration_seconds": 1.5,
+    "prompt_influence": 0.5
+  }
+}

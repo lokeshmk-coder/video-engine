@@ -1,0 +1,136 @@
+{
+ "reel": "weekly-001-reel",
+ "status": "FINAL — frozen voiceover",
+ "approvedBy": "editor",
+ "approvedOn": "2026-11-28",
+ "approval": "weekly-001-full-preview-george-r2.mp3 approved as the final voiceover",
+ "voice": "George - Warm, Captivating Storyteller (JBFqnCBsd6RMkjVDRZzb)",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "finalAudio": {
+  "file": "narration.wav",
+  "sha256": "b7e5e7694e2b537b610c1880866de1b397b9c18e8420467e4028a02127c46f12",
+  "durationSeconds": 126.416,
+  "format": "PCM s16le, 48 kHz, stereo"
+ },
+ "approvedMp3": {
+  "file": "narration.approved.mp3",
+  "sha256": "ab6fabf5515a1d60745c119e4a97832325a4f2182d56b8d6c08c05ed08e6b900",
+  "note": "the exact file the editor approved; proven to be a byte-identical libmp3lame 192 kbps encode of narration.wav"
+ },
+ "script": {
+  "file": "script.rev4.json",
+  "sha256": "9abe70e6bad09e7478442e319cee38eb1fff7c059245be06af0cb77b8a8fc9de",
+  "status": "rev 4 — L6 future tense approved by the editor (28 Nov); L4 approved RBI wording; voice George provisional; nothing frozen",
+  "words": 291,
+  "matchesTimingScriptSha": true
+ },
+ "transcriptCheck": {
+  "file": "stt-check.json",
+  "model": "scribe_v1",
+  "completeWordForWord": true,
+  "linesWordForWord": true,
+  "l6FutureTense": true
+ },
+ "beats": {
+  "method": "silence at each requested boundary (−40 dB) replaced by the target length; no regeneration",
+  "measured": [
+   {
+    "line": "L1",
+    "between": "Announced. → Approved.",
+    "before": 0.536,
+    "target": 0.45,
+    "after": 0.45
+   },
+   {
+    "line": "L1",
+    "between": "Approved. → Deferred.",
+    "before": 0.52,
+    "target": 0.45,
+    "after": 0.45
+   },
+   {
+    "line": "L1",
+    "between": "Deferred. → This",
+    "before": 0.707,
+    "target": 0.55,
+    "after": 0.55
+   },
+   {
+    "line": "L2",
+    "between": "credit. → Three",
+    "before": 0.921,
+    "target": 0.65,
+    "after": 0.65
+   },
+   {
+    "line": "L4",
+    "between": "rate. → It",
+    "before": 1.471,
+    "target": 0.84,
+    "after": 0.84
+   },
+   {
+    "line": "L7",
+    "between": "finished. → Announced",
+    "before": 0.959,
+    "target": 0.75,
+    "after": 0.751
+   }
+  ]
+ },
+ "provenance": {
+  "generatedIn": "narration/auditions/weekly-001-reel/george-full-r2 (kept)",
+  "lineSources": [
+   {
+    "key": "L1",
+    "take": "r2 (4 pieces)"
+   },
+   {
+    "key": "L2",
+    "take": "r2 (2 pieces)"
+   },
+   {
+    "key": "L3",
+    "take": "reused from george-full"
+   },
+   {
+    "key": "L4",
+    "take": "r2 (2 pieces)"
+   },
+   {
+    "key": "L5",
+    "take": "reused from george-full"
+   },
+   {
+    "key": "L6",
+    "take": "r2 (1 piece)"
+   },
+   {
+    "key": "L7",
+    "take": "r2 (2 pieces)"
+   }
+  ],
+  "note": "timing.json keeps its original preview metadata unaltered; this manifest records the final status"
+ },
+ "files": {
+  "L1.wav": "5474104ec24961e032f48946e3501689e4a151c1dd6802b22fb904173cfcfc7e",
+  "L2.wav": "170feba669b3f0c3720c7c38641ace1e8a523570d2a67c8fad3bc57fd8d70588",
+  "L3.wav": "69b868eb75cac7852386be4539e3a387864d110673080ef9c8564922c5f5ece8",
+  "L4.wav": "4f235131678bb0936353b4029811d3015fe945e32c82382d9a8c32b3b763fa04",
+  "L5.wav": "d67d4f55448a761a189f94c504f79cc72adefe413b9432aa7bf4e448976eeadf",
+  "L6.wav": "bb959550074a6253007267f521204c4307d13893c8d3c44f51586f7d332dfb58",
+  "L7.wav": "6b6fc885ffd5f75de728c5d02ee09183c746c9d7f61ac1b0c825b837db2279b7",
+  "narration.approved.mp3": "ab6fabf5515a1d60745c119e4a97832325a4f2182d56b8d6c08c05ed08e6b900",
+  "narration.wav": "b7e5e7694e2b537b610c1880866de1b397b9c18e8420467e4028a02127c46f12",
+  "script.rev4.json": "9abe70e6bad09e7478442e319cee38eb1fff7c059245be06af0cb77b8a8fc9de",
+  "stt-check.json": "5efeff2a3e7e2156798b4ae37087f2a8ca449387dcdab790fde5f6002b9c1108",
+  "timing.json": "2953d1dbc8c4c61dfaeb7a3d66ad30c01477ec252f9459a1b3d8f7537fb6a5e5"
+ }
+}

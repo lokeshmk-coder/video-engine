@@ -1,0 +1,16 @@
+{
+ "finalMixWav": {
+  "words": 291,
+  "wordForWord": true,
+  "diff": [],
+  "willReturn": true,
+  "nonSpeechAnnotations": []
+ },
+ "phoneSpeakerAudition": {
+  "words": 291,
+  "wordForWord": true,
+  "diff": [],
+  "willReturn": true,
+  "nonSpeechAnnotations": []
+ }
+}

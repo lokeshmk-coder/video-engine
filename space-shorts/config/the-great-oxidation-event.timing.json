@@ -1,0 +1,153 @@
+{
+  "id": "the-great-oxidation-event",
+  "fps": 30,
+  "duration": 47.6488,
+  "frames": 1429,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 8.5914
+    },
+    "explain_1": {
+      "start": 8.8914,
+      "end": 16.1825
+    },
+    "explain_2": {
+      "start": 16.4625,
+      "end": 19.7597
+    },
+    "explain_3": {
+      "start": 20.0597,
+      "end": 24.5644
+    },
+    "payoff": {
+      "start": 24.8844,
+      "end": 31.2002
+    },
+    "cta_1": {
+      "start": 31.5202,
+      "end": 37.8825
+    },
+    "cta_2": {
+      "start": 38.1825,
+      "end": 43.7089
+    },
+    "cta_sub": {
+      "start": 44.3089,
+      "end": 47.0488
+    },
+    "explain": {
+      "start": 8.8914,
+      "end": 24.5644
+    },
+    "cta": {
+      "start": 31.5202,
+      "end": 43.7089
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 8.5914,
+      "dur": 8.5914,
+      "chars": 127,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 8.8914,
+      "end": 16.1825,
+      "dur": 7.2911,
+      "chars": 101,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 16.4625,
+      "end": 19.7597,
+      "dur": 3.2973,
+      "chars": 46,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 20.0597,
+      "end": 24.5644,
+      "dur": 4.5047,
+      "chars": 72,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff",
+      "index": 0,
+      "start": 24.8844,
+      "end": 31.2002,
+      "dur": 6.3158,
+      "chars": 92,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_1",
+      "index": 1,
+      "start": 31.5202,
+      "end": 37.8825,
+      "dur": 6.3623,
+      "chars": 107,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_2",
+      "index": 2,
+      "start": 38.1825,
+      "end": 43.7089,
+      "dur": 5.5264,
+      "chars": 83,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 44.3089,
+      "end": 47.0488,
+      "dur": 2.74,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-great-oxidation-event/vo.wav",
+  "voActualDuration": 47.6488,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-19.",
+  "generatedAt": "2026-09-19T05:49:45.240Z"
+}

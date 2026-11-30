@@ -1,0 +1,537 @@
+{
+ "createdUtc": "2026-11-28T08:31:10.477Z",
+ "model": "eleven_multilingual_v2",
+ "outputFormat": "mp3_44100_128 → 48 kHz stereo PCM → loudnorm −16 LUFS / −1.5 dBTP",
+ "excerpt": "L2 (verbatim from narration.draft.json rev 2)",
+ "samples": [
+  {
+   "id": "0-reference-alistair-current-rbi",
+   "test": "reference",
+   "voice": "Alistair – Clear, Neutral & Informative",
+   "voiceId": "l30f87tf05uxyknGdDw6",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to ninety per cent of the requirement, down from ninety-nine, if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the first of December, twenty twenty-six. It is not a cut in the reserve ratio, and does not by itself change loan rates.",
+   "file": "0-reference-alistair-current-rbi.wav",
+   "seconds": 22.85,
+   "characters": 0,
+   "note": "existing preview take (28 Nov), no new request",
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 21.46,
+    "wpm": 193,
+    "sentences": [
+     {
+      "text": "The RBI has eased a daily rule for banks.",
+      "words": 9,
+      "seconds": 2.82,
+      "wpm": 191,
+      "gapAfter": 0.38
+     },
+     {
+      "text": "The cash they hold with it each day can dip to nin",
+      "words": 26,
+      "seconds": 6.46,
+      "wpm": 241,
+      "gapAfter": 1.26
+     },
+     {
+      "text": "The revised daily maintenance requirement takes ef",
+      "words": 17,
+      "seconds": 5.52,
+      "wpm": 185,
+      "gapAfter": 0.84
+     },
+     {
+      "text": "It is not a cut in the reserve ratio, and does not",
+      "words": 17,
+      "seconds": 4.18,
+      "wpm": 244,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "0-reference-alistair-current",
+   "test": "reference",
+   "voice": "Alistair – Clear, Neutral & Informative",
+   "voiceId": "l30f87tf05uxyknGdDw6",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "file": "0-reference-alistair-current.wav",
+   "seconds": 24.29,
+   "characters": 0,
+   "note": "existing preview take (28 Nov), no new request",
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 23.82,
+    "wpm": 156,
+    "sentences": [
+     {
+      "text": "India has announced fifteen thousand crore rupees ",
+      "words": 17,
+      "seconds": 6.54,
+      "wpm": 156,
+      "gapAfter": 0.66
+     },
+     {
+      "text": "Most of it is credit.",
+      "words": 5,
+      "seconds": 1.2,
+      "wpm": 250,
+      "gapAfter": 0.44
+     },
+     {
+      "text": "Three thousand five hundred crore is in grants, fo",
+      "words": 14,
+      "seconds": 6,
+      "wpm": 140,
+      "gapAfter": 0.68
+     },
+     {
+      "text": "Eleven thousand five hundred crore is a rupee line",
+      "words": 19,
+      "seconds": 6.1,
+      "wpm": 187,
+      "gapAfter": 0.62
+     },
+     {
+      "text": "The projects are still to be agreed.",
+      "words": 7,
+      "seconds": 1.58,
+      "wpm": 266,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "A-alistair-adjusted",
+   "test": "A",
+   "voice": "Alistair – Clear, Neutral & Informative",
+   "voiceId": "l30f87tf05uxyknGdDw6",
+   "category": "professional (account library)",
+   "settings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "model": "eleven_multilingual_v2",
+   "file": "A-alistair-adjusted.wav",
+   "rawFile": "A-alistair-adjusted.raw.mp3",
+   "seconds": 24.29,
+   "heard": "India has announced 15,000 crore rupees for Nepal after talks with Nepal's Prime Minister Balendra Shah. Most of it is credit. 3,500 crore is in grants for post-disaster reconstruction and new infrastructure. 11,500 crore is a rupee line of credit for energy projects, a loan to be repaid. The projects are still to be agreed.",
+   "wordsOk": true,
+   "diff": [],
+   "characters": 0,
+   "requestIds": [
+    "OhX7MFoseJlLgUY7RUKl"
+   ],
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 23.58,
+    "wpm": 158,
+    "sentences": [
+     {
+      "text": "India has announced fifteen thousand crore rupees ",
+      "words": 17,
+      "seconds": 6.46,
+      "wpm": 158,
+      "gapAfter": 0.58
+     },
+     {
+      "text": "Most of it is credit.",
+      "words": 5,
+      "seconds": 1.22,
+      "wpm": 246,
+      "gapAfter": 0.44
+     },
+     {
+      "text": "Three thousand five hundred crore is in grants, fo",
+      "words": 14,
+      "seconds": 6.04,
+      "wpm": 139,
+      "gapAfter": 0.58
+     },
+     {
+      "text": "Eleven thousand five hundred crore is a rupee line",
+      "words": 19,
+      "seconds": 6.08,
+      "wpm": 188,
+      "gapAfter": 0.54
+     },
+     {
+      "text": "The projects are still to be agreed.",
+      "words": 7,
+      "seconds": 1.64,
+      "wpm": 256,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "B-george",
+   "test": "B",
+   "voice": "George - Warm, Captivating Storyteller",
+   "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+   "category": "premade",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "model": "eleven_multilingual_v2",
+   "file": "B-george.wav",
+   "rawFile": "B-george.raw.mp3",
+   "seconds": 25.73,
+   "heard": "India has announced 15,000 crore rupees for Nepal after talks with Nepal's Prime Minister Balendra Shah. Most of it is credit. 3,500 crore is in grants for post-disaster reconstruction and new infrastructure. 11,500 crore is a rupee line of credit for energy projects, a loan to be repaid. The projects are still to be agreed.",
+   "wordsOk": true,
+   "diff": [],
+   "characters": 0,
+   "requestIds": [
+    "bUlcLZg014DyGb2QGcXe"
+   ],
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 25.26,
+    "wpm": 147,
+    "sentences": [
+     {
+      "text": "India has announced fifteen thousand crore rupees ",
+      "words": 17,
+      "seconds": 6.98,
+      "wpm": 146,
+      "gapAfter": 0.78
+     },
+     {
+      "text": "Most of it is credit.",
+      "words": 5,
+      "seconds": 1.04,
+      "wpm": 288,
+      "gapAfter": 0.62
+     },
+     {
+      "text": "Three thousand five hundred crore is in grants, fo",
+      "words": 14,
+      "seconds": 6.22,
+      "wpm": 135,
+      "gapAfter": 0.68
+     },
+     {
+      "text": "Eleven thousand five hundred crore is a rupee line",
+      "words": 19,
+      "seconds": 6.48,
+      "wpm": 176,
+      "gapAfter": 0.86
+     },
+     {
+      "text": "The projects are still to be agreed.",
+      "words": 7,
+      "seconds": 1.6,
+      "wpm": 262,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "C-chris",
+   "test": "C",
+   "voice": "Chris - Charming, Down-to-Earth",
+   "voiceId": "iP95p4xoKVk53GoZ742B",
+   "category": "premade",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "model": "eleven_multilingual_v2",
+   "file": "C-chris.wav",
+   "rawFile": "C-chris.raw.mp3",
+   "seconds": 24.98,
+   "heard": "India has announced 15,000 crore rupees for Nepal after talks with Nepal's Prime Minister Balendra Shah. Most of it is credit. 3,500 crore is in grants for post-disaster reconstruction and new infrastructure. 11,500 crore is a rupee line of credit for energy projects, a loan to be repaid. The projects are still to be agreed.",
+   "wordsOk": true,
+   "diff": [],
+   "characters": 0,
+   "requestIds": [
+    "dZtRxofWLdUwrOloSZV4"
+   ],
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 24.56,
+    "wpm": 151,
+    "sentences": [
+     {
+      "text": "India has announced fifteen thousand crore rupees ",
+      "words": 17,
+      "seconds": 6.36,
+      "wpm": 160,
+      "gapAfter": 0.94
+     },
+     {
+      "text": "Most of it is credit.",
+      "words": 5,
+      "seconds": 0.96,
+      "wpm": 313,
+      "gapAfter": 0.94
+     },
+     {
+      "text": "Three thousand five hundred crore is in grants, fo",
+      "words": 14,
+      "seconds": 5.8,
+      "wpm": 145,
+      "gapAfter": 0.92
+     },
+     {
+      "text": "Eleven thousand five hundred crore is a rupee line",
+      "words": 19,
+      "seconds": 6.36,
+      "wpm": 179,
+      "gapAfter": 0.74
+     },
+     {
+      "text": "The projects are still to be agreed.",
+      "words": 7,
+      "seconds": 1.54,
+      "wpm": 273,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "R1-rbi-punctuation",
+   "test": "RBI",
+   "voice": "Alistair – Clear, Neutral & Informative",
+   "voiceId": "l30f87tf05uxyknGdDw6",
+   "category": "professional (account library)",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to ninety per cent of the requirement — down from ninety-nine — if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the first of December, twenty twenty-six. It is not a cut in the reserve ratio — and does not by itself change loan rates.",
+   "note": "punctuation only: dashes around \"down from ninety-nine\" and before \"and does not\"",
+   "model": "eleven_multilingual_v2",
+   "file": "R1-rbi-punctuation.wav",
+   "rawFile": "R1-rbi-punctuation.raw.mp3",
+   "seconds": 22.48,
+   "heard": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to 90% of the requirement, down from 99, if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the 1st of December 2026. It is not a cut in the reserve ratio and does not by itself change loan rates.",
+   "wordsOk": false,
+   "diff": [
+    "#44: \"first\" vs \"of\"",
+    "#45: \"of\" vs \"december\"",
+    "#46: \"december\" vs \"it\"",
+    "#47: \"it\" vs \"is\"",
+    "#48: \"is\" vs \"not\""
+   ],
+   "characters": 0,
+   "requestIds": [
+    "7vh1loMeADcGlg4OreWN"
+   ],
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 22,
+    "wpm": 196,
+    "sentences": [
+     {
+      "text": "The RBI has eased a daily rule for banks.",
+      "words": 9,
+      "seconds": 2.78,
+      "wpm": 194,
+      "gapAfter": 0.5
+     },
+     {
+      "text": "The cash they hold with it each day can dip to nin",
+      "words": 28,
+      "seconds": 7.1,
+      "wpm": 237,
+      "gapAfter": 1.24
+     },
+     {
+      "text": "The revised daily maintenance requirement takes ef",
+      "words": 17,
+      "seconds": 5.68,
+      "wpm": 180,
+      "gapAfter": 0.56
+     },
+     {
+      "text": "It is not a cut in the reserve ratio , and does no",
+      "words": 18,
+      "seconds": 4.14,
+      "wpm": 261,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "R2-rbi-sentence-by-sentence",
+   "test": "RBI",
+   "voice": "Alistair – Clear, Neutral & Informative",
+   "voiceId": "l30f87tf05uxyknGdDw6",
+   "category": "professional (account library)",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to ninety per cent of the requirement, down from ninety-nine, if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the first of December, twenty twenty-six. It is not a cut in the reserve ratio, and does not by itself change loan rates.",
+   "split": true,
+   "gap": 0.45,
+   "note": "each sentence generated separately with previous/next text for continuous intonation, joined with 0.45 s breaths",
+   "model": "eleven_multilingual_v2",
+   "file": "R2-rbi-sentence-by-sentence.wav",
+   "rawFile": "R2-rbi-sentence-by-sentence.raw.mp3",
+   "seconds": 23.08,
+   "heard": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to 90% of the requirement, down from 99 if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the 1st of December 2026. It is not a cut in the reserve ratio and does not by itself change loan rates.",
+   "wordsOk": false,
+   "diff": [
+    "#44: \"first\" vs \"of\"",
+    "#45: \"of\" vs \"december\"",
+    "#46: \"december\" vs \"it\"",
+    "#47: \"it\" vs \"is\"",
+    "#48: \"is\" vs \"not\""
+   ],
+   "characters": 27,
+   "requestIds": [
+    "BCgPb3iCDDFrBQEBoqJF",
+    "ob2IkDZksQoukqLJQMuf",
+    "wyAg95V34wiLRcIg8axf",
+    "52vbL4yECK4Hk4pAlXWR"
+   ],
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 22.6,
+    "wpm": 183,
+    "sentences": [
+     {
+      "text": "The RBI has eased a daily rule for banks.",
+      "words": 9,
+      "seconds": 2.58,
+      "wpm": 209,
+      "gapAfter": 0.88
+     },
+     {
+      "text": "The cash they hold with it each day can dip to nin",
+      "words": 26,
+      "seconds": 6.62,
+      "wpm": 236,
+      "gapAfter": 1.76
+     },
+     {
+      "text": "The revised daily maintenance requirement takes ef",
+      "words": 17,
+      "seconds": 5.68,
+      "wpm": 180,
+      "gapAfter": 1.28
+     },
+     {
+      "text": "It is not a cut in the reserve ratio, and does not",
+      "words": 17,
+      "seconds": 3.8,
+      "wpm": 268,
+      "gapAfter": null
+     }
+    ]
+   }
+  },
+  {
+   "id": "R3-rbi-line-speed",
+   "test": "RBI",
+   "voice": "Alistair – Clear, Neutral & Informative",
+   "voiceId": "l30f87tf05uxyknGdDw6",
+   "category": "professional (account library)",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to ninety per cent of the requirement, down from ninety-nine, if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the first of December, twenty twenty-six. It is not a cut in the reserve ratio, and does not by itself change loan rates.",
+   "note": "L4 alone at speed 0.88 (the rest of the narration would stay at 0.95)",
+   "model": "eleven_multilingual_v2",
+   "file": "R3-rbi-line-speed.wav",
+   "rawFile": "R3-rbi-line-speed.raw.mp3",
+   "seconds": 24.94,
+   "heard": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to 90% of the requirement, down from 99 if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the 1st of December 2026. It is not a cut in the reserve ratio and does not by itself change loan rates.",
+   "wordsOk": false,
+   "diff": [
+    "#44: \"first\" vs \"of\"",
+    "#45: \"of\" vs \"december\"",
+    "#46: \"december\" vs \"it\"",
+    "#47: \"it\" vs \"is\"",
+    "#48: \"is\" vs \"not\""
+   ],
+   "characters": 0,
+   "requestIds": [
+    "5HLRLSDmWvKWy1ahCyu9"
+   ],
+   "pace": {
+    "method": "STT word timestamps, script word counts",
+    "speechSeconds": 24.46,
+    "wpm": 169,
+    "sentences": [
+     {
+      "text": "The RBI has eased a daily rule for banks.",
+      "words": 9,
+      "seconds": 3.08,
+      "wpm": 175,
+      "gapAfter": 0.44
+     },
+     {
+      "text": "The cash they hold with it each day can dip to nin",
+      "words": 26,
+      "seconds": 7.48,
+      "wpm": 209,
+      "gapAfter": 1.58
+     },
+     {
+      "text": "The revised daily maintenance requirement takes ef",
+      "words": 17,
+      "seconds": 6.52,
+      "wpm": 156,
+      "gapAfter": 0.7
+     },
+     {
+      "text": "It is not a cut in the reserve ratio, and does not",
+      "words": 17,
+      "seconds": 4.66,
+      "wpm": 219,
+      "gapAfter": null
+     }
+    ]
+   }
+  }
+ ],
+ "pacingNote": "Per-sentence pace recomputed from STT word timestamps (first pass had a unit error and was discarded)."
+}

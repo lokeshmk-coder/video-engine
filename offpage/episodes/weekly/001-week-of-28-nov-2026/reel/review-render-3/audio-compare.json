@@ -1,0 +1,98 @@
+{
+ "finalMix": {
+  "lufs": -16,
+  "truePeakDbtp": -2.3
+ },
+ "render3Mix": {
+  "lufs": -16,
+  "truePeakDbtp": -2.3
+ },
+ "windows": [
+  {
+   "chapter": "01",
+   "window": [
+    5.344,
+    5.644
+   ],
+   "rmsDbfs": {
+    "finalMix": -38.36,
+    "render3Mix": -37.79
+   },
+   "peakDbfs": {
+    "finalMix": -30.91,
+    "render3Mix": -27.09
+   },
+   "nextStoryFirst2sRmsDbfs": -17.78,
+   "sfxBelowSpeechRmsDb": 20.01
+  },
+  {
+   "chapter": "02",
+   "window": [
+    32.058,
+    32.358
+   ],
+   "rmsDbfs": {
+    "finalMix": -32.92,
+    "render3Mix": -32.4
+   },
+   "peakDbfs": {
+    "finalMix": -26.37,
+    "render3Mix": -22.56
+   },
+   "nextStoryFirst2sRmsDbfs": -17.89,
+   "sfxBelowSpeechRmsDb": 14.51
+  },
+  {
+   "chapter": "03",
+   "window": [
+    49.483,
+    49.783
+   ],
+   "rmsDbfs": {
+    "finalMix": -34.97,
+    "render3Mix": -34.33
+   },
+   "peakDbfs": {
+    "finalMix": -26.32,
+    "render3Mix": -24.34
+   },
+   "nextStoryFirst2sRmsDbfs": -17.31,
+   "sfxBelowSpeechRmsDb": 17.02
+  },
+  {
+   "chapter": "04",
+   "window": [
+    77.333,
+    77.633
+   ],
+   "rmsDbfs": {
+    "finalMix": -33.86,
+    "render3Mix": -33.24
+   },
+   "peakDbfs": {
+    "finalMix": -25.72,
+    "render3Mix": -22.06
+   },
+   "nextStoryFirst2sRmsDbfs": -18.23,
+   "sfxBelowSpeechRmsDb": 15.01
+  },
+  {
+   "chapter": "05",
+   "window": [
+    95.503,
+    95.803
+   ],
+   "rmsDbfs": {
+    "finalMix": -33.13,
+    "render3Mix": -32.61
+   },
+   "peakDbfs": {
+    "finalMix": -26.23,
+    "render3Mix": -22.89
+   },
+   "nextStoryFirst2sRmsDbfs": -18.27,
+   "sfxBelowSpeechRmsDb": 14.34
+  }
+ ],
+ "method": "integrated loudness/true peak: ffmpeg ebur128; windows: RMS and sample peak over each 0.30 s SFX window; speech reference: RMS of the mix over the next story's first 2 s"
+}

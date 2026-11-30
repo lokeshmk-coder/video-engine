@@ -1,0 +1,25 @@
+{
+  "reel": "2026-11-19-shenzhen",
+  "status": "audition",
+  "checked": "2026-11-16",
+  "pre": 0.25,
+  "tail": 0.4,
+  "lines": [
+    { "key": "L1", "scene": "hook", "pauseAfter": 0.55,
+      "text": "Three world leaders. One unprecedented meeting." },
+    { "key": "L2", "scene": "who", "pauseAfter": 0.35,
+      "text": "On Thursday, Donald Trump, Xi Jinping and Vladimir Putin are scheduled to meet in Shenzhen, China, on the sidelines of the APEC summit." },
+    { "key": "L3", "scene": "first", "pauseAfter": 0.45,
+      "text": "It would be the first time the three have met together. Washington, Beijing and Moscow have all confirmed it." },
+    { "key": "L4", "scene": "watch", "pauseAfter": 0.6,
+      "text": "US officials say nuclear arms and Iran are among the issues Trump expects to raise. Beijing has not disclosed an agenda." },
+    { "key": "L5", "scene": "question", "pauseAfter": 0,
+      "text": "But what could this meeting mean for the world?" }
+  ],
+  "facts": {
+    "L1": "'Unprecedented': first time the three leaders meet together (Chinese Foreign Ministry via CNBC / Japan Times, 16 Nov 2026).",
+    "L2": "Date, place, APEC sidelines: Chinese Foreign Ministry (16 Nov), Kremlin (14 Nov), White House (13 Nov).",
+    "L3": "'Would be' because it has not happened. All three governments confirmed it: White House 13 Nov, Kremlin 14 Nov, Chinese Foreign Ministry 16 Nov.",
+    "L4": "Topics attributed to US officials (CNN 13 Nov; CNBC 16 Nov). China released no agenda (Korea Times, CNBC, 16 Nov). This is Trump's side, not a jointly agreed trilateral agenda."
+  }
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap');
+
+  /* REFORMATTED for 1920x1080 landscape (was 1080x1920 vertical).
+     Conceptually the same schematic-map approach (plain grid, no fake
+     coastline, three labeled pins, a traveling dot that draws its own
+     connecting line) — but the PIN LAYOUT is new, not just rescaled.
+     The vertical version stacked the three sites top-to-bottom because
+     the tall frame made a north-to-south read natural. A 1920x1080
+     frame is short and wide, so pins are laid out to roughly match
+     actual US geography instead: Arctic upper-LEFT (north), Gulf of
+     Mexico lower-MIDDLE (south), North Atlantic middle-RIGHT (east) —
+     still schematic, not survey-accurate, but the relative
+     up/down/left/right relationships now mean something instead of
+     being an arbitrary rescale of a layout tuned for the other aspect
+     ratio.
+
+     window.setProgress(segment, t) — segment is 'arctic-gulf' or
+     'gulf-atlantic', t in [0,1] — pure function of time, unchanged
+     from the vertical version. */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1920px; height: 1080px;
+    background: #1E293B;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  svg { display: block; }
+  .label {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 34px;
+    fill: #F7F5F0;
+  }
+  .label-dim {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 34px;
+    fill: #F7F5F0;
+    opacity: 0.35;
+  }
+</style>
+</head>
+<body>
+<svg id="stage" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- Honest schematic, not a fake coastline: a plain grid standing in
+       for "map" (evokes lat/long lines), brand teal, low-opacity. -->
+  <g id="grid" stroke="#0F6E8C" stroke-width="1.5" opacity="0.35">
+    <!-- horizontal -->
+    <line x1="0" y1="180" x2="1920" y2="180" />
+    <line x1="0" y1="360" x2="1920" y2="360" />
+    <line x1="0" y1="540" x2="1920" y2="540" />
+    <line x1="0" y1="720" x2="1920" y2="720" />
+    <line x1="0" y1="900" x2="1920" y2="900" />
+    <!-- vertical -->
+    <line x1="240" y1="0" x2="240" y2="1080" />
+    <line x1="480" y1="0" x2="480" y2="1080" />
+    <line x1="720" y1="0" x2="720" y2="1080" />
+    <line x1="960" y1="0" x2="960" y2="1080" />
+    <line x1="1200" y1="0" x2="1200" y2="1080" />
+    <line x1="1440" y1="0" x2="1440" y2="1080" />
+    <line x1="1680" y1="0" x2="1680" y2="1080" />
+  </g>
+
+  <!-- Connecting paths (drawn progressively via stroke-dashoffset).
+       Arctic (upper-left) -> Gulf (lower-middle) -> Atlantic (mid-right),
+       a gentle south-then-east curve rather than a straight zigzag.
+       Gulf's Y moved up from 800 to 620 (see pin-gulf comment below) —
+       curves adjusted to match, still reads as the same south-then-east
+       shape, just a shallower dip. -->
+  <path id="path-arctic-gulf" d="M 480 220 C 600 400, 680 550, 830 620" fill="none" stroke="#F2994A" stroke-width="6" stroke-linecap="round" />
+  <path id="path-gulf-atlantic" d="M 830 620 C 1050 600, 1280 520, 1480 460" fill="none" stroke="#F2994A" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Static site pins (all three always visible, dimmed until reached) -->
+  <g id="pin-arctic">
+    <circle cx="480" cy="220" r="14" fill="#F7F5F0" />
+    <circle cx="480" cy="220" r="14" fill="none" stroke="#F7F5F0" stroke-width="3" opacity="0.5">
+      <animate attributeName="r" values="14;30;14" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="510" y="205" class="label">Arctic — Chukchi Borderlands</text>
+  </g>
+  <g id="pin-gulf">
+    <!-- Moved up from cy=800 to cy=620 — found by rendering this scene
+         WITH the actual caption bar composited on top (not just the
+         bare map): at 800/850 this pin's own label sat directly in the
+         caption-bar zone (bottom ~90-250px) and visibly collided with
+         line-caption.html's text on every beat that reaches this far
+         south. 620/670 clears that zone with real margin regardless of
+         how many lines a caption wraps to. -->
+    <circle cx="830" cy="620" r="14" fill="#F7F5F0" />
+    <text x="860" y="670" class="label-dim" id="pin-gulf-label">Gulf of Mexico</text>
+  </g>
+  <g id="pin-atlantic">
+    <circle cx="1480" cy="460" r="14" fill="#F7F5F0" />
+    <!-- text-anchor="end", extending LEFTWARD from the pin — the pin
+         sits close enough to the right edge (1480 of 1920) that a
+         normal left-anchored label clipped off-canvas ("New Eng...").
+         Found by rendering, not assumed. -->
+    <text x="1450" y="445" text-anchor="end" class="label-dim" id="pin-atlantic-label">North Atlantic — New England</text>
+  </g>
+
+  <!-- Traveling marker -->
+  <circle id="traveler" r="12" fill="#F2994A" stroke="#F7F5F0" stroke-width="3" />
+</svg>
+<script>
+  const pathArcticGulf = document.getElementById('path-arctic-gulf');
+  const pathGulfAtlantic = document.getElementById('path-gulf-atlantic');
+  const traveler = document.getElementById('traveler');
+  const gulfLabel = document.getElementById('pin-gulf-label');
+  const atlanticLabel = document.getElementById('pin-atlantic-label');
+
+  const lenAG = pathArcticGulf.getTotalLength();
+  const lenGA = pathGulfAtlantic.getTotalLength();
+  [pathArcticGulf, pathGulfAtlantic].forEach((p, i) => {
+    const len = i === 0 ? lenAG : lenGA;
+    p.style.strokeDasharray = String(len);
+    p.style.strokeDashoffset = String(len);
+  });
+
+  function smooth(t) { return t * t * (3 - 2 * t); }
+  function clamp01(t) { return Math.max(0, Math.min(1, t)); }
+
+  window.setProgress = function (segment, tRaw) {
+    const t = smooth(clamp01(tRaw));
+    if (segment === 'arctic-gulf') {
+      pathArcticGulf.style.strokeDashoffset = String(lenAG * (1 - t));
+      pathGulfAtlantic.style.strokeDashoffset = String(lenGA); // not yet drawn
+      const pt = pathArcticGulf.getPointAtLength(lenAG * t);
+      traveler.setAttribute('cx', pt.x);
+      traveler.setAttribute('cy', pt.y);
+      traveler.style.opacity = t > 0.02 ? '1' : '0';
+      gulfLabel.setAttribute('class', t > 0.95 ? 'label' : 'label-dim');
+      atlanticLabel.setAttribute('class', 'label-dim');
+    } else {
+      pathArcticGulf.style.strokeDashoffset = '0'; // already fully drawn from the prior leg
+      pathGulfAtlantic.style.strokeDashoffset = String(lenGA * (1 - t));
+      const pt = pathGulfAtlantic.getPointAtLength(lenGA * t);
+      traveler.setAttribute('cx', pt.x);
+      traveler.setAttribute('cy', pt.y);
+      traveler.style.opacity = '1';
+      gulfLabel.setAttribute('class', 'label');
+      atlanticLabel.setAttribute('class', t > 0.95 ? 'label' : 'label-dim');
+    }
+  };
+
+  window.setProgress('arctic-gulf', 0);
+  window.SCENE_READY = true;
+</script>
+</body>
+</html>

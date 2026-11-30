@@ -1,0 +1,33 @@
+{
+  "reel": "discover-001-internet-down",
+  "status": "final",
+  "approved": "2026-11-17 (editor: 'approved and locked'; the eight-line draft of 2026-11-16, verbatim)",
+  "pre": 0.3,
+  "tail": 0.4,
+  "lines": [
+    { "key": "L1", "scene": "hook", "pauseAfter": 0.6,
+      "text": "Imagine waking up to find parts of the internet have stopped working. No messages. No payments. No feeds." },
+    { "key": "L2", "scene": "networks", "pauseAfter": 0.45,
+      "text": "But the internet isn't one giant machine. It's a network of networks: tens of thousands of them, run by different companies and countries, agreeing to pass data to one another." },
+    { "key": "L3", "scene": "cables", "pauseAfter": 0.45,
+      "text": "That data travels as pulses of light through cables, many of them on the sea floor. Together they carry almost all the traffic between continents." },
+    { "key": "L4", "scene": "dns", "pauseAfter": 0.45,
+      "text": "When you type a website's name, a system called DNS looks up its numeric address. If DNS fails, a site can be running perfectly and still be impossible to find." },
+    { "key": "L5", "scene": "bgp", "pauseAfter": 0.5,
+      "text": "Networks also announce how to reach them, using a protocol called BGP. In October 2021, a faulty configuration change cut Facebook's network off from the rest of the internet. Facebook, Instagram and WhatsApp disappeared for about six hours." },
+    { "key": "L6", "scene": "cut", "pauseAfter": 0.45,
+      "text": "Physical damage works differently. When undersea cables are cut, traffic is rerouted along longer paths, and whole regions can slow down." },
+    { "key": "L7", "scene": "resilience", "pauseAfter": 0.6,
+      "text": "That's why the internet almost never fails everywhere at once. It was designed to route around damage, and most outages are local, partial and temporary." },
+    { "key": "L8", "scene": "close", "pauseAfter": 0,
+      "text": "The internet doesn't really go down. Parts of it do. And now you know which parts." }
+  ],
+  "facts": {
+    "L2": "Network of networks / BGP binds it: Cloudflare, 'Understanding how Facebook disappeared from the Internet' (4 Oct 2021). Tens of thousands: APNIC 'BGP in 2025' (8 Jan 2026), about 77,900 ASes visible in IPv4 (Jan 2026).",
+    "L3": "Over 99% of intercontinental data on submarine cables (caveat: no satellite data): TeleGeography, 'Do Submarine Cables Account For Over 99% of Intercontinental Data Traffic?' (4 May 2023).",
+    "L4": "DNS translates names to IP addresses: Meta engineering (5 Oct 2021); Cloudflare (4 Oct 2021).",
+    "L5": "'Faulty configuration change': Meta engineering, 'Update about the October 4th outage' (4 Oct 2021). Detail: a maintenance command took down the backbone (Meta, 5 Oct 2021). About six hours: Cloudflare timeline ~15:40 to 21:28 UTC.",
+    "L6": "Cable failures off West Africa, 14 Mar 2024, disrupted connectivity in 13 African countries; operators shifted traffic to other cables (Cloudflare, 14 Mar 2024 and Q1 2024 disruption summary).",
+    "L7": "Packet networks route around failed nodes: RAND, 'Paul Baran and the Origins of the Internet' (22 Mar 2018). 'Most outages are local, partial and temporary' is a general characterisation, not a statistic."
+  }
+}

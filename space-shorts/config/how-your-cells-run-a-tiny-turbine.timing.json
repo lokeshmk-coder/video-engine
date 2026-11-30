@@ -1,0 +1,168 @@
+{
+  "id": "how-your-cells-run-a-tiny-turbine",
+  "fps": 30,
+  "duration": 42.7137,
+  "frames": 1281,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 6.0836
+    },
+    "coldOpen": {
+      "start": 6.2836,
+      "end": 12.8781
+    },
+    "mechanism_1": {
+      "start": 13.0781,
+      "end": 17.397
+    },
+    "mechanism_2": {
+      "start": 17.597,
+      "end": 20.8943
+    },
+    "payoff": {
+      "start": 21.0943,
+      "end": 26.342
+    },
+    "data_1": {
+      "start": 26.542,
+      "end": 32.3935
+    },
+    "data_2": {
+      "start": 32.5935,
+      "end": 34.5439
+    },
+    "cta": {
+      "start": 34.7439,
+      "end": 39.8059
+    },
+    "cta_sub": {
+      "start": 39.8059,
+      "end": 42.3137
+    },
+    "mechanism": {
+      "start": 13.0781,
+      "end": 20.8943
+    },
+    "data": {
+      "start": 26.542,
+      "end": 34.5439
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 6.0836,
+      "dur": 6.0836,
+      "chars": 97,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "coldOpen",
+      "key": "coldOpen",
+      "index": 0,
+      "start": 6.2836,
+      "end": 12.8781,
+      "dur": 6.5945,
+      "chars": 97,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "mechanism",
+      "key": "mechanism_1",
+      "index": 1,
+      "start": 13.0781,
+      "end": 17.397,
+      "dur": 4.3189,
+      "chars": 67,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "mechanism",
+      "key": "mechanism_2",
+      "index": 2,
+      "start": 17.597,
+      "end": 20.8943,
+      "dur": 3.2973,
+      "chars": 50,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff",
+      "index": 0,
+      "start": 21.0943,
+      "end": 26.342,
+      "dur": 5.2477,
+      "chars": 70,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data_1",
+      "index": 1,
+      "start": 26.542,
+      "end": 32.3935,
+      "dur": 5.8514,
+      "chars": 82,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data_2",
+      "index": 2,
+      "start": 32.5935,
+      "end": 34.5439,
+      "dur": 1.9505,
+      "chars": 25,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 34.7439,
+      "end": 39.8059,
+      "dur": 5.062,
+      "chars": 82,
+      "gapAfter": 0,
+      "tail": 0
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 39.8059,
+      "end": 42.3137,
+      "dur": 2.5078,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.4
+    }
+  ],
+  "voFile": "audio/how-your-cells-run-a-tiny-turbine/vo.wav",
+  "voActualDuration": 42.7137,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-24.",
+  "generatedAt": "2026-09-24T17:03:15.993Z"
+}

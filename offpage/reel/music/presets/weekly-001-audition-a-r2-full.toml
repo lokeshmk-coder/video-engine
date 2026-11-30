@@ -1,0 +1,187 @@
+# OFFPAGE WEEKLY — concept A, REFINED PREVIEW r2 (editor selection 28 Nov). Changes from weekly-a.base.toml:
+#   phone audibility: gentle saturation on the pad and the heartbeat, pad high-pass 90 Hz, and (in the
+#   arrangement) a quiet upper-mid pad layer: midrange harmonics, no extra sub;
+#   everything else unchanged. Concept A: "understated cinematic documentary". The fixed part of the cue:
+# sound, key, tempo, mix. Sections are appended per audition by scripts/weekly/music-audition.mjs.
+# Palette: evolving pad + low strings (the bed), an upper cinematic pad (harmony), a half-note sub
+# "heartbeat" (restrained low pulse), and felt piano with a faint bell used ONLY for the WEEKLY signature
+# (the three stacking notes on "Announced. Approved. Deferred." and their return at the close) and for
+# the single-note story transitions. No percussion kit, no vocals, no risers, no trailer hits.
+# Frequency separation for the voice: no presence boosts on any track; the master EQ carves 2–4 kHz.
+schema = 1
+extends = "mass_bgm"
+name = "weekly-001-audition-a-r2-full"
+description = "OFFPAGE WEEKLY concept A r2: understated documentary bed, D natural minor, 72 BPM, WEEKLY stacking signature; midrange harmonics for phone playback."
+
+[tempo]
+range = [72, 72]
+feel = "straight"
+
+[key]
+mode = "natabhairavi"        # natural minor: serious, curious, not menacing
+tonics = ["D"]
+transpose = [0]
+transpose_weights = [1.0]
+
+[mix]
+lufs = -14.0
+true_peak_db = -2.0
+highpass_hz = 35
+section_gain_db = { open = -1.0, nepal = -2.0, equipment = -2.0, rbi = -3.0, cop31 = -2.0, eu = -2.0, close = -2.5, outro = 0.5 }
+sidechain = { trigger = "kit", notes = [36], depth_db = 0.0, release = 0.16 }
+eq = [{ hz = 2800, db = -3.0, q = 0.9 }, { hz = 9500, db = 0.5, q = 0.7 }]   # leave the speech band to George
+end_after_seconds = 0.0
+end_fade_seconds = 0.6
+
+[mix.targets]
+lufs = -14.0
+true_peak_db = -2.0
+max_phone_loss_db = 6.0      # a low, under-voice bed: phone loss is expected and acceptable
+
+[mix.tracks.drone]           # the bed: warm evolving pad over low strings
+sound = [{ patch = "evolving_pad" }, { patch = "low_strings", gain_db = -9 }]
+gain_db = -5
+highpass_hz = 90             # r2: less energy where phone speakers cannot reproduce it (was 60 Hz)
+lowpass_hz = 2400
+saturation = 0.2           # r2: gentle harmonics so the bed survives a phone speaker (no extra sub)
+send = 0.3
+
+[mix.tracks.strings]         # the harmony: a soft upper pad, filtered away from the voice
+sound = [{ patch = "cinematic_pad" }]
+gain_db = -10
+highpass_hz = 180
+lowpass_hz = 2000
+send = 0.4
+
+[mix.tracks.bass808]         # the heartbeat: a soft sub on the half notes
+sound = [{ patch = "drone" }]
+gain_db = -12
+highpass_hz = 32
+lowpass_hz = 900            # r2: let the heartbeat's saturation harmonics through (was 220 Hz)
+saturation = 0.25           # r2: 2nd/3rd harmonics make the pulse audible on phones without raising the sub
+
+[mix.tracks.lead]            # the WEEKLY signature and the transitions only
+sound = [{ patch = "felt_piano" }, { patch = "tubular_bells", gain_db = -12 }]
+gain_db = -4
+highpass_hz = 150
+saturation = 0.0
+send = 0.4
+
+[palettes.weekly.mix.tracks.drone]
+gain_db = -5
+
+# ---- fitted by scripts/weekly/music-audition.mjs to the frozen narration (sha256 b7e5e7694e2b537b…); AUDITION render "full" ----
+
+[[sections]]
+type = "open"
+label = "Open - the WEEKLY signature on the three words"
+bars = 2
+energy = 0.2
+chords = "i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 54 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 1, rhythm = "x...............", length = 10, level = 62, bars = [1, 1] },
+  { part = "chords", track = "lead", voicing = "root", octave = 4, level = 60, length = 14, bars = [1, 1], rhythm = "..x............." },
+  { part = "chords", track = "lead", voicing = "root_fifth", octave = 4, level = 62, length = 14, bars = [1, 1], rhythm = "......x........." },
+  { part = "chords", track = "lead", voicing = "triad", octave = 4, level = 64, length = 14, bars = [1, 1], rhythm = "...........x...." },
+  { part = "chords", track = "lead", voicing = "root", octave = 5, level = 50, length = 3, bars = [2, 2], rhythm = ".........x......" },
+]
+
+[[sections]]
+type = "nepal"
+label = "Nepal - the bed settles; pad and heartbeat"
+bars = 8
+energy = 0.3
+chords = "i VI"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 58 },
+  { part = "chords", voicing = "triad", octave = 3, level = 42 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 2, rhythm = "x.......x.......", length = 6, level = 48 },
+  { part = "drone", track = "strings", degrees = [0, 4], octave = 5, level = 40 },
+  { part = "chords", track = "lead", voicing = "root", octave = 5, level = 50, length = 3, bars = [8, 8], rhythm = ".........x......" },
+]
+
+[[sections]]
+type = "equipment"
+label = "Equipment - harmony moves (VI to VII), same bed"
+bars = 5
+energy = 0.32
+chords = "VI VII"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 58 },
+  { part = "chords", voicing = "triad", octave = 3, level = 42 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 2, rhythm = "x.......x.......", length = 6, level = 48 },
+  { part = "drone", track = "strings", degrees = [0, 4], octave = 5, level = 40 },
+  { part = "chords", track = "lead", voicing = "root", octave = 5, level = 50, length = 3, bars = [5, 5], rhythm = ".............x.." },
+]
+
+[[sections]]
+type = "rbi"
+label = "RBI - thinner under the technical explanation (no upper pad)"
+bars = 8
+energy = 0.25
+chords = "i iv"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 56 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 2, rhythm = "x...............", length = 6, level = 44 },
+]
+
+[[sections]]
+type = "cop31"
+label = "COP31 - wider, open voicing (VI to III)"
+bars = 6
+energy = 0.3
+chords = "VI III"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 57 },
+  { part = "chords", voicing = "triad", octave = 3, level = 40 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 2, rhythm = "x.......x.......", length = 6, level = 46 },
+  { part = "drone", track = "strings", degrees = [0, 4], octave = 5, level = 40 },
+  { part = "chords", track = "lead", voicing = "root", octave = 5, level = 50, length = 3, bars = [1, 1], rhythm = "...x............" },
+  { part = "chords", track = "lead", voicing = "root", octave = 5, level = 50, length = 3, bars = [6, 6], rhythm = "..........x....." },
+]
+
+[[sections]]
+type = "eu"
+label = "EU - unresolved (iv to VII), heading home"
+bars = 8
+energy = 0.3
+chords = "iv VII"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 57 },
+  { part = "chords", voicing = "triad", octave = 3, level = 40 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 2, rhythm = "x.......x.......", length = 6, level = 46 },
+  { part = "drone", track = "strings", degrees = [0, 4], octave = 5, level = 40 },
+  { part = "chords", track = "lead", voicing = "root", octave = 5, level = 50, length = 3, bars = [8, 8], rhythm = ".....x.........." },
+]
+
+[[sections]]
+type = "close"
+label = "Close - the heartbeat stops; only the bed, leaving space for 'Announced is not delivered'"
+bars = 1
+energy = 0.2
+chords = "VII i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 52 },
+  { part = "drone", track = "strings", degrees = [0, 4], octave = 5, level = 40 },
+]
+
+[[sections]]
+type = "outro"
+label = "OFFPAGE WEEKLY signature returns and resolves on the tonic"
+bars = 1
+energy = 0.35
+chords = "i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 56 },
+  { part = "chords", voicing = "triad", octave = 3, level = 46 },
+  { part = "chords", track = "bass808", voicing = "root", octave = 1, rhythm = "x...............", length = 16, level = 58 },
+  { part = "chords", track = "lead", voicing = "root", octave = 4, level = 60, length = 14, bars = [1, 1], rhythm = "x..............." },
+  { part = "chords", track = "lead", voicing = "root_fifth", octave = 4, level = 62, length = 14, bars = [1, 1], rhythm = "..x............." },
+  { part = "chords", track = "lead", voicing = "triad", octave = 4, level = 64, length = 14, bars = [1, 1], rhythm = "....x..........." },
+]
+
+[reel]
+from_bar = 1
+to_bar = 39
+tail_bars = 0

@@ -1,0 +1,121 @@
+{
+  "positive_global_styles": [
+    "modern tech documentary underscore",
+    "minimal electronic",
+    "background music for narration",
+    "instrumental"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "acoustic drums",
+    "melody lead",
+    "loud",
+    "sudden changes"
+  ],
+  "sections": [
+    {
+      "section_name": "hook and chip",
+      "positive_local_styles": [
+        "night city ambience",
+        "low analog synth pad",
+        "curious, restrained",
+        "sparse"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 11192,
+      "lines": []
+    },
+    {
+      "section_name": "code and keypad",
+      "positive_local_styles": [
+        "precise digital arpeggio 100 bpm",
+        "soft sequenced bass pulse",
+        "technical, focused",
+        "light"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 15554,
+      "lines": []
+    },
+    {
+      "section_name": "network and checks",
+      "positive_local_styles": [
+        "steady sequenced pulse 100 bpm",
+        "glassy digital texture",
+        "flowing, purposeful",
+        "calm"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 12595,
+      "lines": []
+    },
+    {
+      "section_name": "approved",
+      "positive_local_styles": [
+        "confident lift",
+        "fuller synth pad with soft arpeggio",
+        "resolved",
+        "open"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 3508,
+      "lines": []
+    },
+    {
+      "section_name": "dispenser",
+      "positive_local_styles": [
+        "mechanical ticking pulse 100 bpm",
+        "tight sequenced synth",
+        "tense, machine-like, intricate",
+        "light"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 11242,
+      "lines": []
+    },
+    {
+      "section_name": "tip",
+      "positive_local_styles": [
+        "drier pulse",
+        "slight tension",
+        "matter of fact",
+        "quiet"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 5823,
+      "lines": []
+    },
+    {
+      "section_name": "outro",
+      "positive_local_styles": [
+        "warm resolving pad",
+        "pulse fades away",
+        "gentle, settled ending"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 5358,
+      "lines": []
+    }
+  ]
+}

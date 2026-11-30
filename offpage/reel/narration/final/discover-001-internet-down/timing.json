@@ -1,0 +1,1149 @@
+{
+ "reel": "discover-001-internet-down",
+ "mode": "final",
+ "createdUtc": "2026-11-17T02:07:47.555Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 0.3,
+  "tail": 0.4,
+  "sha256": "4a85e6235ddd7824c80e6ab188e14a5fbd2496c77d46a31603bbf6cfb0e620a3"
+ },
+ "duration": 76.043,
+ "sha256": "aacaff70f89bf9882101ad334468384567b54e34a4d4dac604509f2e5874bac5",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "hook",
+   "text": "Imagine waking up to find parts of the internet have stopped working. No messages. No payments. No feeds.",
+   "take": 1,
+   "requestId": "I8JoQQq0S4sWFbv0east",
+   "clipStart": 0.3,
+   "clipDuration": 6.502,
+   "start": 0.3,
+   "end": 6.802,
+   "words": [
+    {
+     "w": "Imagine",
+     "start": 0.3,
+     "end": 0.706
+    },
+    {
+     "w": "waking",
+     "start": 0.741,
+     "end": 0.997
+    },
+    {
+     "w": "up",
+     "start": 1.043,
+     "end": 1.148
+    },
+    {
+     "w": "to",
+     "start": 1.194,
+     "end": 1.252
+    },
+    {
+     "w": "find",
+     "start": 1.31,
+     "end": 1.484
+    },
+    {
+     "w": "parts",
+     "start": 1.554,
+     "end": 1.867
+    },
+    {
+     "w": "of",
+     "start": 1.902,
+     "end": 1.949
+    },
+    {
+     "w": "the",
+     "start": 1.983,
+     "end": 2.053
+    },
+    {
+     "w": "internet",
+     "start": 2.123,
+     "end": 2.483
+    },
+    {
+     "w": "have",
+     "start": 2.529,
+     "end": 2.645
+    },
+    {
+     "w": "stopped",
+     "start": 2.692,
+     "end": 3.017
+    },
+    {
+     "w": "working.",
+     "start": 3.063,
+     "end": 3.597
+    },
+    {
+     "w": "No",
+     "start": 3.818,
+     "end": 3.969
+    },
+    {
+     "w": "messages.",
+     "start": 4.027,
+     "end": 4.607
+    },
+    {
+     "w": "No",
+     "start": 4.793,
+     "end": 4.956
+    },
+    {
+     "w": "payments.",
+     "start": 5.014,
+     "end": 5.583
+    },
+    {
+     "w": "No",
+     "start": 5.745,
+     "end": 5.908
+    },
+    {
+     "w": "feeds.",
+     "start": 5.989,
+     "end": 6.802
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "networks",
+   "text": "But the internet isn't one giant machine. It's a network of networks: tens of thousands of them, run by different companies and countries, agreeing to pass data to one another.",
+   "take": 1,
+   "requestId": "BiNzi1utNAXAftm0Q8Bb",
+   "clipStart": 7.402,
+   "clipDuration": 10.356,
+   "start": 7.402,
+   "end": 17.758,
+   "words": [
+    {
+     "w": "But",
+     "start": 7.402,
+     "end": 7.576
+    },
+    {
+     "w": "the",
+     "start": 7.599,
+     "end": 7.669
+    },
+    {
+     "w": "internet",
+     "start": 7.75,
+     "end": 8.122
+    },
+    {
+     "w": "isn't",
+     "start": 8.191,
+     "end": 8.424
+    },
+    {
+     "w": "one",
+     "start": 8.517,
+     "end": 8.818
+    },
+    {
+     "w": "giant",
+     "start": 8.9,
+     "end": 9.26
+    },
+    {
+     "w": "machine.",
+     "start": 9.329,
+     "end": 9.933
+    },
+    {
+     "w": "It's",
+     "start": 10.119,
+     "end": 10.316
+    },
+    {
+     "w": "a",
+     "start": 10.351,
+     "end": 10.374
+    },
+    {
+     "w": "network",
+     "start": 10.502,
+     "end": 10.908
+    },
+    {
+     "w": "of",
+     "start": 10.955,
+     "end": 11.013
+    },
+    {
+     "w": "networks:",
+     "start": 11.071,
+     "end": 11.779
+    },
+    {
+     "w": "tens",
+     "start": 11.942,
+     "end": 12.278
+    },
+    {
+     "w": "of",
+     "start": 12.325,
+     "end": 12.394
+    },
+    {
+     "w": "thousands",
+     "start": 12.452,
+     "end": 12.928
+    },
+    {
+     "w": "of",
+     "start": 12.975,
+     "end": 13.056
+    },
+    {
+     "w": "them,",
+     "start": 13.102,
+     "end": 13.358
+    },
+    {
+     "w": "run",
+     "start": 13.544,
+     "end": 13.718
+    },
+    {
+     "w": "by",
+     "start": 13.776,
+     "end": 13.869
+    },
+    {
+     "w": "different",
+     "start": 13.927,
+     "end": 14.205
+    },
+    {
+     "w": "companies",
+     "start": 14.252,
+     "end": 14.635
+    },
+    {
+     "w": "and",
+     "start": 14.658,
+     "end": 14.74
+    },
+    {
+     "w": "countries,",
+     "start": 14.809,
+     "end": 15.332
+    },
+    {
+     "w": "agreeing",
+     "start": 15.494,
+     "end": 15.912
+    },
+    {
+     "w": "to",
+     "start": 15.959,
+     "end": 16.017
+    },
+    {
+     "w": "pass",
+     "start": 16.086,
+     "end": 16.388
+    },
+    {
+     "w": "data",
+     "start": 16.435,
+     "end": 16.725
+    },
+    {
+     "w": "to",
+     "start": 16.783,
+     "end": 16.841
+    },
+    {
+     "w": "one",
+     "start": 16.922,
+     "end": 17.027
+    },
+    {
+     "w": "another.",
+     "start": 17.061,
+     "end": 17.758
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "cables",
+   "text": "That data travels as pulses of light through cables, many of them on the sea floor. Together they carry almost all the traffic between continents.",
+   "take": 1,
+   "requestId": "ro54edEC5ifJtfKCYM5U",
+   "clipStart": 18.208,
+   "clipDuration": 8.313,
+   "start": 18.208,
+   "end": 26.521,
+   "words": [
+    {
+     "w": "That",
+     "start": 18.208,
+     "end": 18.452
+    },
+    {
+     "w": "data",
+     "start": 18.51,
+     "end": 18.788
+    },
+    {
+     "w": "travels",
+     "start": 18.835,
+     "end": 19.172
+    },
+    {
+     "w": "as",
+     "start": 19.218,
+     "end": 19.288
+    },
+    {
+     "w": "pulses",
+     "start": 19.357,
+     "end": 19.741
+    },
+    {
+     "w": "of",
+     "start": 19.787,
+     "end": 19.845
+    },
+    {
+     "w": "light",
+     "start": 19.926,
+     "end": 20.147
+    },
+    {
+     "w": "through",
+     "start": 20.182,
+     "end": 20.414
+    },
+    {
+     "w": "cables,",
+     "start": 20.46,
+     "end": 21.041
+    },
+    {
+     "w": "many",
+     "start": 21.227,
+     "end": 21.412
+    },
+    {
+     "w": "of",
+     "start": 21.459,
+     "end": 21.505
+    },
+    {
+     "w": "them",
+     "start": 21.552,
+     "end": 21.656
+    },
+    {
+     "w": "on",
+     "start": 21.703,
+     "end": 21.761
+    },
+    {
+     "w": "the",
+     "start": 21.795,
+     "end": 21.865
+    },
+    {
+     "w": "sea",
+     "start": 21.912,
+     "end": 22.086
+    },
+    {
+     "w": "floor.",
+     "start": 22.155,
+     "end": 22.713
+    },
+    {
+     "w": "Together",
+     "start": 23.049,
+     "end": 23.444
+    },
+    {
+     "w": "they",
+     "start": 23.491,
+     "end": 23.607
+    },
+    {
+     "w": "carry",
+     "start": 23.665,
+     "end": 23.92
+    },
+    {
+     "w": "almost",
+     "start": 23.978,
+     "end": 24.303
+    },
+    {
+     "w": "all",
+     "start": 24.396,
+     "end": 24.675
+    },
+    {
+     "w": "the",
+     "start": 24.721,
+     "end": 24.791
+    },
+    {
+     "w": "traffic",
+     "start": 24.826,
+     "end": 25.151
+    },
+    {
+     "w": "between",
+     "start": 25.209,
+     "end": 25.499
+    },
+    {
+     "w": "continents.",
+     "start": 25.569,
+     "end": 26.521
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "dns",
+   "text": "When you type a website's name, a system called DNS looks up its numeric address. If DNS fails, a site can be running perfectly and still be impossible to find.",
+   "take": 1,
+   "requestId": "GafwZm8k260YtTM2r4PH",
+   "clipStart": 26.97,
+   "clipDuration": 9.381,
+   "start": 26.97,
+   "end": 36.351,
+   "words": [
+    {
+     "w": "When",
+     "start": 26.97,
+     "end": 27.156
+    },
+    {
+     "w": "you",
+     "start": 27.191,
+     "end": 27.26
+    },
+    {
+     "w": "type",
+     "start": 27.318,
+     "end": 27.516
+    },
+    {
+     "w": "a",
+     "start": 27.539,
+     "end": 27.562
+    },
+    {
+     "w": "website's",
+     "start": 27.609,
+     "end": 28.061
+    },
+    {
+     "w": "name,",
+     "start": 28.096,
+     "end": 28.386
+    },
+    {
+     "w": "a",
+     "start": 28.41,
+     "end": 28.468
+    },
+    {
+     "w": "system",
+     "start": 28.549,
+     "end": 28.828
+    },
+    {
+     "w": "called",
+     "start": 28.886,
+     "end": 29.129
+    },
+    {
+     "w": "DNS",
+     "start": 29.188,
+     "end": 29.722
+    },
+    {
+     "w": "looks",
+     "start": 29.814,
+     "end": 30.035
+    },
+    {
+     "w": "up",
+     "start": 30.081,
+     "end": 30.174
+    },
+    {
+     "w": "its",
+     "start": 30.221,
+     "end": 30.325
+    },
+    {
+     "w": "numeric",
+     "start": 30.372,
+     "end": 30.778
+    },
+    {
+     "w": "address.",
+     "start": 30.825,
+     "end": 31.382
+    },
+    {
+     "w": "If",
+     "start": 31.718,
+     "end": 31.858
+    },
+    {
+     "w": "DNS",
+     "start": 31.916,
+     "end": 32.276
+    },
+    {
+     "w": "fails,",
+     "start": 32.357,
+     "end": 32.752
+    },
+    {
+     "w": "a",
+     "start": 32.775,
+     "end": 32.833
+    },
+    {
+     "w": "site",
+     "start": 32.914,
+     "end": 33.158
+    },
+    {
+     "w": "can",
+     "start": 33.181,
+     "end": 33.274
+    },
+    {
+     "w": "be",
+     "start": 33.309,
+     "end": 33.39
+    },
+    {
+     "w": "running",
+     "start": 33.425,
+     "end": 33.657
+    },
+    {
+     "w": "perfectly",
+     "start": 33.727,
+     "end": 34.249
+    },
+    {
+     "w": "and",
+     "start": 34.308,
+     "end": 34.4
+    },
+    {
+     "w": "still",
+     "start": 34.458,
+     "end": 34.714
+    },
+    {
+     "w": "be",
+     "start": 34.772,
+     "end": 34.853
+    },
+    {
+     "w": "impossible",
+     "start": 34.888,
+     "end": 35.352
+    },
+    {
+     "w": "to",
+     "start": 35.376,
+     "end": 35.422
+    },
+    {
+     "w": "find.",
+     "start": 35.492,
+     "end": 36.351
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "bgp",
+   "text": "Networks also announce how to reach them, using a protocol called BGP. In October 2021, a faulty configuration change cut Facebook's network off from the rest of the internet. Facebook, Instagram and WhatsApp disappeared for about six hours.",
+   "take": 1,
+   "requestId": "TstavthDApZ90k2FwFwn",
+   "clipStart": 36.801,
+   "clipDuration": 15.604,
+   "start": 36.801,
+   "end": 52.405,
+   "words": [
+    {
+     "w": "Networks",
+     "start": 36.801,
+     "end": 37.265
+    },
+    {
+     "w": "also",
+     "start": 37.335,
+     "end": 37.637
+    },
+    {
+     "w": "announce",
+     "start": 37.707,
+     "end": 37.985
+    },
+    {
+     "w": "how",
+     "start": 38.02,
+     "end": 38.125
+    },
+    {
+     "w": "to",
+     "start": 38.171,
+     "end": 38.217
+    },
+    {
+     "w": "reach",
+     "start": 38.299,
+     "end": 38.496
+    },
+    {
+     "w": "them,",
+     "start": 38.542,
+     "end": 38.821
+    },
+    {
+     "w": "using",
+     "start": 38.984,
+     "end": 39.227
+    },
+    {
+     "w": "a",
+     "start": 39.262,
+     "end": 39.286
+    },
+    {
+     "w": "protocol",
+     "start": 39.332,
+     "end": 39.796
+    },
+    {
+     "w": "called",
+     "start": 39.878,
+     "end": 40.18
+    },
+    {
+     "w": "BGP.",
+     "start": 40.365,
+     "end": 41.375
+    },
+    {
+     "w": "In",
+     "start": 41.909,
+     "end": 42.037
+    },
+    {
+     "w": "October",
+     "start": 42.084,
+     "end": 42.49
+    },
+    {
+     "w": "2021,",
+     "start": 42.548,
+     "end": 43.616
+    },
+    {
+     "w": "a",
+     "start": 43.709,
+     "end": 43.779
+    },
+    {
+     "w": "faulty",
+     "start": 43.906,
+     "end": 44.243
+    },
+    {
+     "w": "configuration",
+     "start": 44.301,
+     "end": 44.986
+    },
+    {
+     "w": "change",
+     "start": 45.032,
+     "end": 45.381
+    },
+    {
+     "w": "cut",
+     "start": 45.439,
+     "end": 45.648
+    },
+    {
+     "w": "Facebook's",
+     "start": 45.729,
+     "end": 46.159
+    },
+    {
+     "w": "network",
+     "start": 46.205,
+     "end": 46.553
+    },
+    {
+     "w": "off",
+     "start": 46.611,
+     "end": 46.716
+    },
+    {
+     "w": "from",
+     "start": 46.751,
+     "end": 46.867
+    },
+    {
+     "w": "the",
+     "start": 46.902,
+     "end": 46.971
+    },
+    {
+     "w": "rest",
+     "start": 47.053,
+     "end": 47.273
+    },
+    {
+     "w": "of",
+     "start": 47.32,
+     "end": 47.378
+    },
+    {
+     "w": "the",
+     "start": 47.413,
+     "end": 47.482
+    },
+    {
+     "w": "internet.",
+     "start": 47.54,
+     "end": 48.214
+    },
+    {
+     "w": "Facebook,",
+     "start": 48.748,
+     "end": 49.2
+    },
+    {
+     "w": "Instagram",
+     "start": 49.224,
+     "end": 49.676
+    },
+    {
+     "w": "and",
+     "start": 49.711,
+     "end": 49.781
+    },
+    {
+     "w": "WhatsApp",
+     "start": 49.804,
+     "end": 50.245
+    },
+    {
+     "w": "disappeared",
+     "start": 50.315,
+     "end": 50.803
+    },
+    {
+     "w": "for",
+     "start": 50.837,
+     "end": 50.919
+    },
+    {
+     "w": "about",
+     "start": 50.954,
+     "end": 51.174
+    },
+    {
+     "w": "six",
+     "start": 51.255,
+     "end": 51.488
+    },
+    {
+     "w": "hours.",
+     "start": 51.557,
+     "end": 52.405
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "cut",
+   "text": "Physical damage works differently. When undersea cables are cut, traffic is rerouted along longer paths, and whole regions can slow down.",
+   "take": 1,
+   "requestId": "lAO7t2LQUzQcnscEQwZV",
+   "clipStart": 52.905,
+   "clipDuration": 7.663,
+   "start": 52.905,
+   "end": 60.568,
+   "words": [
+    {
+     "w": "Physical",
+     "start": 52.905,
+     "end": 53.288
+    },
+    {
+     "w": "damage",
+     "start": 53.335,
+     "end": 53.625
+    },
+    {
+     "w": "works",
+     "start": 53.66,
+     "end": 53.903
+    },
+    {
+     "w": "differently.",
+     "start": 53.95,
+     "end": 54.496
+    },
+    {
+     "w": "When",
+     "start": 54.681,
+     "end": 54.867
+    },
+    {
+     "w": "undersea",
+     "start": 54.937,
+     "end": 55.343
+    },
+    {
+     "w": "cables",
+     "start": 55.39,
+     "end": 55.738
+    },
+    {
+     "w": "are",
+     "start": 55.773,
+     "end": 55.854
+    },
+    {
+     "w": "cut,",
+     "start": 55.877,
+     "end": 56.133
+    },
+    {
+     "w": "traffic",
+     "start": 56.167,
+     "end": 56.527
+    },
+    {
+     "w": "is",
+     "start": 56.585,
+     "end": 56.655
+    },
+    {
+     "w": "rerouted",
+     "start": 56.713,
+     "end": 57.236
+    },
+    {
+     "w": "along",
+     "start": 57.282,
+     "end": 57.514
+    },
+    {
+     "w": "longer",
+     "start": 57.584,
+     "end": 57.839
+    },
+    {
+     "w": "paths,",
+     "start": 57.886,
+     "end": 58.408
+    },
+    {
+     "w": "and",
+     "start": 58.536,
+     "end": 58.687
+    },
+    {
+     "w": "whole",
+     "start": 58.745,
+     "end": 58.977
+    },
+    {
+     "w": "regions",
+     "start": 59.023,
+     "end": 59.407
+    },
+    {
+     "w": "can",
+     "start": 59.453,
+     "end": 59.569
+    },
+    {
+     "w": "slow",
+     "start": 59.616,
+     "end": 59.825
+    },
+    {
+     "w": "down.",
+     "start": 59.883,
+     "end": 60.568
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "resilience",
+   "text": "That's why the internet almost never fails everywhere at once. It was designed to route around damage, and most outages are local, partial and temporary.",
+   "take": 1,
+   "requestId": "IqgvoX13GHTIh0Sjs89f",
+   "clipStart": 61.018,
+   "clipDuration": 9.242,
+   "start": 61.018,
+   "end": 70.26,
+   "words": [
+    {
+     "w": "That's",
+     "start": 61.018,
+     "end": 61.273
+    },
+    {
+     "w": "why",
+     "start": 61.297,
+     "end": 61.413
+    },
+    {
+     "w": "the",
+     "start": 61.459,
+     "end": 61.529
+    },
+    {
+     "w": "internet",
+     "start": 61.598,
+     "end": 61.982
+    },
+    {
+     "w": "almost",
+     "start": 62.051,
+     "end": 62.411
+    },
+    {
+     "w": "never",
+     "start": 62.481,
+     "end": 62.69
+    },
+    {
+     "w": "fails",
+     "start": 62.759,
+     "end": 63.096
+    },
+    {
+     "w": "everywhere",
+     "start": 63.259,
+     "end": 63.839
+    },
+    {
+     "w": "at",
+     "start": 63.886,
+     "end": 64.002
+    },
+    {
+     "w": "once.",
+     "start": 64.083,
+     "end": 64.629
+    },
+    {
+     "w": "It",
+     "start": 64.965,
+     "end": 65.093
+    },
+    {
+     "w": "was",
+     "start": 65.116,
+     "end": 65.209
+    },
+    {
+     "w": "designed",
+     "start": 65.256,
+     "end": 65.616
+    },
+    {
+     "w": "to",
+     "start": 65.639,
+     "end": 65.697
+    },
+    {
+     "w": "route",
+     "start": 65.79,
+     "end": 66.022
+    },
+    {
+     "w": "around",
+     "start": 66.045,
+     "end": 66.301
+    },
+    {
+     "w": "damage,",
+     "start": 66.359,
+     "end": 66.777
+    },
+    {
+     "w": "and",
+     "start": 66.8,
+     "end": 66.916
+    },
+    {
+     "w": "most",
+     "start": 66.986,
+     "end": 67.195
+    },
+    {
+     "w": "outages",
+     "start": 67.241,
+     "end": 67.659
+    },
+    {
+     "w": "are",
+     "start": 67.74,
+     "end": 67.879
+    },
+    {
+     "w": "local,",
+     "start": 67.938,
+     "end": 68.379
+    },
+    {
+     "w": "partial",
+     "start": 68.541,
+     "end": 68.994
+    },
+    {
+     "w": "and",
+     "start": 69.075,
+     "end": 69.319
+    },
+    {
+     "w": "temporary.",
+     "start": 69.4,
+     "end": 70.26
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "scene": "close",
+   "text": "The internet doesn't really go down. Parts of it do. And now you know which parts.",
+   "take": 1,
+   "requestId": "YUXWJJVzBQDn5tk4m6uT",
+   "clipStart": 70.859,
+   "clipDuration": 4.783,
+   "start": 70.859,
+   "end": 75.642,
+   "words": [
+    {
+     "w": "The",
+     "start": 70.859,
+     "end": 71.022
+    },
+    {
+     "w": "internet",
+     "start": 71.068,
+     "end": 71.358
+    },
+    {
+     "w": "doesn't",
+     "start": 71.405,
+     "end": 71.614
+    },
+    {
+     "w": "really",
+     "start": 71.648,
+     "end": 71.834
+    },
+    {
+     "w": "go",
+     "start": 71.881,
+     "end": 71.997
+    },
+    {
+     "w": "down.",
+     "start": 72.066,
+     "end": 72.519
+    },
+    {
+     "w": "Parts",
+     "start": 72.705,
+     "end": 72.995
+    },
+    {
+     "w": "of",
+     "start": 73.03,
+     "end": 73.088
+    },
+    {
+     "w": "it",
+     "start": 73.123,
+     "end": 73.193
+    },
+    {
+     "w": "do.",
+     "start": 73.239,
+     "end": 73.611
+    },
+    {
+     "w": "And",
+     "start": 73.796,
+     "end": 73.959
+    },
+    {
+     "w": "now",
+     "start": 74.029,
+     "end": 74.191
+    },
+    {
+     "w": "you",
+     "start": 74.261,
+     "end": 74.342
+    },
+    {
+     "w": "know",
+     "start": 74.388,
+     "end": 74.528
+    },
+    {
+     "w": "which",
+     "start": 74.586,
+     "end": 74.76
+    },
+    {
+     "w": "parts.",
+     "start": 74.818,
+     "end": 75.642
+    }
+   ]
+  }
+ ]
+}

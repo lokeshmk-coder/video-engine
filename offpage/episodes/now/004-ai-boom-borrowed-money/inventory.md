@@ -1,0 +1,19 @@
+# OFFPAGE NOW 004: scene-by-scene asset inventory
+
+Timings come from the frozen narration (`reel/narration/final/now-004-ai-borrowed-money/timing.json`, sha256 `3b8fab83c2b907bc2e5fc25092b2f7193e85aeeb7842a1e34f6705475408e189`, 67.4 s). The logo hit is at 67.5 s and the reel ends at 69 s. Every element waits for a narration word (`reel/reels/now-004-ai-borrowed-money.json`, scene set `reel/src/now/n4.ts`).
+
+| Scene | Time (s) | Lines | Photo plates | On-screen text | Motion and sound |
+|---|---|---|---|---|---|
+| Scene 01 · The hook | 0.00–3.92 | L1 | corridor (Brett Sayles) | THE AI / BOOM (Barlow, BOOM on signal yellow); strap IT'S COSTING MORE THAN YOU THINK. | Slow push 1.00→1.13 on the corridor, cinematic vignette; open_hit, server_room |
+| Scene 02 · The physical infrastructure | 3.92–13.92 | L2, L3 | racks, chip, substation, pylon | Kicker BEHIND THE ALGORITHM; head The physical machine; tags DATA CENTRES. / CHIPS. / ELECTRICITY.; chip THOUSANDS OF SERVERS | Server room fills the stage, then folds into strip 1 on "Data"; strips tear in on "Advanced" and "And"; paper_a, power_hum |
+| Scene 03 · The investment race | 13.92–20.19 | L4, L5 | cranes, blueprint, bundles | Kicker THE INVESTMENT RACE; head Billions in infrastructure; band BILLIONS IN / INFRASTRUCTURE; report card BANK OF ENGLAND · FINANCIAL STABILITY REPORT · NOV 2026 | Layered collage; photos dim on "Here's where things get interesting"; report card arrives; paper_b |
+| Scene 04 · The $305 billion reveal | 20.19–30.68 | L6 | — (typography only) | BANK OF ENGLAND | NOVEMBER 2026; HYPERSCALERS = MAJOR TECH COMPANIES; MORE THAN; $305 BILLION; HYPERSCALER BOND ISSUANCE; EXPECTED IN 2026; source line | Signal-yellow sheet rises, figure counts 0→305 once (0.7 s) and settles; riser, deep_impact on "305" |
+| Scene 05 · The 8% context | 30.68–35.13 | L7 | — | 8% / OF GLOBAL INVESTMENT-GRADE BOND ISSUANCE; 10×10 grid, 8 squares yellow; legend; INVESTMENT-GRADE BONDS ONLY · NOT ALL DEBT | 8 squares fill one by one on "8%"; paper_a |
+| Scene 06 · The wider ecosystem (replaces "nearly doubled") | 35.13–40.93 | L8 | — | THE SHARE RISES / CONSIDERABLY; bars HYPERSCALERS ≈ 8% and + WIDER AI-RELATED ISSUERS (no value, faded top, arrow); THE REPORT GIVES NO FIGURE FOR THE WIDER SHARE | Second bar rises from "rises" to "wider"; no axis, no scale, no 2025 comparison; paper_b |
+| Scene 07 · The bigger question | 40.93–48.62 | L9, L10 | towers, board | Why does this matter? (Playfair, highlight); THE BET: FUTURE PROFITS; INVESTORS; TODAY: AI SPENDING → TOMORROW: PROFITS? | Question lifts away; plates and cards on the words; paper_a |
+| Scene 08 · The risk | 48.62–52.12 | L11 | corridor2, papers | WHAT IF / THE RETURNS / FALL SHORT? (FALL SHORT? on yellow) | Data-centre photo breaks into drifting torn strips over the paperwork; light reduces; slow push; tension drone. No crash, no charts |
+| Scene 09 · The consequences | 52.12–59.67 | L12, L13 | — (Natural Earth map) | Kicker THE RIPPLE EFFECT; head Beyond Silicon Valley; SILICON VALLEY; THE IMPACT COULD / GO BEYOND TECH; ILLUSTRATIVE NETWORK · NOT A MAP OF EXPOSURES | Network draws in; a yellow ripple spreads from Silicon Valley on "reach"; paper_b |
+| Scene 10 · Editorial conclusion | 59.67–67.50 | L14, L15 | — (traced wordmark) | THE AI REVOLUTION / IS A FINANCIAL STORY. (FINANCIAL STORY. on yellow); OFFPAGE. wordmark; BEYOND THE OBVIOUS. | Lines on the words, wordmark on "OFFPAGE", tagline on "Beyond"; resolve; then the approved outro bumper with music (67.5–69.0 s) |
+| Outro | 67.5–69 | — | — | OFFPAGE MEDIA lock-up, BEYOND THE OBVIOUS, @offpagemedia (approved bumper, unchanged) | Pulse outro segment only |
+
+Photo sources and hashes: `credits.md`. Sound placement and levels: `reel/sfx/now-004-ai-borrowed-money.sfx.json` and `bed.report.json` (min. 18.2 dB under the voice on every line).

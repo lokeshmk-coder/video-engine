@@ -1,0 +1,202 @@
+{
+  "generated": "2026-11-15T15:55:50.512Z",
+  "spec": {
+    "size": 1080,
+    "ringInner": 452,
+    "ringOuter": 472,
+    "cropRadius": 540
+  },
+  "covers": [
+    {
+      "key": "about",
+      "png": "offpage/highlights/masters/offpage-highlight-01-about.png",
+      "svg": "offpage/highlights/masters/offpage-highlight-01-about.svg",
+      "width": 1080,
+      "height": 1080,
+      "bitDepth": 8,
+      "colorType": 2,
+      "pngBytes": 1162789,
+      "svgBytes": 85233,
+      "minAlpha": 255,
+      "maxContentR": 472.2,
+      "outsideMaxLum": 72.3,
+      "ringGapsDeg": 0,
+      "ringOuterMin": 470,
+      "ringOuterMax": 473,
+      "ringCentre": [
+        539.75,
+        539.74
+      ],
+      "artCentroid": [
+        530.7,
+        529.6
+      ],
+      "artCoverage": 0.455,
+      "cropMarginPx": 67.8,
+      "checks": {
+        "dimensions": true,
+        "opaque": true,
+        "ringComplete": true,
+        "ringCentred": true,
+        "ringInsideCrop": true,
+        "cornersAreBackground": true,
+        "artworkFillsRing": true,
+        "svgIsVector": true
+      },
+      "pass": true
+    },
+    {
+      "key": "now",
+      "png": "offpage/highlights/masters/offpage-highlight-02-now.png",
+      "svg": "offpage/highlights/masters/offpage-highlight-02-now.svg",
+      "width": 1080,
+      "height": 1080,
+      "bitDepth": 8,
+      "colorType": 2,
+      "pngBytes": 1049508,
+      "svgBytes": 32397,
+      "minAlpha": 255,
+      "maxContentR": 472.2,
+      "outsideMaxLum": 72.3,
+      "ringGapsDeg": 0,
+      "ringOuterMin": 470,
+      "ringOuterMax": 473,
+      "ringCentre": [
+        539.75,
+        539.74
+      ],
+      "artCentroid": [
+        517.4,
+        657.9
+      ],
+      "artCoverage": 0.445,
+      "cropMarginPx": 67.8,
+      "checks": {
+        "dimensions": true,
+        "opaque": true,
+        "ringComplete": true,
+        "ringCentred": true,
+        "ringInsideCrop": true,
+        "cornersAreBackground": true,
+        "artworkFillsRing": true,
+        "svgIsVector": true
+      },
+      "pass": true
+    },
+    {
+      "key": "discover",
+      "png": "offpage/highlights/masters/offpage-highlight-03-discover.png",
+      "svg": "offpage/highlights/masters/offpage-highlight-03-discover.svg",
+      "width": 1080,
+      "height": 1080,
+      "bitDepth": 8,
+      "colorType": 2,
+      "pngBytes": 933738,
+      "svgBytes": 42121,
+      "minAlpha": 255,
+      "maxContentR": 472.2,
+      "outsideMaxLum": 72.3,
+      "ringGapsDeg": 0,
+      "ringOuterMin": 470,
+      "ringOuterMax": 473,
+      "ringCentre": [
+        539.75,
+        539.74
+      ],
+      "artCentroid": [
+        511.9,
+        555.3
+      ],
+      "artCoverage": 0.295,
+      "cropMarginPx": 67.8,
+      "checks": {
+        "dimensions": true,
+        "opaque": true,
+        "ringComplete": true,
+        "ringCentred": true,
+        "ringInsideCrop": true,
+        "cornersAreBackground": true,
+        "artworkFillsRing": true,
+        "svgIsVector": true
+      },
+      "pass": true
+    },
+    {
+      "key": "files",
+      "png": "offpage/highlights/masters/offpage-highlight-04-files.png",
+      "svg": "offpage/highlights/masters/offpage-highlight-04-files.svg",
+      "width": 1080,
+      "height": 1080,
+      "bitDepth": 8,
+      "colorType": 2,
+      "pngBytes": 1158635,
+      "svgBytes": 19520,
+      "minAlpha": 255,
+      "maxContentR": 472.2,
+      "outsideMaxLum": 72.3,
+      "ringGapsDeg": 0,
+      "ringOuterMin": 470,
+      "ringOuterMax": 473,
+      "ringCentre": [
+        539.75,
+        539.74
+      ],
+      "artCentroid": [
+        570,
+        654.7
+      ],
+      "artCoverage": 0.632,
+      "cropMarginPx": 67.8,
+      "checks": {
+        "dimensions": true,
+        "opaque": true,
+        "ringComplete": true,
+        "ringCentred": true,
+        "ringInsideCrop": true,
+        "cornersAreBackground": true,
+        "artworkFillsRing": true,
+        "svgIsVector": true
+      },
+      "pass": true
+    },
+    {
+      "key": "standards",
+      "png": "offpage/highlights/masters/offpage-highlight-05-standards.png",
+      "svg": "offpage/highlights/masters/offpage-highlight-05-standards.svg",
+      "width": 1080,
+      "height": 1080,
+      "bitDepth": 8,
+      "colorType": 2,
+      "pngBytes": 1168370,
+      "svgBytes": 36504,
+      "minAlpha": 255,
+      "maxContentR": 472.2,
+      "outsideMaxLum": 72.3,
+      "ringGapsDeg": 0,
+      "ringOuterMin": 470,
+      "ringOuterMax": 473,
+      "ringCentre": [
+        539.74,
+        539.75
+      ],
+      "artCentroid": [
+        537.9,
+        648.5
+      ],
+      "artCoverage": 0.57,
+      "cropMarginPx": 67.8,
+      "checks": {
+        "dimensions": true,
+        "opaque": true,
+        "ringComplete": true,
+        "ringCentred": true,
+        "ringInsideCrop": true,
+        "cornersAreBackground": true,
+        "artworkFillsRing": true,
+        "svgIsVector": true
+      },
+      "pass": true
+    }
+  ],
+  "pass": true
+}

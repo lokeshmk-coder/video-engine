@@ -1,0 +1,120 @@
+{
+  "positive_global_styles": [
+    "ambient electronic underscore",
+    "background music for narration",
+    "instrumental"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "drums",
+    "melody lead",
+    "loud",
+    "sudden changes"
+  ],
+  "sections": [
+    {
+      "section_name": "cold open",
+      "positive_local_styles": [
+        "soft night ambience",
+        "warm low synth pad",
+        "gentle curiosity",
+        "very sparse"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 12617,
+      "lines": []
+    },
+    {
+      "section_name": "code and relay",
+      "positive_local_styles": [
+        "steady soft pulse 92 bpm",
+        "warm pad",
+        "light digital arpeggio far in the background",
+        "flowing"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 4901,
+      "lines": []
+    },
+    {
+      "section_name": "dlt check",
+      "positive_local_styles": [
+        "precise ticking pulse",
+        "minor-key pad",
+        "focused, slightly tense",
+        "restrained, quiet"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 18448,
+      "lines": []
+    },
+    {
+      "section_name": "tower and sender name",
+      "positive_local_styles": [
+        "lighter pad",
+        "soft shimmer",
+        "clear, informative",
+        "calm"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 13006,
+      "lines": []
+    },
+    {
+      "section_name": "race back approved",
+      "positive_local_styles": [
+        "confident steady pulse",
+        "fuller warm pad",
+        "resolving",
+        "positive"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 7270,
+      "lines": []
+    },
+    {
+      "section_name": "scam warning",
+      "positive_local_styles": [
+        "low serious minor pad",
+        "slow pulse",
+        "warning, grave but calm",
+        "quiet"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 7455,
+      "lines": []
+    },
+    {
+      "section_name": "outro",
+      "positive_local_styles": [
+        "warm resolving pad",
+        "pulse fades away",
+        "gentle, settled ending"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 6194,
+      "lines": []
+    }
+  ]
+}

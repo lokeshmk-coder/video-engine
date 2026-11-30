@@ -1,0 +1,61 @@
+Coffee at 2AM
+=============
+
+Preset:         coffee_2am (engine 2.0.dev4)
+Key:            A minor
+Tempo:          66 BPM
+Time signature: 4/4
+Seed:           2048
+Length:         22 bars, 1:20
+
+Structure
+---------
+  Section            Bars   Start  Energy
+  Intro               1-2    0:00  ##
+  Theme              3-10    0:07  ####
+  Variation         11-14    0:36  ######
+  Return            15-20    0:51  ####
+  Outro             21-22    1:13  ##
+
+Harmony (one cell per bar)
+--------------------------
+  Intro         | Am7   | Fmaj7 |
+  Theme         | Am7   | Fmaj7 | Cmaj7 | G6    |
+                | Am7   | Fmaj7 | Cmaj7 | G6    |
+  Variation     | Am7   | Fmaj7 | Cmaj7 | G6    |
+  Return        | Am7   | Fmaj7 | Cmaj7 | G6    |
+                | Am7   | Fmaj7 |
+  Outro         | Am7   | Am7   |
+
+Tracks
+------
+  Keys    Electric Piano 1 (GM 4)           204 notes  D4-C5
+  Bass    Acoustic Bass (GM 32)              35 notes  A1-G2
+  Drums   Standard Kit (percussion)         204 notes
+  Melody  Flute (GM 73)                      50 notes  E4-G5
+  Vinyl   Seashore (GM 122)                   5 notes  C4-C4
+  Tape    Seashore (GM 122)                   5 notes  C4-C4
+
+Melody (pitch:duration as a fraction of a whole note)
+-----------------------------------------------------
+  Theme:
+    bar   3  E4:1/8  A4:1/8  C5:3/8  B4:1/8
+    bar   4  A4:3/4
+    bar   5  E4:1/8  G4:1/8  E5:3/8  D5:1/8
+    bar   6  B4:3/4
+    bar   7  E4:1/8  A4:1/8  C5:3/8  D5:1/8
+    bar   8  E5:3/8  D5:1/8  C5:1/2
+    bar   9  G4:1/8  C5:1/8  B4:3/8  A4:1/8
+    bar  10  G4:3/8  E4:5/8
+  Variation:
+    bar  11  C5:1/8  E5:1/8  G5:3/4
+    bar  12  F5:1/4  E5:1/4  C5:1/2
+    bar  13  D5:1/8  E5:1/8  G5:1/2  E5:1/4
+    bar  14  D5:1/2  B4:1/4
+  Return:
+    bar  15  E4:1/8  A4:1/8  C5:3/8  B4:1/8
+    bar  16  A4:3/4
+    bar  17  E4:1/8  G4:1/8  E5:3/8  D5:1/8
+    bar  18  B4:3/4
+    bar  19  E4:1/8  A4:1/8  C5:1/4  B4:1/4
+    bar  20  A4:1

@@ -1,0 +1,151 @@
+{
+  "id": "how-close-is-the-nearest-black-hole",
+  "fps": 30,
+  "duration": 32.0213,
+  "frames": 961,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 4.4332
+    },
+    "explain_1": {
+      "start": 4.7832,
+      "end": 8.034
+    },
+    "explain_2": {
+      "start": 8.334,
+      "end": 14.6963
+    },
+    "payoff_1": {
+      "start": 15.0463,
+      "end": 19.0401
+    },
+    "payoff_2": {
+      "start": 19.3401,
+      "end": 23.241
+    },
+    "cta": {
+      "start": 23.641,
+      "end": 28.7959
+    },
+    "cta_sub": {
+      "start": 29.5959,
+      "end": 31.2213
+    },
+    "explain": {
+      "start": 4.7832,
+      "end": 14.6963
+    },
+    "payoff": {
+      "start": 15.0463,
+      "end": 23.241
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 4.4332,
+      "dur": 4.1332,
+      "chars": 65,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 4.7832,
+      "end": 8.034,
+      "dur": 3.2508,
+      "chars": 46,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 8.334,
+      "end": 14.6963,
+      "dur": 6.3623,
+      "chars": 90,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 15.0463,
+      "end": 19.0401,
+      "dur": 3.9938,
+      "chars": 65,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 19.3401,
+      "end": 23.241,
+      "dur": 3.901,
+      "chars": 69,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 23.641,
+      "end": 28.7959,
+      "dur": 5.1548,
+      "chars": 84,
+      "gapAfter": 0,
+      "tail": 0.8
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 29.5959,
+      "end": 31.2213,
+      "dur": 1.6254,
+      "chars": 29,
+      "gapAfter": 0,
+      "tail": 0.8
+    }
+  ],
+  "voFile": "audio/how-close-is-the-nearest-black-hole/vo.wav",
+  "voActualDuration": 32.0213,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-09.",
+  "generatedAt": "2026-09-09T15:16:12.286Z"
+}

@@ -1,0 +1,8 @@
+# Generated/regenerable — not source. (../../.gitignore's rules for
+# audio/*/ and config/*.timing.json are anchored to the space-shorts root
+# and don't reach this nested folder, hence a local copy here.)
+audio/*.wav
+audio/*.mp3
+config/timeline.timing.json
+captions/cards/out/
+out/

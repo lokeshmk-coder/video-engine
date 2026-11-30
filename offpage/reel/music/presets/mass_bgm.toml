@@ -1,0 +1,379 @@
+# mass_bgm: the base template for an original Kollywood-style "mass BGM" theme
+# (engine 2.0.dev7). Every motif is generated from the rules in [motif] and the seed;
+# nothing is taken from an existing film score.
+#
+#   Tension intro  bars 1-4    drone, low string ostinato, sparse taiko, motif teased
+#   Build          bars 5-8    thappu roll speeding up, riser, trap hats; a 2-beat gap
+#   Drop           bars 9-16   the full motif twice with gamaka, brass stabs, shouts,
+#                              808, kuthu groove, half-time kit, trap hats
+#   Answer         bars 17-24  the motif again, the third time with an octave twist,
+#                              power chords and choir
+#   Outro          bars 25-26  a hard cut, one big hit and the tail
+#
+# At 88-96 BPM (half-time feel) that is about 65-71 s. Themes extend this file
+# (`extends = "mass_bgm"`): their tables merge over these, their arrays replace them.
+#
+# Positions are "bar:beat" within a section (1-based); rhythms are 16 steps a bar
+# (X accent, x hit, o soft, g ghost, ? sometimes, . rest). Chords are Roman numerals
+# in the mode's own scale, one per bar (a shorter list repeats). Generate with
+#   uv run musical theme --preset mass_bgm --seed 42
+schema = 1
+name = "mass_bgm"
+description = "Kollywood mass BGM theme: tease, build, gap, drop, answer, outro (half-time)."
+
+[tempo]
+range = [88, 96]
+feel = "half"
+
+[key]
+mode = "kiravani"
+tonics = ["D", "E", "C", "A"]
+
+[motif]
+notes_per_phrase = [3, 6]
+max_distinct = 5
+max_range = 16          # an octave and a major third: singable, whistleable
+register = [-3, 10]     # degrees from the lead's tonic: the fifth below to the 4th above the octave
+min_syncopated = 1
+endings = ["tonic", "unresolved"]
+candidates = 8          # valid motifs drawn per seed; the best by the rubric is kept
+octave = 4              # the lead's tonic octave
+
+[gamaka]
+intensity = 0.6
+
+[tracks.lead]
+name = "Nadaswaram"
+role = "melody"
+program = 111           # GM Shanai (the MIDI preview); audio: a built-in reed synth
+slot = "theme.reed"
+
+[tracks.ostinato]
+name = "Low Strings"
+role = "bass"
+program = 48
+slot = "theme.low_strings"
+
+[tracks.bass808]
+name = "808"
+role = "bass"
+program = 38
+slot = "theme.808"
+
+[tracks.drone]
+name = "Drone"
+role = "texture"
+program = 49
+slot = "theme.drone"
+
+[tracks.strings]
+name = "Strings"
+role = "chords"
+program = 48
+slot = "theme.strings"
+
+[tracks.brass]
+name = "Brass"
+role = "chords"
+program = 61
+slot = "theme.brass"
+
+[tracks.choir]
+name = "Choir"
+role = "chords"
+program = 52
+slot = "theme.choir"
+
+[tracks.shouts]
+name = "Shouts"
+role = "chords"
+program = 54
+slot = "theme.shout"
+
+[tracks.power]
+name = "Power Fifths"
+role = "chords"
+program = 30
+slot = "theme.power"
+
+[tracks.riser]
+name = "Riser"
+role = "texture"
+program = 99
+slot = "theme.riser"
+
+[tracks.fx]
+name = "FX"
+role = "texture"
+program = 119           # GM reverse cymbal
+slot = "theme.fx"
+
+[tracks.kit]
+name = "Trap Kit"
+role = "drums"
+slot = "theme.kit"
+percussion = true
+
+[tracks.hats]
+name = "Hats"
+role = "drums"
+slot = "theme.hats"
+percussion = true
+
+[tracks.thappu]
+name = "Thappu"
+role = "drums"
+slot = "theme.thappu"
+percussion = true
+
+[tracks.taiko]
+name = "Taiko"
+role = "drums"
+slot = "theme.taiko"
+percussion = true
+
+[voices]
+kick = { track = "kit", note = 36 }
+snare = { track = "kit", note = 38 }
+clap = { track = "kit", note = 39 }
+hat = { track = "hats", note = 42 }
+open_hat = { track = "hats", note = 46 }
+crash = { track = "kit", note = 49 }
+thappu = { track = "thappu", note = 64 }      # bass stroke (GM low conga)
+thappu_hi = { track = "thappu", note = 63 }   # stick stroke (GM open high conga)
+thavil = { track = "thappu", note = 62 }      # thavil-style rim (GM mute high conga)
+taiko = { track = "taiko", note = 41 }
+
+[rhythms.halftime]       # half-time trap: kick on 1 (and pushes), snare and clap on 3
+kick = "X.....x...x....."
+snare = "........X......."
+clap = "........x......."
+
+[rhythms.kuthu]          # 3+3+3+3+2+2: a 6/8 feel across the 4/4 bar
+thappu = "X..x..X..x..X.x."
+thappu_hi = "..o..o..o..o.o.o"
+
+[rhythms.thavil_fill]    # one bar, played on the last bar before a change
+thavil = "x.xxx.xxX.x.xxxx"
+
+[rhythms.taiko]
+taiko = "X.......X.......|X.......X...X.X."
+
+[[sections]]
+type = "intro"
+label = "Tension Intro"
+bars = 4
+energy = 0.25
+chords = "i i VI V"
+layers = [
+  { part = "drone", degrees = [0, 4] },
+  { part = "ostinato", octave = 2, velocity = 0.7 },
+  { part = "sub_boom", at = ["1:1"] },
+  { part = "hits", voice = "taiko", at = ["1:1", "3:1"], level = 100 },
+  { part = "motif", phrase = "tease", notes = 3, bars = [3, 4], velocity = 0.8 },
+]
+
+[[sections]]
+type = "build"
+label = "Build"
+bars = 4
+energy = 0.6
+chords = "i VI iv V"
+gap = { beats = 2 }
+layers = [
+  { part = "drone", degrees = [0, 4] },
+  { part = "ostinato", octave = 2, velocity = 0.85 },
+  { part = "roll", voice = "thappu", from = 50, to = 120 },
+  { part = "riser", octave = 3 },
+  { part = "hat_rolls", bars = [3, 4], chance = 0.7 },
+  { part = "tension", notes = ["b2", "7"], every = 2 },
+  { part = "fx", reverse_end = ["4:3"], reverse_beats = 4 },
+]
+
+[[sections]]
+type = "drop"
+label = "Drop"
+bars = 8
+energy = 1.0
+chords = "i i VI V"
+layers = [
+  { part = "hits", voice = "crash", at = ["1:1"], level = 120, mark = "drop hit" },
+  { part = "hits", voice = "taiko", at = ["1:1"], level = 127 },
+  { part = "fx", impact_at = ["1:1"] },
+  { part = "motif", phrase = "full", bars = [1, 4] },
+  { part = "motif", phrase = "full", bars = [5, 8] },
+  { part = "ostinato", octave = 2 },
+  { part = "bass808" },
+  { part = "pattern", rhythm = "halftime" },
+  { part = "pattern", rhythm = "kuthu" },
+  { part = "hat_rolls", chance = 0.5 },
+  { part = "chords", track = "brass", voicing = "triad", octave = 3, rhythm = "X.....x...x.....", length = 2, level = 100 },
+  { part = "chords", track = "shouts", voicing = "octaves", octave = 3, rhythm = "......X.......X.", length = 1, level = 105 },
+  { part = "pattern", rhythm = "thavil_fill", bars = [8, 8] },
+]
+
+[[sections]]
+type = "answer"
+label = "Answer"
+bars = 8
+energy = 0.95
+chords = "VI bVII i i"     # Kiravani's own 7th is C# in D: bVII is C
+layers = [
+  { part = "motif", phrase = "full", bars = [1, 4] },
+  { part = "motif", phrase = "full", twist = "octave", bars = [5, 8] },
+  { part = "ostinato", octave = 2 },
+  { part = "bass808" },
+  { part = "pattern", rhythm = "halftime" },
+  { part = "pattern", rhythm = "kuthu" },
+  { part = "pattern", rhythm = "taiko" },
+  { part = "hat_rolls", chance = 0.4 },
+  { part = "chords", track = "power", voicing = "power", octave = 2, rhythm = "X..x..x.X..x..x.", level = 96 },
+  { part = "chords", track = "choir", voicing = "triad", octave = 4, level = 80 },
+  { part = "chords", track = "shouts", voicing = "octaves", octave = 3, rhythm = "......X.......X.", length = 1, level = 105 },
+]
+
+[[sections]]
+type = "outro"
+label = "Outro"
+bars = 2
+energy = 0.4
+chords = "i i"
+cut = { keep = [] }
+layers = [
+  { part = "hits", voice = "taiko", at = ["1:1"], level = 127, mark = "final hit" },
+  { part = "hits", voice = "crash", at = ["1:1"], level = 120 },
+  { part = "fx", impact_at = ["1:1"] },
+  { part = "sub_boom", at = ["1:1"], beats = 8 },
+  { part = "chords", track = "brass", voicing = "power", octave = 3, rhythm = "X...............", length = 3, level = 120 },
+  { part = "drone", degrees = [0] },
+]
+
+[reel]
+from_bar = 7      # the end of the build, the gap, the drop and the answer's start
+to_bar = 16
+tail_bars = 1
+
+[mix]             # how it sounds: built-in synths, plus samples where instruments.toml has them
+lufs = -9.0
+true_peak_db = -1.0
+saturation = 0.35
+highpass_hz = 25
+section_gain_db = { intro = -4.0, build = 3.0 }
+hall = { amount = 0.35, decay = 2.2, predelay_ms = 20, tone_hz = 4500 }
+sidechain = { trigger = "kit", notes = [36], depth_db = 7.0, release = 0.16 }
+
+[mix.targets]
+lufs = -9.0
+true_peak_db = -1.0
+
+[mix.tracks.lead]
+bus = "lead"
+sound = [{ patch = "reed" }]
+gain_db = -3
+highpass_hz = 200
+saturation = 0.15
+send = 0.22
+
+[mix.tracks.ostinato]
+bus = "orchestra"
+sound = [{ slot = "strings.celli" }, { patch = "low_strings", sample_free = true }]
+gain_db = -4
+duck = 0.4
+send = 0.15
+
+[mix.tracks.bass808]
+bus = "bass"
+sound = [{ patch = "808" }]
+gain_db = -3
+highpass_hz = 28
+saturation = 0.15         # the patch drives itself; more here squares it towards the sub
+duck = 0.6
+
+[mix.tracks.drone]
+bus = "orchestra"
+sound = [{ patch = "drone" }]
+gain_db = -6
+highpass_hz = 40
+duck = 0.5
+send = 0.2
+
+[mix.tracks.strings]
+bus = "orchestra"
+sound = [{ slot = "strings.celli" }, { patch = "strings", sample_free = true }]
+gain_db = -5
+duck = 0.5
+send = 0.3
+sweep = { section = "build", from_hz = 700 }
+
+[mix.tracks.brass]
+bus = "orchestra"
+sound = [{ patch = "brass" }, { slot = "brass.horns", gain_db = -4 }]
+gain_db = -3
+pan = -0.1
+send = 0.2
+
+[mix.tracks.choir]
+bus = "chant"
+sound = [{ patch = "choir" }]
+gain_db = -6
+duck = 0.5
+send = 0.35
+
+[mix.tracks.shouts]
+bus = "chant"
+sound = [{ patch = "shout" }]
+gain_db = -4
+pan = 0.1
+width = 0.3
+send = 0.25
+
+[mix.tracks.power]
+bus = "orchestra"
+sound = [{ patch = "power" }]
+gain_db = -6
+highpass_hz = 70
+duck = 0.6
+
+[mix.tracks.riser]
+bus = "fx"
+sound = [{ patch = "riser" }]
+gain_db = -8
+send = 0.2
+
+[mix.tracks.fx]
+bus = "fx"
+sound = [{ patch = "fx" }]
+gain_db = -4
+send = 0.25
+
+[mix.tracks.kit]                # the kick is always the synth (it drives the sidechain)
+bus = "percussion"
+sound = [
+  { patch = "perc", notes = [36, 39] },
+  { slot = "kit.lofi_dusty", notes = [38, 49] },
+  { patch = "perc", notes = [38, 49], sample_free = true },
+]
+gain_db = -2
+
+[mix.tracks.hats]
+bus = "percussion"
+sound = [
+  { slot = "kit.lofi_dusty", notes = [42, 46] },
+  { patch = "perc", sample_free = true },
+]
+gain_db = -3
+pan = 0.2
+sweep = { section = "build", from_hz = 1500 }
+
+[mix.tracks.thappu]
+bus = "percussion"
+sound = [{ patch = "perc" }]
+gain_db = -4
+pan = 0.15
+send = 0.12
+
+[mix.tracks.taiko]
+bus = "percussion"
+sound = [{ patch = "perc" }, { slot = "perc.timpani", gain_db = -6 }]
+gain_db = -2
+send = 0.3

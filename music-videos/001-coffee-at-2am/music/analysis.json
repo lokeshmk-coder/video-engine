@@ -1,0 +1,57 @@
+{
+  "file": "001-coffee-at-2am.wav",
+  "seconds": 83.0,
+  "integrated_lufs": -14.000000000271932,
+  "true_peak_dbtp": -3.2278411778425378,
+  "loudness_range_lu": 8.963288976563446,
+  "bands_db": {
+    "sub": -4.458669780243864,
+    "low-mid": -5.1960674475292485,
+    "mid": -4.941044456567613,
+    "presence": -18.133684974305474,
+    "air": -24.44134971257142
+  },
+  "side_to_mid_db": -9.91440520307025,
+  "mono_drop_lu": 0.44898399940860756,
+  "sections": [
+    {
+      "label": "Intro",
+      "start": 0.0,
+      "end": 7.272727272727273,
+      "lufs": -19.76840267916592
+    },
+    {
+      "label": "Theme",
+      "start": 7.272727272727273,
+      "end": 36.36363636363637,
+      "lufs": -14.266879989235546
+    },
+    {
+      "label": "Variation",
+      "start": 36.36363636363637,
+      "end": 50.909090909090914,
+      "lufs": -11.483337011353411
+    },
+    {
+      "label": "Return",
+      "start": 50.909090909090914,
+      "end": 72.72727272727273,
+      "lufs": -15.110364391076084
+    },
+    {
+      "label": "Outro",
+      "start": 72.72727272727273,
+      "end": 80.0,
+      "lufs": -28.48966491499478
+    }
+  ],
+  "render_loudness": {
+    "target_lufs": -14.0,
+    "integrated_lufs": -14.0,
+    "true_peak_dbtp": -3.23,
+    "gain_db": -4.8,
+    "limiter_max_reduction_db": 0.0,
+    "limiter_mean_reduction_db": 0.0,
+    "limiter_active_percent": 0.0
+  }
+}

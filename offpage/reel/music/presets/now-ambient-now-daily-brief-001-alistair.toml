@@ -1,0 +1,189 @@
+# OFFPAGE NOW ambient bed (NOW 004 revision 2): the fixed part of the cue — sound, key, tempo, mix.
+# Restrained cinematic ambient electronics for investigative news: warm evolving pads, a soft synth
+# pulse, deep held low end, and one felt-piano/bell voice kept for two moments only (the 8% accent and
+# the OFFPAGE sonic signature on the outro). No percussion kit, no vocals, no trailer hits.
+# scripts/now/fit-arranged.mjs appends [[sections]] and [reel] from music/arrangements/<id>.json,
+# sized to the frozen narration, and writes the result next to mass_bgm.toml.
+schema = 1
+extends = "mass_bgm"
+name = "now-ambient-now-daily-brief-001-alistair"
+description = "OFFPAGE NOW ambient bed: evolving pads, soft pulse, deep low end; the OFFPAGE signature on the outro (80 BPM; sections fitted to the narration)."
+
+[tempo]
+range = [80, 80]
+feel = "straight"
+
+[key]
+mode = "natabhairavi"        # natural minor: serious and intriguing without the phrygian menace
+tonics = ["D"]
+transpose = [0]
+transpose_weights = [1.0]
+
+[tracks.arp]                 # the soft pulse (as declared in the engine's short30 theme)
+name = "Pulse"
+role = "chords"
+program = 49
+slot = "theme.arp"
+
+[mix]
+lufs = -14.0
+true_peak_db = -2.0          # headroom for AAC (see now-tension.base.toml)
+highpass_hz = 35
+section_gain_db = { hook = -3.0, infra = -1.5, invest = -1.0, reveal = 0.5, share = 0.0, ecosystem = 0.5, bet = -0.5, risk = 0.0, impact = -0.5, close = -2.0, outro = 0.5 }
+sidechain = { trigger = "kit", notes = [36], depth_db = 0.0, release = 0.16 }
+eq = [{ hz = 2800, db = 2.5, q = 0.8 }, { hz = 9000, db = 1.0, q = 0.7 }]   # gentle presence for phone speakers
+end_after_seconds = 0.0
+end_fade_seconds = 0.4
+
+[mix.targets]
+lufs = -14.0
+true_peak_db = -2.0
+max_phone_loss_db = 4.0
+
+[mix.tracks.drone]           # warm evolving pad, low register: the bed and the deep held low end
+sound = [{ patch = "evolving_pad" }, { patch = "low_strings", gain_db = -10 }]
+gain_db = -5
+highpass_hz = 70
+presence = { hz = 1600, db = 3.0, q = 0.8 }
+duck = 0.3
+send = 0.3
+
+[mix.tracks.strings]         # the upper pad: chords and the risk tension
+sound = [{ patch = "evolving_pad" }]
+gain_db = -7
+highpass_hz = 160
+lowpass_hz = 6000
+duck = 0.3
+send = 0.35
+
+[mix.tracks.arp]             # the soft electronic pulse
+bus = "orchestra"
+sound = [{ patch = "cinematic_pulse" }]
+gain_db = -11
+highpass_hz = 180
+lowpass_hz = 5200
+duck = 0.4
+send = 0.25
+
+[mix.tracks.lead]            # felt piano with a faint bell: the 8% accent and the signature only
+sound = [{ patch = "felt_piano" }, { patch = "tubular_bells", gain_db = -9 }]
+gain_db = -6
+highpass_hz = 180
+saturation = 0.0
+send = 0.35
+
+[mix.tracks.bass808]         # sub accents (the $305 billion lift, the risk, the signature): low and short
+sound = [{ patch = "808" }]
+gain_db = -12
+highpass_hz = 30
+saturation = 0.0
+duck = 0.6
+
+# One palette (the engine renders a named palette); its levels are the base levels above.
+[palettes.ambient.mix.tracks.arp]
+gain_db = -11
+
+# ---- fitted by scripts/now/fit-arranged.mjs to reel/narration/final/now-daily-brief-001/timing.json ----
+# narration ends 62.55 s; hit 63.00 s (bar 22 beat 1); reel ends 64.500 s
+
+[[sections]]
+type = "opening"
+label = "Opening - pulse starts on the title"
+bars = 1
+energy = 0.35
+chords = "i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 62 },
+  { part = "arp", pattern = [0, 7, 12, 7], octave = 4, level = 54 },
+  { part = "sub_boom", at = ["1:1"], beats = 3, level = 70 },
+]
+
+[[sections]]
+type = "india"
+label = "01 India - steady pulse"
+bars = 4
+energy = 0.4
+chords = "i i VI VII"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 64 },
+  { part = "arp", pattern = [0, 7, 12, 7], octave = 4, level = 55 },
+  { part = "chords", voicing = "triad", octave = 3, level = 48 },
+]
+
+[[sections]]
+type = "business"
+label = "02 Business - pad warms"
+bars = 5
+energy = 0.42
+chords = "VI VII i i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 64 },
+  { part = "arp", pattern = [0, 7, 12, 7], octave = 4, level = 55 },
+  { part = "chords", voicing = "triad", octave = 3, level = 50 },
+]
+
+[[sections]]
+type = "economy"
+label = "03 Economy - restrained lift, one note on 7.9"
+bars = 3
+energy = 0.5
+chords = "III VII i VI"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 65 },
+  { part = "arp", pattern = [0, 7, 12, 7], octave = 4, level = 57 },
+  { part = "chords", voicing = "triad", octave = 3, level = 52 },
+  { part = "chords", voicing = "root", octave = 5, level = 58, length = 8, track = "lead", bars = [1, 1], rhythm = "x...............", mark = "7.9 accent" },
+]
+
+[[sections]]
+type = "world"
+label = "04 World - thinner and darker, no rhythm accent"
+bars = 4
+energy = 0.35
+chords = "i VI"
+layers = [
+  { part = "drone", degrees = [0], octave = 2, level = 64 },
+  { part = "arp", pattern = [0, 0, 7, 0], octave = 3, level = 46 },
+  { part = "chords", voicing = "triad", octave = 3, level = 48 },
+]
+
+[[sections]]
+type = "sports"
+label = "05 Sports - movement returns"
+bars = 3
+energy = 0.45
+chords = "VI VII i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 64 },
+  { part = "arp", pattern = [0, 7, 12, 7], octave = 4, level = 56 },
+  { part = "chords", voicing = "triad", octave = 3, level = 50 },
+]
+
+[[sections]]
+type = "closing"
+label = "Closing - the pulse stops, the pad resolves on i"
+bars = 1
+energy = 0.3
+chords = "VII i"
+layers = [
+  { part = "drone", degrees = [0, 4], octave = 3, level = 60 },
+  { part = "chords", voicing = "triad", octave = 3, level = 50 },
+]
+
+[[sections]]
+type = "outro"
+label = "OFFPAGE signature - D A D' A' on felt piano and bell over the tonic"
+bars = 1
+energy = 0.4
+chords = "i"
+layers = [
+  { part = "arp", track = "lead", pattern = [0, 7, 12, 19], octave = 4, level = 82, mark = "logo hit" },
+  { part = "drone", degrees = [0, 4], octave = 3, level = 62 },
+  { part = "chords", voicing = "triad", octave = 3, level = 50 },
+  { part = "sub_boom", at = ["1:1"], beats = 3, level = 70 },
+]
+
+[reel]
+from_bar = 1
+to_bar = 22
+tail_bars = 0

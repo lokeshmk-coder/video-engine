@@ -1,0 +1,7 @@
+# read-only snapshot of the musical engine (recreate: see README "Music")
+.engine/
+node_modules/
+out/
+# music renders are regenerated from preset + seed + engine commit; the chosen take is copied to public/
+music/renders/
+public/

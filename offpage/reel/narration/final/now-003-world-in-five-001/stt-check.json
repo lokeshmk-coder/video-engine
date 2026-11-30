@@ -1,0 +1,77 @@
+[
+ {
+  "line": "L1",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Five stories, one world. Here's what mattered this week"
+ },
+ {
+  "line": "L2",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Russia launched one of the largest missile and drone attacks of the war on Ukraine, with Ukrainian officials reporting more than four hundred drones and around a hundred missiles. Three bridges in Kyiv were damaged. The prime minister initially reported eight deaths nationwide, including six in Kyiv. Kyiv's mayor later raised the capital's toll to seven, bringing the combined reported toll to at least nine. As diplomatic efforts continue, the attacks show how far the conflict remains from resolution."
+ },
+ {
+  "line": "L3",
+  "take": 1,
+  "wordsOk": false,
+  "diff": [
+   "#2: \"dollars\" vs \"in\"",
+   "#3: \"in\" vs \"global\"",
+   "#4: \"global\" vs \"stock\"",
+   "#5: \"stock\" vs \"market\"",
+   "#6: \"market\" vs \"value\""
+  ],
+  "heard": "Nearly $9 trillion in global stock market value has been wiped off since August peak. Taiwan's market fell 17 and a half percent this week, its worst week in more than 30 years. Fears over AI valuations and worries about US interest rates are shaking investor confidence."
+ },
+ {
+  "line": "L4",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "AI company Anthropic has completed a record-breaking public offering. Its IPO generated approximately ninety-three and a half billion dollars in gross proceeds. A separate private placement brought the combined total to around one hundred and nineteen and a half billion. The scale reveals just how much capital is chasing artificial intelligence"
+ },
+ {
+  "line": "L5",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "The International Court of Justice has found that Myanmar committed genocide against the Rohingya. The ruling was decided by nine votes to six, the first time in the court's history that it has held a state responsible for genocide. It marks a major moment for international justice, but accountability and protection for the Rohingya remain difficult challenges."
+ },
+ {
+  "line": "L6",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Winter is deepening Gaza's humanitarian emergency. UN agencies warn that funding shortages and access restrictions are limiting food and shelter assistance. More than one point seven million people remain displaced, while heavy rain has damaged already fragile shelters."
+ },
+ {
+  "line": "L7",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "Five stories, five reminders that what happens in one part of the world can affect us all"
+ },
+ {
+  "line": "L8",
+  "take": 1,
+  "wordsOk": true,
+  "diff": [],
+  "heard": "This was The World in Five by OffPage"
+ },
+ {
+  "line": "L9",
+  "take": 1,
+  "wordsOk": false,
+  "diff": [
+   "#0: \"offpage\" vs \"off\"",
+   "#1: \"beyond\" vs \"page\"",
+   "#2: \"the\" vs \"beyond\"",
+   "#3: \"obvious\" vs \"the\"",
+   "#4: \"\" vs \"obvious\""
+  ],
+  "heard": "Off page, beyond the obvious"
+ }
+]

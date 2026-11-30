@@ -1,0 +1,67 @@
+{
+ "pace": "161 wpm",
+ "spokenWords": 290,
+ "pre": 0.4,
+ "speechEnd": 113.8,
+ "outro": 2.2,
+ "estimatedTotal": 116,
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "open",
+   "words": 7,
+   "start": 0.4,
+   "end": 3.01,
+   "seconds": 2.6
+  },
+  {
+   "key": "L2",
+   "scene": "nepal",
+   "words": 62,
+   "start": 3.71,
+   "end": 26.81,
+   "seconds": 23.1
+  },
+  {
+   "key": "L3",
+   "scene": "equipment",
+   "words": 43,
+   "start": 27.61,
+   "end": 43.64,
+   "seconds": 16
+  },
+  {
+   "key": "L4",
+   "scene": "rbi",
+   "words": 69,
+   "start": 44.44,
+   "end": 70.15,
+   "seconds": 25.7
+  },
+  {
+   "key": "L5",
+   "scene": "cop31",
+   "words": 42,
+   "start": 70.95,
+   "end": 86.61,
+   "seconds": 15.7
+  },
+  {
+   "key": "L6",
+   "scene": "eu",
+   "words": 58,
+   "start": 87.41,
+   "end": 109.02,
+   "seconds": 21.6
+  },
+  {
+   "key": "L7",
+   "scene": "close",
+   "words": 9,
+   "start": 109.82,
+   "end": 113.17,
+   "seconds": 3.4
+  }
+ ],
+ "cues": 56
+}

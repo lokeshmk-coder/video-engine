@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Space+Grotesk:wght@500&family=Inter:wght@500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1920px; height: 1080px;
+    /* Reformatted from 1080x1920 vertical to 16:9 landscape — this
+       layout was already a centered vertical stack (wordmark/tagline/
+       CTA), which stays correct in either aspect ratio; just the
+       canvas dims and tagline max-width changed (checked by
+       rendering, not assumed — the 1080-tall frame has much less
+       vertical room than the old 1920-tall one). */
+    background: radial-gradient(120% 90% at 50% 30%, #12809f 0%, #0F6E8C 55%, #0b5064 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .wordmark {
+    font-family: 'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 96px;
+    color: #F7F5F0;
+    letter-spacing: -0.01em;
+  }
+
+  .tagline {
+    font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 40px;
+    color: #F2994A;
+    margin-top: 22px;
+    max-width: 1150px;
+    line-height: 1.3;
+  }
+
+  .cta {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: rgba(247,245,240,0.85);
+    margin-top: 64px;
+    padding: 18px 40px;
+    border: 2px solid rgba(247,245,240,0.4);
+    border-radius: 999px;
+  }
+</style>
+</head>
+<body>
+  <!-- Tagline is the VERBATIM outro VO line, same convention as video 1's
+       endcard — graphic-only beat, no footage to overlay a second
+       caption card onto, so the on-screen text matches the spoken line
+       exactly instead of adding a redundant second text block. This
+       documentary's tagline is much longer than the Shorts' one-liners
+       — checked by rendering, not assumed to fit. -->
+  <div class="wordmark">Sciensmith</div>
+  <div class="tagline">That's the secret: this isn't one octopus. It's a whole family, quietly living out its life in nearly every ocean on Earth — and almost nobody's ever seen it.</div>
+  <div class="cta">Subscribe for more</div>
+</body>
+</html>

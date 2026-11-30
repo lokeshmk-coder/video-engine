@@ -1,0 +1,992 @@
+{
+  "id": "files-001-electricity",
+  "category": "files",
+  "format": "16x9",
+  "fps": 30,
+  "mode": "documentary",
+  "status": "final",
+  "title": "How Electricity Reaches Your Home",
+  "subtitle": "The invisible machine that powers the world",
+  "masthead": {
+    "badge": "OFFPAGE FILES",
+    "issue": "FILES 001"
+  },
+  "script": "offpage/episodes/files/001-how-electricity-reaches-your-home/script.md",
+  "narration": {
+    "script": "narration/files-001-electricity.script.json",
+    "voices": "narration/voices.json"
+  },
+  "audio": {
+    "voice": "alistair",
+    "palette": "pulse",
+    "buildAt": "citylights",
+    "musicUnderNarration": false
+  },
+  "bumpers": {
+    "intro": true,
+    "outro": true
+  },
+  "portraits": [],
+  "chapters": [
+    {
+      "n": 1,
+      "label": "CHAPTER 01",
+      "title": "The Switch"
+    },
+    {
+      "n": 2,
+      "label": "CHAPTER 02",
+      "title": "Where It Begins"
+    },
+    {
+      "n": 3,
+      "label": "CHAPTER 03",
+      "title": "The Invisible Journey"
+    },
+    {
+      "n": 4,
+      "label": "CHAPTER 04",
+      "title": "The Final Connection"
+    },
+    {
+      "n": 5,
+      "label": "CHAPTER 05",
+      "title": "The People Behind the Power"
+    },
+    {
+      "n": 6,
+      "label": "CHAPTER 06",
+      "title": "When the System Breaks"
+    },
+    {
+      "n": 7,
+      "label": "CHAPTER 07",
+      "title": "Built to Recover"
+    }
+  ],
+  "scenes": {
+    "open": {
+      "footage": "city-night"
+    },
+    "switch": {
+      "flipCue": [
+        "L2",
+        "switch."
+      ]
+    },
+    "rooms": {
+      "cards": [
+        {
+          "label": "LIGHT",
+          "icon": "bulb",
+          "cue": [
+            "L3",
+            "room"
+          ]
+        },
+        {
+          "label": "COMPUTER",
+          "icon": "laptop",
+          "cue": [
+            "L3",
+            "computer"
+          ]
+        },
+        {
+          "label": "REFRIGERATOR",
+          "icon": "fridge",
+          "cue": [
+            "L3",
+            "refrigerator"
+          ]
+        }
+      ]
+    },
+    "system": {
+      "footage": "pylons-fields",
+      "chip": "ONE OF THE LARGEST SYSTEMS EVER BUILT",
+      "chipCue": [
+        "L4",
+        "largest"
+      ]
+    },
+    "steps": {
+      "steps": [
+        {
+          "t": "GENERATE",
+          "cue": [
+            "L5",
+            "generates"
+          ]
+        },
+        {
+          "t": "MOVE",
+          "cue": [
+            "L5",
+            "moves"
+          ]
+        },
+        {
+          "t": "BALANCE",
+          "cue": [
+            "L5",
+            "manages"
+          ]
+        },
+        {
+          "t": "DELIVER",
+          "cue": [
+            "L5",
+            "delivers"
+          ]
+        }
+      ]
+    },
+    "title": {
+      "lines": [
+        "How electricity",
+        "reaches your home"
+      ],
+      "highlight": "reaches your home",
+      "kicker": "OFFPAGE FILES 001",
+      "sub": "The invisible machine that powers the world"
+    },
+    "source": {
+      "footage": "power-station",
+      "chip": "POWER SOURCE",
+      "chipCue": [
+        "L7",
+        "power"
+      ]
+    },
+    "sources": {
+      "tiles": [
+        {
+          "footage": "thermal",
+          "label": "THERMAL",
+          "cue": [
+            "L8",
+            "burning"
+          ]
+        },
+        {
+          "footage": "hydro",
+          "label": "HYDRO",
+          "cue": [
+            "L8",
+            "water"
+          ]
+        },
+        {
+          "footage": "wind",
+          "label": "WIND",
+          "cue": [
+            "L8",
+            "Wind"
+          ]
+        },
+        {
+          "footage": "solar",
+          "label": "SOLAR",
+          "cue": [
+            "L8",
+            "Solar"
+          ]
+        }
+      ],
+      "banner": "ONE PURPOSE: GENERATING ELECTRICITY",
+      "bannerCue": [
+        "L9",
+        "purpose:"
+      ]
+    },
+    "travel": {
+      "footage": "lines-distance"
+    },
+    "stepup": {
+      "kicker": "STEP-UP",
+      "head": "Voltage goes up before the journey",
+      "gen": "GENERATOR",
+      "tx": "STEP-UP TRANSFORMER",
+      "line": "TRANSMISSION LINE",
+      "low": "TENS OF kV",
+      "high": "HUNDREDS OF kV",
+      "txCue": [
+        "L12",
+        "transformers."
+      ],
+      "upCue": [
+        "L12",
+        "increased"
+      ],
+      "note": "TYPICAL ORDERS OF MAGNITUDE · VALUES VARY BY COUNTRY AND GRID"
+    },
+    "why": {
+      "word": "Why?"
+    },
+    "losses": {
+      "kicker": "PHYSICS",
+      "head": "Higher voltage, lower current, less heat",
+      "formula": "POWER = VOLTAGE × CURRENT",
+      "formulaCue": [
+        "L14",
+        "transmitting"
+      ],
+      "loss": "HEAT LOSS ∝ CURRENT² × RESISTANCE",
+      "lossCue": [
+        "L14",
+        "heat"
+      ],
+      "rows": [
+        {
+          "t": "LOWER VOLTAGE · HIGHER CURRENT",
+          "tag": "MORE HEAT LOST",
+          "hot": true
+        },
+        {
+          "t": "HIGHER VOLTAGE · LOWER CURRENT",
+          "tag": "LESS HEAT LOST",
+          "hot": false
+        }
+      ],
+      "rowsCue": [
+        "L14",
+        "higher"
+      ],
+      "coolCue": [
+        "L14",
+        "reduces"
+      ],
+      "note": "SAME POWER DELIVERED IN BOTH CASES · SIMPLIFIED"
+    },
+    "transmission": {
+      "footage": "pylons-aerial",
+      "chip": "HIGH-VOLTAGE TRANSMISSION",
+      "chipCue": [
+        "L15",
+        "high-voltage"
+      ]
+    },
+    "carriers": {
+      "cards": [
+        {
+          "label": "OVERHEAD LINES",
+          "kind": "footage",
+          "footage": "lines-distance",
+          "cue": [
+            "L16",
+            "towers"
+          ]
+        },
+        {
+          "label": "UNDERGROUND CABLES",
+          "kind": "underground",
+          "cue": [
+            "L16",
+            "Underground"
+          ]
+        },
+        {
+          "label": "SUBMARINE INTERCONNECTORS",
+          "kind": "submarine",
+          "cue": [
+            "L16",
+            "Submarine"
+          ]
+        }
+      ]
+    },
+    "notone": {
+      "plant": "POWER STATION",
+      "house": "ONE HOUSE",
+      "lineCue": [
+        "L17",
+        "carrying"
+      ],
+      "crossCue": [
+        "L17",
+        "one"
+      ]
+    },
+    "network": {
+      "kicker": "THE GRID",
+      "head": "An interconnected network",
+      "tags": [
+        {
+          "t": "GENERATORS",
+          "cue": [
+            "L18",
+            "generators,"
+          ]
+        },
+        {
+          "t": "SUBSTATIONS",
+          "cue": [
+            "L18",
+            "substations"
+          ]
+        },
+        {
+          "t": "DEMAND CENTRES",
+          "cue": [
+            "L18",
+            "demand"
+          ]
+        }
+      ],
+      "linksCue": [
+        "L18",
+        "interconnected"
+      ]
+    },
+    "substation": {
+      "footage": "substation",
+      "chip": "SUBSTATION · VOLTAGE STEPPED DOWN",
+      "chipCue": [
+        "L19",
+        "substations"
+      ]
+    },
+    "distribution": {
+      "footage": "pole-transformer",
+      "chips": [
+        {
+          "t": "LOCAL DISTRIBUTION",
+          "cue": [
+            "L20",
+            "Local"
+          ]
+        },
+        {
+          "t": "DISTRIBUTION TRANSFORMER",
+          "cue": [
+            "L20",
+            "transformers"
+          ]
+        }
+      ]
+    },
+    "home": {
+      "kicker": "THE LAST METRES",
+      "head": "Into your home",
+      "parts": [
+        {
+          "t": "SERVICE CONNECTION",
+          "cue": [
+            "L21",
+            "service"
+          ]
+        },
+        {
+          "t": "METER",
+          "cue": [
+            "L21",
+            "meter,"
+          ]
+        },
+        {
+          "t": "ELECTRICAL PANEL",
+          "cue": [
+            "L21",
+            "panel"
+          ]
+        },
+        {
+          "t": "WIRING",
+          "cue": [
+            "L21",
+            "wiring"
+          ]
+        }
+      ],
+      "note": "SIMPLIFIED · ARRANGEMENTS VARY BY COUNTRY"
+    },
+    "chain": {
+      "kicker": "THE WHOLE CHAIN",
+      "head": "From power station to light switch",
+      "links": [
+        "POWER STATION",
+        "STEP-UP",
+        "TRANSMISSION",
+        "SUBSTATION",
+        "DISTRIBUTION",
+        "TRANSFORMER",
+        "HOME"
+      ],
+      "startCue": [
+        "L22",
+        "electricity"
+      ],
+      "doneCue": [
+        "L22",
+        "infrastructure."
+      ],
+      "dimCue": [
+        "L23",
+        "another"
+      ],
+      "unseen": "THE PART MOST PEOPLE NEVER SEE"
+    },
+    "demand": {
+      "kicker": "DEMAND",
+      "head": "Never constant",
+      "drawCue": [
+        "L24",
+        "demand"
+      ],
+      "axis": [
+        "00:00",
+        "06:00",
+        "12:00",
+        "18:00",
+        "24:00"
+      ],
+      "note": "ILLUSTRATIVE DAILY DEMAND CURVE",
+      "tags": [
+        {
+          "t": "APPLIANCES",
+          "cue": [
+            "L25",
+            "appliances."
+          ],
+          "at": 0.79,
+          "dy": -110
+        },
+        {
+          "t": "FACTORIES",
+          "cue": [
+            "L25",
+            "Factories"
+          ],
+          "at": 0.42,
+          "dy": -140
+        },
+        {
+          "t": "HEAT",
+          "cue": [
+            "L25",
+            "Temperatures"
+          ],
+          "at": 0.58,
+          "dy": -70
+        },
+        {
+          "t": "AIR CONDITIONING",
+          "cue": [
+            "L25",
+            "Air"
+          ],
+          "at": 0.6,
+          "dy": -140
+        }
+      ],
+      "solar": "SOLAR OUTPUT",
+      "solarCue": [
+        "L25",
+        "Solar"
+      ]
+    },
+    "balance": {
+      "kicker": "BALANCE",
+      "head": "Supply must match demand",
+      "left": "SUPPLY",
+      "right": "DEMAND",
+      "levelCue": [
+        "L26",
+        "balance"
+      ]
+    },
+    "frequency": {
+      "kicker": "FREQUENCY",
+      "head": "The heartbeat of the grid",
+      "dialCue": [
+        "L27",
+        "frequency"
+      ],
+      "c50": "50 Hz",
+      "c60": "60 Hz",
+      "cue50": [
+        "L27",
+        "50"
+      ],
+      "cue60": [
+        "L27",
+        "60"
+      ],
+      "nominal": "NOMINAL FREQUENCY",
+      "note": "ILLUSTRATIVE READING · 50 Hz IN INDIA AND EUROPE, 60 Hz IN NORTH AMERICA"
+    },
+    "control": {
+      "kicker": "CONTROL ROOMS",
+      "head": "Watching the grid, every second",
+      "chips": [
+        {
+          "t": "MONITOR",
+          "cue": [
+            "L28",
+            "monitor"
+          ]
+        },
+        {
+          "t": "COORDINATE",
+          "cue": [
+            "L28",
+            "coordinate"
+          ]
+        },
+        {
+          "t": "MANAGE RESERVES",
+          "cue": [
+            "L28",
+            "reserves"
+          ]
+        },
+        {
+          "t": "RESPOND",
+          "cue": [
+            "L28",
+            "respond"
+          ]
+        }
+      ],
+      "note": "ILLUSTRATION"
+    },
+    "india": {
+      "kicker": "INDIA",
+      "head": "Grid Controller of India",
+      "org": "GRID-INDIA",
+      "orgCue": [
+        "L29",
+        "Grid"
+      ],
+      "nldc": "NATIONAL LOAD DESPATCH CENTRE",
+      "nldcCue": [
+        "L29",
+        "National"
+      ],
+      "regions": [
+        "NORTHERN",
+        "WESTERN",
+        "SOUTHERN",
+        "EASTERN",
+        "NORTH-EASTERN"
+      ],
+      "regionsCue": [
+        "L29",
+        "five"
+      ],
+      "rldc": "5 REGIONAL LOAD DESPATCH CENTRES",
+      "note": "SCHEMATIC, NOT A MAP · SOURCE: GRID-INDIA"
+    },
+    "operation": {
+      "footage": "lineworkers",
+      "chips": [
+        {
+          "t": "PEOPLE",
+          "cue": [
+            "L31",
+            "people"
+          ]
+        },
+        {
+          "t": "AUTOMATED PROTECTION",
+          "cue": [
+            "L31",
+            "automated"
+          ]
+        }
+      ]
+    },
+    "dark": {
+      "offCue": [
+        "L32",
+        "wrong?"
+      ]
+    },
+    "iberia": {
+      "kicker": "CASE STUDY",
+      "head": "Spain and Portugal, 28 April 2025",
+      "date": "28 APRIL 2025 · 12:33 CEST",
+      "dateCue": [
+        "L33",
+        "April"
+      ],
+      "outCue": [
+        "L33",
+        "blackout."
+      ],
+      "spain": "SPAIN",
+      "portugal": "PORTUGAL",
+      "france": "FRANCE",
+      "note": "MAP DATA: NATURAL EARTH · SOURCE: ENTSO-E",
+      "cities": [
+        [
+          -3.7,
+          40.42
+        ],
+        [
+          2.17,
+          41.39
+        ],
+        [
+          -0.38,
+          39.47
+        ],
+        [
+          -5.98,
+          37.39
+        ],
+        [
+          -9.14,
+          38.72
+        ],
+        [
+          -8.61,
+          41.15
+        ],
+        [
+          -2.93,
+          43.26
+        ],
+        [
+          -0.88,
+          41.65
+        ],
+        [
+          -4.42,
+          36.72
+        ],
+        [
+          -1.13,
+          37.99
+        ],
+        [
+          -4.72,
+          41.65
+        ]
+      ],
+      "litCities": [
+        [
+          1.44,
+          43.6
+        ],
+        [
+          -0.58,
+          44.3
+        ]
+      ]
+    },
+    "report": {
+      "org": "ENTSO-E · EXPERT PANEL",
+      "doc": "FINAL REPORT",
+      "title": [
+        "Grid incident in Spain and",
+        "Portugal on 28 April 2025"
+      ],
+      "pub": "PUBLISHED 20 MARCH 2026",
+      "showCue": [
+        "L34",
+        "final"
+      ],
+      "chip": "MULTIPLE INTERACTING FACTORS",
+      "chipCue": [
+        "L34",
+        "multiple"
+      ],
+      "note": "ENTSO-E: EUROPEAN NETWORK OF TRANSMISSION SYSTEM OPERATORS FOR ELECTRICITY"
+    },
+    "factors": {
+      "kicker": "WHAT THE INVESTIGATION FOUND",
+      "head": "Many interacting factors",
+      "cards": [
+        {
+          "t": "POWER OSCILLATIONS",
+          "g": "osc",
+          "cue": [
+            "L35",
+            "oscillations,"
+          ]
+        },
+        {
+          "t": "VOLTAGE CONTROL",
+          "g": "volt",
+          "cue": [
+            "L35",
+            "voltage-control"
+          ]
+        },
+        {
+          "t": "GENERATION DROPS",
+          "g": "drop",
+          "cue": [
+            "L35",
+            "rapid"
+          ]
+        },
+        {
+          "t": "CASCADING DISCONNECTIONS",
+          "g": "casc",
+          "cue": [
+            "L35",
+            "cascading"
+          ]
+        }
+      ],
+      "note": "SOURCE: ENTSO-E EXPERT PANEL, FINAL REPORT, 20 MARCH 2026"
+    },
+    "cascade": {
+      "kicker": "A CHAIN REACTION",
+      "head": "Not one failure, but a cascade",
+      "oneCue": [
+        "L36",
+        "one"
+      ],
+      "chainCue": [
+        "L37",
+        "chain"
+      ],
+      "note": "ILLUSTRATIVE"
+    },
+    "lesson": {
+      "kicker": "THE LESSON",
+      "head": "Enough generation is not enough",
+      "stamps": [
+        {
+          "t": "STABLE",
+          "cue": [
+            "L39",
+            "stable,"
+          ]
+        },
+        {
+          "t": "PROTECTED",
+          "cue": [
+            "L39",
+            "protect"
+          ]
+        },
+        {
+          "t": "COORDINATED",
+          "cue": [
+            "L39",
+            "coordinate"
+          ]
+        }
+      ]
+    },
+    "resilience": {
+      "footage": "lineworkers-2",
+      "chip": "RESILIENCE",
+      "chipCue": [
+        "L40",
+        "resilience"
+      ]
+    },
+    "protect": {
+      "kicker": "PROTECTION",
+      "head": "Isolate the fault, reroute the power",
+      "faultCue": [
+        "L41",
+        "faults."
+      ],
+      "rerouteCue": [
+        "L41",
+        "Alternative"
+      ],
+      "opsCue": [
+        "L41",
+        "Operators"
+      ],
+      "fault": "FAULT ISOLATED",
+      "chips": [
+        "GENERATION",
+        "RESERVES",
+        "RESTORATION"
+      ],
+      "chipCues": [
+        [
+          "L41",
+          "generation,"
+        ],
+        [
+          "L41",
+          "reserves"
+        ],
+        [
+          "L41",
+          "restoration."
+        ]
+      ],
+      "note": "ILLUSTRATIVE"
+    },
+    "blackstart": {
+      "kicker": "RESTORATION",
+      "head": "Starting from black",
+      "unitCue": [
+        "L42",
+        "starting"
+      ],
+      "chip": "BLACK START",
+      "chipCue": [
+        "L42",
+        "black"
+      ],
+      "unit": "BLACK-START UNIT",
+      "note": "ILLUSTRATIVE · E.G. HYDRO OR GAS UNITS WITH THEIR OWN START-UP SUPPLY"
+    },
+    "recovery": {
+      "chips": [
+        {
+          "t": "PLANNING",
+          "cue": [
+            "L43",
+            "planning,"
+          ]
+        },
+        {
+          "t": "COORDINATION",
+          "cue": [
+            "L43",
+            "coordination"
+          ]
+        },
+        {
+          "t": "TIME",
+          "cue": [
+            "L43",
+            "time."
+          ]
+        }
+      ]
+    },
+    "contain": {
+      "kicker": "RESILIENCE",
+      "head": "Contain, protect, restore",
+      "stamps": [
+        {
+          "t": "LIMIT THE SPREAD",
+          "cue": [
+            "L45",
+            "limiting"
+          ]
+        },
+        {
+          "t": "KEEP THE REST RUNNING",
+          "cue": [
+            "L45",
+            "keeping"
+          ]
+        },
+        {
+          "t": "RESTORE SAFELY",
+          "cue": [
+            "L45",
+            "restoring"
+          ]
+        }
+      ],
+      "failCue": [
+        "L44",
+        "failure."
+      ],
+      "note": "ILLUSTRATIVE"
+    },
+    "switch2": {
+      "flipCue": [
+        "L46",
+        "switch,"
+      ]
+    },
+    "montage": {
+      "tiles": [
+        {
+          "footage": "power-station",
+          "label": "POWER STATIONS",
+          "cue": [
+            "L47",
+            "power"
+          ]
+        },
+        {
+          "footage": "pylons-aerial",
+          "label": "CABLES",
+          "cue": [
+            "L47",
+            "cables,"
+          ]
+        },
+        {
+          "footage": "substation",
+          "label": "TRANSFORMERS",
+          "cue": [
+            "L47",
+            "transformers,"
+          ]
+        },
+        {
+          "drawn": "control",
+          "label": "CONTROL ROOMS",
+          "cue": [
+            "L47",
+            "control"
+          ]
+        },
+        {
+          "footage": "lineworkers",
+          "label": "PEOPLE",
+          "cue": [
+            "L47",
+            "people"
+          ]
+        }
+      ],
+      "chip": "WORKING TOGETHER",
+      "chipCue": [
+        "L47",
+        "together,"
+      ]
+    },
+    "light": {
+      "footage": "lamp",
+      "onCue": [
+        "L48",
+        "comes"
+      ]
+    },
+    "citylights": {
+      "footage": "citylights"
+    },
+    "close": {
+      "lines": [
+        "And most of the time,",
+        "you never have to",
+        "think about it."
+      ],
+      "highlight": "think about it.",
+      "highlightCue": [
+        "L50",
+        "think"
+      ]
+    }
+  },
+  "subtitles": {
+    "maxChars": 42,
+    "maxWords": 8,
+    "minSeconds": 0.8,
+    "px": 44,
+    "keepTogether": [
+      "Grid Controller of India",
+      "Load Despatch Centre",
+      "Load Despatch Centres",
+      "black start",
+      "50 or 60 hertz",
+      "Spain and Portugal",
+      "April 28, 2025",
+      "power station",
+      "control rooms"
+    ],
+    "highlight": [
+      "black start"
+    ]
+  }
+}

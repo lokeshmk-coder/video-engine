@@ -1,0 +1,402 @@
+{
+ "city-night": {
+  "slot": "city-night",
+  "pexelsId": 33637800,
+  "page": "https://www.pexels.com/video/stunning-aerial-timelapse-of-city-lights-at-night-33637800/",
+  "author": "K",
+  "authorPage": "https://www.pexels.com/@kelly",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 15,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 23.98
+  },
+  "downloadedUtc": "2026-11-17T17:23:13.790Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/city-night-pexels-33637800.mp4",
+   "sha256": "a8d5ff969c2cf92ef386df5b32a16534c6a9f34730c7f3d1731202f995d694f2"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/city-night.mp4",
+   "sha256": "c6f502420a28f4af7e9db9c4df6de1b5a23267392f8cbd45722a1bcea7dbd72b",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "lamp": {
+  "slot": "lamp",
+  "pexelsId": 25951436,
+  "page": "https://www.pexels.com/video/smart-home-button-25951436/",
+  "author": "Jakub Zerdzicki",
+  "authorPage": "https://www.pexels.com/@jakubzerdzicki",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 33,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 25
+  },
+  "downloadedUtc": "2026-11-17T17:24:41.547Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/lamp-pexels-25951436.mp4",
+   "sha256": "cef914e6eb39ee32c70ab20841d307bc8669cceb1cc3da27d0c0db605206100d"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/lamp.mp4",
+   "sha256": "ac552e03ef39d9d2d05f820155d11ae9b1485b73795c901bd61d20acd339e67b",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "pylons-fields": {
+  "slot": "pylons-fields",
+  "pexelsId": 14050340,
+  "page": "https://www.pexels.com/video/drone-footage-of-cultivated-farm-fields-14050340/",
+  "author": "Mathias De Rivo",
+  "authorPage": "https://www.pexels.com/@mathias-de-rivo-25131035",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 40,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97
+  },
+  "downloadedUtc": "2026-11-17T17:26:42.565Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/pylons-fields-pexels-14050340.mp4",
+   "sha256": "363d389948f7ac49f1f09baced58fed009209838154d23d506d3cd6f6c2818e8"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/pylons-fields.mp4",
+   "sha256": "1876be3899de404c9931774d5a3989aa99e4256b88a5a7f0cbfb4d021dc3de0f",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "pylons-aerial": {
+  "slot": "pylons-aerial",
+  "pexelsId": 33109865,
+  "page": "https://www.pexels.com/video/aerial-view-of-power-lines-over-vast-landscape-33109865/",
+  "author": "Altaf Shah",
+  "authorPage": "https://www.pexels.com/@altaf-shah-3143825",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 14,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 50
+  },
+  "downloadedUtc": "2026-11-17T17:28:39.161Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/pylons-aerial-pexels-33109865.mp4",
+   "sha256": "a9965a00e364baf08598ec354b4d578768036277643ae3f3aa610823d4cae7f2"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/pylons-aerial.mp4",
+   "sha256": "7d7760effebc7251f566ef6d654eb53ac0d2041d5c0397a8ea5968121c24f0a2",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "power-station": {
+  "slot": "power-station",
+  "pexelsId": 6468642,
+  "page": "https://www.pexels.com/video/smoke-coming-out-from-a-factory-6468642/",
+  "author": "K",
+  "authorPage": "https://www.pexels.com/@kelly",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 25,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 24
+  },
+  "downloadedUtc": "2026-11-17T17:30:02.670Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/power-station-pexels-6468642.mp4",
+   "sha256": "d26ec4ea693fd6b3c7f561489bc4e22b1c9f00c292a98194a2fe45c267e62a73"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/power-station.mp4",
+   "sha256": "f4d5719942ced6be1f6847a3465a6b45f3900c5f5443b84980991210695bccb6",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "thermal": {
+  "slot": "thermal",
+  "pexelsId": 19950813,
+  "page": "https://www.pexels.com/video/smoke-stacks-from-a-power-plant-19950813/",
+  "author": "K",
+  "authorPage": "https://www.pexels.com/@kelly",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 24,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 23.98
+  },
+  "downloadedUtc": "2026-11-17T17:32:29.005Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/thermal-pexels-19950813.mp4",
+   "sha256": "cf2067c362aecf75679872d1087f9a918ac16f083cc3951fb125ed78dc327fc4"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/thermal.mp4",
+   "sha256": "2e66bce984fca4d2f4c178737809ec65e4d394faaa9f61c999a721583105fd24",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "hydro": {
+  "slot": "hydro",
+  "pexelsId": 32540253,
+  "page": "https://www.pexels.com/video/powerful-dam-releasing-water-into-river-32540253/",
+  "author": "Hideyoshi isai",
+  "authorPage": "https://www.pexels.com/@hideyoshi-isai-259138390",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 12,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 30
+  },
+  "downloadedUtc": "2026-11-17T17:35:34.842Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/hydro-pexels-32540253.mp4",
+   "sha256": "6a0067c373cce02536509bb1173ca8057be7668620640e70f0d61e737548c059"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/hydro.mp4",
+   "sha256": "983ba755e5f5438572643f988976f0e0c08e70ed3abdc848711ab528fdac949b",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "wind": {
+  "slot": "wind",
+  "pexelsId": 7047314,
+  "page": "https://www.pexels.com/video/done-footage-of-wind-turbines-7047314/",
+  "author": "ROMAN ODINTSOV",
+  "authorPage": "https://www.pexels.com/@roman-odintsov",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 13,
+  "file": {
+   "width": 2048,
+   "height": 988,
+   "fps": 29.97
+  },
+  "downloadedUtc": "2026-11-17T17:36:46.245Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/wind-pexels-7047314.mp4",
+   "sha256": "403c6e6d8fba46ac51c7b2c0caed501ccb4ca58d807050abb5646616ac417c09"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/wind.mp4",
+   "sha256": "6d986ccaa65cfff2fa56937da8ebb5d66aa0133c26a032a901f123f39fe17460",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "solar": {
+  "slot": "solar",
+  "pexelsId": 33153964,
+  "page": "https://www.pexels.com/video/aerial-view-of-expansive-solar-panel-farm-33153964/",
+  "author": "Jakub Zerdzicki",
+  "authorPage": "https://www.pexels.com/@jakubzerdzicki",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 14,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 25
+  },
+  "downloadedUtc": "2026-11-17T17:38:23.482Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/solar-pexels-33153964.mp4",
+   "sha256": "005f31f3c1eb76cf3443d44cadcc6695954869db8114851fa989727da1ad3770"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/solar.mp4",
+   "sha256": "8247690dc066d71cf7eeeb1ba8545e7ce97bbece04de75eb6c7e668611946ca5",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "lines-distance": {
+  "slot": "lines-distance",
+  "pexelsId": 27427299,
+  "page": "https://www.pexels.com/video/an-electricity-tower-is-silhouetted-against-a-cloudy-sky-27427299/",
+  "author": "정규송 Nui MALAMA",
+  "authorPage": "https://www.pexels.com/@nui-malama-169330637",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 13,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97
+  },
+  "downloadedUtc": "2026-11-17T17:39:25.124Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/lines-distance-pexels-27427299.mp4",
+   "sha256": "01183ad4ea44999576f2894e20bf01cb6dad565a49efcc299c636cc5485443d7"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/lines-distance.mp4",
+   "sha256": "4b65a48c1835eb42ba69d88bcaaafc63206f1dae6740857c6ca8bb59fe4e2468",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "substation": {
+  "slot": "substation",
+  "pexelsId": 27844418,
+  "page": "https://www.pexels.com/video/a-large-electrical-substation-with-several-power-lines-27844418/",
+  "author": "Videas Cl",
+  "authorPage": "https://www.pexels.com/@videas-cl-2693388",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 8,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 60
+  },
+  "downloadedUtc": "2026-11-18T01:22:45.684Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/substation-pexels-27844418.mp4",
+   "sha256": "0e8f5aae0cda367e736031263418221f6e36ec47c97c09502ac2416a189eb942"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/substation.mp4",
+   "sha256": "814ce9ef425ff932e75bf2ede649e986fad01658708e79d6f52a5b8e4c034c39",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "pole-transformer": {
+  "slot": "pole-transformer",
+  "pexelsId": 6769890,
+  "page": "https://www.pexels.com/video/time-lapse-video-of-a-sky-and-clouds-6769890/",
+  "author": "K",
+  "authorPage": "https://www.pexels.com/@kelly",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 29,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 24
+  },
+  "downloadedUtc": "2026-11-18T01:24:36.760Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/pole-transformer-pexels-6769890.mp4",
+   "sha256": "524d0fc7cb77dba631088abb247ce9ed9ab1d159b088315d11f5f669f129e24d"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/pole-transformer.mp4",
+   "sha256": "cadf4af4110b045c96a7187e8a35f026cc6f33b29017ce58435f0d3f522286cd",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "lineworkers": {
+  "slot": "lineworkers",
+  "pexelsId": 30567541,
+  "page": "https://www.pexels.com/video/utility-worker-repairs-powerlines-from-lift-30567541/",
+  "author": "Ibrahim Bennett",
+  "authorPage": "https://www.pexels.com/@ibrahim-bennett-2187162",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 9,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 29.97
+  },
+  "downloadedUtc": "2026-11-18T01:28:30.295Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/lineworkers-pexels-30567541.mp4",
+   "sha256": "ca68f4273c915a8f63503a2c88717aeb4ba57a4b11acfd0b9fe2ca850190c0fd"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/lineworkers.mp4",
+   "sha256": "22bb33372855b94776dd7560084cda39b2d91754c10573562f6e965124c05af3",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "lineworkers-2": {
+  "slot": "lineworkers-2",
+  "pexelsId": 4334561,
+  "page": "https://www.pexels.com/video/a-man-fixing-an-electrical-wire-4334561/",
+  "author": "K",
+  "authorPage": "https://www.pexels.com/@kelly",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 17,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 24
+  },
+  "downloadedUtc": "2026-11-18T01:29:36.345Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/lineworkers-2-pexels-4334561.mp4",
+   "sha256": "4db428615707667840ea928ae775055a875340acd250f9047b21308e77c849ab"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/lineworkers-2.mp4",
+   "sha256": "8e4017a6e54f58f2f96941671f698a37691d0dd30946613d99064eb5d7de0925",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "bulb": {
+  "slot": "bulb",
+  "pexelsId": 7593543,
+  "page": "https://www.pexels.com/video/close-up-shot-of-light-bulbs-7593543/",
+  "author": "ROMAN ODINTSOV",
+  "authorPage": "https://www.pexels.com/@roman-odintsov",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 7,
+  "file": {
+   "width": 2048,
+   "height": 988,
+   "fps": 29.97
+  },
+  "downloadedUtc": "2026-11-18T01:31:39.381Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/bulb-pexels-7593543.mp4",
+   "sha256": "a8289f0f9e835bbafc459d5405c3d452b15ff3b39e588817205f0c3674919b2b"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/bulb.mp4",
+   "sha256": "68ac8502421d74002c4057b2c52b1eb750884a1ce70f0b9dd680a38c211fe886",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ },
+ "citylights": {
+  "slot": "citylights",
+  "pexelsId": 14563249,
+  "page": "https://www.pexels.com/video/clouds-over-city-in-evening-14563249/",
+  "author": "William Chen",
+  "authorPage": "https://www.pexels.com/@mavicair2tw",
+  "licence": "Pexels License (pexels.com/license), attribution not required",
+  "duration": 27,
+  "file": {
+   "width": 1920,
+   "height": 1080,
+   "fps": 24
+  },
+  "downloadedUtc": "2026-11-18T01:32:32.286Z",
+  "raw": {
+   "path": "assets/footage/files-001/raw/citylights-pexels-14563249.mp4",
+   "sha256": "8916307ad5ffa43633472896101342a34d747728a2c795faba9850f36db401f7"
+  },
+  "graded": {
+   "path": "assets/footage/files-001/graded/citylights.mp4",
+   "sha256": "d528199ba69774fdee9347f1e753b08fca238830e88a0b0fee3c8c63b3d22f0f",
+   "filter": "scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,fps=30,format=gray,eq=contrast=1.18:gamma=0.95,format=rgb24,lutrgb=r='23+val*218/255':g='23+val*214/255':b='23+val*203/255',noise=alls=7:allf=t,format=yuv420p",
+   "encoder": "libx264 crf 12 medium"
+  }
+ }
+}

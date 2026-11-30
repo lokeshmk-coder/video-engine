@@ -1,0 +1,157 @@
+{
+  "id": "earths-first-mass-extinction",
+  "fps": 30,
+  "duration": 41.4988,
+  "frames": 1245,
+  "beats": {
+    "hook_1": {
+      "start": 0,
+      "end": 9.7524
+    },
+    "hook_2": {
+      "start": 10.0324,
+      "end": 14.8157
+    },
+    "explain_1": {
+      "start": 15.1157,
+      "end": 19.6668
+    },
+    "explain_2": {
+      "start": 19.9468,
+      "end": 24.823
+    },
+    "payoff_1": {
+      "start": 25.143,
+      "end": 27.9294
+    },
+    "payoff_2": {
+      "start": 28.2294,
+      "end": 34.5453
+    },
+    "cta": {
+      "start": 34.8653,
+      "end": 38.8591
+    },
+    "cta_sub": {
+      "start": 39.4591,
+      "end": 40.8988
+    },
+    "hook": {
+      "start": 0,
+      "end": 14.8157
+    },
+    "explain": {
+      "start": 15.1157,
+      "end": 24.823
+    },
+    "payoff": {
+      "start": 25.143,
+      "end": 34.5453
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook_1",
+      "index": 1,
+      "start": 0,
+      "end": 9.7524,
+      "dur": 9.7524,
+      "chars": 153,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "hook",
+      "key": "hook_2",
+      "index": 2,
+      "start": 10.0324,
+      "end": 14.8157,
+      "dur": 4.7833,
+      "chars": 82,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 15.1157,
+      "end": 19.6668,
+      "dur": 4.5511,
+      "chars": 74,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 19.9468,
+      "end": 24.823,
+      "dur": 4.8762,
+      "chars": 81,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 25.143,
+      "end": 27.9294,
+      "dur": 2.7864,
+      "chars": 47,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 28.2294,
+      "end": 34.5453,
+      "dur": 6.3158,
+      "chars": 97,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 34.8653,
+      "end": 38.8591,
+      "dur": 3.9938,
+      "chars": 66,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 39.4591,
+      "end": 40.8988,
+      "dur": 1.4396,
+      "chars": 24,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/earths-first-mass-extinction/vo.wav",
+  "voActualDuration": 41.4988,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-21.",
+  "generatedAt": "2026-09-21T14:57:14.766Z"
+}

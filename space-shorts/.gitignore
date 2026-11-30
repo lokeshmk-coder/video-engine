@@ -1,0 +1,50 @@
+node_modules/
+frames/
+audio/*/
+out/
+config/*.timing.json
+.env
+
+# stray temp file (a mangled scratchpad path that got written here once)
+Users*AppData*
+
+# large stock/public-domain footage — not versioned; source URLs live in
+# the CREDITS files so every clip can be re-downloaded
+assets/broll/**/*.mp4
+assets/broll/**/*.webm
+assets/broll/**/*.mov
+ocean-shorts/**/footage/**/*.mp4
+ocean-shorts/**/footage/**/*.webm
+ocean-shorts/**/footage/**/*.mov
+
+# yawn Short staging — unpicked stock candidates and SFX takes
+assets/yawn/_candidates/
+assets/yawn/sfx/_candidates/
+
+# own-voice Short staging — unpicked stock candidates and SFX takes
+assets/own-voice/_candidates/
+assets/own-voice/sfx/_candidates/
+
+# hiccups Short staging — unpicked stock candidates and SFX takes
+assets/hiccups/_candidates/
+assets/hiccups/sfx/_candidates/
+
+# two-suns Short staging — unpicked stock/NASA candidates and SFX takes
+assets/two-suns/_candidates/
+assets/two-suns/sfx/_candidates/
+
+# Leftovers series staging — unpicked stock candidates
+assets/leftovers-01/_candidates/
+assets/leftovers-02/_candidates/
+assets/leftovers-03/_candidates/
+assets/leftovers-04/_candidates/
+assets/leftovers-05/_candidates/
+assets/leftovers-06/_candidates/
+
+# rig-v2 hybrid footage (rig-v2/scripts/footage.mjs) — raw downloads, search
+# cache and conformed frame sequences are not versioned; the per-clip sidecar
+# JSONs (source URL, author, licence, sha256) are, so any clip can be re-fetched
+assets/footage/*/_candidates/
+assets/footage/*/conformed*/
+assets/footage/**/*.mp4
+assets/footage/**/*.jpg

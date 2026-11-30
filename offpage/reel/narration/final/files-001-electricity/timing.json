@@ -1,0 +1,4075 @@
+{
+ "reel": "files-001-electricity",
+ "mode": "final",
+ "createdUtc": "2026-11-17T17:01:37.372Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 3.1,
+  "tail": 0.45,
+  "sha256": "1435b1086f28c63583c934a8e17d38c5a80b56ee4484e2fb523e1cb25e7ee230"
+ },
+ "duration": 302.748,
+ "sha256": "0c2a0cd0ed3328a3523435b4dd4ee7c8e66866687321d6cdb13c6283f556b7a2",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "open",
+   "text": "Every day, billions of people do something almost without thinking.",
+   "take": 1,
+   "requestId": "d6HydMhOBzRlNWoAOaqp",
+   "clipStart": 3.1,
+   "clipDuration": 3.762,
+   "start": 3.1,
+   "end": 6.862,
+   "words": [
+    {
+     "w": "Every",
+     "start": 3.1,
+     "end": 3.39
+    },
+    {
+     "w": "day,",
+     "start": 3.437,
+     "end": 3.669
+    },
+    {
+     "w": "billions",
+     "start": 3.762,
+     "end": 4.203
+    },
+    {
+     "w": "of",
+     "start": 4.249,
+     "end": 4.307
+    },
+    {
+     "w": "people",
+     "start": 4.354,
+     "end": 4.644
+    },
+    {
+     "w": "do",
+     "start": 4.691,
+     "end": 4.795
+    },
+    {
+     "w": "something",
+     "start": 4.865,
+     "end": 5.167
+    },
+    {
+     "w": "almost",
+     "start": 5.294,
+     "end": 5.724
+    },
+    {
+     "w": "without",
+     "start": 5.747,
+     "end": 6.037
+    },
+    {
+     "w": "thinking.",
+     "start": 6.084,
+     "end": 6.862
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "switch",
+   "text": "They press a switch.",
+   "take": 1,
+   "requestId": "P4iOXiV9K4mi6yY8M23U",
+   "clipStart": 7.362,
+   "clipDuration": 1.3,
+   "start": 7.362,
+   "end": 8.662,
+   "words": [
+    {
+     "w": "They",
+     "start": 7.362,
+     "end": 7.548
+    },
+    {
+     "w": "press",
+     "start": 7.594,
+     "end": 7.803
+    },
+    {
+     "w": "a",
+     "start": 7.838,
+     "end": 7.873
+    },
+    {
+     "w": "switch.",
+     "start": 7.931,
+     "end": 8.662
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "rooms",
+   "text": "A room lights up. A computer starts. A refrigerator keeps running.",
+   "take": 1,
+   "requestId": "BhKaRFMW0H32IYOLq4kK",
+   "clipStart": 9.162,
+   "clipDuration": 4.04,
+   "start": 9.162,
+   "end": 13.202,
+   "words": [
+    {
+     "w": "A",
+     "start": 9.162,
+     "end": 9.255
+    },
+    {
+     "w": "room",
+     "start": 9.348,
+     "end": 9.545
+    },
+    {
+     "w": "lights",
+     "start": 9.603,
+     "end": 9.87
+    },
+    {
+     "w": "up.",
+     "start": 9.94,
+     "end": 10.219
+    },
+    {
+     "w": "A",
+     "start": 10.381,
+     "end": 10.451
+    },
+    {
+     "w": "computer",
+     "start": 10.52,
+     "end": 10.927
+    },
+    {
+     "w": "starts.",
+     "start": 10.962,
+     "end": 11.426
+    },
+    {
+     "w": "A",
+     "start": 11.588,
+     "end": 11.647
+    },
+    {
+     "w": "refrigerator",
+     "start": 11.716,
+     "end": 12.285
+    },
+    {
+     "w": "keeps",
+     "start": 12.32,
+     "end": 12.529
+    },
+    {
+     "w": "running.",
+     "start": 12.575,
+     "end": 13.202
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "system",
+   "text": "It feels like a simple action. But behind that single moment is one of the largest and most complex systems humanity has ever built.",
+   "take": 1,
+   "requestId": "BKTLy8n4NuzqLZu3iLps",
+   "clipStart": 13.702,
+   "clipDuration": 8.034,
+   "start": 13.702,
+   "end": 21.736,
+   "words": [
+    {
+     "w": "It",
+     "start": 13.702,
+     "end": 13.853
+    },
+    {
+     "w": "feels",
+     "start": 13.899,
+     "end": 14.12
+    },
+    {
+     "w": "like",
+     "start": 14.155,
+     "end": 14.294
+    },
+    {
+     "w": "a",
+     "start": 14.317,
+     "end": 14.341
+    },
+    {
+     "w": "simple",
+     "start": 14.422,
+     "end": 14.77
+    },
+    {
+     "w": "action.",
+     "start": 14.817,
+     "end": 15.339
+    },
+    {
+     "w": "But",
+     "start": 15.56,
+     "end": 15.711
+    },
+    {
+     "w": "behind",
+     "start": 15.757,
+     "end": 16.14
+    },
+    {
+     "w": "that",
+     "start": 16.187,
+     "end": 16.314
+    },
+    {
+     "w": "single",
+     "start": 16.372,
+     "end": 16.663
+    },
+    {
+     "w": "moment",
+     "start": 16.697,
+     "end": 17.022
+    },
+    {
+     "w": "is",
+     "start": 17.081,
+     "end": 17.197
+    },
+    {
+     "w": "one",
+     "start": 17.243,
+     "end": 17.359
+    },
+    {
+     "w": "of",
+     "start": 17.382,
+     "end": 17.44
+    },
+    {
+     "w": "the",
+     "start": 17.475,
+     "end": 17.545
+    },
+    {
+     "w": "largest",
+     "start": 17.626,
+     "end": 18.067
+    },
+    {
+     "w": "and",
+     "start": 18.137,
+     "end": 18.276
+    },
+    {
+     "w": "most",
+     "start": 18.358,
+     "end": 18.613
+    },
+    {
+     "w": "complex",
+     "start": 18.671,
+     "end": 19.112
+    },
+    {
+     "w": "systems",
+     "start": 19.159,
+     "end": 19.6
+    },
+    {
+     "w": "humanity",
+     "start": 19.658,
+     "end": 20.18
+    },
+    {
+     "w": "has",
+     "start": 20.25,
+     "end": 20.389
+    },
+    {
+     "w": "ever",
+     "start": 20.575,
+     "end": 20.877
+    },
+    {
+     "w": "built.",
+     "start": 20.935,
+     "end": 21.736
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "steps",
+   "text": "A system that generates electricity, moves it across countries, manages changing demand and delivers it to the smallest corners of our homes.",
+   "take": 1,
+   "requestId": "Qy7pIAHQGySHkUerXOrF",
+   "clipStart": 22.236,
+   "clipDuration": 7.895,
+   "start": 22.236,
+   "end": 30.131,
+   "words": [
+    {
+     "w": "A",
+     "start": 22.236,
+     "end": 22.317
+    },
+    {
+     "w": "system",
+     "start": 22.387,
+     "end": 22.666
+    },
+    {
+     "w": "that",
+     "start": 22.689,
+     "end": 22.793
+    },
+    {
+     "w": "generates",
+     "start": 22.851,
+     "end": 23.246
+    },
+    {
+     "w": "electricity,",
+     "start": 23.293,
+     "end": 24.012
+    },
+    {
+     "w": "moves",
+     "start": 24.233,
+     "end": 24.5
+    },
+    {
+     "w": "it",
+     "start": 24.546,
+     "end": 24.616
+    },
+    {
+     "w": "across",
+     "start": 24.639,
+     "end": 24.883
+    },
+    {
+     "w": "countries,",
+     "start": 24.941,
+     "end": 25.51
+    },
+    {
+     "w": "manages",
+     "start": 25.696,
+     "end": 26.125
+    },
+    {
+     "w": "changing",
+     "start": 26.183,
+     "end": 26.555
+    },
+    {
+     "w": "demand",
+     "start": 26.613,
+     "end": 27.043
+    },
+    {
+     "w": "and",
+     "start": 27.17,
+     "end": 27.333
+    },
+    {
+     "w": "delivers",
+     "start": 27.379,
+     "end": 27.716
+    },
+    {
+     "w": "it",
+     "start": 27.762,
+     "end": 27.82
+    },
+    {
+     "w": "to",
+     "start": 27.855,
+     "end": 27.913
+    },
+    {
+     "w": "the",
+     "start": 27.971,
+     "end": 28.041
+    },
+    {
+     "w": "smallest",
+     "start": 28.099,
+     "end": 28.517
+    },
+    {
+     "w": "corners",
+     "start": 28.563,
+     "end": 28.9
+    },
+    {
+     "w": "of",
+     "start": 28.935,
+     "end": 28.981
+    },
+    {
+     "w": "our",
+     "start": 29.039,
+     "end": 29.167
+    },
+    {
+     "w": "homes.",
+     "start": 29.225,
+     "end": 30.131
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "title",
+   "text": "So how does electricity actually reach you?",
+   "take": 1,
+   "requestId": "bgNEg2AbknIZTQIfuPSJ",
+   "clipStart": 30.631,
+   "clipDuration": 2.322,
+   "start": 30.631,
+   "end": 32.953,
+   "words": [
+    {
+     "w": "So",
+     "start": 30.631,
+     "end": 30.828
+    },
+    {
+     "w": "how",
+     "start": 30.898,
+     "end": 31.037
+    },
+    {
+     "w": "does",
+     "start": 31.072,
+     "end": 31.188
+    },
+    {
+     "w": "electricity",
+     "start": 31.235,
+     "end": 31.711
+    },
+    {
+     "w": "actually",
+     "start": 31.757,
+     "end": 32.024
+    },
+    {
+     "w": "reach",
+     "start": 32.105,
+     "end": 32.372
+    },
+    {
+     "w": "you?",
+     "start": 32.442,
+     "end": 32.953
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "source",
+   "text": "The journey begins at a power source.",
+   "take": 1,
+   "requestId": "ODyqKoLKGXBuMgqIKvUg",
+   "clipStart": 34.553,
+   "clipDuration": 2.229,
+   "start": 34.553,
+   "end": 36.782,
+   "words": [
+    {
+     "w": "The",
+     "start": 34.553,
+     "end": 34.704
+    },
+    {
+     "w": "journey",
+     "start": 34.762,
+     "end": 35.006
+    },
+    {
+     "w": "begins",
+     "start": 35.052,
+     "end": 35.377
+    },
+    {
+     "w": "at",
+     "start": 35.424,
+     "end": 35.493
+    },
+    {
+     "w": "a",
+     "start": 35.528,
+     "end": 35.551
+    },
+    {
+     "w": "power",
+     "start": 35.61,
+     "end": 35.911
+    },
+    {
+     "w": "source.",
+     "start": 35.981,
+     "end": 36.782
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "scene": "sources",
+   "text": "Some electricity is generated by burning fuels to produce heat. Some comes from water flowing through turbines. Wind turns enormous blades. Solar panels convert sunlight directly into electrical energy.",
+   "take": 1,
+   "requestId": "4CSowJjx9fydQjffI6nm",
+   "clipStart": 37.282,
+   "clipDuration": 12.353,
+   "start": 37.282,
+   "end": 49.635,
+   "words": [
+    {
+     "w": "Some",
+     "start": 37.282,
+     "end": 37.491
+    },
+    {
+     "w": "electricity",
+     "start": 37.526,
+     "end": 38.025
+    },
+    {
+     "w": "is",
+     "start": 38.071,
+     "end": 38.13
+    },
+    {
+     "w": "generated",
+     "start": 38.188,
+     "end": 38.64
+    },
+    {
+     "w": "by",
+     "start": 38.687,
+     "end": 38.791
+    },
+    {
+     "w": "burning",
+     "start": 38.884,
+     "end": 39.244
+    },
+    {
+     "w": "fuels",
+     "start": 39.325,
+     "end": 39.72
+    },
+    {
+     "w": "to",
+     "start": 39.767,
+     "end": 39.813
+    },
+    {
+     "w": "produce",
+     "start": 39.883,
+     "end": 40.243
+    },
+    {
+     "w": "heat.",
+     "start": 40.301,
+     "end": 40.73
+    },
+    {
+     "w": "Some",
+     "start": 41.067,
+     "end": 41.311
+    },
+    {
+     "w": "comes",
+     "start": 41.357,
+     "end": 41.566
+    },
+    {
+     "w": "from",
+     "start": 41.601,
+     "end": 41.74
+    },
+    {
+     "w": "water",
+     "start": 41.81,
+     "end": 42.135
+    },
+    {
+     "w": "flowing",
+     "start": 42.205,
+     "end": 42.53
+    },
+    {
+     "w": "through",
+     "start": 42.576,
+     "end": 42.808
+    },
+    {
+     "w": "turbines.",
+     "start": 42.855,
+     "end": 43.621
+    },
+    {
+     "w": "Wind",
+     "start": 43.958,
+     "end": 44.306
+    },
+    {
+     "w": "turns",
+     "start": 44.399,
+     "end": 44.724
+    },
+    {
+     "w": "enormous",
+     "start": 44.782,
+     "end": 45.212
+    },
+    {
+     "w": "blades.",
+     "start": 45.27,
+     "end": 45.85
+    },
+    {
+     "w": "Solar",
+     "start": 46.071,
+     "end": 46.384
+    },
+    {
+     "w": "panels",
+     "start": 46.407,
+     "end": 46.674
+    },
+    {
+     "w": "convert",
+     "start": 46.721,
+     "end": 47.011
+    },
+    {
+     "w": "sunlight",
+     "start": 47.069,
+     "end": 47.429
+    },
+    {
+     "w": "directly",
+     "start": 47.476,
+     "end": 47.998
+    },
+    {
+     "w": "into",
+     "start": 48.079,
+     "end": 48.265
+    },
+    {
+     "w": "electrical",
+     "start": 48.346,
+     "end": 48.799
+    },
+    {
+     "w": "energy.",
+     "start": 48.88,
+     "end": 49.635
+    }
+   ]
+  },
+  {
+   "key": "L9",
+   "scene": "sources",
+   "text": "Different technologies. Different locations. One common purpose: generating electricity.",
+   "take": 1,
+   "requestId": "kbLeAgwkk6c25dYcVJXi",
+   "clipStart": 50.135,
+   "clipDuration": 5.155,
+   "start": 50.135,
+   "end": 55.29,
+   "words": [
+    {
+     "w": "Different",
+     "start": 50.135,
+     "end": 50.483
+    },
+    {
+     "w": "technologies.",
+     "start": 50.507,
+     "end": 51.168
+    },
+    {
+     "w": "Different",
+     "start": 51.226,
+     "end": 51.54
+    },
+    {
+     "w": "locations.",
+     "start": 51.563,
+     "end": 52.353
+    },
+    {
+     "w": "One",
+     "start": 52.422,
+     "end": 52.689
+    },
+    {
+     "w": "common",
+     "start": 52.747,
+     "end": 53.014
+    },
+    {
+     "w": "purpose:",
+     "start": 53.061,
+     "end": 53.548
+    },
+    {
+     "w": "generating",
+     "start": 53.734,
+     "end": 54.268
+    },
+    {
+     "w": "electricity.",
+     "start": 54.315,
+     "end": 55.29
+    }
+   ]
+  },
+  {
+   "key": "L10",
+   "scene": "travel",
+   "text": "But producing electricity is only the beginning.",
+   "take": 1,
+   "requestId": "jnpVhMXWpQ9ZYRcINOCP",
+   "clipStart": 55.79,
+   "clipDuration": 2.879,
+   "start": 55.79,
+   "end": 58.669,
+   "words": [
+    {
+     "w": "But",
+     "start": 55.79,
+     "end": 55.976
+    },
+    {
+     "w": "producing",
+     "start": 56.011,
+     "end": 56.417
+    },
+    {
+     "w": "electricity",
+     "start": 56.452,
+     "end": 57.009
+    },
+    {
+     "w": "is",
+     "start": 57.09,
+     "end": 57.218
+    },
+    {
+     "w": "only",
+     "start": 57.357,
+     "end": 57.729
+    },
+    {
+     "w": "the",
+     "start": 57.775,
+     "end": 57.845
+    },
+    {
+     "w": "beginning.",
+     "start": 57.903,
+     "end": 58.669
+    }
+   ]
+  },
+  {
+   "key": "L11",
+   "scene": "travel",
+   "text": "It still has to travel.",
+   "take": 1,
+   "requestId": "L9GpCn5ISRsswaLOTpI7",
+   "clipStart": 59.169,
+   "clipDuration": 1.486,
+   "start": 59.169,
+   "end": 60.655,
+   "words": [
+    {
+     "w": "It",
+     "start": 59.169,
+     "end": 59.332
+    },
+    {
+     "w": "still",
+     "start": 59.378,
+     "end": 59.61
+    },
+    {
+     "w": "has",
+     "start": 59.668,
+     "end": 59.796
+    },
+    {
+     "w": "to",
+     "start": 59.854,
+     "end": 59.912
+    },
+    {
+     "w": "travel.",
+     "start": 59.958,
+     "end": 60.655
+    }
+   ]
+  },
+  {
+   "key": "L12",
+   "scene": "stepup",
+   "text": "Before electricity can travel long distances, its voltage is increased using transformers.",
+   "take": 1,
+   "requestId": "xHtc40BpZi16bVpZp9dV",
+   "clipStart": 62.256,
+   "clipDuration": 5.155,
+   "start": 62.256,
+   "end": 67.411,
+   "words": [
+    {
+     "w": "Before",
+     "start": 62.256,
+     "end": 62.604
+    },
+    {
+     "w": "electricity",
+     "start": 62.651,
+     "end": 63.15
+    },
+    {
+     "w": "can",
+     "start": 63.196,
+     "end": 63.313
+    },
+    {
+     "w": "travel",
+     "start": 63.359,
+     "end": 63.649
+    },
+    {
+     "w": "long",
+     "start": 63.742,
+     "end": 63.974
+    },
+    {
+     "w": "distances,",
+     "start": 64.044,
+     "end": 64.636
+    },
+    {
+     "w": "its",
+     "start": 64.682,
+     "end": 64.833
+    },
+    {
+     "w": "voltage",
+     "start": 64.891,
+     "end": 65.251
+    },
+    {
+     "w": "is",
+     "start": 65.286,
+     "end": 65.356
+    },
+    {
+     "w": "increased",
+     "start": 65.402,
+     "end": 65.925
+    },
+    {
+     "w": "using",
+     "start": 65.994,
+     "end": 66.238
+    },
+    {
+     "w": "transformers.",
+     "start": 66.285,
+     "end": 67.411
+    }
+   ]
+  },
+  {
+   "key": "L13",
+   "scene": "why",
+   "text": "Why?",
+   "take": 1,
+   "requestId": "lwluXYLHUgKsSx0jMkDE",
+   "clipStart": 67.91,
+   "clipDuration": 0.743,
+   "start": 67.91,
+   "end": 68.653,
+   "words": [
+    {
+     "w": "Why?",
+     "start": 67.91,
+     "end": 68.653
+    }
+   ]
+  },
+  {
+   "key": "L14",
+   "scene": "losses",
+   "text": "Because transmitting the same amount of power at a higher voltage generally means lower current. And lower current reduces energy lost as heat in transmission lines.",
+   "take": 1,
+   "requestId": "WJKfbI6k4Ng88Fa6nfOQ",
+   "clipStart": 69.153,
+   "clipDuration": 9.381,
+   "start": 69.153,
+   "end": 78.534,
+   "words": [
+    {
+     "w": "Because",
+     "start": 69.153,
+     "end": 69.466
+    },
+    {
+     "w": "transmitting",
+     "start": 69.49,
+     "end": 69.989
+    },
+    {
+     "w": "the",
+     "start": 70.024,
+     "end": 70.093
+    },
+    {
+     "w": "same",
+     "start": 70.151,
+     "end": 70.395
+    },
+    {
+     "w": "amount",
+     "start": 70.43,
+     "end": 70.662
+    },
+    {
+     "w": "of",
+     "start": 70.709,
+     "end": 70.767
+    },
+    {
+     "w": "power",
+     "start": 70.813,
+     "end": 71.138
+    },
+    {
+     "w": "at",
+     "start": 71.196,
+     "end": 71.289
+    },
+    {
+     "w": "a",
+     "start": 71.336,
+     "end": 71.359
+    },
+    {
+     "w": "higher",
+     "start": 71.44,
+     "end": 71.672
+    },
+    {
+     "w": "voltage",
+     "start": 71.707,
+     "end": 72.23
+    },
+    {
+     "w": "generally",
+     "start": 72.392,
+     "end": 72.764
+    },
+    {
+     "w": "means",
+     "start": 72.81,
+     "end": 73.042
+    },
+    {
+     "w": "lower",
+     "start": 73.205,
+     "end": 73.484
+    },
+    {
+     "w": "current.",
+     "start": 73.542,
+     "end": 74.145
+    },
+    {
+     "w": "And",
+     "start": 74.482,
+     "end": 74.645
+    },
+    {
+     "w": "lower",
+     "start": 74.737,
+     "end": 74.97
+    },
+    {
+     "w": "current",
+     "start": 75.016,
+     "end": 75.318
+    },
+    {
+     "w": "reduces",
+     "start": 75.364,
+     "end": 75.782
+    },
+    {
+     "w": "energy",
+     "start": 75.864,
+     "end": 76.235
+    },
+    {
+     "w": "lost",
+     "start": 76.305,
+     "end": 76.525
+    },
+    {
+     "w": "as",
+     "start": 76.572,
+     "end": 76.641
+    },
+    {
+     "w": "heat",
+     "start": 76.723,
+     "end": 76.967
+    },
+    {
+     "w": "in",
+     "start": 77.036,
+     "end": 77.106
+    },
+    {
+     "w": "transmission",
+     "start": 77.152,
+     "end": 77.652
+    },
+    {
+     "w": "lines.",
+     "start": 77.71,
+     "end": 78.534
+    }
+   ]
+  },
+  {
+   "key": "L15",
+   "scene": "transmission",
+   "text": "From there, electricity enters high-voltage transmission networks.",
+   "take": 1,
+   "requestId": "VDUH1V8hcTUK6iVO8PPP",
+   "clipStart": 79.034,
+   "clipDuration": 3.808,
+   "start": 79.034,
+   "end": 82.842,
+   "words": [
+    {
+     "w": "From",
+     "start": 79.034,
+     "end": 79.243
+    },
+    {
+     "w": "there,",
+     "start": 79.278,
+     "end": 79.568
+    },
+    {
+     "w": "electricity",
+     "start": 79.614,
+     "end": 80.218
+    },
+    {
+     "w": "enters",
+     "start": 80.299,
+     "end": 80.601
+    },
+    {
+     "w": "high-voltage",
+     "start": 80.659,
+     "end": 81.298
+    },
+    {
+     "w": "transmission",
+     "start": 81.333,
+     "end": 81.867
+    },
+    {
+     "w": "networks.",
+     "start": 81.925,
+     "end": 82.842
+    }
+   ]
+  },
+  {
+   "key": "L16",
+   "scene": "carriers",
+   "text": "Enormous towers carry it across landscapes. Underground cables take it through cities. Submarine interconnectors can even link electricity systems across bodies of water.",
+   "take": 1,
+   "requestId": "SZkQHptTpfvWkhIoppKB",
+   "clipStart": 83.342,
+   "clipDuration": 9.845,
+   "start": 83.342,
+   "end": 93.187,
+   "words": [
+    {
+     "w": "Enormous",
+     "start": 83.342,
+     "end": 83.946
+    },
+    {
+     "w": "towers",
+     "start": 83.992,
+     "end": 84.387
+    },
+    {
+     "w": "carry",
+     "start": 84.433,
+     "end": 84.677
+    },
+    {
+     "w": "it",
+     "start": 84.7,
+     "end": 84.758
+    },
+    {
+     "w": "across",
+     "start": 84.782,
+     "end": 85.037
+    },
+    {
+     "w": "landscapes.",
+     "start": 85.095,
+     "end": 85.873
+    },
+    {
+     "w": "Underground",
+     "start": 86.094,
+     "end": 86.57
+    },
+    {
+     "w": "cables",
+     "start": 86.616,
+     "end": 87.011
+    },
+    {
+     "w": "take",
+     "start": 87.057,
+     "end": 87.243
+    },
+    {
+     "w": "it",
+     "start": 87.278,
+     "end": 87.336
+    },
+    {
+     "w": "through",
+     "start": 87.371,
+     "end": 87.626
+    },
+    {
+     "w": "cities.",
+     "start": 87.684,
+     "end": 88.241
+    },
+    {
+     "w": "Submarine",
+     "start": 88.497,
+     "end": 88.973
+    },
+    {
+     "w": "interconnectors",
+     "start": 89.031,
+     "end": 89.681
+    },
+    {
+     "w": "can",
+     "start": 89.727,
+     "end": 89.844
+    },
+    {
+     "w": "even",
+     "start": 89.936,
+     "end": 90.238
+    },
+    {
+     "w": "link",
+     "start": 90.285,
+     "end": 90.436
+    },
+    {
+     "w": "electricity",
+     "start": 90.482,
+     "end": 91.005
+    },
+    {
+     "w": "systems",
+     "start": 91.063,
+     "end": 91.446
+    },
+    {
+     "w": "across",
+     "start": 91.515,
+     "end": 91.933
+    },
+    {
+     "w": "bodies",
+     "start": 91.991,
+     "end": 92.27
+    },
+    {
+     "w": "of",
+     "start": 92.317,
+     "end": 92.375
+    },
+    {
+     "w": "water.",
+     "start": 92.433,
+     "end": 93.187
+    }
+   ]
+  },
+  {
+   "key": "L17",
+   "scene": "notone",
+   "text": "But these lines aren't simply carrying electricity from one power station to one house.",
+   "take": 1,
+   "requestId": "zJSmVilIX0VSNSpdmA48",
+   "clipStart": 93.688,
+   "clipDuration": 4.458,
+   "start": 93.688,
+   "end": 98.146,
+   "words": [
+    {
+     "w": "But",
+     "start": 93.688,
+     "end": 93.862
+    },
+    {
+     "w": "these",
+     "start": 93.897,
+     "end": 94.071
+    },
+    {
+     "w": "lines",
+     "start": 94.118,
+     "end": 94.361
+    },
+    {
+     "w": "aren't",
+     "start": 94.396,
+     "end": 94.559
+    },
+    {
+     "w": "simply",
+     "start": 94.594,
+     "end": 94.861
+    },
+    {
+     "w": "carrying",
+     "start": 94.919,
+     "end": 95.255
+    },
+    {
+     "w": "electricity",
+     "start": 95.302,
+     "end": 95.836
+    },
+    {
+     "w": "from",
+     "start": 95.882,
+     "end": 96.022
+    },
+    {
+     "w": "one",
+     "start": 96.114,
+     "end": 96.3
+    },
+    {
+     "w": "power",
+     "start": 96.347,
+     "end": 96.66
+    },
+    {
+     "w": "station",
+     "start": 96.707,
+     "end": 97.032
+    },
+    {
+     "w": "to",
+     "start": 97.078,
+     "end": 97.136
+    },
+    {
+     "w": "one",
+     "start": 97.217,
+     "end": 97.368
+    },
+    {
+     "w": "house.",
+     "start": 97.415,
+     "end": 98.146
+    }
+   ]
+  },
+  {
+   "key": "L18",
+   "scene": "network",
+   "text": "They form an interconnected network, linking generators, substations and demand centres.",
+   "take": 1,
+   "requestId": "luVSCLwyp0qdgBdElgIb",
+   "clipStart": 98.646,
+   "clipDuration": 5.433,
+   "start": 98.646,
+   "end": 104.079,
+   "words": [
+    {
+     "w": "They",
+     "start": 98.646,
+     "end": 98.843
+    },
+    {
+     "w": "form",
+     "start": 98.901,
+     "end": 99.157
+    },
+    {
+     "w": "an",
+     "start": 99.238,
+     "end": 99.331
+    },
+    {
+     "w": "interconnected",
+     "start": 99.424,
+     "end": 100.097
+    },
+    {
+     "w": "network,",
+     "start": 100.155,
+     "end": 100.724
+    },
+    {
+     "w": "linking",
+     "start": 100.887,
+     "end": 101.212
+    },
+    {
+     "w": "generators,",
+     "start": 101.27,
+     "end": 101.85
+    },
+    {
+     "w": "substations",
+     "start": 101.885,
+     "end": 102.593
+    },
+    {
+     "w": "and",
+     "start": 102.651,
+     "end": 102.791
+    },
+    {
+     "w": "demand",
+     "start": 102.849,
+     "end": 103.162
+    },
+    {
+     "w": "centres.",
+     "start": 103.22,
+     "end": 104.079
+    }
+   ]
+  },
+  {
+   "key": "L19",
+   "scene": "substation",
+   "text": "As electricity approaches towns and cities, substations transform its voltage again.",
+   "take": 1,
+   "requestId": "lMB2hub9ybtaTRRGH4X0",
+   "clipStart": 105.679,
+   "clipDuration": 4.876,
+   "start": 105.679,
+   "end": 110.555,
+   "words": [
+    {
+     "w": "As",
+     "start": 105.679,
+     "end": 105.83
+    },
+    {
+     "w": "electricity",
+     "start": 105.876,
+     "end": 106.341
+    },
+    {
+     "w": "approaches",
+     "start": 106.376,
+     "end": 106.805
+    },
+    {
+     "w": "towns",
+     "start": 106.863,
+     "end": 107.235
+    },
+    {
+     "w": "and",
+     "start": 107.27,
+     "end": 107.362
+    },
+    {
+     "w": "cities,",
+     "start": 107.42,
+     "end": 107.885
+    },
+    {
+     "w": "substations",
+     "start": 108.071,
+     "end": 108.721
+    },
+    {
+     "w": "transform",
+     "start": 108.779,
+     "end": 109.29
+    },
+    {
+     "w": "its",
+     "start": 109.336,
+     "end": 109.441
+    },
+    {
+     "w": "voltage",
+     "start": 109.487,
+     "end": 109.847
+    },
+    {
+     "w": "again.",
+     "start": 109.87,
+     "end": 110.555
+    }
+   ]
+  },
+  {
+   "key": "L20",
+   "scene": "distribution",
+   "text": "Local distribution networks carry it through neighbourhoods. Distribution transformers reduce the voltage further before it reaches buildings.",
+   "take": 1,
+   "requestId": "xefDg8qnXzvh1byZMZXp",
+   "clipStart": 111.056,
+   "clipDuration": 7.43,
+   "start": 111.056,
+   "end": 118.486,
+   "words": [
+    {
+     "w": "Local",
+     "start": 111.056,
+     "end": 111.393
+    },
+    {
+     "w": "distribution",
+     "start": 111.451,
+     "end": 111.973
+    },
+    {
+     "w": "networks",
+     "start": 112.031,
+     "end": 112.438
+    },
+    {
+     "w": "carry",
+     "start": 112.484,
+     "end": 112.739
+    },
+    {
+     "w": "it",
+     "start": 112.786,
+     "end": 112.844
+    },
+    {
+     "w": "through",
+     "start": 112.867,
+     "end": 113.123
+    },
+    {
+     "w": "neighbourhoods.",
+     "start": 113.204,
+     "end": 113.889
+    },
+    {
+     "w": "Distribution",
+     "start": 114.226,
+     "end": 114.794
+    },
+    {
+     "w": "transformers",
+     "start": 114.841,
+     "end": 115.433
+    },
+    {
+     "w": "reduce",
+     "start": 115.491,
+     "end": 115.874
+    },
+    {
+     "w": "the",
+     "start": 115.909,
+     "end": 115.979
+    },
+    {
+     "w": "voltage",
+     "start": 116.013,
+     "end": 116.35
+    },
+    {
+     "w": "further",
+     "start": 116.397,
+     "end": 116.71
+    },
+    {
+     "w": "before",
+     "start": 116.768,
+     "end": 117.047
+    },
+    {
+     "w": "it",
+     "start": 117.082,
+     "end": 117.151
+    },
+    {
+     "w": "reaches",
+     "start": 117.209,
+     "end": 117.511
+    },
+    {
+     "w": "buildings.",
+     "start": 117.569,
+     "end": 118.486
+    }
+   ]
+  },
+  {
+   "key": "L21",
+   "scene": "home",
+   "text": "Then come the familiar parts: the service connection, the meter, the electrical panel and the wiring inside your home.",
+   "take": 1,
+   "requestId": "YWMGaZy0WI2ps3TVDnFF",
+   "clipStart": 118.986,
+   "clipDuration": 6.502,
+   "start": 118.986,
+   "end": 125.488,
+   "words": [
+    {
+     "w": "Then",
+     "start": 118.986,
+     "end": 119.195
+    },
+    {
+     "w": "come",
+     "start": 119.253,
+     "end": 119.404
+    },
+    {
+     "w": "the",
+     "start": 119.439,
+     "end": 119.508
+    },
+    {
+     "w": "familiar",
+     "start": 119.543,
+     "end": 119.892
+    },
+    {
+     "w": "parts:",
+     "start": 119.938,
+     "end": 120.46
+    },
+    {
+     "w": "the",
+     "start": 120.623,
+     "end": 120.716
+    },
+    {
+     "w": "service",
+     "start": 120.774,
+     "end": 121.099
+    },
+    {
+     "w": "connection,",
+     "start": 121.122,
+     "end": 121.61
+    },
+    {
+     "w": "the",
+     "start": 121.645,
+     "end": 121.738
+    },
+    {
+     "w": "meter,",
+     "start": 121.796,
+     "end": 122.19
+    },
+    {
+     "w": "the",
+     "start": 122.318,
+     "end": 122.411
+    },
+    {
+     "w": "electrical",
+     "start": 122.457,
+     "end": 122.875
+    },
+    {
+     "w": "panel",
+     "start": 122.933,
+     "end": 123.224
+    },
+    {
+     "w": "and",
+     "start": 123.351,
+     "end": 123.595
+    },
+    {
+     "w": "the",
+     "start": 123.653,
+     "end": 123.723
+    },
+    {
+     "w": "wiring",
+     "start": 123.769,
+     "end": 124.164
+    },
+    {
+     "w": "inside",
+     "start": 124.21,
+     "end": 124.582
+    },
+    {
+     "w": "your",
+     "start": 124.617,
+     "end": 124.768
+    },
+    {
+     "w": "home.",
+     "start": 124.826,
+     "end": 125.488
+    }
+   ]
+  },
+  {
+   "key": "L22",
+   "scene": "chain",
+   "text": "The electricity that powers your light has passed through an enormous chain of infrastructure.",
+   "take": 1,
+   "requestId": "xwq6RMyizePEMHjDPCob",
+   "clipStart": 125.988,
+   "clipDuration": 4.783,
+   "start": 125.988,
+   "end": 130.771,
+   "words": [
+    {
+     "w": "The",
+     "start": 125.988,
+     "end": 126.151
+    },
+    {
+     "w": "electricity",
+     "start": 126.197,
+     "end": 126.731
+    },
+    {
+     "w": "that",
+     "start": 126.777,
+     "end": 126.894
+    },
+    {
+     "w": "powers",
+     "start": 126.94,
+     "end": 127.346
+    },
+    {
+     "w": "your",
+     "start": 127.381,
+     "end": 127.497
+    },
+    {
+     "w": "light",
+     "start": 127.544,
+     "end": 127.764
+    },
+    {
+     "w": "has",
+     "start": 127.811,
+     "end": 127.927
+    },
+    {
+     "w": "passed",
+     "start": 127.997,
+     "end": 128.31
+    },
+    {
+     "w": "through",
+     "start": 128.333,
+     "end": 128.554
+    },
+    {
+     "w": "an",
+     "start": 128.6,
+     "end": 128.67
+    },
+    {
+     "w": "enormous",
+     "start": 128.74,
+     "end": 129.262
+    },
+    {
+     "w": "chain",
+     "start": 129.308,
+     "end": 129.541
+    },
+    {
+     "w": "of",
+     "start": 129.587,
+     "end": 129.634
+    },
+    {
+     "w": "infrastructure.",
+     "start": 129.692,
+     "end": 130.771
+    }
+   ]
+  },
+  {
+   "key": "L23",
+   "scene": "chain",
+   "text": "And yet, there's another part of this system that most people never see.",
+   "take": 1,
+   "requestId": "wllolbPO6wzI6ERRQ8wc",
+   "clipStart": 131.271,
+   "clipDuration": 3.715,
+   "start": 131.271,
+   "end": 134.986,
+   "words": [
+    {
+     "w": "And",
+     "start": 131.271,
+     "end": 131.434
+    },
+    {
+     "w": "yet,",
+     "start": 131.492,
+     "end": 131.689
+    },
+    {
+     "w": "there's",
+     "start": 131.724,
+     "end": 131.933
+    },
+    {
+     "w": "another",
+     "start": 131.968,
+     "end": 132.258
+    },
+    {
+     "w": "part",
+     "start": 132.316,
+     "end": 132.502
+    },
+    {
+     "w": "of",
+     "start": 132.536,
+     "end": 132.595
+    },
+    {
+     "w": "this",
+     "start": 132.618,
+     "end": 132.734
+    },
+    {
+     "w": "system",
+     "start": 132.769,
+     "end": 133.082
+    },
+    {
+     "w": "that",
+     "start": 133.129,
+     "end": 133.256
+    },
+    {
+     "w": "most",
+     "start": 133.338,
+     "end": 133.581
+    },
+    {
+     "w": "people",
+     "start": 133.628,
+     "end": 133.93
+    },
+    {
+     "w": "never",
+     "start": 134.011,
+     "end": 134.266
+    },
+    {
+     "w": "see.",
+     "start": 134.336,
+     "end": 134.986
+    }
+   ]
+  },
+  {
+   "key": "L24",
+   "scene": "demand",
+   "text": "Electricity demand is never constant.",
+   "take": 1,
+   "requestId": "qFbkhjKl2uKobu7cNpxN",
+   "clipStart": 136.586,
+   "clipDuration": 2.368,
+   "start": 136.586,
+   "end": 138.954,
+   "words": [
+    {
+     "w": "Electricity",
+     "start": 136.586,
+     "end": 137.132
+    },
+    {
+     "w": "demand",
+     "start": 137.178,
+     "end": 137.457
+    },
+    {
+     "w": "is",
+     "start": 137.526,
+     "end": 137.631
+    },
+    {
+     "w": "never",
+     "start": 137.724,
+     "end": 137.979
+    },
+    {
+     "w": "constant.",
+     "start": 138.037,
+     "end": 138.954
+    }
+   ]
+  },
+  {
+   "key": "L25",
+   "scene": "demand",
+   "text": "Millions of people switch on appliances. Factories change their production. Temperatures rise. Air conditioners start running. Solar generation changes with sunlight.",
+   "take": 1,
+   "requestId": "JUKcbsc9ZhWnHLOGAH9H",
+   "clipStart": 139.455,
+   "clipDuration": 9.52,
+   "start": 139.455,
+   "end": 148.975,
+   "words": [
+    {
+     "w": "Millions",
+     "start": 139.455,
+     "end": 139.908
+    },
+    {
+     "w": "of",
+     "start": 139.943,
+     "end": 140.001
+    },
+    {
+     "w": "people",
+     "start": 140.059,
+     "end": 140.349
+    },
+    {
+     "w": "switch",
+     "start": 140.419,
+     "end": 140.697
+    },
+    {
+     "w": "on",
+     "start": 140.744,
+     "end": 140.802
+    },
+    {
+     "w": "appliances.",
+     "start": 140.837,
+     "end": 141.649
+    },
+    {
+     "w": "Factories",
+     "start": 141.87,
+     "end": 142.323
+    },
+    {
+     "w": "change",
+     "start": 142.369,
+     "end": 142.648
+    },
+    {
+     "w": "their",
+     "start": 142.671,
+     "end": 142.799
+    },
+    {
+     "w": "production.",
+     "start": 142.834,
+     "end": 143.402
+    },
+    {
+     "w": "Temperatures",
+     "start": 143.588,
+     "end": 144.111
+    },
+    {
+     "w": "rise.",
+     "start": 144.169,
+     "end": 144.668
+    },
+    {
+     "w": "Air",
+     "start": 144.854,
+     "end": 145.051
+    },
+    {
+     "w": "conditioners",
+     "start": 145.097,
+     "end": 145.527
+    },
+    {
+     "w": "start",
+     "start": 145.55,
+     "end": 145.794
+    },
+    {
+     "w": "running.",
+     "start": 145.84,
+     "end": 146.224
+    },
+    {
+     "w": "Solar",
+     "start": 146.514,
+     "end": 146.862
+    },
+    {
+     "w": "generation",
+     "start": 146.897,
+     "end": 147.385
+    },
+    {
+     "w": "changes",
+     "start": 147.454,
+     "end": 147.895
+    },
+    {
+     "w": "with",
+     "start": 147.942,
+     "end": 148.07
+    },
+    {
+     "w": "sunlight.",
+     "start": 148.104,
+     "end": 148.975
+    }
+   ]
+  },
+  {
+   "key": "L26",
+   "scene": "balance",
+   "text": "The grid must continuously balance electricity supply and demand.",
+   "take": 1,
+   "requestId": "cDLvhdpAZI1C4SycFAhv",
+   "clipStart": 149.475,
+   "clipDuration": 4.133,
+   "start": 149.475,
+   "end": 153.608,
+   "words": [
+    {
+     "w": "The",
+     "start": 149.475,
+     "end": 149.626
+    },
+    {
+     "w": "grid",
+     "start": 149.684,
+     "end": 149.916
+    },
+    {
+     "w": "must",
+     "start": 149.997,
+     "end": 150.195
+    },
+    {
+     "w": "continuously",
+     "start": 150.241,
+     "end": 150.845
+    },
+    {
+     "w": "balance",
+     "start": 150.926,
+     "end": 151.321
+    },
+    {
+     "w": "electricity",
+     "start": 151.367,
+     "end": 151.901
+    },
+    {
+     "w": "supply",
+     "start": 151.96,
+     "end": 152.366
+    },
+    {
+     "w": "and",
+     "start": 152.459,
+     "end": 152.645
+    },
+    {
+     "w": "demand.",
+     "start": 152.726,
+     "end": 153.608
+    }
+   ]
+  },
+  {
+   "key": "L27",
+   "scene": "frequency",
+   "text": "In an alternating-current system, frequency is one of the important signals operators monitor. Many large interconnected grids operate around a nominal frequency of 50 or 60 hertz.",
+   "take": 1,
+   "requestId": "2B5QLM6wjQoh7vU8Lb7s",
+   "clipStart": 154.108,
+   "clipDuration": 11.842,
+   "start": 154.108,
+   "end": 165.95,
+   "words": [
+    {
+     "w": "In",
+     "start": 154.108,
+     "end": 154.259
+    },
+    {
+     "w": "an",
+     "start": 154.305,
+     "end": 154.375
+    },
+    {
+     "w": "alternating-current",
+     "start": 154.445,
+     "end": 155.385
+    },
+    {
+     "w": "system,",
+     "start": 155.42,
+     "end": 155.861
+    },
+    {
+     "w": "frequency",
+     "start": 156.047,
+     "end": 156.558
+    },
+    {
+     "w": "is",
+     "start": 156.627,
+     "end": 156.743
+    },
+    {
+     "w": "one",
+     "start": 156.802,
+     "end": 156.929
+    },
+    {
+     "w": "of",
+     "start": 156.952,
+     "end": 156.999
+    },
+    {
+     "w": "the",
+     "start": 157.045,
+     "end": 157.115
+    },
+    {
+     "w": "important",
+     "start": 157.161,
+     "end": 157.649
+    },
+    {
+     "w": "signals",
+     "start": 157.707,
+     "end": 158.102
+    },
+    {
+     "w": "operators",
+     "start": 158.183,
+     "end": 158.694
+    },
+    {
+     "w": "monitor.",
+     "start": 158.752,
+     "end": 159.379
+    },
+    {
+     "w": "Many",
+     "start": 160.552,
+     "end": 160.772
+    },
+    {
+     "w": "large",
+     "start": 160.83,
+     "end": 161.12
+    },
+    {
+     "w": "interconnected",
+     "start": 161.167,
+     "end": 161.771
+    },
+    {
+     "w": "grids",
+     "start": 161.817,
+     "end": 162.107
+    },
+    {
+     "w": "operate",
+     "start": 162.177,
+     "end": 162.548
+    },
+    {
+     "w": "around",
+     "start": 162.572,
+     "end": 162.769
+    },
+    {
+     "w": "a",
+     "start": 162.815,
+     "end": 162.839
+    },
+    {
+     "w": "nominal",
+     "start": 162.932,
+     "end": 163.257
+    },
+    {
+     "w": "frequency",
+     "start": 163.326,
+     "end": 163.791
+    },
+    {
+     "w": "of",
+     "start": 163.849,
+     "end": 163.895
+    },
+    {
+     "w": "50",
+     "start": 163.965,
+     "end": 164.336
+    },
+    {
+     "w": "or",
+     "start": 164.464,
+     "end": 164.603
+    },
+    {
+     "w": "60",
+     "start": 164.685,
+     "end": 165.103
+    },
+    {
+     "w": "hertz.",
+     "start": 165.184,
+     "end": 165.95
+    }
+   ]
+  },
+  {
+   "key": "L28",
+   "scene": "control",
+   "text": "Across the world, control rooms monitor the network, coordinate generators, manage reserves and respond to changing conditions.",
+   "take": 1,
+   "requestId": "hzEiBaYI6rVhkMc8xn8j",
+   "clipStart": 166.45,
+   "clipDuration": 7.198,
+   "start": 166.45,
+   "end": 173.648,
+   "words": [
+    {
+     "w": "Across",
+     "start": 166.45,
+     "end": 166.81
+    },
+    {
+     "w": "the",
+     "start": 166.845,
+     "end": 166.914
+    },
+    {
+     "w": "world,",
+     "start": 166.949,
+     "end": 167.228
+    },
+    {
+     "w": "control",
+     "start": 167.251,
+     "end": 167.623
+    },
+    {
+     "w": "rooms",
+     "start": 167.692,
+     "end": 167.936
+    },
+    {
+     "w": "monitor",
+     "start": 168.017,
+     "end": 168.366
+    },
+    {
+     "w": "the",
+     "start": 168.4,
+     "end": 168.47
+    },
+    {
+     "w": "network,",
+     "start": 168.505,
+     "end": 169.062
+    },
+    {
+     "w": "coordinate",
+     "start": 169.225,
+     "end": 169.724
+    },
+    {
+     "w": "generators,",
+     "start": 169.77,
+     "end": 170.49
+    },
+    {
+     "w": "manage",
+     "start": 170.676,
+     "end": 170.99
+    },
+    {
+     "w": "reserves",
+     "start": 171.024,
+     "end": 171.5
+    },
+    {
+     "w": "and",
+     "start": 171.547,
+     "end": 171.651
+    },
+    {
+     "w": "respond",
+     "start": 171.709,
+     "end": 172.034
+    },
+    {
+     "w": "to",
+     "start": 172.081,
+     "end": 172.139
+    },
+    {
+     "w": "changing",
+     "start": 172.209,
+     "end": 172.603
+    },
+    {
+     "w": "conditions.",
+     "start": 172.65,
+     "end": 173.648
+    }
+   ]
+  },
+  {
+   "key": "L29",
+   "scene": "india",
+   "text": "In India, Grid Controller of India operates the National Load Despatch Centre and five Regional Load Despatch Centres to coordinate the national and regional power systems.",
+   "take": 1,
+   "requestId": "YwqD9G3XqRqpWohRNa5w",
+   "clipStart": 174.148,
+   "clipDuration": 9.706,
+   "start": 174.148,
+   "end": 183.854,
+   "words": [
+    {
+     "w": "In",
+     "start": 174.148,
+     "end": 174.287
+    },
+    {
+     "w": "India,",
+     "start": 174.345,
+     "end": 174.659
+    },
+    {
+     "w": "Grid",
+     "start": 174.717,
+     "end": 174.972
+    },
+    {
+     "w": "Controller",
+     "start": 175.03,
+     "end": 175.495
+    },
+    {
+     "w": "of",
+     "start": 175.541,
+     "end": 175.599
+    },
+    {
+     "w": "India",
+     "start": 175.657,
+     "end": 175.948
+    },
+    {
+     "w": "operates",
+     "start": 176.017,
+     "end": 176.4
+    },
+    {
+     "w": "the",
+     "start": 176.435,
+     "end": 176.505
+    },
+    {
+     "w": "National",
+     "start": 176.574,
+     "end": 176.946
+    },
+    {
+     "w": "Load",
+     "start": 177.004,
+     "end": 177.213
+    },
+    {
+     "w": "Despatch",
+     "start": 177.283,
+     "end": 177.724
+    },
+    {
+     "w": "Centre",
+     "start": 177.77,
+     "end": 178.235
+    },
+    {
+     "w": "and",
+     "start": 178.362,
+     "end": 178.571
+    },
+    {
+     "w": "five",
+     "start": 178.699,
+     "end": 179.082
+    },
+    {
+     "w": "Regional",
+     "start": 179.14,
+     "end": 179.523
+    },
+    {
+     "w": "Load",
+     "start": 179.581,
+     "end": 179.767
+    },
+    {
+     "w": "Despatch",
+     "start": 179.814,
+     "end": 180.208
+    },
+    {
+     "w": "Centres",
+     "start": 180.255,
+     "end": 180.65
+    },
+    {
+     "w": "to",
+     "start": 180.696,
+     "end": 180.754
+    },
+    {
+     "w": "coordinate",
+     "start": 180.824,
+     "end": 181.3
+    },
+    {
+     "w": "the",
+     "start": 181.335,
+     "end": 181.404
+    },
+    {
+     "w": "national",
+     "start": 181.474,
+     "end": 181.834
+    },
+    {
+     "w": "and",
+     "start": 181.903,
+     "end": 182.031
+    },
+    {
+     "w": "regional",
+     "start": 182.112,
+     "end": 182.507
+    },
+    {
+     "w": "power",
+     "start": 182.565,
+     "end": 182.879
+    },
+    {
+     "w": "systems.",
+     "start": 182.925,
+     "end": 183.854
+    }
+   ]
+  },
+  {
+   "key": "L30",
+   "scene": "operation",
+   "text": "The electricity system isn't just infrastructure.",
+   "take": 1,
+   "requestId": "8bhGMMnYEAnzofKqSK0L",
+   "clipStart": 184.354,
+   "clipDuration": 2.833,
+   "start": 184.354,
+   "end": 187.187,
+   "words": [
+    {
+     "w": "The",
+     "start": 184.354,
+     "end": 184.505
+    },
+    {
+     "w": "electricity",
+     "start": 184.54,
+     "end": 185.004
+    },
+    {
+     "w": "system",
+     "start": 185.051,
+     "end": 185.341
+    },
+    {
+     "w": "isn't",
+     "start": 185.469,
+     "end": 185.759
+    },
+    {
+     "w": "just",
+     "start": 185.794,
+     "end": 186.003
+    },
+    {
+     "w": "infrastructure.",
+     "start": 186.072,
+     "end": 187.187
+    }
+   ]
+  },
+  {
+   "key": "L31",
+   "scene": "operation",
+   "text": "It's also a continuous operation, managed by people and automated protection systems.",
+   "take": 1,
+   "requestId": "mV7kHk9bSWV1Ae2nfA2k",
+   "clipStart": 187.687,
+   "clipDuration": 4.923,
+   "start": 187.687,
+   "end": 192.61,
+   "words": [
+    {
+     "w": "It's",
+     "start": 187.687,
+     "end": 187.896
+    },
+    {
+     "w": "also",
+     "start": 187.931,
+     "end": 188.14
+    },
+    {
+     "w": "a",
+     "start": 188.198,
+     "end": 188.221
+    },
+    {
+     "w": "continuous",
+     "start": 188.267,
+     "end": 188.836
+    },
+    {
+     "w": "operation,",
+     "start": 188.883,
+     "end": 189.452
+    },
+    {
+     "w": "managed",
+     "start": 189.51,
+     "end": 189.823
+    },
+    {
+     "w": "by",
+     "start": 189.846,
+     "end": 189.951
+    },
+    {
+     "w": "people",
+     "start": 190.021,
+     "end": 190.357
+    },
+    {
+     "w": "and",
+     "start": 190.404,
+     "end": 190.531
+    },
+    {
+     "w": "automated",
+     "start": 190.613,
+     "end": 191.17
+    },
+    {
+     "w": "protection",
+     "start": 191.205,
+     "end": 191.658
+    },
+    {
+     "w": "systems.",
+     "start": 191.727,
+     "end": 192.61
+    }
+   ]
+  },
+  {
+   "key": "L32",
+   "scene": "dark",
+   "text": "But what happens when something goes wrong?",
+   "take": 1,
+   "requestId": "L4VJQ4g4ZGCuldycFhPb",
+   "clipStart": 194.21,
+   "clipDuration": 2.183,
+   "start": 194.21,
+   "end": 196.393,
+   "words": [
+    {
+     "w": "But",
+     "start": 194.21,
+     "end": 194.396
+    },
+    {
+     "w": "what",
+     "start": 194.431,
+     "end": 194.593
+    },
+    {
+     "w": "happens",
+     "start": 194.651,
+     "end": 194.941
+    },
+    {
+     "w": "when",
+     "start": 194.976,
+     "end": 195.104
+    },
+    {
+     "w": "something",
+     "start": 195.15,
+     "end": 195.441
+    },
+    {
+     "w": "goes",
+     "start": 195.487,
+     "end": 195.661
+    },
+    {
+     "w": "wrong?",
+     "start": 195.696,
+     "end": 196.393
+    }
+   ]
+  },
+  {
+   "key": "L33",
+   "scene": "iberia",
+   "text": "On April 28, 2025, Spain and Portugal experienced a major blackout.",
+   "take": 1,
+   "requestId": "95osDDw51MVuYOKfVwXD",
+   "clipStart": 196.892,
+   "clipDuration": 5.341,
+   "start": 196.892,
+   "end": 202.233,
+   "words": [
+    {
+     "w": "On",
+     "start": 196.892,
+     "end": 197.043
+    },
+    {
+     "w": "April",
+     "start": 197.089,
+     "end": 197.322
+    },
+    {
+     "w": "28,",
+     "start": 197.368,
+     "end": 197.821
+    },
+    {
+     "w": "2025,",
+     "start": 197.856,
+     "end": 198.901
+    },
+    {
+     "w": "Spain",
+     "start": 199.086,
+     "end": 199.423
+    },
+    {
+     "w": "and",
+     "start": 199.469,
+     "end": 199.539
+    },
+    {
+     "w": "Portugal",
+     "start": 199.597,
+     "end": 200.015
+    },
+    {
+     "w": "experienced",
+     "start": 200.096,
+     "end": 200.793
+    },
+    {
+     "w": "a",
+     "start": 200.839,
+     "end": 200.863
+    },
+    {
+     "w": "major",
+     "start": 200.955,
+     "end": 201.304
+    },
+    {
+     "w": "blackout.",
+     "start": 201.339,
+     "end": 202.233
+    }
+   ]
+  },
+  {
+   "key": "L34",
+   "scene": "report",
+   "text": "The final investigation by Europe's transmission-system operators found that the event resulted from multiple interacting factors.",
+   "take": 1,
+   "requestId": "BBu8qFrmWK6QIDSAuq1o",
+   "clipStart": 202.733,
+   "clipDuration": 6.966,
+   "start": 202.733,
+   "end": 209.699,
+   "words": [
+    {
+     "w": "The",
+     "start": 202.733,
+     "end": 202.896
+    },
+    {
+     "w": "final",
+     "start": 202.954,
+     "end": 203.244
+    },
+    {
+     "w": "investigation",
+     "start": 203.29,
+     "end": 203.906
+    },
+    {
+     "w": "by",
+     "start": 203.964,
+     "end": 204.08
+    },
+    {
+     "w": "Europe's",
+     "start": 204.161,
+     "end": 204.474
+    },
+    {
+     "w": "transmission-system",
+     "start": 204.498,
+     "end": 205.357
+    },
+    {
+     "w": "operators",
+     "start": 205.403,
+     "end": 205.914
+    },
+    {
+     "w": "found",
+     "start": 206.135,
+     "end": 206.367
+    },
+    {
+     "w": "that",
+     "start": 206.402,
+     "end": 206.506
+    },
+    {
+     "w": "the",
+     "start": 206.529,
+     "end": 206.599
+    },
+    {
+     "w": "event",
+     "start": 206.657,
+     "end": 206.936
+    },
+    {
+     "w": "resulted",
+     "start": 206.982,
+     "end": 207.354
+    },
+    {
+     "w": "from",
+     "start": 207.377,
+     "end": 207.516
+    },
+    {
+     "w": "multiple",
+     "start": 207.598,
+     "end": 208.05
+    },
+    {
+     "w": "interacting",
+     "start": 208.12,
+     "end": 208.735
+    },
+    {
+     "w": "factors.",
+     "start": 208.805,
+     "end": 209.699
+    }
+   ]
+  },
+  {
+   "key": "L35",
+   "scene": "factors",
+   "text": "Power oscillations, voltage-control problems, rapid reductions in generation and cascading generator disconnections all played a role.",
+   "take": 1,
+   "requestId": "BawkmKQ7kpN29vWdLFL6",
+   "clipStart": 210.199,
+   "clipDuration": 7.802,
+   "start": 210.199,
+   "end": 218.001,
+   "words": [
+    {
+     "w": "Power",
+     "start": 210.199,
+     "end": 210.571
+    },
+    {
+     "w": "oscillations,",
+     "start": 210.629,
+     "end": 211.372
+    },
+    {
+     "w": "voltage-control",
+     "start": 211.418,
+     "end": 212.138
+    },
+    {
+     "w": "problems,",
+     "start": 212.196,
+     "end": 212.776
+    },
+    {
+     "w": "rapid",
+     "start": 212.997,
+     "end": 213.287
+    },
+    {
+     "w": "reductions",
+     "start": 213.334,
+     "end": 213.763
+    },
+    {
+     "w": "in",
+     "start": 213.81,
+     "end": 213.868
+    },
+    {
+     "w": "generation",
+     "start": 213.926,
+     "end": 214.46
+    },
+    {
+     "w": "and",
+     "start": 214.53,
+     "end": 214.646
+    },
+    {
+     "w": "cascading",
+     "start": 214.715,
+     "end": 215.261
+    },
+    {
+     "w": "generator",
+     "start": 215.331,
+     "end": 215.818
+    },
+    {
+     "w": "disconnections",
+     "start": 215.853,
+     "end": 216.561
+    },
+    {
+     "w": "all",
+     "start": 216.747,
+     "end": 216.956
+    },
+    {
+     "w": "played",
+     "start": 217.002,
+     "end": 217.211
+    },
+    {
+     "w": "a",
+     "start": 217.246,
+     "end": 217.269
+    },
+    {
+     "w": "role.",
+     "start": 217.316,
+     "end": 218.001
+    }
+   ]
+  },
+  {
+   "key": "L36",
+   "scene": "cascade",
+   "text": "It wasn't simply a case of one power station switching off.",
+   "take": 1,
+   "requestId": "i4zTGjpvEU1x6AFeWg4o",
+   "clipStart": 218.501,
+   "clipDuration": 3.297,
+   "start": 218.501,
+   "end": 221.798,
+   "words": [
+    {
+     "w": "It",
+     "start": 218.501,
+     "end": 218.64
+    },
+    {
+     "w": "wasn't",
+     "start": 218.675,
+     "end": 218.896
+    },
+    {
+     "w": "simply",
+     "start": 218.931,
+     "end": 219.186
+    },
+    {
+     "w": "a",
+     "start": 219.221,
+     "end": 219.244
+    },
+    {
+     "w": "case",
+     "start": 219.29,
+     "end": 219.523
+    },
+    {
+     "w": "of",
+     "start": 219.558,
+     "end": 219.616
+    },
+    {
+     "w": "one",
+     "start": 219.708,
+     "end": 219.952
+    },
+    {
+     "w": "power",
+     "start": 220.022,
+     "end": 220.347
+    },
+    {
+     "w": "station",
+     "start": 220.382,
+     "end": 220.73
+    },
+    {
+     "w": "switching",
+     "start": 220.8,
+     "end": 221.136
+    },
+    {
+     "w": "off.",
+     "start": 221.195,
+     "end": 221.798
+    }
+   ]
+  },
+  {
+   "key": "L37",
+   "scene": "cascade",
+   "text": "It was a chain of problems spreading through a complex electrical system.",
+   "take": 1,
+   "requestId": "UL3Pl2PAvNBzEm033Sx4",
+   "clipStart": 222.298,
+   "clipDuration": 3.762,
+   "start": 222.298,
+   "end": 226.06,
+   "words": [
+    {
+     "w": "It",
+     "start": 222.298,
+     "end": 222.437
+    },
+    {
+     "w": "was",
+     "start": 222.461,
+     "end": 222.553
+    },
+    {
+     "w": "a",
+     "start": 222.6,
+     "end": 222.623
+    },
+    {
+     "w": "chain",
+     "start": 222.693,
+     "end": 222.971
+    },
+    {
+     "w": "of",
+     "start": 223.018,
+     "end": 223.076
+    },
+    {
+     "w": "problems",
+     "start": 223.134,
+     "end": 223.598
+    },
+    {
+     "w": "spreading",
+     "start": 223.645,
+     "end": 223.993
+    },
+    {
+     "w": "through",
+     "start": 224.028,
+     "end": 224.214
+    },
+    {
+     "w": "a",
+     "start": 224.248,
+     "end": 224.272
+    },
+    {
+     "w": "complex",
+     "start": 224.33,
+     "end": 224.736
+    },
+    {
+     "w": "electrical",
+     "start": 224.806,
+     "end": 225.247
+    },
+    {
+     "w": "system.",
+     "start": 225.305,
+     "end": 226.06
+    }
+   ]
+  },
+  {
+   "key": "L38",
+   "scene": "lesson",
+   "text": "And it revealed something important.",
+   "take": 1,
+   "requestId": "evyikpm3Oq3gzsvWXwik",
+   "clipStart": 226.56,
+   "clipDuration": 2.043,
+   "start": 226.56,
+   "end": 228.603,
+   "words": [
+    {
+     "w": "And",
+     "start": 226.56,
+     "end": 226.723
+    },
+    {
+     "w": "it",
+     "start": 226.781,
+     "end": 226.839
+    },
+    {
+     "w": "revealed",
+     "start": 226.885,
+     "end": 227.303
+    },
+    {
+     "w": "something",
+     "start": 227.349,
+     "end": 227.628
+    },
+    {
+     "w": "important.",
+     "start": 227.675,
+     "end": 228.603
+    }
+   ]
+  },
+  {
+   "key": "L39",
+   "scene": "lesson",
+   "text": "Having enough electricity generation isn't enough. A grid must also remain stable, protect itself from faults and coordinate the response when conditions change.",
+   "take": 1,
+   "requestId": "dWB3Z7YDFRho57LMTJAl",
+   "clipStart": 229.103,
+   "clipDuration": 9.474,
+   "start": 229.103,
+   "end": 238.577,
+   "words": [
+    {
+     "w": "Having",
+     "start": 229.103,
+     "end": 229.393
+    },
+    {
+     "w": "enough",
+     "start": 229.428,
+     "end": 229.625
+    },
+    {
+     "w": "electricity",
+     "start": 229.66,
+     "end": 230.148
+    },
+    {
+     "w": "generation",
+     "start": 230.206,
+     "end": 230.728
+    },
+    {
+     "w": "isn't",
+     "start": 230.856,
+     "end": 231.181
+    },
+    {
+     "w": "enough.",
+     "start": 231.239,
+     "end": 231.762
+    },
+    {
+     "w": "A",
+     "start": 232.296,
+     "end": 232.365
+    },
+    {
+     "w": "grid",
+     "start": 232.447,
+     "end": 232.679
+    },
+    {
+     "w": "must",
+     "start": 232.725,
+     "end": 232.899
+    },
+    {
+     "w": "also",
+     "start": 232.946,
+     "end": 233.178
+    },
+    {
+     "w": "remain",
+     "start": 233.248,
+     "end": 233.503
+    },
+    {
+     "w": "stable,",
+     "start": 233.573,
+     "end": 234.165
+    },
+    {
+     "w": "protect",
+     "start": 234.304,
+     "end": 234.664
+    },
+    {
+     "w": "itself",
+     "start": 234.699,
+     "end": 234.978
+    },
+    {
+     "w": "from",
+     "start": 235.001,
+     "end": 235.129
+    },
+    {
+     "w": "faults",
+     "start": 235.21,
+     "end": 235.558
+    },
+    {
+     "w": "and",
+     "start": 235.721,
+     "end": 235.883
+    },
+    {
+     "w": "coordinate",
+     "start": 235.953,
+     "end": 236.417
+    },
+    {
+     "w": "the",
+     "start": 236.441,
+     "end": 236.51
+    },
+    {
+     "w": "response",
+     "start": 236.545,
+     "end": 236.951
+    },
+    {
+     "w": "when",
+     "start": 236.986,
+     "end": 237.125
+    },
+    {
+     "w": "conditions",
+     "start": 237.172,
+     "end": 237.636
+    },
+    {
+     "w": "change.",
+     "start": 237.706,
+     "end": 238.577
+    }
+   ]
+  },
+  {
+   "key": "L40",
+   "scene": "resilience",
+   "text": "This is where resilience matters.",
+   "take": 1,
+   "requestId": "Fwm3PClKvZ7Pw1CXSAP6",
+   "clipStart": 240.177,
+   "clipDuration": 1.904,
+   "start": 240.177,
+   "end": 242.081,
+   "words": [
+    {
+     "w": "This",
+     "start": 240.177,
+     "end": 240.386
+    },
+    {
+     "w": "is",
+     "start": 240.432,
+     "end": 240.502
+    },
+    {
+     "w": "where",
+     "start": 240.549,
+     "end": 240.711
+    },
+    {
+     "w": "resilience",
+     "start": 240.746,
+     "end": 241.234
+    },
+    {
+     "w": "matters.",
+     "start": 241.28,
+     "end": 242.081
+    }
+   ]
+  },
+  {
+   "key": "L41",
+   "scene": "protect",
+   "text": "Power networks are designed with protection systems that can isolate faults. Alternative routes can help carry electricity when a line is unavailable. Operators can coordinate generation, reserves and restoration.",
+   "take": 1,
+   "requestId": "WBG8C7SZPcwvMTscItGT",
+   "clipStart": 242.581,
+   "clipDuration": 12.074,
+   "start": 242.581,
+   "end": 254.655,
+   "words": [
+    {
+     "w": "Power",
+     "start": 242.581,
+     "end": 242.894
+    },
+    {
+     "w": "networks",
+     "start": 242.941,
+     "end": 243.312
+    },
+    {
+     "w": "are",
+     "start": 243.347,
+     "end": 243.429
+    },
+    {
+     "w": "designed",
+     "start": 243.463,
+     "end": 243.777
+    },
+    {
+     "w": "with",
+     "start": 243.8,
+     "end": 243.916
+    },
+    {
+     "w": "protection",
+     "start": 243.963,
+     "end": 244.439
+    },
+    {
+     "w": "systems",
+     "start": 244.508,
+     "end": 244.903
+    },
+    {
+     "w": "that",
+     "start": 244.938,
+     "end": 245.042
+    },
+    {
+     "w": "can",
+     "start": 245.077,
+     "end": 245.205
+    },
+    {
+     "w": "isolate",
+     "start": 245.333,
+     "end": 245.855
+    },
+    {
+     "w": "faults.",
+     "start": 245.913,
+     "end": 246.563
+    },
+    {
+     "w": "Alternative",
+     "start": 246.9,
+     "end": 247.48
+    },
+    {
+     "w": "routes",
+     "start": 247.504,
+     "end": 247.713
+    },
+    {
+     "w": "can",
+     "start": 247.747,
+     "end": 247.84
+    },
+    {
+     "w": "help",
+     "start": 247.898,
+     "end": 248.049
+    },
+    {
+     "w": "carry",
+     "start": 248.107,
+     "end": 248.34
+    },
+    {
+     "w": "electricity",
+     "start": 248.386,
+     "end": 248.932
+    },
+    {
+     "w": "when",
+     "start": 248.978,
+     "end": 249.094
+    },
+    {
+     "w": "a",
+     "start": 249.129,
+     "end": 249.152
+    },
+    {
+     "w": "line",
+     "start": 249.222,
+     "end": 249.477
+    },
+    {
+     "w": "is",
+     "start": 249.512,
+     "end": 249.593
+    },
+    {
+     "w": "unavailable.",
+     "start": 249.675,
+     "end": 250.441
+    },
+    {
+     "w": "Operators",
+     "start": 250.778,
+     "end": 251.277
+    },
+    {
+     "w": "can",
+     "start": 251.323,
+     "end": 251.439
+    },
+    {
+     "w": "coordinate",
+     "start": 251.497,
+     "end": 252.02
+    },
+    {
+     "w": "generation,",
+     "start": 252.078,
+     "end": 252.74
+    },
+    {
+     "w": "reserves",
+     "start": 252.786,
+     "end": 253.309
+    },
+    {
+     "w": "and",
+     "start": 253.367,
+     "end": 253.541
+    },
+    {
+     "w": "restoration.",
+     "start": 253.622,
+     "end": 254.655
+    }
+   ]
+  },
+  {
+   "key": "L42",
+   "scene": "blackstart",
+   "text": "After a major blackout, special procedures can help restart parts of the system, sometimes using generating units capable of starting without an external electricity supply. This is known as a black start.",
+   "take": 1,
+   "requestId": "6XBOXPImLPeOhDutz64o",
+   "clipStart": 255.155,
+   "clipDuration": 11.331,
+   "start": 255.155,
+   "end": 266.486,
+   "words": [
+    {
+     "w": "After",
+     "start": 255.155,
+     "end": 255.41
+    },
+    {
+     "w": "a",
+     "start": 255.457,
+     "end": 255.48
+    },
+    {
+     "w": "major",
+     "start": 255.527,
+     "end": 255.759
+    },
+    {
+     "w": "blackout,",
+     "start": 255.794,
+     "end": 256.235
+    },
+    {
+     "w": "special",
+     "start": 256.258,
+     "end": 256.595
+    },
+    {
+     "w": "procedures",
+     "start": 256.641,
+     "end": 257.105
+    },
+    {
+     "w": "can",
+     "start": 257.14,
+     "end": 257.245
+    },
+    {
+     "w": "help",
+     "start": 257.303,
+     "end": 257.477
+    },
+    {
+     "w": "restart",
+     "start": 257.558,
+     "end": 258.162
+    },
+    {
+     "w": "parts",
+     "start": 258.22,
+     "end": 258.51
+    },
+    {
+     "w": "of",
+     "start": 258.545,
+     "end": 258.603
+    },
+    {
+     "w": "the",
+     "start": 258.638,
+     "end": 258.708
+    },
+    {
+     "w": "system,",
+     "start": 258.754,
+     "end": 259.288
+    },
+    {
+     "w": "sometimes",
+     "start": 259.544,
+     "end": 259.985
+    },
+    {
+     "w": "using",
+     "start": 260.054,
+     "end": 260.31
+    },
+    {
+     "w": "generating",
+     "start": 260.379,
+     "end": 260.879
+    },
+    {
+     "w": "units",
+     "start": 260.948,
+     "end": 261.192
+    },
+    {
+     "w": "capable",
+     "start": 261.25,
+     "end": 261.622
+    },
+    {
+     "w": "of",
+     "start": 261.645,
+     "end": 261.703
+    },
+    {
+     "w": "starting",
+     "start": 261.749,
+     "end": 262.098
+    },
+    {
+     "w": "without",
+     "start": 262.133,
+     "end": 262.423
+    },
+    {
+     "w": "an",
+     "start": 262.469,
+     "end": 262.539
+    },
+    {
+     "w": "external",
+     "start": 262.585,
+     "end": 263.085
+    },
+    {
+     "w": "electricity",
+     "start": 263.154,
+     "end": 263.712
+    },
+    {
+     "w": "supply.",
+     "start": 263.77,
+     "end": 264.362
+    },
+    {
+     "w": "This",
+     "start": 264.582,
+     "end": 264.745
+    },
+    {
+     "w": "is",
+     "start": 264.791,
+     "end": 264.861
+    },
+    {
+     "w": "known",
+     "start": 264.907,
+     "end": 265.082
+    },
+    {
+     "w": "as",
+     "start": 265.116,
+     "end": 265.198
+    },
+    {
+     "w": "a",
+     "start": 265.244,
+     "end": 265.267
+    },
+    {
+     "w": "black",
+     "start": 265.349,
+     "end": 265.616
+    },
+    {
+     "w": "start.",
+     "start": 265.674,
+     "end": 266.486
+    }
+   ]
+  },
+  {
+   "key": "L43",
+   "scene": "recovery",
+   "text": "Recovery takes planning, coordination and time.",
+   "take": 1,
+   "requestId": "j3HyeUhTmbb7JhKtkNgz",
+   "clipStart": 266.987,
+   "clipDuration": 3.204,
+   "start": 266.987,
+   "end": 270.191,
+   "words": [
+    {
+     "w": "Recovery",
+     "start": 266.987,
+     "end": 267.463
+    },
+    {
+     "w": "takes",
+     "start": 267.509,
+     "end": 267.707
+    },
+    {
+     "w": "planning,",
+     "start": 267.765,
+     "end": 268.276
+    },
+    {
+     "w": "coordination",
+     "start": 268.369,
+     "end": 269.088
+    },
+    {
+     "w": "and",
+     "start": 269.17,
+     "end": 269.321
+    },
+    {
+     "w": "time.",
+     "start": 269.39,
+     "end": 270.191
+    }
+   ]
+  },
+  {
+   "key": "L44",
+   "scene": "contain",
+   "text": "And resilience isn't just about preventing every failure.",
+   "take": 1,
+   "requestId": "OdG56dfzsCLNh3jUQMCO",
+   "clipStart": 270.691,
+   "clipDuration": 3.158,
+   "start": 270.691,
+   "end": 273.849,
+   "words": [
+    {
+     "w": "And",
+     "start": 270.691,
+     "end": 270.854
+    },
+    {
+     "w": "resilience",
+     "start": 270.9,
+     "end": 271.376
+    },
+    {
+     "w": "isn't",
+     "start": 271.399,
+     "end": 271.585
+    },
+    {
+     "w": "just",
+     "start": 271.62,
+     "end": 271.794
+    },
+    {
+     "w": "about",
+     "start": 271.84,
+     "end": 272.038
+    },
+    {
+     "w": "preventing",
+     "start": 272.073,
+     "end": 272.572
+    },
+    {
+     "w": "every",
+     "start": 272.7,
+     "end": 273.013
+    },
+    {
+     "w": "failure.",
+     "start": 273.083,
+     "end": 273.849
+    }
+   ]
+  },
+  {
+   "key": "L45",
+   "scene": "contain",
+   "text": "It's about limiting how far a failure spreads, keeping unaffected areas operating and restoring service as safely and quickly as possible.",
+   "take": 1,
+   "requestId": "yZcBc3cG4sJk6BA1vbdp",
+   "clipStart": 274.349,
+   "clipDuration": 8.034,
+   "start": 274.349,
+   "end": 282.383,
+   "words": [
+    {
+     "w": "It's",
+     "start": 274.349,
+     "end": 274.558
+    },
+    {
+     "w": "about",
+     "start": 274.581,
+     "end": 274.79
+    },
+    {
+     "w": "limiting",
+     "start": 274.871,
+     "end": 275.255
+    },
+    {
+     "w": "how",
+     "start": 275.324,
+     "end": 275.464
+    },
+    {
+     "w": "far",
+     "start": 275.556,
+     "end": 275.858
+    },
+    {
+     "w": "a",
+     "start": 275.916,
+     "end": 275.94
+    },
+    {
+     "w": "failure",
+     "start": 276.032,
+     "end": 276.439
+    },
+    {
+     "w": "spreads,",
+     "start": 276.462,
+     "end": 277.031
+    },
+    {
+     "w": "keeping",
+     "start": 277.193,
+     "end": 277.495
+    },
+    {
+     "w": "unaffected",
+     "start": 277.542,
+     "end": 277.995
+    },
+    {
+     "w": "areas",
+     "start": 278.029,
+     "end": 278.354
+    },
+    {
+     "w": "operating",
+     "start": 278.447,
+     "end": 279.005
+    },
+    {
+     "w": "and",
+     "start": 279.074,
+     "end": 279.19
+    },
+    {
+     "w": "restoring",
+     "start": 279.248,
+     "end": 279.69
+    },
+    {
+     "w": "service",
+     "start": 279.759,
+     "end": 280.119
+    },
+    {
+     "w": "as",
+     "start": 280.154,
+     "end": 280.224
+    },
+    {
+     "w": "safely",
+     "start": 280.293,
+     "end": 280.758
+    },
+    {
+     "w": "and",
+     "start": 280.827,
+     "end": 280.978
+    },
+    {
+     "w": "quickly",
+     "start": 281.071,
+     "end": 281.408
+    },
+    {
+     "w": "as",
+     "start": 281.454,
+     "end": 281.524
+    },
+    {
+     "w": "possible.",
+     "start": 281.582,
+     "end": 282.383
+    }
+   ]
+  },
+  {
+   "key": "L46",
+   "scene": "switch2",
+   "text": "Because the next time you press a switch, remember what stands behind that simple action.",
+   "take": 1,
+   "requestId": "j86kyg6YHXMzBNlT5mPu",
+   "clipStart": 282.883,
+   "clipDuration": 4.783,
+   "start": 282.883,
+   "end": 287.666,
+   "words": [
+    {
+     "w": "Because",
+     "start": 282.883,
+     "end": 283.208
+    },
+    {
+     "w": "the",
+     "start": 283.231,
+     "end": 283.301
+    },
+    {
+     "w": "next",
+     "start": 283.359,
+     "end": 283.568
+    },
+    {
+     "w": "time",
+     "start": 283.603,
+     "end": 283.754
+    },
+    {
+     "w": "you",
+     "start": 283.789,
+     "end": 283.858
+    },
+    {
+     "w": "press",
+     "start": 283.94,
+     "end": 284.148
+    },
+    {
+     "w": "a",
+     "start": 284.183,
+     "end": 284.218
+    },
+    {
+     "w": "switch,",
+     "start": 284.265,
+     "end": 284.683
+    },
+    {
+     "w": "remember",
+     "start": 284.868,
+     "end": 285.228
+    },
+    {
+     "w": "what",
+     "start": 285.275,
+     "end": 285.414
+    },
+    {
+     "w": "stands",
+     "start": 285.46,
+     "end": 285.785
+    },
+    {
+     "w": "behind",
+     "start": 285.844,
+     "end": 286.227
+    },
+    {
+     "w": "that",
+     "start": 286.285,
+     "end": 286.436
+    },
+    {
+     "w": "simple",
+     "start": 286.517,
+     "end": 286.854
+    },
+    {
+     "w": "action.",
+     "start": 286.888,
+     "end": 287.666
+    }
+   ]
+  },
+  {
+   "key": "L47",
+   "scene": "montage",
+   "text": "A network of power stations, cables, transformers, control rooms and people — working together, every moment.",
+   "take": 1,
+   "requestId": "RGx2wJvLzCvSEnWwgwjt",
+   "clipStart": 288.166,
+   "clipDuration": 6.92,
+   "start": 288.166,
+   "end": 295.086,
+   "words": [
+    {
+     "w": "A",
+     "start": 288.166,
+     "end": 288.259
+    },
+    {
+     "w": "network",
+     "start": 288.352,
+     "end": 288.712
+    },
+    {
+     "w": "of",
+     "start": 288.758,
+     "end": 288.805
+    },
+    {
+     "w": "power",
+     "start": 288.886,
+     "end": 289.188
+    },
+    {
+     "w": "stations,",
+     "start": 289.223,
+     "end": 289.768
+    },
+    {
+     "w": "cables,",
+     "start": 289.815,
+     "end": 290.36
+    },
+    {
+     "w": "transformers,",
+     "start": 290.384,
+     "end": 291.173
+    },
+    {
+     "w": "control",
+     "start": 291.336,
+     "end": 291.742
+    },
+    {
+     "w": "rooms",
+     "start": 291.8,
+     "end": 292.032
+    },
+    {
+     "w": "and",
+     "start": 292.09,
+     "end": 292.241
+    },
+    {
+     "w": "people",
+     "start": 292.322,
+     "end": 292.764
+    },
+    {
+     "w": "—",
+     "start": 292.787,
+     "end": 292.833
+    },
+    {
+     "w": "working",
+     "start": 292.914,
+     "end": 293.274
+    },
+    {
+     "w": "together,",
+     "start": 293.332,
+     "end": 293.785
+    },
+    {
+     "w": "every",
+     "start": 293.913,
+     "end": 294.226
+    },
+    {
+     "w": "moment.",
+     "start": 294.284,
+     "end": 295.086
+    }
+   ]
+  },
+  {
+   "key": "L48",
+   "scene": "light",
+   "text": "The light comes on.",
+   "take": 1,
+   "requestId": "6luUBsr9NuRp7SPTYn7j",
+   "clipStart": 295.586,
+   "clipDuration": 1.207,
+   "start": 295.586,
+   "end": 296.793,
+   "words": [
+    {
+     "w": "The",
+     "start": 295.586,
+     "end": 295.76
+    },
+    {
+     "w": "light",
+     "start": 295.807,
+     "end": 295.981
+    },
+    {
+     "w": "comes",
+     "start": 296.016,
+     "end": 296.201
+    },
+    {
+     "w": "on.",
+     "start": 296.271,
+     "end": 296.793
+    }
+   ]
+  },
+  {
+   "key": "L49",
+   "scene": "citylights",
+   "text": "The system keeps working.",
+   "take": 1,
+   "requestId": "C6Hg31yHWGDK6yAcRokr",
+   "clipStart": 297.293,
+   "clipDuration": 1.486,
+   "start": 297.293,
+   "end": 298.779,
+   "words": [
+    {
+     "w": "The",
+     "start": 297.293,
+     "end": 297.467
+    },
+    {
+     "w": "system",
+     "start": 297.514,
+     "end": 297.781
+    },
+    {
+     "w": "keeps",
+     "start": 297.827,
+     "end": 298.024
+    },
+    {
+     "w": "working.",
+     "start": 298.071,
+     "end": 298.779
+    }
+   ]
+  },
+  {
+   "key": "L50",
+   "scene": "close",
+   "text": "And most of the time, you never have to think about it.",
+   "take": 1,
+   "requestId": "BVlrw1jKdahx5hhuMMi6",
+   "clipStart": 299.28,
+   "clipDuration": 3.019,
+   "start": 299.28,
+   "end": 302.299,
+   "words": [
+    {
+     "w": "And",
+     "start": 299.28,
+     "end": 299.466
+    },
+    {
+     "w": "most",
+     "start": 299.559,
+     "end": 299.826
+    },
+    {
+     "w": "of",
+     "start": 299.872,
+     "end": 299.93
+    },
+    {
+     "w": "the",
+     "start": 299.965,
+     "end": 300.035
+    },
+    {
+     "w": "time,",
+     "start": 300.081,
+     "end": 300.453
+    },
+    {
+     "w": "you",
+     "start": 300.522,
+     "end": 300.627
+    },
+    {
+     "w": "never",
+     "start": 300.754,
+     "end": 300.929
+    },
+    {
+     "w": "have",
+     "start": 300.975,
+     "end": 301.103
+    },
+    {
+     "w": "to",
+     "start": 301.126,
+     "end": 301.184
+    },
+    {
+     "w": "think",
+     "start": 301.23,
+     "end": 301.428
+    },
+    {
+     "w": "about",
+     "start": 301.474,
+     "end": 301.741
+    },
+    {
+     "w": "it.",
+     "start": 301.799,
+     "end": 302.299
+    }
+   ]
+  }
+ ]
+}

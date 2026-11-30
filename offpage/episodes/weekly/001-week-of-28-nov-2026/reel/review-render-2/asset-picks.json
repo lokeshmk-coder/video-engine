@@ -1,0 +1,34 @@
+{
+ "note": "OFFPAGE WEEKLY 001 review render 2: asset picks. Commons licences are read again from the Commons API at download time; Pexels files are Pexels License (pexels.com/license). CC BY-SA files are deliberately excluded (share-alike would attach to the adapted, duotone-graded images in the Reel).",
+ "commons": [
+  { "key": "nepal-meeting", "story": "nepal", "title": "File:The Prime Minister, Shri Narendra Modi meets the Prime Minister of Nepal, Mr. Balendra Shah at Hyderabad House, in New Delhi on November 23, 2026 (1).jpg", "caption": "HYDERABAD HOUSE, NEW DELHI · 23 NOV 2026" },
+  { "key": "nepal-reception", "story": "nepal", "title": "File:The Prime Minister, Shri Narendra Modi at the ceremonial reception of the Prime Minister of Nepal, Mr. Balendra Shah at Rashtrapati Bhavan, in New Delhi on November 23, 2026 (1).jpg", "caption": "RASHTRAPATI BHAVAN, NEW DELHI · 23 NOV 2026" },
+  { "key": "flag-india", "story": "nepal", "title": "File:Flag of India.svg", "caption": null },
+  { "key": "flag-nepal", "story": "nepal", "title": "File:Flag of Nepal.svg", "caption": null },
+  { "key": "rbi-mumbai", "story": "rbi", "title": "File:Mumbai, reserve bank of india 01.jpg", "caption": "RESERVE BANK OF INDIA, MUMBAI · FILE PHOTO 2019" },
+  { "key": "cop31-plenary", "story": "cop31", "title": "File:Tarique Rahman addressing the United Nations Climate Change Conference COP31 in Antalya, Turkey, 2026-11-12.jpg", "caption": "COP31 HIGH-LEVEL SESSION, ANTALYA · 12 NOV 2026" },
+  { "key": "flag-europe", "story": "eu", "title": "File:Flag of Europe.svg", "caption": null },
+  { "key": "costa-kyiv", "story": "eu", "title": "File:António Costa, Volodymyr Zelenskyy & Ursula von der Leyen, 4th anniversary of Ukraine invasion - 2026 (01).jpg", "caption": "COSTA, ZELENSKYY, VON DER LEYEN · KYIV · FILE PHOTO, 24 FEB 2026" }
+ ],
+ "pexels": [
+  { "key": "press", "id": 38826405, "story": "open", "use": "newspaper printing: 'the week' opening" },
+  { "key": "excavator", "id": 35647503, "story": "open+equipment", "use": "excavator at work" },
+  { "key": "eu-flag", "id": 30740059, "story": "open+eu", "use": "EU flag waving" },
+  { "key": "kathmandu", "id": 17437720, "story": "nepal", "use": "Kathmandu valley establishing shot" },
+  { "key": "rebuild", "id": 19832492, "story": "nepal", "use": "construction worker, stone wall (generic reconstruction)" },
+  { "key": "hydro", "id": 32540253, "story": "nepal", "use": "dam releasing water (generic energy)" },
+  { "key": "power-lines", "id": 39197843, "story": "nepal", "use": "transmission lines (generic energy)" },
+  { "key": "welding", "id": 31016918, "story": "equipment", "use": "metalworker welding" },
+  { "key": "assembly", "id": 30283098, "story": "equipment", "use": "engine-part assembly line (components)" },
+  { "key": "machining", "id": 32065796, "story": "equipment", "use": "precision machining (testing / precision)" },
+  { "key": "tunnel", "id": 31752064, "story": "equipment", "use": "tunnel construction with heavy machinery" },
+  { "key": "port-cranes", "id": 8344448, "story": "equipment", "use": "cargo cranes at a port" },
+  { "key": "mumbai", "id": 41154143, "story": "rbi", "use": "Mumbai skyline (RBI's home city)" },
+  { "key": "counting", "id": 31593748, "story": "rbi", "use": "Indian rupee notes in a counting machine (bank cash)" },
+  { "key": "solar", "id": 30583778, "story": "cop31", "use": "solar farm (climate: energy transition)" },
+  { "key": "wind", "id": 35440511, "story": "cop31", "use": "wind turbines (climate: electrification)" },
+  { "key": "flood", "id": 32934533, "story": "cop31", "use": "flooded farmland (climate impacts / adaptation)" },
+  { "key": "eu-flags-building", "id": 38818423, "story": "eu", "use": "EU flags outside a modern building (portrait)" },
+  { "key": "eu-flag-historic", "id": 34900372, "story": "eu", "use": "EU flag on a historic building" }
+ ]
+}

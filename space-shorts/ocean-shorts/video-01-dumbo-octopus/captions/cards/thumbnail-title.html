@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&display=swap');
+
+  /* Locked one-off text ("MEET THE DUMBO OCTOPUS") — same convention as
+     endcard.html's hardcoded tagline, not parameterized like
+     line-caption.html, since this is a single thumbnail, not a per-beat
+     template. Rendered via the EXISTING render-card.mjs, unmodified:
+       node scripts/render-card.mjs thumbnail-title.html
+     then composited over thumbnail/dumbo-octopus-thumb.jpg separately
+     (thumbnails aren't part of the beat/assemble pipeline).
+
+     Placement: verified against the actual chosen frame
+     (thumbnail/dumbo-octopus-thumb.jpg, t=19.5s) — the octopus's topmost
+     point (the ear-fin bump) sits at ~y=610 of 1920; this banner is
+     placed well above that (top: 70px, ~340px tall) so it never
+     approaches the eye/siphon/ear-fin, all of which sit much lower
+     (~700-1200px). Upper third chosen over lower third specifically
+     because the lower third overlaps the octopus's tentacle fringe.
+
+     Banner color: brand teal (#0F6E8C), same as this video's own
+     depth-card.html panel / endcard.html background — not a generic
+     dark gray. Soft-fades to transparent at the very bottom edge (same
+     "solid through the content, soft at the edge touching footage"
+     logic as depth-card's panel), rather than a hard-edged rectangle.
+
+     CONTRAST CHECK (WCAG relative-luminance formula, computed, not
+     eyeballed): paper (#F7F5F0) on teal = 5.31:1 — passes AA. Orange
+     (#F2994A) on teal = 2.60:1 — under the AA large-text floor (3:1).
+     Colors are locked per spec, so the fix is a subtle dark-ink
+     outline on the orange line only (shape/edge, not a color change) to
+     recover legibility at small preview sizes — see .orange below. */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1920px;
+    background: transparent; /* composited over the still separately */
+  }
+
+  .banner {
+    position: absolute;
+    left: 0; right: 0; top: 70px;
+    background: linear-gradient(180deg, #0F6E8C 0%, #0F6E8C 78%, rgba(15, 110, 140, 0) 100%);
+    padding: 52px 48px 84px; /* extra bottom padding: room for the gradient's soft fade without crowding the text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .headline {
+    font-family: 'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 88px;
+    line-height: 1.08;
+    letter-spacing: 0.01em;
+    text-align: center;
+  }
+
+  .headline .paper {
+    color: #F7F5F0;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.45); /* measured 5.31:1 on teal — shadow is just polish here */
+  }
+
+  .headline .orange {
+    color: #F2994A;
+    /* measured 2.60:1 on teal (below the 3:1 AA floor for large text) —
+       a thin ink stroke + heavier shadow recovers the edge definition
+       plain color contrast doesn't provide, without changing the
+       locked hex. */
+    -webkit-text-stroke: 2.5px rgba(30, 41, 59, 0.6);
+    paint-order: stroke fill;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55), 0 0 2px rgba(30, 41, 59, 0.5);
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="headline">
+      <span class="paper">MEET THE</span><br>
+      <span class="orange">DUMBO OCTOPUS</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,157 @@
+{
+  "id": "the-survivors-that-became-us",
+  "fps": 30,
+  "duration": 41.4824,
+  "frames": 1244,
+  "beats": {
+    "hook_1": {
+      "start": 0,
+      "end": 5.7586
+    },
+    "hook_2": {
+      "start": 6.0386,
+      "end": 9.15
+    },
+    "explain_1": {
+      "start": 9.45,
+      "end": 14.3262
+    },
+    "explain_2": {
+      "start": 14.6062,
+      "end": 21.1079
+    },
+    "payoff_1": {
+      "start": 21.4279,
+      "end": 31.6446
+    },
+    "payoff_2": {
+      "start": 31.9446,
+      "end": 33.1521
+    },
+    "cta": {
+      "start": 33.5021,
+      "end": 38.8427
+    },
+    "cta_sub": {
+      "start": 39.4427,
+      "end": 40.8824
+    },
+    "hook": {
+      "start": 0,
+      "end": 9.15
+    },
+    "explain": {
+      "start": 9.45,
+      "end": 21.1079
+    },
+    "payoff": {
+      "start": 21.4279,
+      "end": 33.1521
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook_1",
+      "index": 1,
+      "start": 0,
+      "end": 5.7586,
+      "dur": 5.7586,
+      "chars": 82,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "hook",
+      "key": "hook_2",
+      "index": 2,
+      "start": 6.0386,
+      "end": 9.15,
+      "dur": 3.1115,
+      "chars": 49,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 9.45,
+      "end": 14.3262,
+      "dur": 4.8762,
+      "chars": 73,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 14.6062,
+      "end": 21.1079,
+      "dur": 6.5016,
+      "chars": 98,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 21.4279,
+      "end": 31.6446,
+      "dur": 10.2168,
+      "chars": 140,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 31.9446,
+      "end": 33.1521,
+      "dur": 1.2075,
+      "chars": 14,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 33.5021,
+      "end": 38.8427,
+      "dur": 5.3406,
+      "chars": 106,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 39.4427,
+      "end": 40.8824,
+      "dur": 1.4396,
+      "chars": 24,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-survivors-that-became-us/vo.wav",
+  "voActualDuration": 41.4824,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-21.",
+  "generatedAt": "2026-09-21T14:57:48.295Z"
+}

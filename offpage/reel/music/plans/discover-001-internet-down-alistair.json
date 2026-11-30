@@ -1,0 +1,40 @@
+{
+ "reel": "discover-001-internet-down",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/discover-001-internet-down/timing.json",
+  "sha256": "aacaff70f89bf9882101ad334468384567b54e34a4d4dac604509f2e5874bac5",
+  "spokenEnd": 75.642
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 76.5,
+ "end": 78,
+ "outroSeconds": 1.5,
+ "sections": {
+  "pulse": 6,
+  "build": 18,
+  "rise": 2,
+  "tail": 0
+ },
+ "buildAt": "cables",
+ "hitBar": 26,
+ "hitBeat": 3,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-discover-001-internet-down-alistair.toml",
+ "presetSha256": "47322bf6382b534834aeb2399c0b7c2868cfdb100c9156d7db297bd82a53078b",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/discover-001-internet-down/alistair/now-tension-discover-001-internet-down-alistair-s1/now-tension-discover-001-internet-down-alistair-s1-pulse-sample-free.wav",
+   "sha256": "1a8899554ba63388f20e526a31b23a4989cc580c5052380ac9990a27c69d764d",
+   "analysis": [
+    "-13.99 LUFS, true peak -2.28 dBTP, 78.0 s",
+    "hit 76.50 s: logo hit",
+    "PASS integrated loudness: -13.99 (target -14.0)",
+    "PASS true peak: -2.28 (target -2.0)",
+    "PASS phone loudness loss: 3.74 (target <= 4.0)"
+   ]
+  }
+ }
+}

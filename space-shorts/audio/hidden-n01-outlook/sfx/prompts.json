@@ -1,0 +1,52 @@
+{
+  "pencil-scribble": {
+    "prompt": "pencil scribbling quickly on paper, short sketching strokes, dry and close",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  },
+  "paper-pop": {
+    "prompt": "short soft cartoon pop, like a paper bubble popping, light and playful, dry",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5
+  },
+  "paper-swish": {
+    "prompt": "quick sheet of paper sliding across a desk, soft short swish",
+    "duration_seconds": 0.6,
+    "prompt_influence": 0.5
+  },
+  "boing": {
+    "prompt": "short cartoon spring boing, playful and light, single bounce",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "stamp-thud": {
+    "prompt": "rubber stamp slammed onto paper on a wooden desk, single firm thud",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "envelope-rustle": {
+    "prompt": "a big pile of paper envelopes and letters tumbling and rustling, continuous paper cascade",
+    "duration_seconds": 4.5,
+    "prompt_influence": 0.5
+  },
+  "alarm-ding": {
+    "prompt": "small cartoon alert ding, single short bright bell with a slightly worried tone",
+    "duration_seconds": 0.6,
+    "prompt_influence": 0.5
+  },
+  "check-ding": {
+    "prompt": "single short happy confirmation chime, bright and soft, positive",
+    "duration_seconds": 0.7,
+    "prompt_influence": 0.5
+  },
+  "clock-spin": {
+    "prompt": "cartoon clock hands spinning fast, rapid ticking winding up then stopping with a small ding",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  },
+  "lever-clunk": {
+    "prompt": "big mechanical lever pulled back, ratchet then a solid clunk, cartoonish",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  }
+}

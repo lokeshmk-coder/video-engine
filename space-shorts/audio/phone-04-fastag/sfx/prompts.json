@@ -1,0 +1,27 @@
+{
+  "rfid-ping": {
+    "prompt": "short clean electronic RFID reader ping, one high bright beep with a tiny digital tail, modern",
+    "duration_seconds": 0.6,
+    "prompt_influence": 0.5
+  },
+  "chip-hum": {
+    "prompt": "tiny microchip powering up, quick rising electronic hum that glows and settles, delicate, close",
+    "duration_seconds": 1.4,
+    "prompt_influence": 0.5
+  },
+  "barrier-clunk": {
+    "prompt": "motorised toll boom barrier arm lifting, small electric motor whir ending in a mechanical clunk",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  },
+  "car-pass": {
+    "prompt": "single car passing by close at moderate speed, smooth whoosh, tyres on asphalt, no horn",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  },
+  "cash-register": {
+    "prompt": "old mechanical cash register ding with a short drawer rattle, single hit, crisp",
+    "duration_seconds": 0.9,
+    "prompt_influence": 0.5
+  }
+}

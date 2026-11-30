@@ -1,0 +1,458 @@
+{
+ "note": "OFFPAGE NOW 004 revision 2 arrangement. One section per scene (it starts on the bar nearest the scene's first frame); accents land on the beat nearest a narration word. Levels are engine velocities (0-127). The hit is the first downbeat at least hitAfter s after the last word; the outro (the OFFPAGE signature) starts there.",
+ "base": "music/presets/now-ambient.base.toml",
+ "palette": "ambient",
+ "seed": 1,
+ "hitAfter": 1,
+ "outro": 1.5,
+ "sections": [
+  {
+   "scene": "hook",
+   "type": "hook",
+   "label": "Hook - atmospheric pulse",
+   "chords": "i",
+   "energy": 0.2,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 62
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      0,
+      12,
+      0
+     ],
+     "octave": 2,
+     "level": 48
+    }
+   ]
+  },
+  {
+   "scene": "infra",
+   "type": "infra",
+   "label": "Infrastructure - gentle rhythmic movement",
+   "chords": "i i VI VII",
+   "energy": 0.35,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 64
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 54
+    }
+   ]
+  },
+  {
+   "scene": "invest",
+   "type": "invest",
+   "label": "Investment - the pad warms",
+   "chords": "VI VII",
+   "energy": 0.4,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 65
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 56
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 50
+    }
+   ]
+  },
+  {
+   "scene": "reveal",
+   "type": "reveal",
+   "label": "$305 billion - restrained lift",
+   "chords": "i VI VII",
+   "energy": 0.55,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 67
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 58
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 54
+    }
+   ],
+   "accents": [
+    {
+     "cue": [
+      "L6",
+      "305"
+     ],
+     "mark": "305 lift",
+     "layer": {
+      "part": "sub_boom",
+      "beats": 4,
+      "level": 88
+     }
+    },
+    {
+     "cue": [
+      "L6",
+      "305"
+     ],
+     "toEnd": true,
+     "layer": {
+      "part": "chords",
+      "voicing": "root_fifth",
+      "octave": 4,
+      "level": 48
+     }
+    }
+   ]
+  },
+  {
+   "scene": "share",
+   "type": "share",
+   "label": "8% - a single accent",
+   "chords": "III VII",
+   "energy": 0.5,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 65
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 56
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 52
+    }
+   ],
+   "accents": [
+    {
+     "cue": [
+      "L7",
+      "8%"
+     ],
+     "mark": "8% accent",
+     "note": true,
+     "layer": {
+      "part": "chords",
+      "voicing": "root",
+      "octave": 5,
+      "level": 62,
+      "length": 8
+     }
+    }
+   ]
+  },
+  {
+   "scene": "ecosystem",
+   "type": "ecosystem",
+   "label": "Wider ecosystem - the texture widens (no stepped rise)",
+   "chords": "VI VII",
+   "energy": 0.6,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 66
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 57
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 56
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 4,
+     "level": 46
+    }
+   ]
+  },
+  {
+   "scene": "bet",
+   "type": "bet",
+   "label": "The bet - thinner, questioning",
+   "chords": "i VI",
+   "energy": 0.45,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 63
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 52
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 50
+    }
+   ]
+  },
+  {
+   "scene": "risk",
+   "type": "risk",
+   "label": "Risk - deeper tension (flat 2nd over a tonic pedal)",
+   "chords": "i",
+   "energy": 0.5,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0
+     ],
+     "octave": 2,
+     "level": 66
+    },
+    {
+     "part": "tension",
+     "notes": [
+      "b2"
+     ],
+     "every": 1,
+     "octave": 3,
+     "from": 52,
+     "to": 60
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "octave": 2,
+     "level": 46
+    },
+    {
+     "part": "sub_boom",
+     "at": [
+      "1:1"
+     ],
+     "beats": 4,
+     "level": 78
+    }
+   ]
+  },
+  {
+   "scene": "impact",
+   "type": "impact",
+   "label": "Consequences - movement returns, still in minor",
+   "chords": "VI VII i",
+   "energy": 0.5,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 64
+    },
+    {
+     "part": "arp",
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 54
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 52
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "type": "close",
+   "label": "Final statement - the pulse stops, the pad resolves on i",
+   "chords": "VII i",
+   "energy": 0.3,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 60
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 50
+    },
+    {
+     "part": "arp",
+     "bars": [
+      1,
+      1
+     ],
+     "pattern": [
+      0,
+      7,
+      12,
+      7
+     ],
+     "octave": 4,
+     "level": 48
+    }
+   ]
+  },
+  {
+   "outro": true,
+   "type": "outro",
+   "label": "OFFPAGE signature - D A D' A' on felt piano and bell over the tonic",
+   "chords": "i",
+   "energy": 0.4,
+   "layers": [
+    {
+     "part": "arp",
+     "track": "lead",
+     "pattern": [
+      0,
+      7,
+      12,
+      19
+     ],
+     "octave": 4,
+     "level": 82,
+     "mark": "logo hit"
+    },
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 62
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 50
+    },
+    {
+     "part": "sub_boom",
+     "at": [
+      "1:1"
+     ],
+     "beats": 3,
+     "level": 70
+    }
+   ]
+  }
+ ]
+}

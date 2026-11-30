@@ -1,0 +1,1184 @@
+{
+ "fps": 30,
+ "duration": 65.272,
+ "placeholder": false,
+ "frozenAt": "2026-11-05T16:06:05.820Z",
+ "voice": {
+  "name": "Alistair - Clear, Neutral and Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "modelId": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.2,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  }
+ },
+ "sha256": "d4d0269a9dbb931356160b77500505c67521c152f0f7e2bb73d67a433fe935c1",
+ "beats": {
+  "hook": {
+   "start": 0.15,
+   "end": 4.608
+  },
+  "card": {
+   "start": 4.958,
+   "end": 11.042
+  },
+  "code": {
+   "start": 11.392,
+   "end": 19.426
+  },
+  "pin": {
+   "start": 19.776,
+   "end": 26.696
+  },
+  "network": {
+   "start": 27.046,
+   "end": 32.34
+  },
+  "checks": {
+   "start": 32.69,
+   "end": 39.192
+  },
+  "approved": {
+   "start": 39.541,
+   "end": 42.699
+  },
+  "notes": {
+   "start": 43.049,
+   "end": 51.78
+  },
+  "seconds": {
+   "start": 52.13,
+   "end": 53.941
+  },
+  "tip": {
+   "start": 54.291,
+   "end": 59.864
+  },
+  "signature": {
+   "start": 60.214,
+   "end": 64.672
+  }
+ },
+ "lines": [
+  {
+   "beat": "hook",
+   "text": "That ATM measured the thickness of every note before it gave you a single one.",
+   "script": "That ATM measured the thickness of every note before it gave you a single one.",
+   "clipStart": 0.15,
+   "clipDuration": 4.458,
+   "start": 0.15,
+   "end": 4.608,
+   "spoken": 4.458,
+   "words": [
+    {
+     "w": "That",
+     "start": 0.15,
+     "end": 0.382
+    },
+    {
+     "w": "ATM",
+     "start": 0.452,
+     "end": 0.847
+    },
+    {
+     "w": "measured",
+     "start": 0.928,
+     "end": 1.218
+    },
+    {
+     "w": "the",
+     "start": 1.241,
+     "end": 1.311
+    },
+    {
+     "w": "thickness",
+     "start": 1.381,
+     "end": 1.729
+    },
+    {
+     "w": "of",
+     "start": 1.764,
+     "end": 1.81
+    },
+    {
+     "w": "every",
+     "start": 1.938,
+     "end": 2.275
+    },
+    {
+     "w": "note",
+     "start": 2.333,
+     "end": 2.542
+    },
+    {
+     "w": "before",
+     "start": 2.576,
+     "end": 2.832
+    },
+    {
+     "w": "it",
+     "start": 2.867,
+     "end": 2.925
+    },
+    {
+     "w": "gave",
+     "start": 2.971,
+     "end": 3.169
+    },
+    {
+     "w": "you",
+     "start": 3.215,
+     "end": 3.343
+    },
+    {
+     "w": "a",
+     "start": 3.424,
+     "end": 3.459
+    },
+    {
+     "w": "single",
+     "start": 3.54,
+     "end": 3.888
+    },
+    {
+     "w": "one.",
+     "start": 3.958,
+     "end": 4.608
+    }
+   ]
+  },
+  {
+   "beat": "card",
+   "text": "But let's start at the beginning. You insert your card. That chip isn't just storage. It's a tiny computer.",
+   "script": "But let's start at the beginning. You insert your card. That chip isn't just storage. It's a tiny computer.",
+   "clipStart": 4.958,
+   "clipDuration": 6.084,
+   "start": 4.958,
+   "end": 11.042,
+   "spoken": 6.084,
+   "words": [
+    {
+     "w": "But",
+     "start": 4.958,
+     "end": 5.121
+    },
+    {
+     "w": "let's",
+     "start": 5.155,
+     "end": 5.33
+    },
+    {
+     "w": "start",
+     "start": 5.353,
+     "end": 5.562
+    },
+    {
+     "w": "at",
+     "start": 5.597,
+     "end": 5.643
+    },
+    {
+     "w": "the",
+     "start": 5.666,
+     "end": 5.736
+    },
+    {
+     "w": "beginning.",
+     "start": 5.771,
+     "end": 6.247
+    },
+    {
+     "w": "You",
+     "start": 6.316,
+     "end": 6.444
+    },
+    {
+     "w": "insert",
+     "start": 6.502,
+     "end": 6.874
+    },
+    {
+     "w": "your",
+     "start": 6.92,
+     "end": 7.036
+    },
+    {
+     "w": "card.",
+     "start": 7.094,
+     "end": 7.57
+    },
+    {
+     "w": "That",
+     "start": 7.756,
+     "end": 7.93
+    },
+    {
+     "w": "chip",
+     "start": 7.977,
+     "end": 8.186
+    },
+    {
+     "w": "isn't",
+     "start": 8.267,
+     "end": 8.499
+    },
+    {
+     "w": "just",
+     "start": 8.545,
+     "end": 8.72
+    },
+    {
+     "w": "storage.",
+     "start": 8.766,
+     "end": 9.405
+    },
+    {
+     "w": "It's",
+     "start": 9.532,
+     "end": 9.706
+    },
+    {
+     "w": "a",
+     "start": 9.73,
+     "end": 9.753
+    },
+    {
+     "w": "tiny",
+     "start": 9.811,
+     "end": 10.078
+    },
+    {
+     "w": "computer.",
+     "start": 10.136,
+     "end": 11.042
+    }
+   ]
+  },
+  {
+   "beat": "code",
+   "text": "For every transaction, it creates a one-time code that only your bank can check. Even if someone copies it, that code won't work twice.",
+   "script": "For every transaction, it creates a one-time code that only your bank can check. Even if someone copies it, that code won't work twice.",
+   "clipStart": 11.392,
+   "clipDuration": 8.034,
+   "start": 11.392,
+   "end": 19.426,
+   "spoken": 8.034,
+   "words": [
+    {
+     "w": "For",
+     "start": 11.392,
+     "end": 11.566
+    },
+    {
+     "w": "every",
+     "start": 11.636,
+     "end": 11.833
+    },
+    {
+     "w": "transaction,",
+     "start": 11.88,
+     "end": 12.483
+    },
+    {
+     "w": "it",
+     "start": 12.53,
+     "end": 12.623
+    },
+    {
+     "w": "creates",
+     "start": 12.669,
+     "end": 13.006
+    },
+    {
+     "w": "a",
+     "start": 13.041,
+     "end": 13.075
+    },
+    {
+     "w": "one-time",
+     "start": 13.168,
+     "end": 13.76
+    },
+    {
+     "w": "code",
+     "start": 13.818,
+     "end": 14.144
+    },
+    {
+     "w": "that",
+     "start": 14.167,
+     "end": 14.306
+    },
+    {
+     "w": "only",
+     "start": 14.387,
+     "end": 14.678
+    },
+    {
+     "w": "your",
+     "start": 14.759,
+     "end": 14.933
+    },
+    {
+     "w": "bank",
+     "start": 14.991,
+     "end": 15.188
+    },
+    {
+     "w": "can",
+     "start": 15.235,
+     "end": 15.351
+    },
+    {
+     "w": "check.",
+     "start": 15.397,
+     "end": 15.908
+    },
+    {
+     "w": "Even",
+     "start": 16.245,
+     "end": 16.454
+    },
+    {
+     "w": "if",
+     "start": 16.489,
+     "end": 16.558
+    },
+    {
+     "w": "someone",
+     "start": 16.605,
+     "end": 16.872
+    },
+    {
+     "w": "copies",
+     "start": 16.918,
+     "end": 17.232
+    },
+    {
+     "w": "it,",
+     "start": 17.278,
+     "end": 17.51
+    },
+    {
+     "w": "that",
+     "start": 17.58,
+     "end": 17.743
+    },
+    {
+     "w": "code",
+     "start": 17.801,
+     "end": 18.079
+    },
+    {
+     "w": "won't",
+     "start": 18.126,
+     "end": 18.323
+    },
+    {
+     "w": "work",
+     "start": 18.358,
+     "end": 18.567
+    },
+    {
+     "w": "twice.",
+     "start": 18.613,
+     "end": 19.426
+    }
+   ]
+  },
+  {
+   "beat": "pin",
+   "text": "Then you type your PIN. The keypad encrypts every key press the instant you make it. Not even the ATM can read it.",
+   "script": "Then you type your PIN. The keypad encrypts every key press the instant you make it. Not even the ATM can read it.",
+   "clipStart": 19.776,
+   "clipDuration": 6.92,
+   "start": 19.776,
+   "end": 26.696,
+   "spoken": 6.92,
+   "words": [
+    {
+     "w": "Then",
+     "start": 19.776,
+     "end": 19.985
+    },
+    {
+     "w": "you",
+     "start": 20.02,
+     "end": 20.101
+    },
+    {
+     "w": "type",
+     "start": 20.159,
+     "end": 20.391
+    },
+    {
+     "w": "your",
+     "start": 20.426,
+     "end": 20.542
+    },
+    {
+     "w": "PIN.",
+     "start": 20.612,
+     "end": 21.053
+    },
+    {
+     "w": "The",
+     "start": 21.239,
+     "end": 21.355
+    },
+    {
+     "w": "keypad",
+     "start": 21.401,
+     "end": 21.726
+    },
+    {
+     "w": "encrypts",
+     "start": 21.773,
+     "end": 22.133
+    },
+    {
+     "w": "every",
+     "start": 22.261,
+     "end": 22.562
+    },
+    {
+     "w": "key",
+     "start": 22.609,
+     "end": 22.783
+    },
+    {
+     "w": "press",
+     "start": 22.829,
+     "end": 23.096
+    },
+    {
+     "w": "the",
+     "start": 23.143,
+     "end": 23.213
+    },
+    {
+     "w": "instant",
+     "start": 23.294,
+     "end": 23.642
+    },
+    {
+     "w": "you",
+     "start": 23.677,
+     "end": 23.758
+    },
+    {
+     "w": "make",
+     "start": 23.805,
+     "end": 24.025
+    },
+    {
+     "w": "it.",
+     "start": 24.072,
+     "end": 24.339
+    },
+    {
+     "w": "Not",
+     "start": 24.559,
+     "end": 24.71
+    },
+    {
+     "w": "even",
+     "start": 24.757,
+     "end": 24.919
+    },
+    {
+     "w": "the",
+     "start": 24.954,
+     "end": 25.024
+    },
+    {
+     "w": "ATM",
+     "start": 25.117,
+     "end": 25.685
+    },
+    {
+     "w": "can",
+     "start": 25.755,
+     "end": 25.883
+    },
+    {
+     "w": "read",
+     "start": 25.941,
+     "end": 26.115
+    },
+    {
+     "w": "it.",
+     "start": 26.173,
+     "end": 26.696
+    }
+   ]
+  },
+  {
+   "beat": "network",
+   "text": "Your request travels to the ATM's bank, across a card network, and on to your own bank.",
+   "script": "Your request travels to the ATM's bank, across a card network, and on to your own bank.",
+   "clipStart": 27.046,
+   "clipDuration": 5.294,
+   "start": 27.046,
+   "end": 32.34,
+   "spoken": 5.294,
+   "words": [
+    {
+     "w": "Your",
+     "start": 27.046,
+     "end": 27.29
+    },
+    {
+     "w": "request",
+     "start": 27.336,
+     "end": 27.65
+    },
+    {
+     "w": "travels",
+     "start": 27.685,
+     "end": 28.01
+    },
+    {
+     "w": "to",
+     "start": 28.044,
+     "end": 28.103
+    },
+    {
+     "w": "the",
+     "start": 28.161,
+     "end": 28.23
+    },
+    {
+     "w": "ATM's",
+     "start": 28.311,
+     "end": 28.915
+    },
+    {
+     "w": "bank,",
+     "start": 28.962,
+     "end": 29.345
+    },
+    {
+     "w": "across",
+     "start": 29.403,
+     "end": 29.716
+    },
+    {
+     "w": "a",
+     "start": 29.74,
+     "end": 29.774
+    },
+    {
+     "w": "card",
+     "start": 29.832,
+     "end": 30.111
+    },
+    {
+     "w": "network,",
+     "start": 30.157,
+     "end": 30.703
+    },
+    {
+     "w": "and",
+     "start": 30.784,
+     "end": 30.924
+    },
+    {
+     "w": "on",
+     "start": 30.982,
+     "end": 31.04
+    },
+    {
+     "w": "to",
+     "start": 31.098,
+     "end": 31.144
+    },
+    {
+     "w": "your",
+     "start": 31.214,
+     "end": 31.365
+    },
+    {
+     "w": "own",
+     "start": 31.423,
+     "end": 31.562
+    },
+    {
+     "w": "bank.",
+     "start": 31.62,
+     "end": 32.34
+    }
+   ]
+  },
+  {
+   "beat": "checks",
+   "text": "Your bank checks everything: the code, your PIN, your balance, your daily limit, even whether this looks like fraud.",
+   "script": "Your bank checks everything: the code, your PIN, your balance, your daily limit, even whether this looks like fraud.",
+   "clipStart": 32.69,
+   "clipDuration": 6.502,
+   "start": 32.69,
+   "end": 39.192,
+   "spoken": 6.502,
+   "words": [
+    {
+     "w": "Your",
+     "start": 32.69,
+     "end": 32.911
+    },
+    {
+     "w": "bank",
+     "start": 32.957,
+     "end": 33.178
+    },
+    {
+     "w": "checks",
+     "start": 33.247,
+     "end": 33.561
+    },
+    {
+     "w": "everything:",
+     "start": 33.688,
+     "end": 34.223
+    },
+    {
+     "w": "the",
+     "start": 34.35,
+     "end": 34.443
+    },
+    {
+     "w": "code,",
+     "start": 34.501,
+     "end": 34.896
+    },
+    {
+     "w": "your",
+     "start": 34.977,
+     "end": 35.14
+    },
+    {
+     "w": "PIN,",
+     "start": 35.186,
+     "end": 35.523
+    },
+    {
+     "w": "your",
+     "start": 35.592,
+     "end": 35.743
+    },
+    {
+     "w": "balance,",
+     "start": 35.801,
+     "end": 36.161
+    },
+    {
+     "w": "your",
+     "start": 36.185,
+     "end": 36.312
+    },
+    {
+     "w": "daily",
+     "start": 36.359,
+     "end": 36.614
+    },
+    {
+     "w": "limit,",
+     "start": 36.684,
+     "end": 37.055
+    },
+    {
+     "w": "even",
+     "start": 37.241,
+     "end": 37.45
+    },
+    {
+     "w": "whether",
+     "start": 37.485,
+     "end": 37.694
+    },
+    {
+     "w": "this",
+     "start": 37.74,
+     "end": 37.868
+    },
+    {
+     "w": "looks",
+     "start": 37.926,
+     "end": 38.112
+    },
+    {
+     "w": "like",
+     "start": 38.158,
+     "end": 38.309
+    },
+    {
+     "w": "fraud.",
+     "start": 38.367,
+     "end": 39.192
+    }
+   ]
+  },
+  {
+   "beat": "approved",
+   "text": "Approved. And now the machine does the strangest part.",
+   "script": "Approved. And now the machine does the strangest part.",
+   "clipStart": 39.541,
+   "clipDuration": 3.158,
+   "start": 39.541,
+   "end": 42.699,
+   "spoken": 3.158,
+   "words": [
+    {
+     "w": "Approved.",
+     "start": 39.541,
+     "end": 40.203
+    },
+    {
+     "w": "And",
+     "start": 40.226,
+     "end": 40.354
+    },
+    {
+     "w": "now",
+     "start": 40.423,
+     "end": 40.574
+    },
+    {
+     "w": "the",
+     "start": 40.621,
+     "end": 40.69
+    },
+    {
+     "w": "machine",
+     "start": 40.725,
+     "end": 41.05
+    },
+    {
+     "w": "does",
+     "start": 41.085,
+     "end": 41.224
+    },
+    {
+     "w": "the",
+     "start": 41.259,
+     "end": 41.329
+    },
+    {
+     "w": "strangest",
+     "start": 41.387,
+     "end": 41.909
+    },
+    {
+     "w": "part.",
+     "start": 41.956,
+     "end": 42.699
+    }
+   ]
+  },
+  {
+   "beat": "notes",
+   "text": "It pulls the notes out one at a time and measures each one's thickness. If two are stuck together, the sensor catches it and drops them into a reject bin.",
+   "script": "It pulls the notes out one at a time and measures each one's thickness. If two are stuck together, the sensor catches it and drops them into a reject bin.",
+   "clipStart": 43.049,
+   "clipDuration": 8.731,
+   "start": 43.049,
+   "end": 51.78,
+   "spoken": 8.731,
+   "words": [
+    {
+     "w": "It",
+     "start": 43.049,
+     "end": 43.2
+    },
+    {
+     "w": "pulls",
+     "start": 43.235,
+     "end": 43.479
+    },
+    {
+     "w": "the",
+     "start": 43.513,
+     "end": 43.583
+    },
+    {
+     "w": "notes",
+     "start": 43.629,
+     "end": 43.815
+    },
+    {
+     "w": "out",
+     "start": 43.862,
+     "end": 44.001
+    },
+    {
+     "w": "one",
+     "start": 44.082,
+     "end": 44.222
+    },
+    {
+     "w": "at",
+     "start": 44.245,
+     "end": 44.314
+    },
+    {
+     "w": "a",
+     "start": 44.361,
+     "end": 44.384
+    },
+    {
+     "w": "time",
+     "start": 44.442,
+     "end": 44.756
+    },
+    {
+     "w": "and",
+     "start": 44.79,
+     "end": 44.872
+    },
+    {
+     "w": "measures",
+     "start": 44.93,
+     "end": 45.232
+    },
+    {
+     "w": "each",
+     "start": 45.394,
+     "end": 45.638
+    },
+    {
+     "w": "one's",
+     "start": 45.719,
+     "end": 45.963
+    },
+    {
+     "w": "thickness.",
+     "start": 46.021,
+     "end": 46.729
+    },
+    {
+     "w": "If",
+     "start": 47.066,
+     "end": 47.229
+    },
+    {
+     "w": "two",
+     "start": 47.287,
+     "end": 47.449
+    },
+    {
+     "w": "are",
+     "start": 47.507,
+     "end": 47.577
+    },
+    {
+     "w": "stuck",
+     "start": 47.6,
+     "end": 47.786
+    },
+    {
+     "w": "together,",
+     "start": 47.832,
+     "end": 48.297
+    },
+    {
+     "w": "the",
+     "start": 48.424,
+     "end": 48.529
+    },
+    {
+     "w": "sensor",
+     "start": 48.575,
+     "end": 48.9
+    },
+    {
+     "w": "catches",
+     "start": 48.947,
+     "end": 49.272
+    },
+    {
+     "w": "it",
+     "start": 49.33,
+     "end": 49.469
+    },
+    {
+     "w": "and",
+     "start": 49.597,
+     "end": 49.806
+    },
+    {
+     "w": "drops",
+     "start": 49.876,
+     "end": 50.201
+    },
+    {
+     "w": "them",
+     "start": 50.236,
+     "end": 50.352
+    },
+    {
+     "w": "into",
+     "start": 50.387,
+     "end": 50.526
+    },
+    {
+     "w": "a",
+     "start": 50.607,
+     "end": 50.63
+    },
+    {
+     "w": "reject",
+     "start": 50.7,
+     "end": 51.037
+    },
+    {
+     "w": "bin.",
+     "start": 51.06,
+     "end": 51.78
+    }
+   ]
+  },
+  {
+   "beat": "seconds",
+   "text": "All of that, in a few seconds.",
+   "script": "All of that, in a few seconds.",
+   "clipStart": 52.13,
+   "clipDuration": 1.811,
+   "start": 52.13,
+   "end": 53.941,
+   "spoken": 1.811,
+   "words": [
+    {
+     "w": "All",
+     "start": 52.13,
+     "end": 52.316
+    },
+    {
+     "w": "of",
+     "start": 52.374,
+     "end": 52.42
+    },
+    {
+     "w": "that,",
+     "start": 52.443,
+     "end": 52.641
+    },
+    {
+     "w": "in",
+     "start": 52.664,
+     "end": 52.745
+    },
+    {
+     "w": "a",
+     "start": 52.78,
+     "end": 52.803
+    },
+    {
+     "w": "few",
+     "start": 52.861,
+     "end": 53.036
+    },
+    {
+     "w": "seconds.",
+     "start": 53.094,
+     "end": 53.941
+    }
+   ]
+  },
+  {
+   "beat": "tip",
+   "text": "One tip: always cover the keypad. A card skimmer can copy your card, but it still needs your PIN.",
+   "script": "One tip: always cover the keypad. A card skimmer can copy your card, but it still needs your PIN.",
+   "clipStart": 54.291,
+   "clipDuration": 5.573,
+   "start": 54.291,
+   "end": 59.864,
+   "spoken": 5.573,
+   "words": [
+    {
+     "w": "One",
+     "start": 54.291,
+     "end": 54.465
+    },
+    {
+     "w": "tip:",
+     "start": 54.488,
+     "end": 54.767
+    },
+    {
+     "w": "always",
+     "start": 54.837,
+     "end": 55.197
+    },
+    {
+     "w": "cover",
+     "start": 55.243,
+     "end": 55.452
+    },
+    {
+     "w": "the",
+     "start": 55.487,
+     "end": 55.556
+    },
+    {
+     "w": "keypad.",
+     "start": 55.591,
+     "end": 56.183
+    },
+    {
+     "w": "A",
+     "start": 56.404,
+     "end": 56.497
+    },
+    {
+     "w": "card",
+     "start": 56.567,
+     "end": 56.81
+    },
+    {
+     "w": "skimmer",
+     "start": 56.834,
+     "end": 57.089
+    },
+    {
+     "w": "can",
+     "start": 57.124,
+     "end": 57.228
+    },
+    {
+     "w": "copy",
+     "start": 57.286,
+     "end": 57.519
+    },
+    {
+     "w": "your",
+     "start": 57.565,
+     "end": 57.681
+    },
+    {
+     "w": "card,",
+     "start": 57.728,
+     "end": 58.087
+    },
+    {
+     "w": "but",
+     "start": 58.111,
+     "end": 58.215
+    },
+    {
+     "w": "it",
+     "start": 58.25,
+     "end": 58.308
+    },
+    {
+     "w": "still",
+     "start": 58.354,
+     "end": 58.622
+    },
+    {
+     "w": "needs",
+     "start": 58.691,
+     "end": 58.9
+    },
+    {
+     "w": "your",
+     "start": 58.935,
+     "end": 59.074
+    },
+    {
+     "w": "PIN.",
+     "start": 59.132,
+     "end": 59.864
+    }
+   ]
+  },
+  {
+   "beat": "signature",
+   "text": "This is Hidden Tech. Follow for the tech you use every day but never see.",
+   "script": "This is Hidden Tech. Follow for the tech you use every day but never see.",
+   "clipStart": 60.214,
+   "clipDuration": 4.458,
+   "start": 60.214,
+   "end": 64.672,
+   "spoken": 4.458,
+   "words": [
+    {
+     "w": "This",
+     "start": 60.214,
+     "end": 60.423
+    },
+    {
+     "w": "is",
+     "start": 60.481,
+     "end": 60.551
+    },
+    {
+     "w": "Hidden",
+     "start": 60.597,
+     "end": 60.829
+    },
+    {
+     "w": "Tech.",
+     "start": 60.887,
+     "end": 61.329
+    },
+    {
+     "w": "Follow",
+     "start": 61.514,
+     "end": 61.793
+    },
+    {
+     "w": "for",
+     "start": 61.839,
+     "end": 61.921
+    },
+    {
+     "w": "the",
+     "start": 61.955,
+     "end": 62.025
+    },
+    {
+     "w": "tech",
+     "start": 62.06,
+     "end": 62.246
+    },
+    {
+     "w": "you",
+     "start": 62.304,
+     "end": 62.385
+    },
+    {
+     "w": "use",
+     "start": 62.455,
+     "end": 62.64
+    },
+    {
+     "w": "every",
+     "start": 62.722,
+     "end": 63.024
+    },
+    {
+     "w": "day",
+     "start": 63.082,
+     "end": 63.384
+    },
+    {
+     "w": "but",
+     "start": 63.546,
+     "end": 63.709
+    },
+    {
+     "w": "never",
+     "start": 63.755,
+     "end": 63.952
+    },
+    {
+     "w": "see.",
+     "start": 64.01,
+     "end": 64.672
+    }
+   ]
+  }
+ ]
+}

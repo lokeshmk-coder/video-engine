@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx remotion *)",
+      "WebSearch",
+      "WebFetch(domain:commons.wikimedia.org)",
+      "WebFetch(domain:www.pexels.com)",
+      "Bash(npx playwright *)",
+      "WebFetch(domain:www.solarsystemscope.com)",
+      "WebFetch(domain:www.usgs.gov)",
+      "WebFetch(domain:earthobservatory.nasa.gov)",
+      "WebFetch(domain:science.nasa.gov)",
+      "WebFetch(domain:web.archive.org)",
+      "WebFetch(domain:phil.cdc.gov)",
+      "WebFetch(domain:wwwn.cdc.gov)",
+      "WebFetch(domain:pixabay.com)",
+      "WebFetch(domain:www.flickr.com)"
+    ]
+  }
+}

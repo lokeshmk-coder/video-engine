@@ -1,0 +1,78 @@
+{
+ "reel": "discover-002-why-do-we-dream",
+ "status": "final",
+ "approved": "2026-11-20 (editor: Phase A approved; Draft 02 = Draft 01 with changes A and D only)",
+ "draft": "offpage/episodes/discover/002-why-do-we-dream/script.draft02.txt",
+ "draftSha256": "980dce1e821e27e07ddfb3e565c047c340903f54bafc8cad68db5ef2af8a16ba",
+ "pre": 0.3,
+ "tail": 0.4,
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "hook",
+   "pauseAfter": 0.5,
+   "text": "Your brain creates entire worlds while you're asleep."
+  },
+  {
+   "key": "L2",
+   "scene": "hook",
+   "pauseAfter": 0.7,
+   "text": "You can fly, revisit old memories, or find yourself somewhere that doesn't exist."
+  },
+  {
+   "key": "L3",
+   "scene": "hook",
+   "pauseAfter": 0.8,
+   "text": "But why does it happen?"
+  },
+  {
+   "key": "L4",
+   "scene": "rem",
+   "pauseAfter": 0.7,
+   "text": "Dreams are most vivid during REM sleep, when the brain becomes surprisingly active. Regions involved in vision and emotion are engaged, while some areas responsible for deliberate decision-making become less active."
+  },
+  {
+   "key": "L5",
+   "scene": "nrem",
+   "pauseAfter": 0.7,
+   "text": "But here's something many people don't know: dreams can also happen during non-REM sleep."
+  },
+  {
+   "key": "L6",
+   "scene": "links",
+   "pauseAfter": 0.8,
+   "text": "Scientists have found links between dreaming, memory and emotional processing. One possibility is that dreams reflect how the brain works with experiences and emotions."
+  },
+  {
+   "key": "L7",
+   "scene": "mystery",
+   "pauseAfter": 0.5,
+   "text": "But that doesn't mean we've solved the mystery."
+  },
+  {
+   "key": "L8",
+   "scene": "mystery",
+   "pauseAfter": 0.8,
+   "text": "There is still no universally accepted explanation for why we dream."
+  },
+  {
+   "key": "L9",
+   "scene": "close",
+   "pauseAfter": 0.7,
+   "text": "We understand more about the sleeping brain than ever before."
+  },
+  {
+   "key": "L10",
+   "scene": "close",
+   "pauseAfter": 0.6,
+   "text": "But the reason it creates these worlds?"
+  },
+  {
+   "key": "L11",
+   "scene": "close",
+   "pauseAfter": 0,
+   "text": "That's still a mystery."
+  }
+ ],
+ "facts": "Claim-by-claim sources: offpage/episodes/discover/002-why-do-we-dream/research.md"
+}

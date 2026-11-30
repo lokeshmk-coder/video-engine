@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Goosebumps 2D — motion graphics rig</title>
+<style>
+  @font-face { font-family: 'JetBrains Mono'; src: url('assets/fonts/JetBrainsMono-Regular.ttf') format('truetype'); font-weight: 400; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('assets/fonts/JetBrainsMono-Bold.ttf') format('truetype'); font-weight: 700; }
+  @font-face { font-family: 'Anton'; src: url('assets/fonts/Anton-Regular.ttf') format('truetype'); font-weight: 400; }
+
+  :root {
+    --ink: #07080a;
+    --skin-light: #f2c9a5;
+    --skin-mid: #d99a73;
+    --skin-deep: #9c5a3c;
+    --muscle: #e0525e;
+    --nerve: #ffd23f;
+    --stem: #39ff88;
+    --paper: #efe6d2;
+    --muted: #8a8f98;
+  }
+
+  html, body { margin: 0; padding: 0; background: var(--ink); overflow: hidden; }
+  * { box-sizing: border-box; }
+  #stage { position: absolute; top: 0; left: 0; transform-origin: top left; overflow: hidden; background: var(--ink); }
+  #world-wrap { position: absolute; inset: 0; overflow: hidden; }
+  /* #world itself is GSAP-transformed (x/y/scale) — transformOrigin is set
+     in JS to '0px 0px' so the cameraAt() screen-space algebra in
+     js/effects.js holds (see its comment). */
+  /* #overlays (the data card) sits BELOW #ui/captions, not above — CP-A
+     caught the data card's now-opaque background hiding the data_1/
+     data_2 captions entirely when this was 60 (above captions' 50).
+     Nothing in the data card's own content overlaps the caption band by
+     design (see scene.js), so this ordering costs nothing. */
+  #ui { position: absolute; inset: 0; z-index: 50; pointer-events: none; }
+  #overlays { position: absolute; inset: 0; z-index: 40; pointer-events: none; }
+
+  /* Beats/cards hide via OPACITY ONLY, never `visibility` — see
+     deep-blue-2d/index.html's comment for the exact bug this avoids (a
+     descendant's own visibility:visible escaping a hidden ancestor). */
+  .card { position: absolute; inset: 0; opacity: 0; }
+
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .anton { font-family: 'Anton', sans-serif; letter-spacing: 1px; }
+
+  .stamp {
+    position: absolute; opacity: 0;
+    font-family: 'Anton', sans-serif;
+    color: var(--paper);
+    text-align: center;
+    text-shadow: 0 0 22px rgba(224,82,94,0.65), 0 4px 0 rgba(0,0,0,0.4);
+    -webkit-text-stroke: 1.5px rgba(0,0,0,0.5);
+  }
+
+  .label-pill {
+    position: absolute; opacity: 0;
+    font-family: 'JetBrains Mono', monospace; font-weight: 700;
+    letter-spacing: 1.5px; white-space: pre;
+  }
+
+  #grain-canvas { position: absolute; inset: 0; z-index: 90; mix-blend-mode: overlay; pointer-events: none; }
+  #vignette { position: absolute; inset: 0; z-index: 91; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.5) 100%); }
+
+  #hint { position: fixed; left: 12px; bottom: 10px; z-index: 200; font: 12px/1.4 Arial, sans-serif; color: #7788aa; pointer-events: none; }
+  body.render #hint { display: none; }
+</style>
+</head>
+<body>
+  <div id="stage">
+    <div id="world-wrap"><svg id="world" xmlns="http://www.w3.org/2000/svg"></svg></div>
+    <div id="ui"></div>
+    <div id="overlays"></div>
+    <canvas id="grain-canvas"></canvas>
+    <div id="vignette"></div>
+  </div>
+  <div id="hint">goosebumps-2d preview — loops in real time. &nbsp;?mode=render</div>
+
+  <!-- gsap (reused from the project's node_modules, global `gsap`) -->
+  <script src="../node_modules/gsap/dist/gsap.min.js"></script>
+
+  <!-- reused UNCHANGED from the shared rig (per the brief: captions module
+       reused as-is; prng.js is the seeded-noise base every deterministic
+       effect here needs). Neither touches THREE. rig/rig.js and every
+       other shared file are left untouched by this video. -->
+  <script src="../rig/prng.js"></script>
+  <script src="../rig/captions.js"></script>
+
+  <!-- this video's own, small, non-shared modules (copied from
+       deep-blue-2d/js/effects.js per the brief, not imported across
+       folders) -->
+  <script src="js/effects.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/scene.js"></script>
+</body>
+</html>

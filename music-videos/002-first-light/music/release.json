@@ -1,0 +1,15 @@
+{
+  "release": { "number": 2, "id": "002-first-light", "title": "First Light", "date": "2026-10-02" },
+  "source": "%USERPROFILE%/musical/output/first_light/v2-trim/first-light.wav",
+  "sha256": "6cd38b3c6691d620ea2736743e9145891c8656ae3db42636204b65a208286497",
+  "bytes": 31672418,
+  "format": { "sample_rate": 48000, "subtype": "PCM_24", "channels": 2, "seconds": 109.974 },
+  "engine_version": "2.0.dev4",
+  "preset": "first_light",
+  "seed": 1,
+  "key": "D minor",
+  "tempo_bpm": 72,
+  "time_signature": "4/4",
+  "loudness": { "integrated_lufs": -16.0, "true_peak_dbtp": -1.28 },
+  "notes": "metadata from first-light.wav.metadata.json + analysis.json (copied alongside)"
+}

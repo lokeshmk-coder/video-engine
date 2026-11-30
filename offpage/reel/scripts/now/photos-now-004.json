@@ -1,0 +1,18 @@
+{
+ "note": "OFFPAGE NOW 004 photo plates. Pexels photos (Pexels License: free to use, no attribution required; https://www.pexels.com/license/). Downloaded at 2000 px wide by scripts/now/fetch-photos.mjs. Each was inspected for logos, legible text, readable screens and identifiable people on 2026-11-27.",
+ "dir": "assets/imagery/now-004",
+ "photos": [
+  { "key": "corridor", "pexels": 5203849, "photographer": "Brett Sayles", "subject": "Data-centre aisle between server racks", "use": "Scene 01 hook" },
+  { "key": "racks", "pexels": 5087172, "photographer": "Brett Sayles", "subject": "Fibre patch cables in a server rack", "use": "Scene 02 servers" },
+  { "key": "chip", "pexels": 38373015, "photographer": "Marta Branco", "subject": "Processor socket contacts, macro", "use": "Scene 02 chips" },
+  { "key": "board", "pexels": 4432037, "photographer": "Ali Arapoğlu", "subject": "Circuit board components, macro", "use": "Scene 02 chips (second plate)" },
+  { "key": "substation", "pexels": 33041841, "photographer": "Alex Quezada", "subject": "Electrical substation gantries", "use": "Scene 02 electricity" },
+  { "key": "pylon", "pexels": 18739739, "photographer": "Namfon Sasimaporn", "subject": "Transmission tower under a stormy sky", "use": "Scene 02 electricity (second plate)" },
+  { "key": "cranes", "pexels": 30278773, "photographer": "Enes Beydilli", "subject": "Tower cranes in silhouette at dusk", "use": "Scene 03 construction" },
+  { "key": "blueprint", "pexels": 5584052, "photographer": "Thirdman", "subject": "Hands over architectural plans", "use": "Scene 03 blueprints" },
+  { "key": "bundles", "pexels": 8371710, "photographer": "cottonbro studio", "subject": "Bundled documents tied with string", "use": "Scene 03 financial documents" },
+  { "key": "towers", "pexels": 12810099, "photographer": "Louis", "subject": "Office towers seen from street level", "use": "Scene 07 markets / investors" },
+  { "key": "corridor2", "pexels": 5408005, "photographer": "Brett Sayles", "subject": "Data-centre aisle, second view", "use": "Scene 08 risk (data centre side)" },
+  { "key": "papers", "pexels": 17869840, "photographer": "Elif", "subject": "Stacked old papers in shadow", "use": "Scene 08 risk (fragmented documents)" }
+ ]
+}

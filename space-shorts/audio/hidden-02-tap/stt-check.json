@@ -1,0 +1,102 @@
+[
+ {
+  "beat": "hook",
+  "take": 1,
+  "stt": "You just paid for a coffee by waving a piece of plastic. No battery, no plug. So where did the power come from?",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "field",
+  "take": 1,
+  "stt": "It came from the card machine. The moment your card gets close, the machine starts sending out an invisible magnetic field",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "coil",
+  "take": 1,
+  "stt": "Hidden inside your card is a coil of wire wrapped around the edges. When it enters that field, the coil turns it into just enough electricity to wake up a tiny chip",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "close",
+  "take": 1,
+  "stt": "That's why you have to get so close. Pull your card back a few centimeters, and the chip simply runs out of power",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "talk",
+  "take": 1,
+  "stt": "Once it's awake, the chip and the machine have a quick conversation, and the chip does something clever. It signs this one payment with a code that will never work again",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "replay",
+  "take": 1,
+  "stt": "So even if someone recorded that conversation, they couldn't replay it",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "phone",
+  "take": 1,
+  "stt": "Pay with your phone and it goes one step further. Your real card number never even leaves the phone. It sends a stand-in number instead",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "bank",
+  "take": 1,
+  "stt": "That code races to your bank, your bank says yes, and the machine beeps",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "seconds",
+  "take": 1,
+  "stt": "All of that before you've even put your card away",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "signature",
+  "take": 1,
+  "stt": "This is Hidden Tech. Follow for the tech you use every day but never see",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ }
+]

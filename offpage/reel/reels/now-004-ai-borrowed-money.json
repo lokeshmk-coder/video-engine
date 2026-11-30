@@ -1,0 +1,623 @@
+{
+ "id": "now-004-ai-borrowed-money",
+ "category": "now",
+ "format": "9x16",
+ "fps": 30,
+ "mode": "explainer",
+ "sceneSet": "n4.",
+ "status": "preview",
+ "title": "The AI boom is being built on borrowed money",
+ "masthead": {
+  "badge": "OFFPAGE NOW",
+  "issue": "004 · AI & FINANCE"
+ },
+ "narration": {
+  "script": "narration/now-004-ai-borrowed-money.script.json",
+  "voices": "narration/voices.json",
+  "draft": "offpage/episodes/now/004-ai-boom-borrowed-money/script.txt"
+ },
+ "audio": {
+  "voice": "alistair",
+  "palette": "pulse",
+  "buildAt": "reveal",
+  "musicUnderNarration": false,
+  "sfx": "sfx/now-004-ai-borrowed-money.sfx.json"
+ },
+ "portraits": [
+  {
+   "key": "corridor",
+   "country": "",
+   "name": "Data-centre aisle between server racks",
+   "source": "assets/imagery/now-004/corridor-pexels-5203849.jpg",
+   "sha256": "d3e85da5f95af51a1fcfafeafe85b4537191f8fc9a54083e116a169b8d019464",
+   "crop": [
+    0,
+    0,
+    2000,
+    3006
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1.15
+   },
+   "width": 1400,
+   "canvasWidth": 1120,
+   "halftone": 4
+  },
+  {
+   "key": "racks",
+   "country": "",
+   "name": "Fibre patch cables in a server rack",
+   "source": "assets/imagery/now-004/racks-pexels-5087172.jpg",
+   "sha256": "6935cb2eb494eb8d05d01e570921ebcbc43bb0aaf1a393085f7d07e66a19a804",
+   "crop": [
+    0,
+    0,
+    2000,
+    2200
+   ],
+   "tone": {
+    "contrast": 1.25,
+    "gamma": 1.05
+   },
+   "width": 1250,
+   "canvasWidth": 1000,
+   "halftone": 4
+  },
+  {
+   "key": "chip",
+   "country": "",
+   "name": "Processor socket contacts, macro",
+   "source": "assets/imagery/now-004/chip-pexels-38373015.jpg",
+   "sha256": "680ca239d08120fe11b3ca0f31cfbfaa515c9f08af4fa9de1dea43eb3c0ffd0e",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1
+   },
+   "width": 1250,
+   "canvasWidth": 1000,
+   "halftone": 4
+  },
+  {
+   "key": "board",
+   "country": "",
+   "name": "Circuit board components, macro",
+   "source": "assets/imagery/now-004/board-pexels-4432037.jpg",
+   "sha256": "7faa9ee793d01ea6fd1e8407438974c9edc6c2f568cc81696b1d58d99c400a88",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1
+   },
+   "width": 1000,
+   "canvasWidth": 480,
+   "halftone": 4
+  },
+  {
+   "key": "substation",
+   "country": "",
+   "name": "Electrical substation gantries",
+   "source": "assets/imagery/now-004/substation-pexels-33041841.jpg",
+   "sha256": "123c4fe9ca40cabcc98de1a72fb78b72fad7f68084d8a0dae9ab8ed0298afbb8",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.35,
+    "gamma": 1.2
+   },
+   "width": 1000,
+   "canvasWidth": 620,
+   "halftone": 4
+  },
+  {
+   "key": "pylon",
+   "country": "",
+   "name": "Transmission tower under a stormy sky",
+   "source": "assets/imagery/now-004/pylon-pexels-18739739.jpg",
+   "sha256": "cb76dae9ce2c562165c42dd13ba3cf0c5fef51f56398a7d8d8907699684dd791",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1.1
+   },
+   "width": 1000,
+   "canvasWidth": 400,
+   "halftone": 4
+  },
+  {
+   "key": "cranes",
+   "country": "",
+   "name": "Tower cranes in silhouette at dusk",
+   "source": "assets/imagery/now-004/cranes-pexels-30278773.jpg",
+   "sha256": "3f395210b9961640125886c208d179f5a26e0910b0920ae3dd36471ea92b12b8",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1.1
+   },
+   "width": 1000,
+   "canvasWidth": 600,
+   "halftone": 4
+  },
+  {
+   "key": "blueprint",
+   "country": "",
+   "name": "Hands over architectural plans",
+   "source": "assets/imagery/now-004/blueprint-pexels-5584052.jpg",
+   "sha256": "0df7b685783425aa8e29b93cf1b4f7d258fa12e2e303ce302983a404f3cf3b34",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.15,
+    "gamma": 1.25
+   },
+   "width": 1000,
+   "canvasWidth": 580,
+   "halftone": 4
+  },
+  {
+   "key": "bundles",
+   "country": "",
+   "name": "Bundled documents tied with string",
+   "source": "assets/imagery/now-004/bundles-pexels-8371710.jpg",
+   "sha256": "239646863f141eafbbe2dbb1723a1bb990704a5cd4321c9562851a69cd1bb0d3",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.25,
+    "gamma": 1.1
+   },
+   "width": 1000,
+   "canvasWidth": 560,
+   "halftone": 4
+  },
+  {
+   "key": "towers",
+   "country": "",
+   "name": "Office towers seen from street level",
+   "source": "assets/imagery/now-004/towers-pexels-12810099.jpg",
+   "sha256": "1bbe8361f91772bed5a652477100e2ef72d5064c1f7760f211c0b43b57528306",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1.1
+   },
+   "width": 1000,
+   "canvasWidth": 500,
+   "halftone": 4
+  },
+  {
+   "key": "corridor2",
+   "country": "",
+   "name": "Data-centre aisle, second view",
+   "source": "assets/imagery/now-004/corridor2-pexels-5408005.jpg",
+   "sha256": "89724a27229d72c350dcd6cb5e2a8adaae259c860dbe830833bc6085ad1eaba3",
+   "crop": [
+    0,
+    0,
+    2000,
+    3006
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1.25
+   },
+   "width": 1400,
+   "canvasWidth": 1120,
+   "halftone": 4
+  },
+  {
+   "key": "papers",
+   "country": "",
+   "name": "Stacked old papers in shadow",
+   "source": "assets/imagery/now-004/papers-pexels-17869840.jpg",
+   "sha256": "199e7eb7b88b90bae0c320606fda7e40c9a71e8ab88ef76d2784525c018ae010",
+   "crop": [
+    0,
+    0,
+    2000,
+    3000
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 0.9
+   },
+   "width": 1400,
+   "canvasWidth": 1120,
+   "halftone": 4
+  }
+ ],
+ "photoNote": "PHOTOS: PEXELS · ILLUSTRATIVE",
+ "source": "SOURCE: BANK OF ENGLAND FSR, 26 NOV 2026",
+ "scenes": {
+  "hook": {
+   "lines": [
+    "THE AI",
+    "BOOM"
+   ],
+   "highlight": "BOOM",
+   "titleCue": [
+    "L1",
+    "AI"
+   ],
+   "highlightCue": [
+    "L1",
+    "revolution"
+   ],
+   "strap": "IT'S COSTING MORE THAN YOU THINK.",
+   "strapCue": [
+    "L1",
+    "costing"
+   ]
+  },
+  "infra": {
+   "kicker": "BEHIND THE ALGORITHM",
+   "head": "The physical machine",
+   "dataCue": [
+    "L3",
+    "Data"
+   ],
+   "chipsCue": [
+    "L3",
+    "Advanced"
+   ],
+   "powerCue": [
+    "L3",
+    "And"
+   ],
+   "tags": [
+    "DATA CENTRES.",
+    "CHIPS.",
+    "ELECTRICITY."
+   ],
+   "tagCues": [
+    [
+     "L3",
+     "centres."
+    ],
+    [
+     "L3",
+     "chips."
+    ],
+    [
+     "L3",
+     "electricity."
+    ]
+   ],
+   "serversCue": [
+    "L3",
+    "Thousands"
+   ],
+   "servers": "THOUSANDS OF SERVERS"
+  },
+  "invest": {
+   "kicker": "THE INVESTMENT RACE",
+   "head": "Billions in infrastructure",
+   "blueprintCue": [
+    "L4",
+    "building"
+   ],
+   "docsCue": [
+    "L4",
+    "money."
+   ],
+   "bandCue": [
+    "L4",
+    "extraordinary"
+   ],
+   "band": [
+    "BILLIONS IN",
+    "INFRASTRUCTURE"
+   ],
+   "teaseCue": [
+    "L5",
+    "interesting."
+   ],
+   "tease": [
+    "BANK OF ENGLAND",
+    "FINANCIAL STABILITY REPORT · NOV 2026"
+   ]
+  },
+  "reveal": {
+   "kicker": "THE BORROWING",
+   "sourceChip": "BANK OF ENGLAND | NOVEMBER 2026",
+   "sourceCue": [
+    "L6",
+    "Bank"
+   ],
+   "hyperCue": [
+    "L6",
+    "hyperscalers"
+   ],
+   "hyper": "HYPERSCALERS = MAJOR TECH COMPANIES",
+   "moreCue": [
+    "L6",
+    "more"
+   ],
+   "more": "MORE THAN",
+   "numberCue": [
+    "L6",
+    "305"
+   ],
+   "figure": 305,
+   "prefix": "$",
+   "unit": "BILLION",
+   "labelCue": [
+    "L6",
+    "bonds"
+   ],
+   "label": [
+    "HYPERSCALER",
+    "BOND ISSUANCE"
+   ],
+   "yearCue": [
+    "L6",
+    "2026"
+   ],
+   "year": "EXPECTED IN 2026"
+  },
+  "share": {
+   "kicker": "IN CONTEXT",
+   "head": "A share of the bond market",
+   "pctCue": [
+    "L7",
+    "8%"
+   ],
+   "pct": "8%",
+   "pctLabel": [
+    "OF GLOBAL INVESTMENT-GRADE",
+    "BOND ISSUANCE"
+   ],
+   "labelCue": [
+    "L7",
+    "investment-grade"
+   ],
+   "legend": [
+    [
+     "HYPERSCALERS"
+    ],
+    [
+     "ALL OTHER",
+     "ISSUERS"
+    ]
+   ],
+   "key": "1 SQUARE = 1% OF GLOBAL INVESTMENT-GRADE BOND ISSUANCE",
+   "note": "INVESTMENT-GRADE BONDS ONLY · NOT ALL DEBT"
+  },
+  "ecosystem": {
+   "kicker": "BEYOND THE HYPERSCALERS",
+   "head": "The wider ecosystem",
+   "riseCue": [
+    "L8",
+    "rises"
+   ],
+   "wideCue": [
+    "L8",
+    "wider"
+   ],
+   "bars": [
+    "HYPERSCALERS",
+    "+ WIDER AI-RELATED ISSUERS"
+   ],
+   "hyperPct": "≈ 8%",
+   "headline": [
+    "THE SHARE RISES",
+    "CONSIDERABLY"
+   ],
+   "headlineCue": [
+    "L8",
+    "considerably"
+   ],
+   "note": "THE REPORT GIVES NO FIGURE FOR THE WIDER SHARE"
+  },
+  "bet": {
+   "question": [
+    "Why does this",
+    "matter?"
+   ],
+   "questionHighlight": "matter?",
+   "hlCue": [
+    "L9",
+    "matter?"
+   ],
+   "investorsCue": [
+    "L10",
+    "investors"
+   ],
+   "todayCue": [
+    "L10",
+    "spending"
+   ],
+   "today": [
+    "TODAY:",
+    "AI SPENDING"
+   ],
+   "tomorrowCue": [
+    "L10",
+    "profits"
+   ],
+   "tomorrow": [
+    "TOMORROW:",
+    "PROFITS?"
+   ],
+   "title": [
+    "THE BET:",
+    "FUTURE",
+    "PROFITS"
+   ],
+   "titleCue": [
+    "L10",
+    "betting"
+   ],
+   "investors": "INVESTORS"
+  },
+  "risk": {
+   "lines": [
+    "WHAT IF",
+    "THE RETURNS",
+    "FALL SHORT?"
+   ],
+   "highlight": "FALL SHORT?",
+   "linesCue": [
+    "L11",
+    "what"
+   ],
+   "highlightCue": [
+    "L11",
+    "fall"
+   ],
+   "fractureCue": [
+    "L11",
+    "returns"
+   ]
+  },
+  "impact": {
+   "kicker": "THE RIPPLE EFFECT",
+   "head": "Beyond Silicon Valley",
+   "mapCue": [
+    "L12",
+    "technology"
+   ],
+   "worldCue": [
+    "L12",
+    "world."
+   ],
+   "svCue": [
+    "L13",
+    "financial"
+   ],
+   "rippleCue": [
+    "L13",
+    "reach"
+   ],
+   "sv": "SILICON VALLEY",
+   "headline": [
+    "THE IMPACT COULD",
+    "GO BEYOND TECH"
+   ],
+   "headlineCue": [
+    "L13",
+    "consequences"
+   ],
+   "note": "ILLUSTRATIVE NETWORK · NOT A MAP OF EXPOSURES",
+   "svLabelCue": [
+    "L13",
+    "Silicon"
+   ]
+  },
+  "close": {
+   "lines": [
+    "THE AI REVOLUTION",
+    "IS A FINANCIAL STORY."
+   ],
+   "highlight": "FINANCIAL STORY.",
+   "lineCues": [
+    [
+     "L14",
+     "The"
+    ],
+    [
+     "L14",
+     "It's"
+    ]
+   ],
+   "highlightCue": [
+    "L14",
+    "financial"
+   ],
+   "markCue": [
+    "L15",
+    "OFFPAGE."
+   ],
+   "tagline": "BEYOND THE OBVIOUS.",
+   "taglineCue": [
+    "L15",
+    "Beyond"
+   ]
+  }
+ },
+ "qaKeys": [
+  [
+   "hook",
+   "L1",
+   0.6
+  ],
+  [
+   "reveal",
+   "L6",
+   8.5
+  ],
+  [
+   "share",
+   "L7",
+   2.5
+  ],
+  [
+   "risk",
+   "L11",
+   2
+  ]
+ ],
+ "camera": {
+  "startScale": 1
+ },
+ "subtitles": {
+  "maxChars": 30,
+  "maxWords": 6,
+  "minSeconds": 0.8,
+  "px": 44,
+  "keepTogether": [
+   "Bank of England",
+   "305 billion dollars",
+   "Silicon Valley",
+   "AI-related issuer ecosystem",
+   "financial story",
+   "technology story",
+   "Beyond the Obvious.",
+   "According to the"
+  ],
+  "highlight": [
+   "305 billion dollars",
+   "8%",
+   "financial story"
+  ]
+ }
+}

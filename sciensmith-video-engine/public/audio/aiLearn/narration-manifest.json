@@ -1,0 +1,75 @@
+{
+  "video": "aiLearn",
+  "fps": 30,
+  "generatedAt": "2026-08-29T18:18:49.780Z",
+  "voiceId": "Rsz5u2Huh1hPlPr0oxRQ",
+  "modelId": "eleven_multilingual_v2",
+  "totalSeconds": 82.18122448979592,
+  "totalFrames": 2464,
+  "scenes": [
+    {
+      "id": "intro",
+      "characters": 112,
+      "durationSeconds": 6.112653061224489,
+      "durationFrames": 183,
+      "audioPath": "public/audio/aiLearn/intro-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "humanAnalogy",
+      "characters": 157,
+      "durationSeconds": 9.639183673469388,
+      "durationFrames": 289,
+      "audioPath": "public/audio/aiLearn/humanAnalogy-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "dataAsExamples",
+      "characters": 202,
+      "durationSeconds": 11.702857142857143,
+      "durationFrames": 351,
+      "audioPath": "public/audio/aiLearn/dataAsExamples-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "guessAndCheck",
+      "characters": 114,
+      "durationSeconds": 6.582857142857143,
+      "durationFrames": 197,
+      "audioPath": "public/audio/aiLearn/guessAndCheck-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "adjustLoop",
+      "characters": 138,
+      "durationSeconds": 9.37795918367347,
+      "durationFrames": 281,
+      "audioPath": "public/audio/aiLearn/adjustLoop-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "feedbackIsTheEngine",
+      "characters": 194,
+      "durationSeconds": 14.811428571428571,
+      "durationFrames": 444,
+      "audioPath": "public/audio/aiLearn/feedbackIsTheEngine-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "whyItMatters",
+      "characters": 280,
+      "durationSeconds": 20.662857142857142,
+      "durationFrames": 620,
+      "audioPath": "public/audio/aiLearn/whyItMatters-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "outro",
+      "characters": 66,
+      "durationSeconds": 3.2914285714285714,
+      "durationFrames": 99,
+      "audioPath": "public/audio/aiLearn/outro-narration.mp3",
+      "error": null
+    }
+  ]
+}

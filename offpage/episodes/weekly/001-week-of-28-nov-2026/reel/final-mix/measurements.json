@@ -1,0 +1,194 @@
+{
+ "preview": "concept A r2 (refined preview, not final)",
+ "durationS": 128,
+ "frozenNarrationSha256": "b7e5e7694e2b537b610c1880866de1b397b9c18e8420467e4028a02127c46f12",
+ "renders": {
+  "full": "8ff0a096466ad792198aad77eff061f76ab7d9f3143bb0077e93ad1c5cd30a64",
+  "bed": "86c0ef9ad2ecc7b28c54284501824c78ffad957bee47a2ad91ef43820ecc66bf",
+  "lead": "8b68dba211ba4377e15dd816f804d140518177640c6bd54954a5543199be9d63"
+ },
+ "settings": {
+  "bedUnderVoiceDuringSpeechDb": 20.0,
+  "duckDb": 4.0,
+  "speechBandCutDb": 4.0,
+  "signatureDuckDb": 1.5,
+  "signatureSpeechBandCutDb": 2.0,
+  "transitionFade": {
+   "fromS": 0.3,
+   "toS": 0.55,
+   "guardBeforeNextWordS": 0.05
+  },
+  "endFadeS": 0.4,
+  "leadRelativeToBed": 0.2544,
+  "leadCalibration": "energy over event windows",
+  "signatureOverBedDb": 0.0,
+  "signatureLiftAppliedDb": {
+   "opening": 7.3,
+   "closing": 8.8
+  },
+  "sectionMinimumVoiceOverMusicDb": 18.5,
+  "sectionTrimDb": {
+   "open": 0.76
+  },
+  "bedStaticGainDb": -25.78,
+  "voiceProcessing": "none except the master gain and the look-ahead true-peak limiter on the full mix"
+ },
+ "transitions": [
+  {
+   "event": "transition into nepal",
+   "note": 5.208,
+   "fadeFrom": 5.508,
+   "silentFrom": 5.714,
+   "nextWord": 5.764,
+   "silentBeforeNextWordS": 0.05
+  },
+  {
+   "event": "transition into equipment",
+   "note": 31.875,
+   "fadeFrom": 32.175,
+   "silentFrom": 32.425,
+   "nextWord": 32.578,
+   "silentBeforeNextWordS": 0.153
+  },
+  {
+   "event": "transition into rbi",
+   "note": 49.375,
+   "fadeFrom": 49.675,
+   "silentFrom": 49.925,
+   "nextWord": 50.003,
+   "silentBeforeNextWordS": 0.078
+  },
+  {
+   "event": "transition into cop31",
+   "note": 77.292,
+   "fadeFrom": 77.592,
+   "silentFrom": 77.804,
+   "nextWord": 77.854,
+   "silentBeforeNextWordS": 0.05
+  },
+  {
+   "event": "transition into eu",
+   "note": 95.417,
+   "fadeFrom": 95.717,
+   "silentFrom": 95.967,
+   "nextWord": 96.022,
+   "silentBeforeNextWordS": 0.055
+  },
+  {
+   "event": "transition into close",
+   "note": 121.042,
+   "fadeFrom": 121.342,
+   "silentFrom": 121.592,
+   "nextWord": 121.668,
+   "silentBeforeNextWordS": 0.076
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.02,
+   "what": "opening: soft low thump (58 Hz glide)"
+  },
+  {
+   "t": 0.03,
+   "what": "opening: paper tick"
+  },
+  {
+   "t": 5.168,
+   "what": "paper slide (transition into nepal)"
+  },
+  {
+   "t": 31.835,
+   "what": "paper slide (transition into equipment)"
+  },
+  {
+   "t": 49.335,
+   "what": "paper slide (transition into rbi)"
+  },
+  {
+   "t": 77.252,
+   "what": "paper slide (transition into cop31)"
+  },
+  {
+   "t": 95.377,
+   "what": "paper slide (transition into eu)"
+  },
+  {
+   "t": 121.002,
+   "what": "paper slide (transition into close)"
+  },
+  {
+   "t": 126.647,
+   "what": "paper tick with the closing signature"
+  }
+ ],
+ "limiter": {
+  "target": -16.0,
+  "ceilingDbtp": -2.0,
+  "detectorCeilingDbtp": -2.3,
+  "lookaheadMs": 5.0,
+  "releaseMs": 120.0,
+  "detection": "4x oversampled true peak",
+  "gainBeforeLimiterDb": 7.4,
+  "maxGainReductionDb": 3.59,
+  "meanGainReductionWhileLimitingDb": 0.44,
+  "timeLimitingPct": 15.55,
+  "timeOver1dBPct": 1.79,
+  "timeOver2dBPct": 0.287,
+  "limitingEvents": 53,
+  "result": {
+   "integratedLufs": -16.0,
+   "lra": 2.3,
+   "truePeakDbtp": -2.3
+  }
+ },
+ "musicPreview": {
+  "integratedLufs": -16.0,
+  "lra": 1.7,
+  "truePeakDbtp": -4.6,
+  "gainCappedByTruePeak": false
+ },
+ "checks": {
+  "voiceOverMusicDuringSpeechDb_K": 19.9,
+  "speechBand1to4kHzVoiceOverMusicDb": 29.8,
+  "phoneSimVoiceOverMusicDuringSpeechDb": 23.4,
+  "musicInPausesFullBandDbFS": -33.7,
+  "musicInPausesPhoneSimDbFS": -40.1,
+  "musicPhoneLossInPausesDb": 6.3,
+  "mixMonoSumChangeDb": -0.01,
+  "musicStereoCorrelation": 0.83,
+  "bySection": {
+   "open": {
+    "voiceOverMusicDuringSpeechDb_K": 18.5,
+    "musicDuringSpeechLufs": -35.0
+   },
+   "nepal": {
+    "voiceOverMusicDuringSpeechDb_K": 19.9,
+    "musicDuringSpeechLufs": -36.3
+   },
+   "equipment": {
+    "voiceOverMusicDuringSpeechDb_K": 19.8,
+    "musicDuringSpeechLufs": -36.3
+   },
+   "rbi": {
+    "voiceOverMusicDuringSpeechDb_K": 20.9,
+    "musicDuringSpeechLufs": -37.3
+   },
+   "cop31": {
+    "voiceOverMusicDuringSpeechDb_K": 19.8,
+    "musicDuringSpeechLufs": -36.2
+   },
+   "eu": {
+    "voiceOverMusicDuringSpeechDb_K": 19.8,
+    "musicDuringSpeechLufs": -36.2
+   },
+   "close": {
+    "voiceOverMusicDuringSpeechDb_K": 19.1,
+    "musicDuringSpeechLufs": -36.6
+   }
+  },
+  "openingSignatureOverBedDb_K": -0.1,
+  "openingSignatureUnderVoiceDb_K": 20.0,
+  "closingSignatureOverBedDb_K": -0.1,
+  "closingSignatureVsVoiceSpeechLoudnessDb_K": -14.2
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "createdUtc": "2026-11-28T08:46:13.449Z",
+ "processing": "mp3_44100_128 → 48 kHz stereo → loudnorm −16 LUFS / −1.5 dBTP (same as audition.mjs)",
+ "samples": [
+  {
+   "id": "V3-B-george",
+   "version": "V3",
+   "voice": "George - Warm, Captivating Storyteller",
+   "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+   "model": "eleven_multilingual_v2",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to ninety per cent of the required amount, down from ninety-nine per cent, provided the two-week average is met. This takes effect from the fortnight beginning the first of December, twenty twenty-six. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates.",
+   "characters": 419,
+   "file": "V3-B-george.wav",
+   "seconds": 26.05,
+   "speechSeconds": 25.58,
+   "wpm": 162,
+   "sentences": [
+    {
+     "sentence": "The RBI has eased a daily rule for banks.",
+     "words": 9,
+     "seconds": 2.44,
+     "wpm": 221,
+     "gapAfter": 0.68
+    },
+    {
+     "sentence": "Banks can let their daily CRR balances fall to ninety per ce",
+     "words": 27,
+     "seconds": 8.98,
+     "wpm": 180,
+     "gapAfter": 0.86
+    },
+    {
+     "sentence": "This takes effect from the fortnight beginning the first of ",
+     "words": 13,
+     "seconds": 4.3,
+     "wpm": 181,
+     "gapAfter": 0.76
+    },
+    {
+     "sentence": "The change affects the daily maintenance requirement, not th",
+     "words": 12,
+     "seconds": 4.46,
+     "wpm": 161,
+     "gapAfter": 0.84
+    },
+    {
+     "sentence": "It does not automatically mean lower loan rates.",
+     "words": 8,
+     "seconds": 2.26,
+     "wpm": 212,
+     "gapAfter": null
+    }
+   ],
+   "heard": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to 90% of the required amount, down from 99%, provided the two-week average is met. This takes effect from the fortnight beginning the 1st of December 2026. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates.",
+   "wordsOk": true,
+   "diff": [],
+   "requestId": "U7JeBVRHhRfellRXkTNq"
+  }
+ ]
+}

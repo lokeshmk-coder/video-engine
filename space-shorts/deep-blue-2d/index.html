@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deep Blue 2D — motion graphics rig</title>
+<style>
+  @font-face { font-family: 'JetBrains Mono'; src: url('assets/fonts/JetBrainsMono-Regular.ttf') format('truetype'); font-weight: 400; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('assets/fonts/JetBrainsMono-Bold.ttf') format('truetype'); font-weight: 700; }
+  @font-face { font-family: 'Anton'; src: url('assets/fonts/Anton-Regular.ttf') format('truetype'); font-weight: 400; }
+
+  :root {
+    --ink: #07080a;
+    --term: #39ff88;
+    --alert: #ff3b3b;
+    --paper: #efe6d2;
+    --muted: #8a8f98;
+  }
+
+  html, body { margin: 0; padding: 0; background: var(--ink); overflow: hidden; }
+  * { box-sizing: border-box; }
+  #stage { position: absolute; top: 0; left: 0; transform-origin: top left; overflow: hidden; background: var(--ink); }
+  #scene { position: absolute; inset: 0; }
+  #ui { position: absolute; inset: 0; z-index: 50; pointer-events: none; }
+  #overlays { position: absolute; inset: 0; z-index: 60; pointer-events: none; }
+
+  /* Beats hide via OPACITY ONLY, never `visibility` — a child element that
+     explicitly sets its own visibility:visible (stamps, typed-on labels,
+     the terminal/board handoff — see js/scene.js) would otherwise escape a
+     hidden ancestor entirely (CSS visibility is overridable per-descendant;
+     opacity is not — an ancestor's opacity:0 composites the whole subtree
+     regardless of any descendant's own opacity/visibility). Confirmed as a
+     real bug during CP-A: a stray `visibility:visible` on the cold-open
+     date-stamp made it bleed through into the (opacity:0'd, but not
+     visibility-hidden) BUG beat rendered ten seconds later. */
+  .beat { position: absolute; inset: 0; opacity: 0; }
+  .beat.stack-top { z-index: 2; }
+
+  .full-bleed-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .anton { font-family: 'Anton', sans-serif; letter-spacing: 1px; }
+
+  .stamp {
+    position: absolute; opacity: 0;
+    font-family: 'Anton', sans-serif;
+    color: var(--alert);
+    text-align: center;
+    text-shadow: 0 0 18px rgba(255,59,59,0.55), 0 4px 0 rgba(0,0,0,0.4);
+    -webkit-text-stroke: 2px rgba(0,0,0,0.6);
+  }
+  .flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 80; }
+
+  #grain-canvas { position: absolute; inset: 0; z-index: 90; mix-blend-mode: overlay; pointer-events: none; }
+  #vignette { position: absolute; inset: 0; z-index: 91; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%); }
+
+  #hint { position: fixed; left: 12px; bottom: 10px; z-index: 200; font: 12px/1.4 Arial, sans-serif; color: #7788aa; pointer-events: none; }
+  body.render #hint { display: none; }
+</style>
+</head>
+<body>
+  <!-- CP-A round 3 PERFORMANCE fix: the live SVG duotone filters (below,
+       now removed) applied per-frame to a large <img> were catastrophically
+       slow under SwiftShader software rendering — a single hook frame took
+       ~10s, and a frame inside the glitch burst (8 more filtered clones)
+       blew past Playwright's 30s screenshot timeout and hung the render
+       entirely. Duotone is now BAKED OFFLINE into the image files
+       themselves (scripts/bake-images.sh — kasparov_paper_face.jpg,
+       kasparov_paper_wide.jpg, deepblue_green.jpg) via ffmpeg's curves
+       filter (same shadow->highlight linear mapping the SVG
+       feComponentTransfer did). At runtime these are just plain <img>
+       elements — no filter, no per-frame recomputation. -->
+
+  <div id="stage">
+    <div id="scene"></div>
+    <div id="ui"></div>
+    <div id="overlays"></div>
+    <canvas id="grain-canvas"></canvas>
+    <div id="vignette"></div>
+  </div>
+  <div id="hint">deep-blue-2d preview — loops in real time. &nbsp;?mode=render</div>
+
+  <!-- gsap (reused from the project's node_modules, global `gsap`) -->
+  <script src="../node_modules/gsap/dist/gsap.min.js"></script>
+
+  <!-- reused UNCHANGED from the shared rig (see the brief: captions module
+       and the data card reused as-is; prng.js is the seeded-noise base
+       every deterministic effect here needs). None of these touch THREE. -->
+  <script src="../rig/prng.js"></script>
+  <script src="../rig/captions.js"></script>
+  <script src="../rig/chess-data-diagram.js"></script>
+
+  <!-- this video's own, small, non-shared modules -->
+  <script src="js/data.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,479 @@
+{
+ "id": "now-daily-brief-001",
+ "category": "now",
+ "format": "9x16",
+ "fps": 30,
+ "mode": "explainer",
+ "sceneSet": "db1.",
+ "status": "preview",
+ "title": "OFFPAGE NOW — The Daily Brief 001 (30 Nov 2026)",
+ "masthead": {
+  "badge": "OFFPAGE NOW",
+  "issue": "DAILY BRIEF · 001"
+ },
+ "narration": {
+  "script": "narration/now-daily-brief-001.script.json",
+  "voices": "narration/voices.json",
+  "draft": "offpage/episodes/now/daily-brief-001/script.txt"
+ },
+ "audio": {
+  "voice": "alistair",
+  "palette": "ambient",
+  "musicUnderNarration": true,
+  "arrangement": "music/arrangements/now-daily-brief-001.json"
+ },
+ "qaKeys": [
+  [
+   "opening",
+   "L1",
+   0.1
+  ],
+  [
+   "india",
+   "L3",
+   0.3
+  ],
+  [
+   "business",
+   "L6",
+   0.3
+  ],
+  [
+   "economy",
+   "L8",
+   0.3
+  ],
+  [
+   "world",
+   "L10",
+   0.3
+  ],
+  [
+   "sports",
+   "L11",
+   0.3
+  ],
+  [
+   "closing",
+   "L12",
+   0.2
+  ]
+ ],
+ "portraits": [
+  {
+   "key": "court",
+   "country": "",
+   "name": "Supreme Court of India, New Delhi",
+   "source": "assets/imagery/daily-brief-001/Supreme_Court_of_India_01.jpg",
+   "sha256": "7600fb96536432847df9feb7c8efb62dfd1590ad72c39e573f6ca971ebbaeb1c",
+   "crop": [
+    0,
+    0,
+    2638,
+    1643
+   ],
+   "tone": {
+    "contrast": 1.25,
+    "gamma": 1.05
+   },
+   "width": 1400,
+   "canvasWidth": 1000,
+   "halftone": 4
+  },
+  {
+   "key": "bombayhouse",
+   "country": "",
+   "name": "Bombay House, Tata group headquarters, Mumbai",
+   "source": "assets/imagery/daily-brief-001/Bombay_House_Tata_Group_Headquarters_in_Mumbai.jpg",
+   "sha256": "089eb1db826b98bdeeaa5d55a9de8888afa42a2aa3b5be2f0016d545f7c6f94b",
+   "crop": [
+    0,
+    0,
+    1776,
+    2221
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 1.05
+   },
+   "width": 1200,
+   "canvasWidth": 1000,
+   "halftone": 4
+  },
+  {
+   "key": "factory",
+   "country": "",
+   "name": "Factory interior, Unnao, Uttar Pradesh",
+   "source": "assets/imagery/daily-brief-001/factory-pexels-29452331.jpg",
+   "sha256": "c0f22cbe9f48f9585a5a4c823f4cd9b43fefd9c9a9dc1d5b3575ce2dd0784ce2",
+   "crop": [
+    0,
+    0,
+    2000,
+    2667
+   ],
+   "tone": {
+    "contrast": 1.3,
+    "gamma": 0.8
+   },
+   "width": 1200,
+   "canvasWidth": 1000,
+   "halftone": 4
+  },
+  {
+   "key": "welder",
+   "country": "",
+   "name": "Welder at work",
+   "source": "assets/imagery/daily-brief-001/welder-pexels-14265845.jpg",
+   "sha256": "04e339b5afa97d4c70522e3988aa98ce68eeeab75ae8b0106c5576fbebc5aa3b",
+   "crop": [
+    0,
+    600,
+    2000,
+    2400
+   ],
+   "tone": {
+    "contrast": 1.2,
+    "gamma": 0.6
+   },
+   "width": 800,
+   "canvasWidth": 420,
+   "halftone": 4
+  },
+  {
+   "key": "market",
+   "country": "",
+   "name": "Street market, Bengaluru",
+   "source": "assets/imagery/daily-brief-001/market-pexels-40004835.jpg",
+   "sha256": "f25221d2a3316faacffcc08a88c52b1c56d0f1baffe0b1a3a71c7892ac6f2604",
+   "crop": [
+    0,
+    300,
+    2000,
+    2365
+   ],
+   "tone": {
+    "contrast": 1.25,
+    "gamma": 1.1
+   },
+   "width": 800,
+   "canvasWidth": 420,
+   "halftone": 4
+  },
+  {
+   "key": "jansen",
+   "country": "",
+   "name": "Marco Jansen, Newlands, 28 Oct 2026 (file)",
+   "source": "assets/imagery/now-006/RSA_vs_AUS_Day_2_-_Marco_Jansen.jpg",
+   "sha256": "a98c9ea255806d858e88b4355c54ef6b9c8c71a2cf9620935e7861e45b3f5479",
+   "crop": [
+    0,
+    0,
+    2505,
+    2050
+   ],
+   "tone": {
+    "contrast": 1.2,
+    "gamma": 1.05
+   },
+   "width": 1400,
+   "canvasWidth": 1000,
+   "halftone": 4
+  }
+ ],
+ "subtitles": {
+  "maxChars": 30,
+  "maxWords": 6,
+  "minSeconds": 0.8,
+  "px": 44,
+  "keepTogether": [
+   "Supreme Court",
+   "48-hour deadline",
+   "refund order",
+   "Tata Sons' board",
+   "stock-market listing",
+   "Noel Tata",
+   "7.9 percent",
+   "July and September",
+   "market expectations",
+   "consumer spending",
+   "6,000 reported deaths",
+   "healthcare workers",
+   "South African all-rounder",
+   "Marco Jansen",
+   "immediate retirement",
+   "international commitments",
+   "Stay informed."
+  ],
+  "highlight": [
+   "48-hour deadline",
+   "Noel Tata",
+   "7.9 percent",
+   "6,000 reported deaths",
+   "Marco Jansen"
+  ]
+ },
+ "scenes": {
+  "opening": {
+   "title": [
+    "THE DAILY",
+    "BRIEF"
+   ],
+   "date": "MONDAY · 30 NOVEMBER 2026",
+   "dateCue": [
+    "L1",
+    "Five"
+   ],
+   "strap": "FIVE STORIES · ONE MINUTE",
+   "strapCue": [
+    "L1",
+    "minute."
+   ],
+   "rows": [
+    "INDIA",
+    "BUSINESS",
+    "ECONOMY",
+    "WORLD",
+    "SPORTS"
+   ],
+   "rowsCue": [
+    "L1",
+    "Here's"
+   ]
+  },
+  "india": {
+   "kicker": "01 / 05 · INDIA",
+   "head": "Cyber-fraud refunds",
+   "courtCue": [
+    "L2",
+    "Supreme"
+   ],
+   "plateLabel": "SUPREME COURT OF INDIA",
+   "figure": "48 HOURS",
+   "figureLabel": "TO RELEASE FROZEN CYBER-FRAUD FUNDS",
+   "figureCue": [
+    "L2",
+    "48-hour"
+   ],
+   "trigger": "CLOCK STARTS: REFUND ORDER RECEIVED",
+   "triggerCue": [
+    "L2",
+    "once"
+   ],
+   "delay": [
+    "DELAYING?",
+    "WRITTEN REASONS REQUIRED"
+   ],
+   "delayCue": [
+    "L3",
+    "explain"
+   ],
+   "credit": "PHOTO: S. PANIGRAHI · CC BY-SA 4.0",
+   "source": "SOURCE: SUPREME COURT ORDER · 30 NOV"
+  },
+  "business": {
+   "kicker": "02 / 05 · BUSINESS",
+   "head": "Tata Sons and a listing",
+   "plateCue": [
+    "L4",
+    "major"
+   ],
+   "plateLabel": "BOMBAY HOUSE · TATA HQ, MUMBAI",
+   "ledgerLabel": "POTENTIAL STOCK-MARKET LISTING",
+   "ledgerCue": [
+    "L5",
+    "Sons'"
+   ],
+   "rows": [
+    {
+     "who": "TATA SONS BOARD",
+     "what": "Approved a listing plan",
+     "cue": [
+      "L5",
+      "approved"
+     ]
+    },
+    {
+     "who": "NOEL TATA",
+     "what": "Opposed the plan",
+     "cue": [
+      "L5",
+      "Noel"
+     ]
+    },
+    {
+     "who": "LEGAL PROCEEDINGS",
+     "what": "Could still affect the outcome",
+     "cue": [
+      "L6",
+      "Legal"
+     ]
+    }
+   ],
+   "credit": "PHOTO: AROUNDTHEGLOBE · CC BY-SA 3.0",
+   "source": "SOURCES: THEPRINT · BUSINESS STANDARD"
+  },
+  "economy": {
+   "kicker": "03 / 05 · ECONOMY",
+   "head": "Growth beats forecasts",
+   "plateCue": [
+    "L7",
+    "India's"
+   ],
+   "figure": "7.9%",
+   "figureLabel": "REAL GDP GROWTH · JUL–SEP 2026",
+   "figureCue": [
+    "L7",
+    "7.9"
+   ],
+   "poll": "REUTERS POLL MEDIAN: 7.6%",
+   "pollCue": [
+    "L7",
+    "beating"
+   ],
+   "tiles": [
+    {
+     "key": "welder",
+     "name": [
+      "MANUFACTURING"
+     ],
+     "fig": "+12%",
+     "cue": [
+      "L8",
+      "Manufacturing,"
+     ]
+    },
+    {
+     "key": "market",
+     "name": [
+      "CONSUMER",
+      "SPENDING"
+     ],
+     "fig": "+7.1%",
+     "cue": [
+      "L8",
+      "consumer"
+     ]
+    },
+    {
+     "key": null,
+     "name": [
+      "INVESTMENT"
+     ],
+     "fig": "+10.4%",
+     "cue": [
+      "L8",
+      "investment"
+     ]
+    }
+   ],
+   "tileNote": "YEAR ON YEAR",
+   "credit": "PHOTOS: PEXELS · ILLUSTRATIVE",
+   "source": "SOURCES: MOSPI · REUTERS · 30 NOV"
+  },
+  "world": {
+   "kicker": "04 / 05 · WORLD",
+   "head": "Ebola in DR Congo",
+   "mapCue": [
+    "L9",
+    "Congo's"
+   ],
+   "country": "DR CONGO",
+   "figure": "6,025",
+   "figureLabel": "REPORTED DEATHS SINCE MAY",
+   "figureCue": [
+    "L9",
+    "6,000"
+   ],
+   "chips": [
+    {
+     "t": "ATTACKS ON HEALTH WORKERS",
+     "cue": [
+      "L10",
+      "Violence"
+     ]
+    },
+    {
+     "t": "MISINFORMATION",
+     "cue": [
+      "L10",
+      "misinformation"
+     ]
+    }
+   ],
+   "credit": "MAP: NATURAL EARTH",
+   "source": "SOURCES: DRC HEALTH MINISTRY VIA AP · NPR"
+  },
+  "sports": {
+   "kicker": "05 / 05 · SPORTS",
+   "head": "Jansen leaves the IPL",
+   "plateCue": [
+    "L11",
+    "cricket,"
+   ],
+   "name": "MARCO JANSEN",
+   "nameCue": [
+    "L11",
+    "Marco"
+   ],
+   "nameSub": "SOUTH AFRICA · ALL-ROUNDER",
+   "plateLabel": "FILE PHOTO · NEWLANDS, OCT 2026",
+   "stamp": [
+    "RETIRED FROM THE IPL",
+    "WITH IMMEDIATE EFFECT"
+   ],
+   "stampCue": [
+    "L11",
+    "immediate"
+   ],
+   "chips": [
+    {
+     "t": "PRIORITY: WELL-BEING",
+     "cue": [
+      "L11",
+      "well-being"
+     ]
+    },
+    {
+     "t": "PRIORITY: INTERNATIONAL CRICKET",
+     "cue": [
+      "L11",
+      "international"
+     ]
+    }
+   ],
+   "credit": "PHOTO: EGILHAM · CC BY-SA 4.0",
+   "source": "SOURCES: ESPNCRICINFO · THE INDEPENDENT"
+  },
+  "closing": {
+   "lines": [
+    {
+     "t": "Five stories.",
+     "cue": [
+      "L12",
+      "Five"
+     ]
+    },
+    {
+     "t": "One world.",
+     "cue": [
+      "L12",
+      "One"
+     ]
+    },
+    {
+     "t": "Stay informed.",
+     "cue": [
+      "L12",
+      "Stay"
+     ]
+    }
+   ],
+   "highlight": "Stay informed.",
+   "highlightCue": [
+    "L12",
+    "informed."
+   ]
+  }
+ }
+}

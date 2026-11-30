@@ -1,0 +1,17 @@
+{
+  "name": "music-videos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Ghost Composer: code-rendered music videos (one folder per release) + channel branding.",
+  "scripts": {
+    "branding": "node branding/scripts/render.mjs",
+    "first-light:verify": "node 002-first-light/scripts/verify.mjs",
+    "coffee:verify": "node 001-coffee-at-2am/scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1",
+    "ffmpeg-static": "5.2.0",
+    "ffprobe-static": "3.1.0"
+  }
+}

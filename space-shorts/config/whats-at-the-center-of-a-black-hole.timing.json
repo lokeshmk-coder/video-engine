@@ -1,0 +1,151 @@
+{
+  "id": "whats-at-the-center-of-a-black-hole",
+  "fps": 30,
+  "duration": 35.1863,
+  "frames": 1056,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 2.622
+    },
+    "explain_1": {
+      "start": 2.972,
+      "end": 9.3807
+    },
+    "explain_2": {
+      "start": 9.7307,
+      "end": 16.7431
+    },
+    "payoff_1": {
+      "start": 17.0931,
+      "end": 23.0375
+    },
+    "payoff_2": {
+      "start": 23.3875,
+      "end": 26.1739
+    },
+    "cta": {
+      "start": 26.5739,
+      "end": 31.9145
+    },
+    "cta_sub": {
+      "start": 32.7145,
+      "end": 34.3863
+    },
+    "explain": {
+      "start": 2.972,
+      "end": 16.7431
+    },
+    "payoff": {
+      "start": 17.0931,
+      "end": 26.1739
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 2.622,
+      "dur": 2.322,
+      "chars": 39,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 2.972,
+      "end": 9.3807,
+      "dur": 6.4087,
+      "chars": 97,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 9.7307,
+      "end": 16.7431,
+      "dur": 7.0124,
+      "chars": 102,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 17.0931,
+      "end": 23.0375,
+      "dur": 5.9443,
+      "chars": 97,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 23.3875,
+      "end": 26.1739,
+      "dur": 2.7864,
+      "chars": 52,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 26.5739,
+      "end": 31.9145,
+      "dur": 5.3406,
+      "chars": 89,
+      "gapAfter": 0,
+      "tail": 0.8
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 32.7145,
+      "end": 34.3863,
+      "dur": 1.6719,
+      "chars": 29,
+      "gapAfter": 0,
+      "tail": 0.8
+    }
+  ],
+  "voFile": "audio/whats-at-the-center-of-a-black-hole/vo.wav",
+  "voActualDuration": 35.1863,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-08.",
+  "generatedAt": "2026-09-08T13:44:49.086Z"
+}

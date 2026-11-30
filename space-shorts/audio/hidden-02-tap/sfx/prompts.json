@@ -1,0 +1,32 @@
+{
+  "field-hum": {
+    "prompt": "soft low electronic hum of an invisible magnetic field switching on, smooth gentle pulsing, clean and subtle",
+    "duration_seconds": 3,
+    "prompt_influence": 0.5
+  },
+  "coil-charge": {
+    "prompt": "small electrical charge-up, a smooth rising electronic whine, capacitor charging, clean and short",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  },
+  "chip-wake": {
+    "prompt": "tiny bright digital wake-up chime, two quick ascending notes, clean and modern",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "data-chirp": {
+    "prompt": "rapid tiny digital data chirps, a short burst of soft electronic blips going back and forth, clean",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  },
+  "replay-buzz": {
+    "prompt": "short electronic error buzz, access denied, low square wave, dry and clean",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "terminal-beep": {
+    "prompt": "single clean confirmation beep of a generic card payment terminal, one short pure high tone, crisp, close",
+    "duration_seconds": 0.5,
+    "prompt_influence": 0.5
+  }
+}

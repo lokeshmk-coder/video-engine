@@ -1,0 +1,193 @@
+{
+ "reel": "now-004-ai-borrowed-money-r2",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/now-004-ai-borrowed-money-r2/timing.json",
+  "sha256": "b2aef632d7e1d2a17932ee9fab9c4adf2da8f50ba641adb6ea4af1e31925fb38",
+  "spokenEnd": 64.5
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 66,
+ "end": 67.5,
+ "outroSeconds": 1.5,
+ "arrangement": {
+  "file": "music/arrangements/now-004-ai-borrowed-money-r2.json",
+  "sha256": "2f6b26e98a09060095c40b6cd2251d86792adc49685f08a7b7a23614de55295b",
+  "sections": [
+   {
+    "label": "Hook - atmospheric pulse",
+    "type": "hook",
+    "startBar": 1,
+    "bars": 1,
+    "from": 0,
+    "to": 3,
+    "chords": "i"
+   },
+   {
+    "label": "Infrastructure - gentle rhythmic movement",
+    "type": "infra",
+    "startBar": 2,
+    "bars": 4,
+    "from": 3,
+    "to": 15,
+    "chords": "i i VI VII"
+   },
+   {
+    "label": "Investment - the pad warms",
+    "type": "invest",
+    "startBar": 6,
+    "bars": 2,
+    "from": 15,
+    "to": 21,
+    "chords": "VI VII"
+   },
+   {
+    "label": "$305 billion - restrained lift",
+    "type": "reveal",
+    "startBar": 8,
+    "bars": 3,
+    "from": 21,
+    "to": 30,
+    "chords": "i VI VII"
+   },
+   {
+    "label": "8% - a single accent",
+    "type": "share",
+    "startBar": 11,
+    "bars": 2,
+    "from": 30,
+    "to": 36,
+    "chords": "III VII"
+   },
+   {
+    "label": "Wider ecosystem - the texture widens (no stepped rise)",
+    "type": "ecosystem",
+    "startBar": 13,
+    "bars": 2,
+    "from": 36,
+    "to": 42,
+    "chords": "VI VII"
+   },
+   {
+    "label": "The bet - thinner, questioning",
+    "type": "bet",
+    "startBar": 15,
+    "bars": 2,
+    "from": 42,
+    "to": 48,
+    "chords": "i VI"
+   },
+   {
+    "label": "Risk - deeper tension (flat 2nd over a tonic pedal)",
+    "type": "risk",
+    "startBar": 17,
+    "bars": 1,
+    "from": 48,
+    "to": 51,
+    "chords": "i"
+   },
+   {
+    "label": "Consequences - movement returns, still in minor",
+    "type": "impact",
+    "startBar": 18,
+    "bars": 3,
+    "from": 51,
+    "to": 60,
+    "chords": "VI VII i"
+   },
+   {
+    "label": "Final statement - the pulse stops, the pad resolves on i",
+    "type": "close",
+    "startBar": 21,
+    "bars": 2,
+    "from": 60,
+    "to": 66,
+    "chords": "VII i"
+   },
+   {
+    "label": "OFFPAGE signature - D A D' A' on felt piano and bell over the tonic",
+    "type": "outro",
+    "startBar": 23,
+    "bars": 1,
+    "from": 66,
+    "to": 69,
+    "chords": "i"
+   }
+  ],
+  "accents": [
+   {
+    "section": "$305 billion - restrained lift",
+    "cue": [
+     "L6",
+     "305"
+    ],
+    "word": 25.809,
+    "at": 25.5,
+    "position": "9:3",
+    "part": "sub_boom"
+   },
+   {
+    "section": "$305 billion - restrained lift",
+    "cue": [
+     "L6",
+     "305"
+    ],
+    "word": 25.809,
+    "at": 25.5,
+    "position": "9:3",
+    "part": "chords"
+   },
+   {
+    "section": "8% - a single accent",
+    "cue": [
+     "L7",
+     "8%"
+    ],
+    "word": 31.448,
+    "at": 31.5,
+    "position": "11:3",
+    "part": "chords"
+   }
+  ]
+ },
+ "sections": {
+  "hook": 1,
+  "infra": 4,
+  "invest": 2,
+  "reveal": 3,
+  "share": 2,
+  "ecosystem": 2,
+  "bet": 2,
+  "risk": 1,
+  "impact": 3,
+  "close": 2,
+  "outro": 1
+ },
+ "hitBar": 23,
+ "hitBeat": 1,
+ "seed": 1,
+ "preset": "reel/music/presets/now-ambient-now-004-ai-borrowed-money-r2-alistair.toml",
+ "presetSha256": "3a6fabca5d782ade6bdce3996d93269b21713c49f8b8db12eb78779d91ea16a4",
+ "engine": "02b5535",
+ "renders": {
+  "ambient": {
+   "wav": "reel/music/renders/now-004-ai-borrowed-money-r2/alistair/now-ambient-now-004-ai-borrowed-money-r2-alistair-s1/now-ambient-now-004-ai-borrowed-money-r2-alistair-s1-ambient-sample-free.wav",
+   "sha256": "3dc0a201c985b181d0d0f62806435a02451e24cd5a4f61a9d071cc047cc2e453",
+   "analysis": [
+    "-14.01 LUFS, true peak -5.7 dBTP, 69.0 s",
+    "energy: <250 Hz 68%, 250 Hz-4 kHz 32% (1-4 kHz 1.2%), >4 kHz 0.00%; centroid 274 Hz power, 473 Hz frame",
+    "15.00 s Investment - the pad warms  -14.1 LUFS  centroid   259/  450 Hz  low  68%  1-4k  0.7%  >4k 0.00%",
+    "21.00 s $305 billion - restrained lift  -12.5 LUFS  centroid   310/  505 Hz  low  60%  1-4k  1.6%  >4k 0.00%",
+    "30.00 s 8% - a single accent  -13.3 LUFS  centroid   242/  473 Hz  low  79%  1-4k  0.8%  >4k 0.00%",
+    "36.00 s Wider ecosystem - the texture widens (no stepped rise)  -11.6 LUFS  centroid   346/  574 Hz  low  49%  1-4k  2.8%  >4k 0.00%",
+    "hit 25.50 s: 305 lift",
+    "hit 31.50 s: 8% accent",
+    "hit 66.00 s: logo hit",
+    "PASS integrated loudness: -14.01 (target -14.0)",
+    "PASS true peak: -5.7 (target -2.0)",
+    "MISS phone loudness loss: 5.46 (target <= 4.0)"
+   ]
+  }
+ }
+}

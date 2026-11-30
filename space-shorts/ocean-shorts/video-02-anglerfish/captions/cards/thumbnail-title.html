@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&display=swap');
+
+  /* Locked one-off text ("MEET THE ANGLERFISH") for thumbnail/anglerfish-thumb.jpg
+     (t=52.0s of assets/footage/anglerfish-dive12-hd.mp4, cropped to this
+     video's actual 1080x1920 Short frame via the SAME scaleCropFragment
+     convention assemble.mjs uses for the hook beat — this thumbnail
+     matches what the video itself shows, not a separately-chosen crop).
+     Rendered via the EXISTING render-card.mjs, unmodified — this canvas
+     is 1080x1920 like every other card, unlike the earlier
+     wrong-size 1280x720 attempt this file replaces.
+       node scripts/render-card.mjs thumbnail-title.html
+     then composited over thumbnail/anglerfish-thumb.jpg separately
+     (thumbnails aren't part of the beat/assemble pipeline).
+
+     Placement: verified against the actual cropped frame with a 100px
+     reference grid overlaid, not eyeballed. In THIS crop the eye sits at
+     roughly (480,1450) and the illicium sweeps from its base near
+     (780,1180) up to a tip near (1030,350) close to the right edge —
+     unlike the raw 1280x720 source, the fish's face is pushed toward the
+     bottom-right third of this vertical crop, leaving a genuinely clear
+     block at top-left: x:0-780, y:0-900, confirmed against both the
+     illicium (never left of x=780 above y=1180) and the shorter second
+     filament (tip near x=250,y=900, base near x=620,y=1180). Banner
+     confined to that block — a soft radial glow anchored top-left, same
+     motif as the video's own 3D glow-merge, fading into the black
+     background at its right/bottom edges rather than a hard box edge.
+
+     CONTRAST CHECK (WCAG relative-luminance formula, computed): paper
+     (#F7F5F0) on teal (#0F6E8C) = 5.31:1 — passes AA. Orange (#F2994A)
+     on teal = 2.60:1 — under the AA large-text floor (3:1); same
+     dark-ink stroke fix as video-1's thumbnail-title.html recovers edge
+     definition without changing the locked hex. */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1080px; height: 1920px;
+    background: transparent; /* composited over the still separately */
+  }
+
+  .banner {
+    position: absolute;
+    left: 0; top: 0;
+    width: 820px; height: 860px;
+    background: radial-gradient(ellipse 760px 760px at 0% 0%, #0F6E8C 0%, #0F6E8C 48%, rgba(15, 110, 140, 0.82) 64%, rgba(15, 110, 140, 0) 84%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0 0 120px 64px;
+  }
+
+  .headline {
+    font-family: 'Bricolage Grotesque', 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+    font-weight: 800;
+    font-size: 104px;
+    line-height: 1.1;
+    letter-spacing: 0.005em;
+    text-align: left;
+  }
+
+  .headline .paper {
+    color: #F7F5F0;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
+  }
+
+  .headline .orange {
+    color: #F2994A;
+    -webkit-text-stroke: 2.5px rgba(30, 41, 59, 0.6);
+    paint-order: stroke fill;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.55), 0 0 2px rgba(30, 41, 59, 0.5);
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="headline">
+      <span class="paper">MEET THE</span><br>
+      <span class="orange">ANGLERFISH</span>
+    </div>
+  </div>
+</body>
+</html>

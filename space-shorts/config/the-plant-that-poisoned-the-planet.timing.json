@@ -1,0 +1,151 @@
+{
+  "id": "the-plant-that-poisoned-the-planet",
+  "fps": 30,
+  "duration": 30.0817,
+  "frames": 902,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.4
+    },
+    "reveal_1": {
+      "start": 0.4,
+      "end": 4.9511
+    },
+    "reveal_2": {
+      "start": 5.2011,
+      "end": 6.873
+    },
+    "reveal_3": {
+      "start": 7.173,
+      "end": 8.3804
+    },
+    "explain": {
+      "start": 8.7304,
+      "end": 14.2104
+    },
+    "cta_1": {
+      "start": 14.5104,
+      "end": 21.5228
+    },
+    "cta_2": {
+      "start": 21.8228,
+      "end": 26.3739
+    },
+    "cta_sub": {
+      "start": 26.9739,
+      "end": 29.4817
+    },
+    "reveal": {
+      "start": 0.4,
+      "end": 8.3804
+    },
+    "cta": {
+      "start": 14.5104,
+      "end": 26.3739
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.4,
+      "dur": 0.4
+    },
+    {
+      "beat": "reveal",
+      "key": "reveal_1",
+      "index": 1,
+      "start": 0.4,
+      "end": 4.9511,
+      "dur": 4.5511,
+      "chars": 69,
+      "gapAfter": 0.25,
+      "tail": 0
+    },
+    {
+      "beat": "reveal",
+      "key": "reveal_2",
+      "index": 2,
+      "start": 5.2011,
+      "end": 6.873,
+      "dur": 1.6719,
+      "chars": 30,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "reveal",
+      "key": "reveal_3",
+      "index": 3,
+      "start": 7.173,
+      "end": 8.3804,
+      "dur": 1.2075,
+      "chars": 20,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain",
+      "index": 0,
+      "start": 8.7304,
+      "end": 14.2104,
+      "dur": 5.4799,
+      "chars": 78,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_1",
+      "index": 1,
+      "start": 14.5104,
+      "end": 21.5228,
+      "dur": 7.0124,
+      "chars": 106,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta_2",
+      "index": 2,
+      "start": 21.8228,
+      "end": 26.3739,
+      "dur": 4.5511,
+      "chars": 76,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 26.9739,
+      "end": 29.4817,
+      "dur": 2.5078,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-plant-that-poisoned-the-planet/vo.wav",
+  "voActualDuration": 30.0817,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-19.",
+  "generatedAt": "2026-09-19T08:16:18.302Z"
+}

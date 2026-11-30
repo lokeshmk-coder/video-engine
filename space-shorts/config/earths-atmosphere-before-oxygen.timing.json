@@ -1,0 +1,134 @@
+{
+  "id": "earths-atmosphere-before-oxygen",
+  "fps": 30,
+  "duration": 36.2761,
+  "frames": 1088,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 2.8793
+    },
+    "explain_1": {
+      "start": 3.1793,
+      "end": 8.6592
+    },
+    "explain_2": {
+      "start": 8.9392,
+      "end": 11.1219
+    },
+    "explain_3": {
+      "start": 11.4219,
+      "end": 17.2269
+    },
+    "payoff": {
+      "start": 17.5469,
+      "end": 25.6275
+    },
+    "cta": {
+      "start": 25.9275,
+      "end": 32.6613
+    },
+    "cta_sub": {
+      "start": 33.2613,
+      "end": 35.6761
+    },
+    "explain": {
+      "start": 3.1793,
+      "end": 17.2269
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 2.8793,
+      "dur": 2.8793,
+      "chars": 61,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 3.1793,
+      "end": 8.6592,
+      "dur": 5.4799,
+      "chars": 83,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 8.9392,
+      "end": 11.1219,
+      "dur": 2.1827,
+      "chars": 32,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 11.4219,
+      "end": 17.2269,
+      "dur": 5.805,
+      "chars": 79,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff",
+      "index": 0,
+      "start": 17.5469,
+      "end": 25.6275,
+      "dur": 8.0806,
+      "chars": 120,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 25.9275,
+      "end": 32.6613,
+      "dur": 6.7338,
+      "chars": 95,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 33.2613,
+      "end": 35.6761,
+      "dur": 2.4149,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/earths-atmosphere-before-oxygen/vo.wav",
+  "voActualDuration": 36.2761,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-19.",
+  "generatedAt": "2026-09-19T06:55:16.176Z"
+}

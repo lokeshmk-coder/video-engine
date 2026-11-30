@@ -1,0 +1,1122 @@
+{
+ "id": "hidden-n01-outlook",
+ "fps": 30,
+ "duration": 66.498,
+ "frames": 1995,
+ "frozenAt": "2026-11-14T18:02:29.700Z",
+ "voice": {
+  "name": "Alistair - Clear, Neutral and Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "modelId": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  }
+ },
+ "sha256": "eb41a785d815dc1a0d9768f03d095f47d31d20b440aa9022ab6036f521f45aa8",
+ "lines": [
+  {
+   "key": "L1",
+   "text": "This week, people in at least seventy-four countries opened Outlook and got nothing. No new mail. Nothing sending. And no, it wasn't your Wi-Fi.",
+   "clipStart": 0.15,
+   "clipDuration": 8.499,
+   "start": 0.15,
+   "end": 8.649,
+   "words": [
+    {
+     "w": "This",
+     "start": 0.15,
+     "end": 0.371
+    },
+    {
+     "w": "week,",
+     "start": 0.429,
+     "end": 0.626
+    },
+    {
+     "w": "people",
+     "start": 0.649,
+     "end": 0.881
+    },
+    {
+     "w": "in",
+     "start": 0.905,
+     "end": 0.963
+    },
+    {
+     "w": "at",
+     "start": 1.009,
+     "end": 1.067
+    },
+    {
+     "w": "least",
+     "start": 1.114,
+     "end": 1.299
+    },
+    {
+     "w": "seventy-four",
+     "start": 1.357,
+     "end": 1.938
+    },
+    {
+     "w": "countries",
+     "start": 2.008,
+     "end": 2.402
+    },
+    {
+     "w": "opened",
+     "start": 2.484,
+     "end": 2.809
+    },
+    {
+     "w": "Outlook",
+     "start": 2.878,
+     "end": 3.261
+    },
+    {
+     "w": "and",
+     "start": 3.331,
+     "end": 3.447
+    },
+    {
+     "w": "got",
+     "start": 3.505,
+     "end": 3.656
+    },
+    {
+     "w": "nothing.",
+     "start": 3.749,
+     "end": 4.272
+    },
+    {
+     "w": "No",
+     "start": 4.562,
+     "end": 4.701
+    },
+    {
+     "w": "new",
+     "start": 4.759,
+     "end": 4.875
+    },
+    {
+     "w": "mail.",
+     "start": 4.922,
+     "end": 5.328
+    },
+    {
+     "w": "Nothing",
+     "start": 5.549,
+     "end": 5.85
+    },
+    {
+     "w": "sending.",
+     "start": 5.909,
+     "end": 6.35
+    },
+    {
+     "w": "And",
+     "start": 6.57,
+     "end": 6.721
+    },
+    {
+     "w": "no,",
+     "start": 6.849,
+     "end": 7.162
+    },
+    {
+     "w": "it",
+     "start": 7.197,
+     "end": 7.302
+    },
+    {
+     "w": "wasn't",
+     "start": 7.348,
+     "end": 7.569
+    },
+    {
+     "w": "your",
+     "start": 7.592,
+     "end": 7.72
+    },
+    {
+     "w": "Wi-Fi.",
+     "start": 7.778,
+     "end": 8.649
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "text": "Over a hundred and thirty thousand people reported it within hours. So what actually broke?",
+   "clipStart": 8.949,
+   "clipDuration": 4.69,
+   "start": 8.949,
+   "end": 13.639,
+   "words": [
+    {
+     "w": "Over",
+     "start": 8.949,
+     "end": 9.216
+    },
+    {
+     "w": "a",
+     "start": 9.262,
+     "end": 9.286
+    },
+    {
+     "w": "hundred",
+     "start": 9.355,
+     "end": 9.599
+    },
+    {
+     "w": "and",
+     "start": 9.622,
+     "end": 9.692
+    },
+    {
+     "w": "thirty",
+     "start": 9.738,
+     "end": 10.006
+    },
+    {
+     "w": "thousand",
+     "start": 10.064,
+     "end": 10.4
+    },
+    {
+     "w": "people",
+     "start": 10.458,
+     "end": 10.737
+    },
+    {
+     "w": "reported",
+     "start": 10.783,
+     "end": 11.19
+    },
+    {
+     "w": "it",
+     "start": 11.236,
+     "end": 11.294
+    },
+    {
+     "w": "within",
+     "start": 11.329,
+     "end": 11.584
+    },
+    {
+     "w": "hours.",
+     "start": 11.712,
+     "end": 12.188
+    },
+    {
+     "w": "So",
+     "start": 12.211,
+     "end": 12.339
+    },
+    {
+     "w": "what",
+     "start": 12.397,
+     "end": 12.525
+    },
+    {
+     "w": "actually",
+     "start": 12.56,
+     "end": 12.862
+    },
+    {
+     "w": "broke?",
+     "start": 12.92,
+     "end": 13.639
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "text": "Picture Microsoft's email system as a giant restaurant kitchen, with thousands of cooks.",
+   "clipStart": 13.939,
+   "clipDuration": 5.108,
+   "start": 13.939,
+   "end": 19.047,
+   "words": [
+    {
+     "w": "Picture",
+     "start": 13.939,
+     "end": 14.276
+    },
+    {
+     "w": "Microsoft's",
+     "start": 14.311,
+     "end": 14.821
+    },
+    {
+     "w": "email",
+     "start": 14.891,
+     "end": 15.251
+    },
+    {
+     "w": "system",
+     "start": 15.332,
+     "end": 15.657
+    },
+    {
+     "w": "as",
+     "start": 15.715,
+     "end": 15.82
+    },
+    {
+     "w": "a",
+     "start": 15.866,
+     "end": 15.901
+    },
+    {
+     "w": "giant",
+     "start": 16.029,
+     "end": 16.435
+    },
+    {
+     "w": "restaurant",
+     "start": 16.505,
+     "end": 16.876
+    },
+    {
+     "w": "kitchen,",
+     "start": 16.923,
+     "end": 17.376
+    },
+    {
+     "w": "with",
+     "start": 17.422,
+     "end": 17.596
+    },
+    {
+     "w": "thousands",
+     "start": 17.654,
+     "end": 18.13
+    },
+    {
+     "w": "of",
+     "start": 18.165,
+     "end": 18.223
+    },
+    {
+     "w": "cooks.",
+     "start": 18.293,
+     "end": 19.047
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "text": "A supervisor keeps checking every cook: are you okay? Fail the check, and you're sent home.",
+   "clipStart": 19.347,
+   "clipDuration": 5.155,
+   "start": 19.347,
+   "end": 24.502,
+   "words": [
+    {
+     "w": "A",
+     "start": 19.347,
+     "end": 19.44
+    },
+    {
+     "w": "supervisor",
+     "start": 19.521,
+     "end": 19.997
+    },
+    {
+     "w": "keeps",
+     "start": 20.044,
+     "end": 20.229
+    },
+    {
+     "w": "checking",
+     "start": 20.276,
+     "end": 20.566
+    },
+    {
+     "w": "every",
+     "start": 20.612,
+     "end": 20.775
+    },
+    {
+     "w": "cook:",
+     "start": 20.833,
+     "end": 21.228
+    },
+    {
+     "w": "are",
+     "start": 21.414,
+     "end": 21.53
+    },
+    {
+     "w": "you",
+     "start": 21.553,
+     "end": 21.634
+    },
+    {
+     "w": "okay?",
+     "start": 21.669,
+     "end": 22.226
+    },
+    {
+     "w": "Fail",
+     "start": 22.447,
+     "end": 22.667
+    },
+    {
+     "w": "the",
+     "start": 22.714,
+     "end": 22.784
+    },
+    {
+     "w": "check,",
+     "start": 22.818,
+     "end": 23.202
+    },
+    {
+     "w": "and",
+     "start": 23.294,
+     "end": 23.422
+    },
+    {
+     "w": "you're",
+     "start": 23.457,
+     "end": 23.608
+    },
+    {
+     "w": "sent",
+     "start": 23.631,
+     "end": 23.805
+    },
+    {
+     "w": "home.",
+     "start": 23.863,
+     "end": 24.502
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "text": "On Thursday, cooks started failing that check. A lot of them. And one by one, they were sent home.",
+   "clipStart": 24.802,
+   "clipDuration": 5.619,
+   "start": 24.802,
+   "end": 30.421,
+   "words": [
+    {
+     "w": "On",
+     "start": 24.802,
+     "end": 24.965
+    },
+    {
+     "w": "Thursday,",
+     "start": 25.023,
+     "end": 25.441
+    },
+    {
+     "w": "cooks",
+     "start": 25.487,
+     "end": 25.742
+    },
+    {
+     "w": "started",
+     "start": 25.766,
+     "end": 26.091
+    },
+    {
+     "w": "failing",
+     "start": 26.16,
+     "end": 26.52
+    },
+    {
+     "w": "that",
+     "start": 26.567,
+     "end": 26.694
+    },
+    {
+     "w": "check.",
+     "start": 26.752,
+     "end": 27.205
+    },
+    {
+     "w": "A",
+     "start": 27.391,
+     "end": 27.461
+    },
+    {
+     "w": "lot",
+     "start": 27.542,
+     "end": 27.681
+    },
+    {
+     "w": "of",
+     "start": 27.728,
+     "end": 27.786
+    },
+    {
+     "w": "them.",
+     "start": 27.832,
+     "end": 28.064
+    },
+    {
+     "w": "And",
+     "start": 28.25,
+     "end": 28.378
+    },
+    {
+     "w": "one",
+     "start": 28.448,
+     "end": 28.587
+    },
+    {
+     "w": "by",
+     "start": 28.61,
+     "end": 28.715
+    },
+    {
+     "w": "one,",
+     "start": 28.796,
+     "end": 29.121
+    },
+    {
+     "w": "they",
+     "start": 29.191,
+     "end": 29.318
+    },
+    {
+     "w": "were",
+     "start": 29.342,
+     "end": 29.446
+    },
+    {
+     "w": "sent",
+     "start": 29.469,
+     "end": 29.667
+    },
+    {
+     "w": "home.",
+     "start": 29.736,
+     "end": 30.421
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "text": "The cooks still working had to handle every single order, and it was too much. Even the front door, where every order gets checked in securely, got jammed.",
+   "clipStart": 30.721,
+   "clipDuration": 8.916,
+   "start": 30.721,
+   "end": 39.637,
+   "words": [
+    {
+     "w": "The",
+     "start": 30.721,
+     "end": 30.872
+    },
+    {
+     "w": "cooks",
+     "start": 30.93,
+     "end": 31.162
+    },
+    {
+     "w": "still",
+     "start": 31.185,
+     "end": 31.406
+    },
+    {
+     "w": "working",
+     "start": 31.476,
+     "end": 31.812
+    },
+    {
+     "w": "had",
+     "start": 31.87,
+     "end": 31.975
+    },
+    {
+     "w": "to",
+     "start": 32.01,
+     "end": 32.068
+    },
+    {
+     "w": "handle",
+     "start": 32.126,
+     "end": 32.404
+    },
+    {
+     "w": "every",
+     "start": 32.486,
+     "end": 32.857
+    },
+    {
+     "w": "single",
+     "start": 32.927,
+     "end": 33.298
+    },
+    {
+     "w": "order,",
+     "start": 33.356,
+     "end": 33.891
+    },
+    {
+     "w": "and",
+     "start": 34.018,
+     "end": 34.158
+    },
+    {
+     "w": "it",
+     "start": 34.204,
+     "end": 34.262
+    },
+    {
+     "w": "was",
+     "start": 34.297,
+     "end": 34.39
+    },
+    {
+     "w": "too",
+     "start": 34.436,
+     "end": 34.61
+    },
+    {
+     "w": "much.",
+     "start": 34.692,
+     "end": 35.144
+    },
+    {
+     "w": "Even",
+     "start": 35.33,
+     "end": 35.539
+    },
+    {
+     "w": "the",
+     "start": 35.574,
+     "end": 35.644
+    },
+    {
+     "w": "front",
+     "start": 35.678,
+     "end": 35.864
+    },
+    {
+     "w": "door,",
+     "start": 35.911,
+     "end": 36.34
+    },
+    {
+     "w": "where",
+     "start": 36.433,
+     "end": 36.619
+    },
+    {
+     "w": "every",
+     "start": 36.677,
+     "end": 36.886
+    },
+    {
+     "w": "order",
+     "start": 36.944,
+     "end": 37.141
+    },
+    {
+     "w": "gets",
+     "start": 37.176,
+     "end": 37.327
+    },
+    {
+     "w": "checked",
+     "start": 37.374,
+     "end": 37.652
+    },
+    {
+     "w": "in",
+     "start": 37.687,
+     "end": 37.768
+    },
+    {
+     "w": "securely,",
+     "start": 37.838,
+     "end": 38.43
+    },
+    {
+     "w": "got",
+     "start": 38.558,
+     "end": 38.743
+    },
+    {
+     "w": "jammed.",
+     "start": 38.813,
+     "end": 39.637
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "text": "And it got worse. Every cook they brought back was instantly buried in orders, and went down again.",
+   "clipStart": 39.938,
+   "clipDuration": 5.619,
+   "start": 39.938,
+   "end": 45.557,
+   "words": [
+    {
+     "w": "And",
+     "start": 39.938,
+     "end": 40.101
+    },
+    {
+     "w": "it",
+     "start": 40.159,
+     "end": 40.205
+    },
+    {
+     "w": "got",
+     "start": 40.251,
+     "end": 40.391
+    },
+    {
+     "w": "worse.",
+     "start": 40.449,
+     "end": 40.936
+    },
+    {
+     "w": "Every",
+     "start": 41.157,
+     "end": 41.505
+    },
+    {
+     "w": "cook",
+     "start": 41.563,
+     "end": 41.738
+    },
+    {
+     "w": "they",
+     "start": 41.784,
+     "end": 41.9
+    },
+    {
+     "w": "brought",
+     "start": 41.935,
+     "end": 42.156
+    },
+    {
+     "w": "back",
+     "start": 42.19,
+     "end": 42.376
+    },
+    {
+     "w": "was",
+     "start": 42.446,
+     "end": 42.573
+    },
+    {
+     "w": "instantly",
+     "start": 42.701,
+     "end": 43.189
+    },
+    {
+     "w": "buried",
+     "start": 43.258,
+     "end": 43.595
+    },
+    {
+     "w": "in",
+     "start": 43.63,
+     "end": 43.688
+    },
+    {
+     "w": "orders,",
+     "start": 43.769,
+     "end": 44.164
+    },
+    {
+     "w": "and",
+     "start": 44.187,
+     "end": 44.292
+    },
+    {
+     "w": "went",
+     "start": 44.35,
+     "end": 44.524
+    },
+    {
+     "w": "down",
+     "start": 44.57,
+     "end": 44.779
+    },
+    {
+     "w": "again.",
+     "start": 44.826,
+     "end": 45.557
+    }
+   ]
+  },
+  {
+   "key": "L8",
+   "text": "Microsoft says it wasn't a hack. It traced the trouble to an earlier network upgrade, rolled back a recent change, and brought the kitchen back a little at a time.",
+   "clipStart": 45.857,
+   "clipDuration": 8.684,
+   "start": 45.857,
+   "end": 54.541,
+   "words": [
+    {
+     "w": "Microsoft",
+     "start": 45.857,
+     "end": 46.333
+    },
+    {
+     "w": "says",
+     "start": 46.368,
+     "end": 46.507
+    },
+    {
+     "w": "it",
+     "start": 46.554,
+     "end": 46.612
+    },
+    {
+     "w": "wasn't",
+     "start": 46.646,
+     "end": 46.879
+    },
+    {
+     "w": "a",
+     "start": 46.914,
+     "end": 46.937
+    },
+    {
+     "w": "hack.",
+     "start": 47.006,
+     "end": 47.494
+    },
+    {
+     "w": "It",
+     "start": 47.68,
+     "end": 47.819
+    },
+    {
+     "w": "traced",
+     "start": 47.854,
+     "end": 48.156
+    },
+    {
+     "w": "the",
+     "start": 48.191,
+     "end": 48.26
+    },
+    {
+     "w": "trouble",
+     "start": 48.295,
+     "end": 48.574
+    },
+    {
+     "w": "to",
+     "start": 48.609,
+     "end": 48.667
+    },
+    {
+     "w": "an",
+     "start": 48.736,
+     "end": 48.806
+    },
+    {
+     "w": "earlier",
+     "start": 48.899,
+     "end": 49.282
+    },
+    {
+     "w": "network",
+     "start": 49.34,
+     "end": 49.688
+    },
+    {
+     "w": "upgrade,",
+     "start": 49.746,
+     "end": 50.408
+    },
+    {
+     "w": "rolled",
+     "start": 50.594,
+     "end": 50.873
+    },
+    {
+     "w": "back",
+     "start": 50.907,
+     "end": 51.093
+    },
+    {
+     "w": "a",
+     "start": 51.151,
+     "end": 51.174
+    },
+    {
+     "w": "recent",
+     "start": 51.232,
+     "end": 51.523
+    },
+    {
+     "w": "change,",
+     "start": 51.569,
+     "end": 52.068
+    },
+    {
+     "w": "and",
+     "start": 52.138,
+     "end": 52.277
+    },
+    {
+     "w": "brought",
+     "start": 52.301,
+     "end": 52.498
+    },
+    {
+     "w": "the",
+     "start": 52.521,
+     "end": 52.591
+    },
+    {
+     "w": "kitchen",
+     "start": 52.626,
+     "end": 52.904
+    },
+    {
+     "w": "back",
+     "start": 52.951,
+     "end": 53.125
+    },
+    {
+     "w": "a",
+     "start": 53.206,
+     "end": 53.264
+    },
+    {
+     "w": "little",
+     "start": 53.345,
+     "end": 53.566
+    },
+    {
+     "w": "at",
+     "start": 53.589,
+     "end": 53.659
+    },
+    {
+     "w": "a",
+     "start": 53.705,
+     "end": 53.729
+    },
+    {
+     "w": "time.",
+     "start": 53.787,
+     "end": 54.541
+    }
+   ]
+  },
+  {
+   "key": "L9",
+   "text": "It took almost a day. And your emails? They weren't deleted. Most were just stuck in line, waiting for a cook.",
+   "clipStart": 54.841,
+   "clipDuration": 5.619,
+   "start": 54.841,
+   "end": 60.46,
+   "words": [
+    {
+     "w": "It",
+     "start": 54.841,
+     "end": 54.98
+    },
+    {
+     "w": "took",
+     "start": 55.004,
+     "end": 55.143
+    },
+    {
+     "w": "almost",
+     "start": 55.178,
+     "end": 55.41
+    },
+    {
+     "w": "a",
+     "start": 55.445,
+     "end": 55.48
+    },
+    {
+     "w": "day.",
+     "start": 55.549,
+     "end": 55.956
+    },
+    {
+     "w": "And",
+     "start": 55.979,
+     "end": 56.106
+    },
+    {
+     "w": "your",
+     "start": 56.141,
+     "end": 56.269
+    },
+    {
+     "w": "emails?",
+     "start": 56.315,
+     "end": 56.803
+    },
+    {
+     "w": "They",
+     "start": 56.861,
+     "end": 57.012
+    },
+    {
+     "w": "weren't",
+     "start": 57.047,
+     "end": 57.221
+    },
+    {
+     "w": "deleted.",
+     "start": 57.256,
+     "end": 57.767
+    },
+    {
+     "w": "Most",
+     "start": 57.952,
+     "end": 58.208
+    },
+    {
+     "w": "were",
+     "start": 58.243,
+     "end": 58.37
+    },
+    {
+     "w": "just",
+     "start": 58.394,
+     "end": 58.521
+    },
+    {
+     "w": "stuck",
+     "start": 58.556,
+     "end": 58.765
+    },
+    {
+     "w": "in",
+     "start": 58.812,
+     "end": 58.87
+    },
+    {
+     "w": "line,",
+     "start": 58.939,
+     "end": 59.241
+    },
+    {
+     "w": "waiting",
+     "start": 59.264,
+     "end": 59.531
+    },
+    {
+     "w": "for",
+     "start": 59.566,
+     "end": 59.671
+    },
+    {
+     "w": "a",
+     "start": 59.706,
+     "end": 59.74
+    },
+    {
+     "w": "cook.",
+     "start": 59.798,
+     "end": 60.46
+    }
+   ]
+  },
+  {
+   "key": "L10",
+   "text": "This is Hidden Tech. Follow for the tech you use every day, especially when it breaks.",
+   "clipStart": 60.761,
+   "clipDuration": 4.737,
+   "start": 60.761,
+   "end": 65.498,
+   "words": [
+    {
+     "w": "This",
+     "start": 60.761,
+     "end": 60.982
+    },
+    {
+     "w": "is",
+     "start": 61.04,
+     "end": 61.121
+    },
+    {
+     "w": "Hidden",
+     "start": 61.191,
+     "end": 61.458
+    },
+    {
+     "w": "Tech.",
+     "start": 61.516,
+     "end": 61.922
+    },
+    {
+     "w": "Follow",
+     "start": 62.108,
+     "end": 62.375
+    },
+    {
+     "w": "for",
+     "start": 62.433,
+     "end": 62.514
+    },
+    {
+     "w": "the",
+     "start": 62.549,
+     "end": 62.619
+    },
+    {
+     "w": "tech",
+     "start": 62.653,
+     "end": 62.862
+    },
+    {
+     "w": "you",
+     "start": 62.897,
+     "end": 62.967
+    },
+    {
+     "w": "use",
+     "start": 63.048,
+     "end": 63.246
+    },
+    {
+     "w": "every",
+     "start": 63.315,
+     "end": 63.605
+    },
+    {
+     "w": "day,",
+     "start": 63.663,
+     "end": 63.919
+    },
+    {
+     "w": "especially",
+     "start": 63.965,
+     "end": 64.418
+    },
+    {
+     "w": "when",
+     "start": 64.453,
+     "end": 64.557
+    },
+    {
+     "w": "it",
+     "start": 64.604,
+     "end": 64.65
+    },
+    {
+     "w": "breaks.",
+     "start": 64.697,
+     "end": 65.498
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "key": "pexels:5699998",
+  "source": "pexels",
+  "kind": "video",
+  "id": 5699998,
+  "sourceUrl": "https://www.pexels.com/video/woman-inserting-card-on-a-machine-5699998/",
+  "downloadUrl": "https://videos.pexels.com/video-files/5699998/5699998-uhd_3840_2160_24fps.mp4",
+  "author": "RDNE Stock project",
+  "authorUrl": "https://www.pexels.com/@rdne",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 3840,
+  "height": 2160,
+  "fps": 23.98,
+  "duration": 22.31,
+  "searchQueries": [
+    "A: hand card atm",
+    "B: entering pin atm",
+    "B: typing pin code keypad atm",
+    "B: atm keypad hand",
+    "C: withdrawing money machine",
+    "D: atm machine",
+    "D: automated teller machine",
+    "D: cashpoint"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-01/pexels-5699998.mp4",
+  "sha256": "1878e4f06dfb95e295f21f29e4f475ea5a106ae0ca62112098f11c5baa88972b",
+  "downloaded": "2026-11-05"
+}

@@ -1,0 +1,240 @@
+{
+  "id": "the-day-a-computer-beat-the-world-chess-champion",
+  "fps": 30,
+  "duration": 39.7209,
+  "frames": 1192,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 3.8545
+    },
+    "coldOpen_1": {
+      "start": 4.2545,
+      "end": 5.8335
+    },
+    "coldOpen_2": {
+      "start": 6.0535,
+      "end": 9.165
+    },
+    "bug_1": {
+      "start": 9.545,
+      "end": 11.5883
+    },
+    "bug_2": {
+      "start": 11.7283,
+      "end": 15.3507
+    },
+    "reaction_1": {
+      "start": 15.7307,
+      "end": 17.2632
+    },
+    "reaction_2": {
+      "start": 17.4632,
+      "end": 19.2744
+    },
+    "data_1": {
+      "start": 19.6744,
+      "end": 23.2502
+    },
+    "data_2": {
+      "start": 23.4902,
+      "end": 25.3014
+    },
+    "collapse": {
+      "start": 25.7014,
+      "end": 30.9491
+    },
+    "resolution_1": {
+      "start": 31.3491,
+      "end": 32.6495
+    },
+    "resolution_2": {
+      "start": 32.8695,
+      "end": 37.5135
+    },
+    "close": {
+      "start": 37.9135,
+      "end": 39.1209
+    },
+    "coldOpen": {
+      "start": 4.2545,
+      "end": 9.165
+    },
+    "bug": {
+      "start": 9.545,
+      "end": 15.3507
+    },
+    "reaction": {
+      "start": 15.7307,
+      "end": 19.2744
+    },
+    "data": {
+      "start": 19.6744,
+      "end": 25.3014
+    },
+    "resolution": {
+      "start": 31.3491,
+      "end": 37.5135
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 3.8545,
+      "dur": 3.8545,
+      "chars": 58,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "coldOpen",
+      "key": "coldOpen_1",
+      "index": 1,
+      "start": 4.2545,
+      "end": 5.8335,
+      "dur": 1.579,
+      "chars": 22,
+      "gapAfter": 0.22,
+      "tail": 0
+    },
+    {
+      "beat": "coldOpen",
+      "key": "coldOpen_2",
+      "index": 2,
+      "start": 6.0535,
+      "end": 9.165,
+      "dur": 3.1115,
+      "chars": 38,
+      "gapAfter": 0.38,
+      "tail": 0
+    },
+    {
+      "beat": "bug",
+      "key": "bug_1",
+      "index": 1,
+      "start": 9.545,
+      "end": 11.5883,
+      "dur": 2.0434,
+      "chars": 26,
+      "gapAfter": 0.14,
+      "tail": 0
+    },
+    {
+      "beat": "bug",
+      "key": "bug_2",
+      "index": 2,
+      "start": 11.7283,
+      "end": 15.3507,
+      "dur": 3.6223,
+      "chars": 58,
+      "gapAfter": 0.38,
+      "tail": 0
+    },
+    {
+      "beat": "reaction",
+      "key": "reaction_1",
+      "index": 1,
+      "start": 15.7307,
+      "end": 17.2632,
+      "dur": 1.5325,
+      "chars": 20,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "reaction",
+      "key": "reaction_2",
+      "index": 2,
+      "start": 17.4632,
+      "end": 19.2744,
+      "dur": 1.8112,
+      "chars": 25,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data_1",
+      "index": 1,
+      "start": 19.6744,
+      "end": 23.2502,
+      "dur": 3.5759,
+      "chars": 57,
+      "gapAfter": 0.24,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data_2",
+      "index": 2,
+      "start": 23.4902,
+      "end": 25.3014,
+      "dur": 1.8112,
+      "chars": 26,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "collapse",
+      "key": "collapse",
+      "index": 0,
+      "start": 25.7014,
+      "end": 30.9491,
+      "dur": 5.2477,
+      "chars": 84,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "resolution",
+      "key": "resolution_1",
+      "index": 1,
+      "start": 31.3491,
+      "end": 32.6495,
+      "dur": 1.3003,
+      "chars": 14,
+      "gapAfter": 0.22,
+      "tail": 0
+    },
+    {
+      "beat": "resolution",
+      "key": "resolution_2",
+      "index": 2,
+      "start": 32.8695,
+      "end": 37.5135,
+      "dur": 4.644,
+      "chars": 79,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "close",
+      "key": "close",
+      "index": 0,
+      "start": 37.9135,
+      "end": 39.1209,
+      "dur": 1.2075,
+      "chars": 16,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-day-a-computer-beat-the-world-chess-champion/vo.wav",
+  "voActualDuration": 39.7209,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-27.",
+  "generatedAt": "2026-09-27T14:29:39.477Z"
+}

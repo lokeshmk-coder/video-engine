@@ -1,0 +1,23 @@
+{
+  "key": "pexels-photo:8788658",
+  "source": "pexels",
+  "kind": "photo",
+  "id": 8788658,
+  "sourceUrl": "https://www.pexels.com/photo/close-up-of-a-orange-bank-card-8788658/",
+  "downloadUrl": "https://images.pexels.com/photos/8788658/pexels-photo-8788658.jpeg",
+  "author": "Darina Belonogova",
+  "authorUrl": "https://www.pexels.com/@darina-belonogova",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2333,
+  "height": 3500,
+  "fps": null,
+  "duration": null,
+  "searchQueries": [
+    "E: credit card chip"
+  ],
+  "shot": "E",
+  "file": "assets/footage/hidden-01/pexels-photo-8788658.jpg",
+  "sha256": "1f27b5240b909047d8090cad5cb779e596f72b4c5a8e6381565b351c991a390c",
+  "downloaded": "2026-11-05"
+}

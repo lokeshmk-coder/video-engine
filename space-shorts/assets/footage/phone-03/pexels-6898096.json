@@ -1,0 +1,24 @@
+{
+  "key": "pexels:6898096",
+  "source": "pexels",
+  "kind": "video",
+  "id": 6898096,
+  "sourceUrl": "https://www.pexels.com/video/person-shopping-online-6898096/",
+  "downloadUrl": "https://videos.pexels.com/video-files/6898096/6898096-hd_1080_1920_25fps.mp4",
+  "author": "Mikhail Nilov",
+  "authorUrl": "https://www.pexels.com/@mikhail-nilov",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "duration": 14.2,
+  "searchQueries": [
+    "C: online shopping smartphone india",
+    "C: paying online phone"
+  ],
+  "shot": "C",
+  "file": "assets/footage/phone-03/pexels-6898096.mp4",
+  "sha256": "a69933308d7901d86968eaf8aa0305fcc7e1d3bbb444c360189c2a5955f909cb",
+  "downloaded": "2026-11-03"
+}

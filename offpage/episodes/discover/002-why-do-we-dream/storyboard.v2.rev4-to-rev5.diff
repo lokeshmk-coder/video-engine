@@ -1,0 +1,228 @@
+--- storyboard.v2.md (revision 4)
++++ storyboard.v2.md (revision 5, LOCKED)
+@@ -1,7 +1,7 @@
+-# OFFPAGE DISCOVER 002 — "Why do we dream?" · Storyboard v2, revision 4 (corrected for final review)
++# OFFPAGE DISCOVER 002 — "Why do we dream?" · Storyboard v2, revision 5 · LOCKED
+ 
+-**Status: corrected storyboard for final editorial review. Corrections C1–C11 (approved 20 Nov 2026) are applied. Nothing has been rendered, narrated or composed for this version. The six style frames wait for explicit approval of this document.**
+-History: revision 1 (concept) was approved subject to revisions, which revision 2 applied. Revision 3 recorded the editor's decisions (option A, about 63 s, full bibliography) and proposed corrections C1–C11. **Revision 4 applies C1–C11 exactly as approved**, with C11 clarified by the editor: no lengthening claim and no new source. It ends with the final review ("FINAL REVIEW (revision 4)"). A unified diff against revision 3 is in `storyboard.v2.rev3-to-rev4.diff`.
++**Status: LOCKED, 20 Nov 2026.** Corrections C1–C13 and the 70 % subtitle-plate rule are approved and applied, and every lock check passes (see "LOCK REVIEW (revision 5)" at the end). Nothing has been rendered, narrated or composed for this version. **Production stops here: the six style frames wait for the editor's explicit approval.**
++History: revision 1 (concept) was approved subject to revisions, which revision 2 applied. Revision 3 recorded the editor's decisions (option A, about 63 s, full bibliography) and proposed corrections C1–C11. **Revision 4 applies C1–C11 exactly as approved**, with C11 clarified by the editor: no lengthening claim and no new source. **Revision 5 applies C12 (with the editor's refinement) and C13, and records the approval of the 70 % plate rule.** It ends with the lock review. Diffs: `storyboard.v2.rev3-to-rev4.diff` and `storyboard.v2.rev4-to-rev5.diff`.
+ 
+ ## Revision log (editor's decisions, 20 Nov 2026)
+ 
+@@ -70,6 +70,15 @@
+ | Text | Never labels. Only claim-status tags (LINKS, NOT PROOF; ONE POSSIBILITY) and source identifiers where a claim is illustrated | Anatomical and chart labels, "ILLUSTRATION" tags, source identifiers |
+ | Rule | Nothing here looks like data | Nothing here looks like a dream; no dream imagery inside a diagram |
+ 
++**Activity legend inside the science chamber (C12).** These three states apply to every brain shot (S7–S11):
++
++| State | How it is drawn | Where it is used |
++|---|---|---|
++| Activity present (neutral) | Ivory light pulses along the folds; the paper stays flat | S7, across the plate **except the occipital pole** |
++| More active | Raised yellow paper (the region rises off the plate) | **Only** the visual association areas and the amygdala (S8): Braun 1998; Maquet 1996 |
++| Less active | The region goes dark, drops flat onto its shadow, graphite hatch | Only the dorsolateral prefrontal cortex (S9): Braun 1998 |
++| Primary visual cortex | Always flat, never pulsed, never coloured | S6→S7 entry through the S11 exit |
++
+ The camera crosses between the two only at physical thresholds: the eyelid (in) and the crown of the head (out). So the two languages never share a frame, except at the threshold itself, where the boundary is visible as the edge of the head.
+ 
+ **S6, the eye,** is observational, not metaphor: it shows a real physical sign of REM sleep (rapid eye movements) on the outside of the sleeper. It is drawn in the science language's clean linework as the camera approaches. This is where the language starts to change.
+@@ -107,7 +116,7 @@
+ | Claim tags (LINKS, NOT PROOF · ONE POSSIBILITY · DREAMS IN NON-REM SLEEP TOO) | Space Grotesk 500 | 34 px | 12.4 pt |
+ | Source identifiers | Inter 600 | 32 px | 11.6 pt |
+ | OFFPAGE DISCOVER mark (S1, cover) | Space Grotesk 500 | 32 px | 11.6 pt |
+-| Disclaimers (ILLUSTRATION · NOT A BRAIN SCAN / ILLUSTRATIVE NIGHT · NOT REAL DATA) | Space Grotesk 500 | 30 px | 10.9 pt (see the readability note in the final review) |
++| Disclaimers (ILLUSTRATION · NOT A BRAIN SCAN / ILLUSTRATIVE NIGHT · NOT REAL DATA) | Space Grotesk 500 | **32 px (C13)** | 11.6 pt |
+ 
+ ## Subtitles
+ 
+@@ -228,7 +237,7 @@
+ - **Composition and camera:** the camera comes in through the eye-side of the chamber and eases back to a three-quarter view, with the plate's layers separated in depth.
+ - **Animation:**
+   - **surprisingly (C4):** **ivory light pulses** travel along the folds of the cortex, **except the occipital pole (primary visual cortex), which stays unlit**. Yellow is reserved for the "more active" regions in S8.
+-  - **active:** the cortex lifts off its shadow.
++  - **active (C12):** the ivory pulses settle into a steady, wake-like rhythm. **No part of the cortex rises**: the plate stays flat, and nothing suggests the entire cortex becomes more active. **The occipital pole (primary visual cortex) stays completely flat and unlit** throughout: no pulse, no colour, no lift. Raised paper is kept for the regions the sources support (S8).
+ - **Text:** a corner tag "ILLUSTRATION · NOT A BRAIN SCAN" for the whole chamber (S7–S11).
+ - **Source identifier:** Siclari et al. 2017.
+ - **Transition:** the camera orbits behind and below the plate (S8).
+@@ -428,7 +437,7 @@
+ |---|---|
+ | S1 | WHY DO WE DREAM? (paper-scrap letters, about 150 px) · OFFPAGE DISCOVER (32 px, until 2.4 s) |
+ | S6 | REM · RAPID EYE MOVEMENT SLEEP (36 px) |
+-| S7–S11 | ILLUSTRATION · NOT A BRAIN SCAN (S7–S9) / ILLUSTRATIVE NIGHT · NOT REAL DATA (S10–S11) (30 px) |
++| S7–S11 | ILLUSTRATION · NOT A BRAIN SCAN (S7–S9) / ILLUSTRATIVE NIGHT · NOT REAL DATA (S10–S11) (32 px, C13) |
+ | S8 | VISUAL AREAS · AMYGDALA · EMOTION (36 px) |
+ | S9 | PREFRONTAL CORTEX · LESS ACTIVE (36 px) |
+ | S10–S11 | REM · NON-REM (36 px) · DREAMS IN NON-REM SLEEP TOO (34 px) |
+@@ -464,7 +473,8 @@
+    - **Motion:** no stretch of 1.5 s or more without camera or element motion, except the S5 and S18 holds.
+    - **Subtitle and label contrast (C9):** at least 4.5:1 on every 3rd frame, for subtitles and every label.
+    - **Source identifiers:** present on every listed shot.
+-   - **Primary visual cortex unlit:** an automated check on every frame where the brain plate is visible (the eyelid entry from 13.60 s through S10, frames 408–787). Inside the projected occipital-pole region, no pixel may carry the signal yellow, and no light pulse or lift may be drawn there. Pass condition: zero frames flagged.
++   - **Primary visual cortex unlit and flat:** an automated check on every frame where the brain plate is visible. That runs from the eyelid entry at 13.60 s to the crown exit at 30.60 s, **frames 408–918**; revision 4 wrongly stopped at frame 787, missing the S11 rise past the plate. Inside the projected occipital-pole region, no pixel may carry the signal yellow, and no light pulse or lift may be drawn there. Pass condition: zero frames flagged.
++   - **Only supported regions rise (C12):** the renderer logs every raised (lifted) region per frame. Over frames 408–918 the log may contain only the visual association areas and the amygdala, and only from their S8 cues on. Pass condition: no other region ever rises.
+ 
+ **5. Render time.** Expect 30–45 minutes per full-resolution render; the animatic is quicker.
+ 
+@@ -477,7 +487,24 @@
+ 
+ ---
+ 
+-# FINAL REVIEW (revision 4)
++# LOCK REVIEW (revision 5)
++
++## Revision 5 changes (approved 20 Nov 2026)
++
++| # | Where | Before (revision 4) | After (revision 5) |
++|---|---|---|---|
++| C12 | S7 "active"; new activity legend; QA list | "**active:** the cortex lifts off its shadow" | **No part of the cortex rises in S7**; neutral ivory pulses only, settling into a steady rhythm; **the occipital pole stays completely flat and unlit**; only the supported regions rise (S8: visual association areas, amygdala); legend of the three activity states added to the science language |
++| C13 | Type-size table; text-on-screen list | Disclaimers 30 px (10.9 pt) | **Disclaimers 32 px (11.6 pt)**, 4.5:1 minimum contrast |
++| Plate rule | Subtitles | 55 % / 70 % rule proposed in revision 4 | **Approved**, unchanged |
++| QA range (correction) | QA list | V1 check over frames 408–787 | **Frames 408–918**: the S11 rise past the brain plate was missing. Added the "only supported regions rise" check |
++
++No other text changed: shot timings, narration, transitions, sources, audio and runtime are as in revision 4 (see `storyboard.v2.rev4-to-rev5.diff`).
++
++---
++
++*Revision 4's final review follows, updated where C12 and C13 close its open points.*
++
++## Revision 4 final review (updated)
+ 
+ ## Change log: C1–C11 (all applied as approved)
+ 
+@@ -516,8 +543,8 @@
+ | 2 | Moon drawn procedurally | **Pass** | Procedural everywhere; no texture file is referenced anywhere in the plan |
+ | 3 | Source identifiers on relevant scientific scenes | **Pass** | S6–S13 and S15, each matched to the claim on screen (C8); S1–S5, S14, S16–S18 make no claim |
+ | 4 | Diagrams and metaphors distinct | **Pass** | The eye is purely observational (C5); no dream imagery inside any diagram; the realms meet only at the eyelid and the crown |
+-| 5 | V1 unlit in every frame of S7 | **Pass for colour and light; one depth cue flagged (C12)** | See "Primary visual cortex" below |
+-| 6 | Labels readable on mobile, 4.5:1 | **Pass, with one note (C13)** | See "Readability" below |
++| 5 | V1 unlit in every frame of S7 | **Pass (C12 applied)** | Flat, unpulsed and uncoloured from frame 408 to 918; no whole-cortex lift; only supported regions rise. See "Primary visual cortex" below |
++| 6 | Labels readable on mobile, 4.5:1 | **Pass (C13 applied)** | Every label 11.6 pt or larger; every pairing at least 4.5:1. See "Readability" below |
+ | 7 | Spatial continuity understandable | **Pass** | 17 continuous transitions; roll undone (C3); one night sky (C2); S2/S3 boundaries corrected (C6). Risk R4 remains: the inside of the head must read as "inside" |
+ | 8 | Door consistent | **Pass** | One size and one light state throughout (C7); path S4 → S5 (falls) → S13 (far) → S14–S17 → S18 (light out) |
+ | 9 | Breathing room for the closed eye | **Pass** | S18 56.47–61.50 = 5.03 s; 3.78 s after the last word; 1.5 s near-still hold |
+@@ -525,20 +552,25 @@
+ 
+ ### Primary visual cortex (check 5)
+ 
+-The brain is visible from the eyelid entry (13.60 s) through S10 (frames 408–787). Every instruction that changes the brain's appearance was reviewed:
++The brain plate is visible from the eyelid entry (13.60 s) to the crown exit (30.60 s), frames 408–918. Every instruction that changes the brain's appearance was reviewed again for revision 5:
+ 
+ | Shot | Instruction | V1 |
+ |---|---|---|
+ | S6→S7 | the plate appears in the chamber | neutral ivory |
+ | S7 | "ivory light pulses … except the occipital pole" (C4) | unlit |
+-| S7 | "**active:** the cortex lifts off its shadow" | **lifts with the whole cortex. See C12** |
++| S7 | "**active:** the ivory pulses settle … No part of the cortex rises … occipital pole completely flat and unlit" (C12) | flat, unlit |
+ | S8 | visual association areas (lower back) and amygdala rise in yellow | V1 is explicitly excluded |
+ | S9 | the frontal cells dim; rear regions stay yellow | unchanged, unlit |
+-| S10 | the plate stays visible, out of focus | inherits S9: unlit |
+-
+-**C12 (proposed, not applied).** In the science language, "lifting off the shadow" means "more active": S8's regions rise when active, and S9's region drops flat when less active. So a whole-cortex lift in S7 would show V1 as more active in depth, though not in colour.
+-- **Proposed text for S7:** "**active:** the cortex lifts off its shadow, **except the occipital pole, which stays flat**".
+-- Production enforces it with the per-frame check now in the QA list: no yellow, no pulse and no lift inside the V1 region on any of frames 408–787.
++| S10 | the plate stays visible, out of focus | inherits S9: flat, unlit |
++| S11 | the camera rises past the plate to the crown | inherits S9: flat, unlit |
++| S16 | the sleeper's head "glows softly from within" | dream realm, outside the head; no diagram and no brain regions. This is not an activity claim |
++
++**C12, applied with the editor's refinement.**
++- S7 no longer lifts any part of the cortex.
++- The only raised regions in the film are the visual association areas and the amygdala (S8), the regions the sources support.
++- The occipital pole is completely flat and unlit in every frame from 408 to 918.
++- Production enforces both rules with the two per-frame checks in the QA list.
++- The diagram and dream languages stay separate: no activity state appears outside the science chamber.
+ 
+ ### Readability (check 6)
+ 
+@@ -559,9 +591,10 @@
+ | Source identifier over the moon (ivory on ivory) | 1.00:1 | prevented by placement: identifiers never sit over the moon or yellow light |
+ 
+ **Sizes on a phone 393 pt wide:**
+-- Every label is at or above 11 pt (identifiers 11.6, claim tags 12.4, anatomy labels 13.1, key tags 13.8, subtitles 16.0) except the **disclaimers, at 30 px = 10.9 pt**.
+-- 10.9 pt is just under 11 pt, the smallest text style in Apple's guidelines.
+-- **C13 (proposed, not applied):** raise the disclaimers to **32 px** (11.6 pt), the same as the source identifiers. All disclaimer strings still fit the safe zone at 32 px. The longest, "ILLUSTRATIVE NIGHT · NOT REAL DATA", is under 700 px wide.
++- **Every label is now at or above 11 pt:** disclaimers and identifiers 11.6, claim tags 12.4, anatomy labels 13.1, key tags 13.8, subtitles 16.0 (C13 applied).
++- **Disclaimer widths at 32 px**, measured with the brand's Space Grotesk at weight 500: "ILLUSTRATION · NOT A BRAIN SCAN" 511 px; "ILLUSTRATIVE NIGHT · NOT REAL DATA" 558 px.
++- From x = 56 both end before x = 650, well inside the safe zone and left of the action rail (936).
++- They sit on the ink chamber in ivory at 85 %: 11.28:1 contrast.
+ 
+ ## Shot-by-shot timing and transition table (C6 applied)
+ 
+@@ -664,8 +697,8 @@
+ | R9 | Frame 0 shown as the feed thumbnail | Creative | **Mitigated by C1** |
+ | R10 | Flying statistic (source 10's primary table unread) | Accuracy | No figure is shown or captioned; the claim is only "you can fly" |
+ | R11 | Shared code must not change DISCOVER 001 or NOW 002 | Technical | Separate composition; their cover frames re-rendered byte-for-byte |
+-| R12 | S7's whole-cortex lift implies V1 activity in depth | Accuracy | **C12 (proposed)** |
+-| R13 | 30 px disclaimers are 10.9 pt on a phone | Readability | **C13 (proposed)** |
++| R12 | S7's whole-cortex lift implied V1 activity | Accuracy | **Closed by C12** |
++| R13 | 30 px disclaimers were 10.9 pt on a phone | Readability | **Closed by C13** |
+ 
+ ## Recheck of the deliverables
+ 
+@@ -673,7 +706,7 @@
+   - Each has narration with timestamps, a concept, composition and camera, animation, transition, accuracy, assets and a story job.
+   - The C6 headers are updated.
+   - Every narration word quoted matches the frozen timing.json.
+-  - The only open accuracy points are C12 and C13.
++  - No open accuracy points remain (C12 and C13 applied).
+ - **17 transitions (S1→S2 … S17→S18), plus the outro tear:**
+   - All are physical camera moves in the one-world map.
+   - The C3 roll-back appears in the continuity table.
+@@ -681,9 +714,9 @@
+ - **Timing and transition table:** C6 applied, 1890 frames total, no gaps or overlaps between shots other than the defined transition windows.
+ - **Source-to-claim map:** 10 sources, each tied to a narration claim. The identifiers match C8; Budson & Paller is excluded.
+ - **Audio timing sheet:** rechecked; unchanged.
+-- **Risk list:** updated (R6 and R9 mitigated; R12 and R13 added).
++- **Risk list:** updated (R6 and R9 mitigated; R12 and R13 closed).
+ 
+-## Sign-off
++## Revision 4 sign-off (superseded by the lock below)
+ 
+ **C1–C11 are applied exactly as approved.** Two small corrections were found in the final verification. They are proposed, not applied:
+ - **C12:** keep V1 flat in S7's "lift".
+@@ -692,3 +725,45 @@
+ With those two decisions, the storyboard meets all ten checks without exceptions.
+ 
+ **Gate:** the six style frames (S1 title, S4, S8, S11, S13 / cover, S18) wait for explicit editorial approval of this storyboard, including C12 and C13.
++
++---
++
++## Lock checks (revision 5)
++
++| Check | Result |
++|---|---|
++| C12 applied with all four refinements: occipital pole flat and unlit; no whole-cortex "more active" cue; only supported regions rise; diagram and metaphor kept apart | **Pass** (S7 text, activity legend, QA checks over frames 408–918) |
++| C13 applied: disclaimers 32 px, at least 4.5:1 | **Pass** (11.6 pt; 11.28:1 on the ink chamber; widths 511 / 558 px) |
++| 70 % subtitle-plate rule | **Approved and in place** (Subtitles section) |
++| 18 shots | **Pass**: shot headers, narration lines, timings and story jobs as in revision 4; S7 is the only shot whose text changed |
++| 17 transitions (S1→S2 … S17→S18), plus the outro tear | **Pass**: unchanged; all continuous camera moves in the one-world map |
++| Scientific-region check (re-run) | **Pass**: V1 flat and unlit in every brain shot; raised regions = visual association areas and amygdala only; less active = dorsolateral prefrontal only |
++| Contrast check (re-run) | **Pass**: identifiers 8.58–11.28:1; labels 11.48–15.33:1; disclaimers 11.28:1; subtitles 6.18:1 (70 % plate over light) to 15.33:1 |
++| Runtime and frames | **Unchanged**: 63.00 s, 1890 frames; timing table identical to revision 4 |
++| Audio timing | **Unchanged**: lead-in 58.50 s (frame 1755, 0.78 s after the last word), hit 61.50 s (frame 1845), end 63.00 s (frame 1890); one uncut 4.5 s piece of the existing render; no music under narration |
++| Sources | **Pass**: exactly 10 sources, each mapped to a narration claim; identifiers S6–S13 and S15 match the map; Budson & Paller excluded |
++| Narration timestamps | **Pass**: all 107 quoted word times match `timing.json` |
++
++## Unresolved issues
++
++There are no open storyboard issues. These production risks carry forward to the style-frame and animatic gates; none blocks the lock:
++
++| # | Risk | Kind | Where it is judged |
++|---|---|---|---|
++| R1 | Procedural art may fall short of S-grade in the lake, the brain and the scrap-letter title | Creative | Style frames |
++| R2 | Render time and stability (30–45+ min per render) | Technical | Animatic and final |
++| R3 | The tension-building lead-in under the quiet glide home | Creative | Animatic, with the real audio |
++| R4 | The inside of the head may read as abstract space | Creative | Style frames and animatic |
++| R5 | Labels read during camera moves | Readability | Animatic and QA |
++| R7 | Scrap letters from font outlines (fallback: torn bitmap letters) | Technical | Style frame S1 |
++| R8 | The scene-cut detector may flag the fast eyelid entry | QA | Final QA |
++| R10 | The flying statistic is unread in the primary table; no figure is used | Accuracy | Closed for the storyboard (no figure shown or captioned) |
++| R11 | DISCOVER 001 and NOW 002 must stay byte-identical | Technical | Every render stage |
++
++## LOCKED
++
++**Storyboard v2 is LOCKED as of revision 5, 20 Nov 2026.**
++
++- Any later change to shots, timings, claims, sources, text sizes or audio needs editorial approval and a new revision.
++- **Production is stopped.**
++- The next stage, the six full-resolution style frames (S1 title, S4 stairs, S8 brain, S11 non-REM, S13 lake / cover, S18 closed eye), begins only on the editor's explicit approval.

@@ -1,0 +1,1460 @@
+{
+  "engine_version": "2.0.dev4",
+  "package_version": "0.2.0.dev1",
+  "created_utc": "2026-10-02T16:54:32+00:00",
+  "command": "render",
+  "arguments": {
+    "command": "render",
+    "preset": "first_light",
+    "title": "First Light",
+    "key": null,
+    "tempo": null,
+    "time_signature": null,
+    "seed": 1,
+    "output": "output\\first_light\\v2-trim\\first-light.wav",
+    "sample_rate": 48000,
+    "instruments": null,
+    "strict": true
+  },
+  "environment": {
+    "python": "3.13.15",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "mido": "1.3.3",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "soundfile": "0.14.0",
+      "pedalboard": "0.9.25"
+    },
+    "git": {
+      "commit": "946d81bac5453dbde423f18aac0f92d86921c93a",
+      "dirty": true,
+      "modified_files": [
+        "README.md",
+        "docs/architecture.md",
+        "docs/audio-engine.md",
+        "docs/presets.md",
+        "instruments.example.toml",
+        "samples/LICENSES.md",
+        "samples/manifest.toml",
+        "scripts/build_sample_manifest.py",
+        "src/musical/audio/oscillator.py",
+        "src/musical/audio/renderer.py",
+        "src/musical/audio/sources/base.py",
+        "src/musical/audio/sources/builtin.py",
+        "src/musical/audio/sources/resolver.py",
+        "src/musical/audio/sources/sampler.py",
+        "src/musical/audio/synthesizer.py",
+        "src/musical/cli/main.py",
+        "src/musical/composition/arrangement.py",
+        "src/musical/composition/phrase_melody.py",
+        "src/musical/domain/chord.py",
+        "src/musical/instruments/manifest.py",
+        "src/musical/metadata.py",
+        "src/musical/presets/model.py",
+        "src/musical/presets/resolve.py",
+        "src/musical/samples.py",
+        "src/musical/theory/harmony.py",
+        "src/musical/theory/melody.py",
+        "src/musical/version.py",
+        "tests/cli/test_cli.py",
+        "tests/composition/test_phrase_melody.py",
+        "tests/domain/test_chord.py",
+        "tests/presets/test_presets.py",
+        "tests/samples/test_samples.py",
+        "tests/test_metadata.py",
+        "tests/theory/test_theory.py"
+      ],
+      "untracked_files": [
+        "presets/coffee_2am.toml",
+        "presets/coffee_2am_v1.toml",
+        "presets/coffee_2am_v2.toml",
+        "presets/first_light.toml",
+        "presets/first_light_v1.toml",
+        "presets/releases/001-coffee-at-2am.toml",
+        "releases/001-coffee-at-2am/CREDITS.md",
+        "releases/001-coffee-at-2am/analysis.json",
+        "releases/001-coffee-at-2am/analysis.txt",
+        "releases/001-coffee-at-2am/release.json",
+        "releases/001-coffee-at-2am/score.txt",
+        "releases/README.md",
+        "samples/zones/vcsl-kawai-grand.toml",
+        "samples/zones/vsco-celli.toml",
+        "samples/zones/vsco-contrabass.toml",
+        "samples/zones/vsco-flute.toml",
+        "samples/zones/vsco-harp.toml",
+        "samples/zones/vsco-horn.toml",
+        "samples/zones/vsco-timpani-rolls.toml",
+        "samples/zones/vsco-timpani.toml",
+        "samples/zones/vsco-violins-spiccato.toml",
+        "samples/zones/vsco-violins.toml",
+        "scripts/loop_check.py",
+        "src/musical/audio/effects.py",
+        "src/musical/audio/loops.py",
+        "src/musical/audio/measure.py",
+        "src/musical/cli/analyze.py",
+        "src/musical/cli/release.py",
+        "src/musical/composition/patterns.py",
+        "src/musical/composition/performance.py",
+        "src/musical/composition/written_melody.py",
+        "src/musical/domain/mix.py",
+        "src/musical/instruments/sfz.py",
+        "tests/audio/test_effects.py",
+        "tests/audio/test_loops.py",
+        "tests/audio/test_measure.py",
+        "tests/audio/test_mix_extras.py",
+        "tests/audio/test_sampler_extras.py",
+        "tests/cli/test_release.py",
+        "tests/composition/test_patterns.py",
+        "tests/composition/test_performance.py",
+        "tests/composition/test_written_melody.py",
+        "tests/instruments/test_manifest_extras.py",
+        "tests/instruments/test_sfz.py",
+        "tests/presets/test_coffee_2am.py",
+        "tests/presets/test_coffee_2am_v1.py",
+        "tests/presets/test_coffee_2am_v2.py",
+        "tests/presets/test_coffee_2am_v2_music.py",
+        "tests/presets/test_first_light.py",
+        "tests/presets/test_first_light_v1.py",
+        "tests/presets/test_preset_extras.py",
+        "tests/presets/test_release_001.py"
+      ]
+    }
+  },
+  "preset": {
+    "name": "first_light",
+    "source": "%USERPROFILE%\\musical\\presets\\first_light.toml",
+    "sha256": "cfc4714096d48f65402e23d48ea197958c3ff4afff5e9b19ca3c2ec8a542d24b",
+    "resolved": {
+      "schema": 1,
+      "name": "first_light",
+      "description": "Cinematic miniature (72 BPM, D minor, ~1:47): flute and strings over a written progression, a timpani-led climax.",
+      "tempo": {
+        "range": [
+          72,
+          72
+        ]
+      },
+      "meter": {
+        "time_signature": "4/4"
+      },
+      "key": {
+        "scales": {
+          "minor": 1.0
+        },
+        "tonics": [
+          "D"
+        ]
+      },
+      "form": {
+        "name": "cinematic-miniature",
+        "sections": [
+          {
+            "type": "intro",
+            "bars": 4,
+            "energy": 0.2
+          },
+          {
+            "type": "a",
+            "bars": 8,
+            "energy": 0.4
+          },
+          {
+            "type": "b",
+            "bars": 8,
+            "energy": 0.6
+          },
+          {
+            "type": "climax",
+            "bars": 8,
+            "energy": 0.9
+          },
+          {
+            "type": "outro",
+            "bars": 4,
+            "energy": 0.2
+          }
+        ]
+      },
+      "harmony": {
+        "mode": "progression",
+        "bars_per_chord": 1,
+        "families": {
+          "minor": {
+            "progressions": {
+              "intro": [
+                "i VI III VII"
+              ],
+              "a": [
+                "i VI III VII i VI iv V"
+              ],
+              "b": [
+                "VI III VII i VI III iv V"
+              ],
+              "climax": [
+                "i VI III VII i VI iv V"
+              ],
+              "outro": [
+                "i VI iv i"
+              ]
+            }
+          }
+        }
+      },
+      "melody": {
+        "sections": [],
+        "written": {
+          "a": [
+            "r:2 A4:1 D5:1",
+            "F5:3 E5:0.5 D5:0.5",
+            "C5:4",
+            "r:1 C5:0.5 D5:0.5 E5:1 G5:1",
+            "F5:2 E5:1 D5:1",
+            "D5:3 C5:0.5 Bb4:0.5",
+            "G4:1 Bb4:1 D5:2",
+            "C#5:3 r:1"
+          ],
+          "climax": [
+            "r:2 A4:1 D5:1",
+            "F5:3 E5:0.5 D5:0.5",
+            "C5:4",
+            "r:1 C5:0.5 D5:0.5 E5:1 G5:1",
+            "F5:2 E5:1 D5:1",
+            "D5:3 C5:0.5 Bb4:0.5",
+            "G4:1 Bb4:1 D5:2",
+            "E5:2 C#5:2"
+          ],
+          "outro": [
+            "D5:4",
+            "r:4",
+            "r:2 A4:1 D5:1",
+            "D5:4"
+          ]
+        }
+      },
+      "patterns": {
+        "held": {
+          "hits": "x... .... .... ...."
+        },
+        "cello_low": {
+          "hits": "1... .... .... ...."
+        },
+        "cello_moving": {
+          "hits": "1... .... 2... ...."
+        },
+        "piano_sparse": {
+          "hits": "1... .... .... ...."
+        },
+        "piano_sparse_b": {
+          "hits": ".... .... 3... ...."
+        },
+        "piano_a": {
+          "hits": "1... ..3. 2... ...."
+        },
+        "piano_arpeggio": {
+          "hits": "1.2. 3.2. 1.2. 3.2."
+        },
+        "piano_climax": {
+          "hits": "x... ..3. x... ..3."
+        },
+        "rest": {
+          "hits": ".... .... .... ...."
+        },
+        "bass_bar": {
+          "hits": "x... .... .... ...."
+        },
+        "spic_a": {
+          "hits": "1.2. 3.2. 1.2. 3.2."
+        },
+        "spic_b": {
+          "hits": "1.3. 2.3. 1.3. 2.1."
+        },
+        "spic_full_a": {
+          "hits": "x.2. 3.2. x.2. 3.2."
+        },
+        "spic_full_b": {
+          "hits": "x.3. 2.3. x.3. 2.1."
+        }
+      },
+      "tracks": [
+        {
+          "name": "Flute",
+          "role": "melody",
+          "instrument": "lead.flute",
+          "program": 73,
+          "velocity": 0.85,
+          "double": {
+            "track": "Violins",
+            "sections": [
+              "b"
+            ],
+            "bars": [
+              5,
+              8
+            ]
+          },
+          "feel": {
+            "timing_ms": 6,
+            "velocity": 4
+          },
+          "mix": {
+            "gain_db": 4.7,
+            "pan": 0.0,
+            "send": 0.34,
+            "source_width": 0.3,
+            "expression": {
+              "b": {
+                "shape": "hold",
+                "db": -4
+              }
+            },
+            "swell": {
+              "min_beats": 2,
+              "depth_db": 3,
+              "peak": 0.35,
+              "settle_db": 1,
+              "attack_ms": 40
+            }
+          }
+        },
+        {
+          "name": "Violins",
+          "role": "other",
+          "instrument": "strings.violins",
+          "program": 48,
+          "velocity": 0.85,
+          "double": {
+            "track": "Flute",
+            "sections": [
+              "climax"
+            ]
+          },
+          "feel": {
+            "timing_ms": 6,
+            "velocity": 4
+          },
+          "mix": {
+            "gain_db": 7.0,
+            "pan": -0.35,
+            "send": 0.36,
+            "source_width": 0.4,
+            "swell": {
+              "min_beats": 2,
+              "depth_db": 4,
+              "peak": 0.4,
+              "settle_db": 1.5,
+              "attack_ms": 80
+            },
+            "expression": {
+              "b": {
+                "shape": "swell",
+                "from_db": -6,
+                "to_db": 0
+              }
+            }
+          },
+          "written": {
+            "b": [
+              "D5:1.5 F5:0.5 Bb5:2",
+              "A5:2 G5:1 F5:1",
+              "E5:2 G5:2",
+              "F5:3 r:1",
+              "D5:1.5 F5:0.5 Bb5:1 C6:1",
+              "A5:2 F5:1 C6:1",
+              "D6:2 Bb5:1 G5:1",
+              "A5:3 E5:1"
+            ]
+          }
+        },
+        {
+          "name": "Violin Pad",
+          "role": "chords",
+          "instrument": "strings.violins",
+          "program": 49,
+          "sections": [
+            "intro",
+            "a",
+            "climax",
+            "outro"
+          ],
+          "velocity": 0.6,
+          "pad": true,
+          "register": [
+            "G3",
+            "D5"
+          ],
+          "patterns": {
+            "intro": [
+              "held"
+            ],
+            "a": [
+              "held"
+            ],
+            "climax": [
+              "held"
+            ],
+            "outro": [
+              "held"
+            ]
+          },
+          "mix": {
+            "gain_db": -13.0,
+            "pan": -0.25,
+            "send": 0.3,
+            "source_width": 0.4,
+            "swell": {
+              "min_beats": 3,
+              "depth_db": 5,
+              "peak": 0.45,
+              "settle_db": 2,
+              "attack_ms": 250
+            },
+            "expression": {
+              "intro": {
+                "shape": "swell",
+                "from_db": -3,
+                "to_db": 0
+              },
+              "a": {
+                "shape": "hold",
+                "db": -3
+              },
+              "outro": {
+                "shape": "fade",
+                "from_db": 0,
+                "to_db": -12
+              }
+            }
+          }
+        },
+        {
+          "name": "Celli",
+          "role": "chords",
+          "instrument": "strings.celli",
+          "program": 42,
+          "velocity": 0.65,
+          "pad": true,
+          "register": [
+            "A2",
+            "C4"
+          ],
+          "patterns": {
+            "intro": [
+              "cello_low"
+            ],
+            "a": [
+              "cello_low"
+            ],
+            "b": [
+              "cello_moving"
+            ],
+            "climax": [
+              "cello_low"
+            ],
+            "outro": [
+              "cello_low"
+            ]
+          },
+          "mix": {
+            "gain_db": -10.0,
+            "pan": 0.3,
+            "send": 0.26,
+            "source_width": 0.45,
+            "swell": {
+              "min_beats": 3,
+              "depth_db": 5,
+              "peak": 0.45,
+              "settle_db": 2,
+              "attack_ms": 250
+            },
+            "expression": {
+              "intro": {
+                "shape": "swell",
+                "from_db": -3,
+                "to_db": 0
+              },
+              "b": {
+                "shape": "swell",
+                "from_db": -6,
+                "to_db": 0
+              },
+              "outro": {
+                "shape": "fade",
+                "from_db": 0,
+                "to_db": -12
+              }
+            }
+          }
+        },
+        {
+          "name": "Celli Octave",
+          "role": "other",
+          "instrument": "strings.celli",
+          "program": 42,
+          "velocity": 0.8,
+          "double": {
+            "track": "Flute",
+            "sections": [
+              "climax"
+            ],
+            "transpose": -12
+          },
+          "feel": {
+            "timing_ms": 6,
+            "velocity": 4
+          },
+          "mix": {
+            "gain_db": -6.0,
+            "pan": 0.3,
+            "send": 0.26,
+            "source_width": 0.45,
+            "swell": {
+              "min_beats": 2,
+              "depth_db": 4,
+              "peak": 0.4,
+              "settle_db": 1.5,
+              "attack_ms": 80
+            }
+          }
+        },
+        {
+          "name": "Piano",
+          "role": "chords",
+          "instrument": "keys.piano",
+          "program": 0,
+          "sections": [
+            "intro",
+            "a",
+            "b",
+            "climax"
+          ],
+          "velocity": 0.6,
+          "register": [
+            "D3",
+            "D5"
+          ],
+          "patterns": {
+            "intro": [
+              "piano_sparse",
+              "piano_sparse_b"
+            ],
+            "a": [
+              "piano_a"
+            ],
+            "b": [
+              "piano_arpeggio"
+            ],
+            "climax": [
+              "piano_climax"
+            ]
+          },
+          "feel": {
+            "timing_ms": 5,
+            "velocity": 5
+          },
+          "mix": {
+            "gain_db": 11.0,
+            "pan": 0.15,
+            "send": 0.22,
+            "source_width": 0.7,
+            "expression": {
+              "b": {
+                "shape": "swell",
+                "from_db": -6,
+                "to_db": 0
+              }
+            }
+          }
+        },
+        {
+          "name": "Timpani Roll",
+          "role": "other",
+          "instrument": "perc.timpani_roll",
+          "program": 47,
+          "velocity": 0.8,
+          "mix": {
+            "gain_db": 2.0,
+            "pan": 0.0,
+            "send": 0.25,
+            "source_width": 0.6,
+            "swell": {
+              "min_beats": 2,
+              "depth_db": 18,
+              "peak": 1.0,
+              "settle_db": 0,
+              "attack_ms": 300
+            }
+          },
+          "written": {
+            "b": [
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "A2:4"
+            ]
+          }
+        },
+        {
+          "name": "Timpani",
+          "role": "other",
+          "instrument": "perc.timpani",
+          "program": 47,
+          "velocity": 0.9,
+          "mix": {
+            "gain_db": 13.0,
+            "pan": 0.0,
+            "send": 0.25,
+            "source_width": 0.6
+          },
+          "written": {
+            "climax": [
+              "D2:1 r:3",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4"
+            ]
+          }
+        },
+        {
+          "name": "Basses",
+          "role": "bass",
+          "instrument": "strings.basses",
+          "program": 43,
+          "sections": [
+            "a",
+            "b",
+            "climax",
+            "outro"
+          ],
+          "velocity": 0.7,
+          "pad": true,
+          "register": [
+            "E1",
+            "E2"
+          ],
+          "patterns": {
+            "a": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "bass_bar",
+              "bass_bar",
+              "bass_bar",
+              "bass_bar"
+            ],
+            "b": [
+              "bass_bar"
+            ],
+            "climax": [
+              "bass_bar"
+            ]
+          },
+          "mix": {
+            "gain_db": 7.0,
+            "pan": 0.4,
+            "send": 0.22,
+            "source_width": 0.5,
+            "swell": {
+              "min_beats": 3,
+              "depth_db": 5,
+              "peak": 0.45,
+              "settle_db": 1.5,
+              "attack_ms": 200
+            },
+            "expression": {
+              "a": {
+                "shape": "hold",
+                "db": -4
+              },
+              "outro": {
+                "shape": "fade",
+                "from_db": 0,
+                "to_db": -14
+              }
+            }
+          },
+          "written": {
+            "outro": [
+              "D2:4~",
+              "D2:4~",
+              "D2:4~",
+              "D2:4"
+            ]
+          }
+        },
+        {
+          "name": "Spiccato",
+          "role": "chords",
+          "instrument": "strings.violins_spic",
+          "program": 48,
+          "sections": [
+            "b",
+            "climax"
+          ],
+          "velocity": 0.78,
+          "register": [
+            "A3",
+            "A4"
+          ],
+          "patterns": {
+            "b": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "spic_a",
+              "spic_b",
+              "spic_a",
+              "spic_b"
+            ],
+            "climax": [
+              "spic_full_a",
+              "spic_full_b"
+            ]
+          },
+          "mix": {
+            "gain_db": -6.0,
+            "pan": -0.2,
+            "send": 0.2,
+            "source_width": 0.4,
+            "expression": {
+              "b": {
+                "shape": "swell",
+                "from_db": -12,
+                "to_db": -3
+              }
+            }
+          }
+        },
+        {
+          "name": "Horn",
+          "role": "other",
+          "instrument": "brass.horns",
+          "program": 60,
+          "velocity": 0.75,
+          "feel": {
+            "timing_ms": 6,
+            "velocity": 3
+          },
+          "mix": {
+            "gain_db": -4.0,
+            "pan": -0.05,
+            "send": 0.45,
+            "source_width": 0.5,
+            "swell": {
+              "min_beats": 1.5,
+              "depth_db": 6,
+              "peak": 0.4,
+              "settle_db": 1.5,
+              "attack_ms": 180
+            }
+          },
+          "written": {
+            "climax": [
+              "D4:4",
+              "Bb3:2 D4:2",
+              "A3:4",
+              "G3:2 C4:2",
+              "D4:4",
+              "F4:2 D4:2",
+              "D4:2 Bb3:2",
+              "C#4:2 E4:2"
+            ]
+          }
+        },
+        {
+          "name": "Horn Swell",
+          "role": "other",
+          "instrument": "brass.horns",
+          "program": 60,
+          "velocity": 0.7,
+          "mix": {
+            "gain_db": 0.0,
+            "pan": -0.05,
+            "send": 0.45,
+            "source_width": 0.5,
+            "swell": {
+              "min_beats": 4,
+              "depth_db": 18,
+              "peak": 1.0,
+              "settle_db": 0,
+              "attack_ms": 400
+            }
+          },
+          "written": {
+            "b": [
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "D4:4~",
+              "D4:4"
+            ]
+          }
+        },
+        {
+          "name": "Harp",
+          "role": "other",
+          "instrument": "strings.harp",
+          "program": 46,
+          "velocity": 0.8,
+          "mix": {
+            "gain_db": 3.0,
+            "pan": 0.2,
+            "send": 0.4,
+            "source_width": 0.6
+          },
+          "written": {
+            "b": [
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:3 A3:0.125 D4:0.125 F4:0.125 A4:0.125 D5:0.125 F5:0.125 A5:0.25"
+            ],
+            "climax": [
+              "D6:1 r:3",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4",
+              "r:4"
+            ]
+          }
+        }
+      ],
+      "hall": {
+        "amount": 1.0,
+        "decay": 2.6,
+        "predelay_ms": 28,
+        "tone_hz": 5500,
+        "width": 0.4
+      },
+      "master": {
+        "target_lufs": -16.0,
+        "ceiling_dbtp": -1.0,
+        "section_gain_db": {
+          "intro": 0.5,
+          "a": 0.0,
+          "b": -0.5,
+          "climax": 1.5,
+          "outro": -3.0
+        },
+        "ramp_beats": 2.0,
+        "fade_out_seconds": 3.0,
+        "trim_tail": true
+      }
+    }
+  },
+  "request": {
+    "title": "First Light",
+    "seed": 1,
+    "key": {
+      "name": "D minor",
+      "tonic": "D",
+      "scale": "minor"
+    },
+    "tempo_bpm": 72.0,
+    "time_signature": "4/4",
+    "form": {
+      "name": "cinematic-miniature",
+      "sections": [
+        {
+          "type": "intro",
+          "bars": 4,
+          "energy": 0.2,
+          "label": null
+        },
+        {
+          "type": "a",
+          "bars": 8,
+          "energy": 0.4,
+          "label": null
+        },
+        {
+          "type": "b",
+          "bars": 8,
+          "energy": 0.6,
+          "label": null
+        },
+        {
+          "type": "climax",
+          "bars": 8,
+          "energy": 0.9,
+          "label": null
+        },
+        {
+          "type": "outro",
+          "bars": 4,
+          "energy": 0.2,
+          "label": null
+        }
+      ]
+    }
+  },
+  "seeds": {
+    "1:harmony": 1404238541294630709,
+    "1:patterns:Basses": 6967808288645850070,
+    "1:patterns:Celli": 9886560085337532649,
+    "1:patterns:Piano": 11129773047171957122,
+    "1:patterns:Spiccato": 16572661329523250057,
+    "1:patterns:Violin Pad": 14446966148332655433,
+    "1:performance:Celli Octave": 14357416715309875640,
+    "1:performance:Flute": 12445676419809198882,
+    "1:performance:Horn": 2604956884935904816,
+    "1:performance:Piano": 9416038269169090882,
+    "1:performance:Violins": 10668708547956771531,
+    "1:preset:key": 17482180387967971343,
+    "1:preset:tempo": 17584909121120423206
+  },
+  "song": {
+    "total_bars": 32,
+    "duration_seconds": 106.667,
+    "sections": [
+      {
+        "label": "Intro",
+        "type": "intro",
+        "start_bar": 0,
+        "bars": 4,
+        "start_seconds": 0.0,
+        "end_seconds": 13.333
+      },
+      {
+        "label": "A",
+        "type": "a",
+        "start_bar": 4,
+        "bars": 8,
+        "start_seconds": 13.333,
+        "end_seconds": 40.0
+      },
+      {
+        "label": "B",
+        "type": "b",
+        "start_bar": 12,
+        "bars": 8,
+        "start_seconds": 40.0,
+        "end_seconds": 66.667
+      },
+      {
+        "label": "Climax",
+        "type": "climax",
+        "start_bar": 20,
+        "bars": 8,
+        "start_seconds": 66.667,
+        "end_seconds": 93.333
+      },
+      {
+        "label": "Outro",
+        "type": "outro",
+        "start_bar": 28,
+        "bars": 4,
+        "start_seconds": 93.333,
+        "end_seconds": 106.667
+      }
+    ],
+    "tracks": [
+      {
+        "name": "Flute",
+        "role": "melody",
+        "instrument": {
+          "name": "Flute",
+          "gm_program": 73,
+          "slot": "lead.flute"
+        },
+        "notes": 57
+      },
+      {
+        "name": "Violins",
+        "role": "other",
+        "instrument": {
+          "name": "String Ensemble 1",
+          "gm_program": 48,
+          "slot": "strings.violins"
+        },
+        "notes": 42
+      },
+      {
+        "name": "Violin Pad",
+        "role": "chords",
+        "instrument": {
+          "name": "String Ensemble 2",
+          "gm_program": 49,
+          "slot": "strings.violins"
+        },
+        "notes": 46
+      },
+      {
+        "name": "Celli",
+        "role": "chords",
+        "instrument": {
+          "name": "Cello",
+          "gm_program": 42,
+          "slot": "strings.celli"
+        },
+        "notes": 27
+      },
+      {
+        "name": "Celli Octave",
+        "role": "other",
+        "instrument": {
+          "name": "Cello",
+          "gm_program": 42,
+          "slot": "strings.celli"
+        },
+        "notes": 21
+      },
+      {
+        "name": "Piano",
+        "role": "chords",
+        "instrument": {
+          "name": "Acoustic Grand Piano",
+          "gm_program": 0,
+          "slot": "keys.piano"
+        },
+        "notes": 156
+      },
+      {
+        "name": "Timpani Roll",
+        "role": "other",
+        "instrument": {
+          "name": "Timpani",
+          "gm_program": 47,
+          "slot": "perc.timpani_roll"
+        },
+        "notes": 1
+      },
+      {
+        "name": "Timpani",
+        "role": "other",
+        "instrument": {
+          "name": "Timpani",
+          "gm_program": 47,
+          "slot": "perc.timpani"
+        },
+        "notes": 1
+      },
+      {
+        "name": "Basses",
+        "role": "bass",
+        "instrument": {
+          "name": "Contrabass",
+          "gm_program": 43,
+          "slot": "strings.basses"
+        },
+        "notes": 21
+      },
+      {
+        "name": "Spiccato",
+        "role": "chords",
+        "instrument": {
+          "name": "String Ensemble 1",
+          "gm_program": 48,
+          "slot": "strings.violins_spic"
+        },
+        "notes": 128
+      },
+      {
+        "name": "Horn",
+        "role": "other",
+        "instrument": {
+          "name": "French Horn",
+          "gm_program": 60,
+          "slot": "brass.horns"
+        },
+        "notes": 13
+      },
+      {
+        "name": "Horn Swell",
+        "role": "other",
+        "instrument": {
+          "name": "French Horn",
+          "gm_program": 60,
+          "slot": "brass.horns"
+        },
+        "notes": 1
+      },
+      {
+        "name": "Harp",
+        "role": "other",
+        "instrument": {
+          "name": "Orchestral Harp",
+          "gm_program": 46,
+          "slot": "strings.harp"
+        },
+        "notes": 8
+      }
+    ]
+  },
+  "melody": {
+    "source": "written",
+    "written_sections": [
+      "A",
+      "Climax",
+      "Outro"
+    ],
+    "generated_sections": []
+  },
+  "instruments": {
+    "file": "%USERPROFILE%\\musical\\instruments.toml",
+    "sha256": "440e42a5fa395b3e89ae62af39fa881721fa5788f8ea062b8da64e6164ae46ef"
+  },
+  "render": {
+    "sample_rate": 48000,
+    "frames": 5278729,
+    "tracks": [
+      {
+        "track": "Flute",
+        "role": "melody",
+        "slot": "lead.flute",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.lead.flute]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\flute\\manifest.toml",
+            "sha256": "587772e7b44eea7bbfcd91bd9f1dc6a35dcae8d492d17a0f8ce8da356b2b36e2",
+            "engine_version": "2.0.dev4",
+            "zones": 13
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 700.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Violins",
+        "role": "other",
+        "slot": "strings.violins",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.violins]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\violins\\manifest.toml",
+            "sha256": "075864fb057b67a726d10b10816d310adb2fd9ada0cfb9128a4c9fe0b7dbe0a5",
+            "engine_version": "2.0.dev4",
+            "zones": 22
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 800.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Violin Pad",
+        "role": "chords",
+        "slot": "strings.violins",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.violins]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\violins\\manifest.toml",
+            "sha256": "075864fb057b67a726d10b10816d310adb2fd9ada0cfb9128a4c9fe0b7dbe0a5",
+            "engine_version": "2.0.dev4",
+            "zones": 22
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 800.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Celli",
+        "role": "chords",
+        "slot": "strings.celli",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.celli]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\celli\\manifest.toml",
+            "sha256": "4666b78ad8250cbc84ce128dfc480656fc62a4ad509cc9a57c1162acd7bc9c6c",
+            "engine_version": "2.0.dev4",
+            "zones": 27
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 800.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Celli Octave",
+        "role": "other",
+        "slot": "strings.celli",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.celli]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\celli\\manifest.toml",
+            "sha256": "4666b78ad8250cbc84ce128dfc480656fc62a4ad509cc9a57c1162acd7bc9c6c",
+            "engine_version": "2.0.dev4",
+            "zones": 27
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 800.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Piano",
+        "role": "chords",
+        "slot": "keys.piano",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.keys.piano]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\keys\\kawai_grand\\manifest.toml",
+            "sha256": "cd3ae0101db2d23b77feffa7e39106dfab5d1a7aa902b3d7778060c24d3cae75",
+            "engine_version": "2.0.dev4",
+            "zones": 109
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 500.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Timpani Roll",
+        "role": "other",
+        "slot": "perc.timpani_roll",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.perc.timpani_roll]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\timpani_rolls\\manifest.toml",
+            "sha256": "f3b4beafe374d7fbfcb87342ed87846ece1a02f96368813dd760ac9c4c817554",
+            "engine_version": "2.0.dev4",
+            "zones": 10
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 900.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Timpani",
+        "role": "other",
+        "slot": "perc.timpani",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.perc.timpani]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\timpani\\manifest.toml",
+            "sha256": "928e26021896ac72956ccef13ff08271fd352cdd6ed6e079fc6204d2ad4cdd9c",
+            "engine_version": "2.0.dev4",
+            "zones": 28
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 30.0,
+          "one_shot": true,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Basses",
+        "role": "bass",
+        "slot": "strings.basses",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.basses]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\contrabass\\manifest.toml",
+            "sha256": "8fed72eb061b377acdf54f5568e7b522de036263afec0d23d7b20b243bc58609",
+            "engine_version": "2.0.dev4",
+            "zones": 26
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 900.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Spiccato",
+        "role": "chords",
+        "slot": "strings.violins_spic",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.violins_spic]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\violins_spiccato\\manifest.toml",
+            "sha256": "ec27544006bf1c7f610b08263d0ea0d8afc64a60cebac897ef2a7e140e9d1fea",
+            "engine_version": "2.0.dev4",
+            "zones": 44
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 250.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Horn",
+        "role": "other",
+        "slot": "brass.horns",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.brass.horns]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\horn\\manifest.toml",
+            "sha256": "975640033bd65ebbf1deff0348585c6a69f8a67cb0def1a2849eaaa09a92d4e9",
+            "engine_version": "2.0.dev4",
+            "zones": 29
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 700.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Horn Swell",
+        "role": "other",
+        "slot": "brass.horns",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.brass.horns]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\horn\\manifest.toml",
+            "sha256": "975640033bd65ebbf1deff0348585c6a69f8a67cb0def1a2849eaaa09a92d4e9",
+            "engine_version": "2.0.dev4",
+            "zones": 29
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 700.0,
+          "one_shot": false,
+          "gain_db": 0.0
+        }
+      },
+      {
+        "track": "Harp",
+        "role": "other",
+        "slot": "strings.harp",
+        "type": "sampler",
+        "configured_type": "sampler",
+        "fallback": false,
+        "fallback_reason": null,
+        "config": "%USERPROFILE%\\musical\\instruments.toml: [instrument.strings.harp]",
+        "source": {
+          "manifest": {
+            "path": "%USERPROFILE%\\musical-samples\\musical-cc0\\orchestra\\harp\\manifest.toml",
+            "sha256": "a66dacd22915d8eeb3daa85b7b37a9833f24303839d2fb2eb6e25d53db3c6364",
+            "engine_version": "2.0.dev4",
+            "zones": 23
+          },
+          "mono": false,
+          "glide_ms": 0.0,
+          "attack_ms": 2.0,
+          "release_ms": 30.0,
+          "one_shot": true,
+          "gain_db": 0.0
+        }
+      }
+    ],
+    "loudness": {
+      "target_lufs": -16.0,
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -1.28,
+      "gain_db": -3.05,
+      "limiter_max_reduction_db": 0.35,
+      "limiter_mean_reduction_db": 0.29,
+      "limiter_active_percent": 0.12
+    },
+    "duration_seconds": 109.974,
+    "trim": {
+      "applied": true,
+      "threshold_db": -70.0,
+      "margin_seconds": 1.0,
+      "last_audible_seconds": 108.974,
+      "original_seconds": 129.349,
+      "duration_seconds": 109.974
+    }
+  },
+  "outputs": [
+    {
+      "path": "output\\first_light\\v2-trim\\first-light.wav",
+      "bytes": 31672418,
+      "sha256": "6cd38b3c6691d620ea2736743e9145891c8656ae3db42636204b65a208286497"
+    }
+  ]
+}

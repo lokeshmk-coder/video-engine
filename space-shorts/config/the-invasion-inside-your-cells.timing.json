@@ -1,0 +1,138 @@
+{
+  "id": "the-invasion-inside-your-cells",
+  "fps": 30,
+  "duration": 34.83,
+  "frames": 1045,
+  "beats": {
+    "hook_1": {
+      "start": 0,
+      "end": 4.8762
+    },
+    "hook_2": {
+      "start": 5.1562,
+      "end": 9.4287
+    },
+    "explain": {
+      "start": 9.7487,
+      "end": 17.3648
+    },
+    "payoff_1": {
+      "start": 17.6648,
+      "end": 20.8692
+    },
+    "payoff_2": {
+      "start": 21.1692,
+      "end": 27.1599
+    },
+    "cta": {
+      "start": 27.4999,
+      "end": 31.1687
+    },
+    "cta_sub": {
+      "start": 31.7687,
+      "end": 34.23
+    },
+    "hook": {
+      "start": 0,
+      "end": 9.4287
+    },
+    "payoff": {
+      "start": 17.6648,
+      "end": 27.1599
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook_1",
+      "index": 1,
+      "start": 0,
+      "end": 4.8762,
+      "dur": 4.8762,
+      "chars": 76,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "hook",
+      "key": "hook_2",
+      "index": 2,
+      "start": 5.1562,
+      "end": 9.4287,
+      "dur": 4.2725,
+      "chars": 66,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain",
+      "index": 0,
+      "start": 9.7487,
+      "end": 17.3648,
+      "dur": 7.6161,
+      "chars": 94,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 17.6648,
+      "end": 20.8692,
+      "dur": 3.2044,
+      "chars": 50,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 21.1692,
+      "end": 27.1599,
+      "dur": 5.9908,
+      "chars": 92,
+      "gapAfter": 0.34,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 27.4999,
+      "end": 31.1687,
+      "dur": 3.6688,
+      "chars": 57,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 31.7687,
+      "end": 34.23,
+      "dur": 2.4613,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/the-invasion-inside-your-cells/vo.wav",
+  "voActualDuration": 34.83,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-20.",
+  "generatedAt": "2026-09-20T12:21:36.468Z"
+}

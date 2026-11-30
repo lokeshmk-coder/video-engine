@@ -1,0 +1,119 @@
+{
+  "id": "how-plants-ended-one-world-to-build-ours",
+  "fps": 30,
+  "duration": 25.928,
+  "frames": 778,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 5.5264
+    },
+    "explain": {
+      "start": 5.8264,
+      "end": 10.7954
+    },
+    "payoff_1": {
+      "start": 11.1154,
+      "end": 13.1588
+    },
+    "payoff_2": {
+      "start": 13.3788,
+      "end": 17.0476
+    },
+    "cta": {
+      "start": 17.3976,
+      "end": 23.4348
+    },
+    "cta_sub": {
+      "start": 23.9348,
+      "end": 25.328
+    },
+    "payoff": {
+      "start": 11.1154,
+      "end": 17.0476
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 5.5264,
+      "dur": 5.5264,
+      "chars": 80,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain",
+      "index": 0,
+      "start": 5.8264,
+      "end": 10.7954,
+      "dur": 4.9691,
+      "chars": 69,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 11.1154,
+      "end": 13.1588,
+      "dur": 2.0434,
+      "chars": 31,
+      "gapAfter": 0.22,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 13.3788,
+      "end": 17.0476,
+      "dur": 3.6688,
+      "chars": 68,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 17.3976,
+      "end": 23.4348,
+      "dur": 6.0372,
+      "chars": 102,
+      "gapAfter": 0,
+      "tail": 0.5
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 23.9348,
+      "end": 25.328,
+      "dur": 1.3932,
+      "chars": 24,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/how-plants-ended-one-world-to-build-ours/vo.wav",
+  "voActualDuration": 25.928,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-21.",
+  "generatedAt": "2026-09-21T14:58:20.253Z"
+}

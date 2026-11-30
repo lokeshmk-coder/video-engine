@@ -1,0 +1,94 @@
+{
+  "reel": "now-002-shenzhen-agreement",
+  "status": "final",
+  "approved": "2026-11-19 (editor: Draft 02 approved; narration authorised after verification)",
+  "source": {
+    "file": "offpage/episodes/now/002-shenzhen-what-did-they-agree/script.draft02.txt",
+    "sha256": "9774aa5090b3d2917a37d607ba70734de364124a9b507c36f132afc7b9c6d87a",
+    "version": "Draft 02"
+  },
+  "pre": 0.3,
+  "tail": 0.4,
+  "lines": [
+    {
+      "key": "L1",
+      "scene": "hook",
+      "pauseAfter": 0.6,
+      "text": "Three of the world's most powerful leaders. One historic meeting. And a declaration with just four main points."
+    },
+    {
+      "key": "L2",
+      "scene": "meeting",
+      "pauseAfter": 0.5,
+      "text": "On November 19, Donald Trump, Xi Jinping and Vladimir Putin met in Shenzhen for their first-ever trilateral summit."
+    },
+    {
+      "key": "L3",
+      "scene": "declaration",
+      "pauseAfter": 0.55,
+      "text": "After the talks, they issued a joint declaration."
+    },
+    {
+      "key": "L4",
+      "scene": "p1",
+      "pauseAfter": 0.45,
+      "text": "First, they called for reforming the United Nations."
+    },
+    {
+      "key": "L5",
+      "scene": "p2",
+      "pauseAfter": 0.45,
+      "text": "Second, they proposed increasing the production and supply of refined petroleum products."
+    },
+    {
+      "key": "L6",
+      "scene": "p3",
+      "pauseAfter": 0.5,
+      "text": "Third, they affirmed the importance of state consent and respect for the immunities of state officials. They also agreed that the International Criminal Court and similar bodies must not abuse their jurisdiction."
+    },
+    {
+      "key": "L7",
+      "scene": "p4",
+      "pauseAfter": 0.6,
+      "text": "And fourth, they pledged dialogue to reduce nuclear risks and prevent nuclear proliferation."
+    },
+    {
+      "key": "L8",
+      "scene": "pivot",
+      "pauseAfter": 0.45,
+      "text": "But here's what matters just as much."
+    },
+    {
+      "key": "L9",
+      "scene": "missing",
+      "pauseAfter": 0.6,
+      "text": "The declaration did not set out a detailed plan for resolving the conflicts in Ukraine or the Middle East. China's Ministry of Foreign Affairs separately reported that the leaders exchanged views on the Ukraine crisis and the Middle East situation. Neither issue appears in the four-point declaration."
+    },
+    {
+      "key": "L10",
+      "scene": "question",
+      "pauseAfter": 0.55,
+      "text": "So, was this a breakthrough?"
+    },
+    {
+      "key": "L11",
+      "scene": "verdict",
+      "pauseAfter": 0.55,
+      "text": "It was a significant diplomatic moment. But turning these statements into concrete action is another challenge entirely."
+    },
+    {
+      "key": "L12",
+      "scene": "close",
+      "pauseAfter": 0,
+      "text": "Three leaders met. Four points were agreed. The consequences are still to come."
+    }
+  ],
+  "facts": {
+    "L2": "MFA readout 19 Nov 2026: 'first ever meeting in history'; date/place: declaration (gov.cn / Xinhua).",
+    "L4": "Declaration point 1.",
+    "L5": "Declaration point 2.",
+    "L6": "Declaration point 3 (state consent; immunities of State officials; ICC must not abuse their jurisdiction).",
+    "L7": "Declaration point 4.",
+    "L9": "Declaration has no Ukraine / Iran / Middle East. MFA readout: exchanged views on 'the Ukraine crisis ... the Middle East situation, and the Korean Peninsula'."
+  }
+}

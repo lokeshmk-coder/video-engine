@@ -1,0 +1,200 @@
+{
+ "createdUtc": "2026-11-28T20:36:32.397Z",
+ "status": "REVIEW RENDER 4 (chapter transitions) — not final, not locked",
+ "files": {
+  "review": {
+   "file": "weekly-001-review-4.mp4",
+   "sha256": "fd7fc045ce2d0cd26abcd0c1f8ea03911da1a6fea9b1aa6f37a3248c959530e1",
+   "bytes": 185015419
+  },
+  "half": {
+   "file": "weekly-001-review-4-540x960.mp4",
+   "sha256": "6446124e386764dd18defa84f4638790f612c8208fe5633b185fab7895be4183",
+   "bytes": 12603826
+  },
+  "srt": "weekly-001-review-4.srt",
+  "originalMix": {
+   "file": "weekly-001-review-4-original-mix.mp4",
+   "sha256": "d61fdb66803eab2f3075f142351481623664fca29948bbb45f99b1b305e0cde2"
+  }
+ },
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "frames": 3840,
+  "expectedFrames": 3840,
+  "framesOk": true,
+  "codec": "h264 High yuv420p",
+  "crf": 16,
+  "seconds": 128
+ },
+ "audio": {
+  "codec": "aac 48000 Hz 2 ch 272 kb/s",
+  "seconds": 128,
+  "masterSeconds": 128,
+  "masterSha256": "e8d6b17f9f47780c82145aca5f8be18c0b9b75aa46372efb3bc4e60abf61fa3b",
+  "lufs": -16,
+  "truePeakDbtp": -2.3
+ },
+ "sync": {
+  "avDurationDifferenceMs": 0,
+  "audioOffsetVsMasterMs": 0,
+  "method": "cross-correlation of the decoded AAC with the master, first 10 s, 8 kHz (±10 ms search)"
+ },
+ "timeline": {
+  "end": 128,
+  "outroFrom": 126.667,
+  "scenes": [
+   {
+    "scene": "open",
+    "from": 0,
+    "to": 5.764
+   },
+   {
+    "scene": "nepal",
+    "from": 5.764,
+    "to": 32.578
+   },
+   {
+    "scene": "equipment",
+    "from": 32.578,
+    "to": 50.003
+   },
+   {
+    "scene": "rbi",
+    "from": 50.003,
+    "to": 77.854
+   },
+   {
+    "scene": "cop31",
+    "from": 77.854,
+    "to": 96.022
+   },
+   {
+    "scene": "eu",
+    "from": 96.022,
+    "to": 121.668
+   },
+   {
+    "scene": "close",
+    "from": 121.668,
+    "to": 126.667
+   }
+  ]
+ },
+ "subtitles": {
+  "chunks": 80,
+  "textMatchesScript": true,
+  "overlaps": 0,
+  "shortestSeconds": 0.8,
+  "longestChars": 30
+ },
+ "blackFrames": [],
+ "stt": {
+  "wordForWord": true,
+  "diff": []
+ },
+ "media": {
+  "shots": 27,
+  "clips": [
+   "press",
+   "excavator",
+   "eu-flag",
+   "kathmandu",
+   "rebuild",
+   "hydro",
+   "power-lines",
+   "pb-india-construction",
+   "tunnel",
+   "welding",
+   "assembly",
+   "machining",
+   "counting",
+   "mumbai",
+   "solar",
+   "wind",
+   "pb-eu-flags-brussels",
+   "eu-flags-building"
+  ],
+  "stills": [
+   "nepal-meeting",
+   "nepal-reception",
+   "rbi-mumbai",
+   "cop31-plenary",
+   "costa-kyiv",
+   "pb-berlaymont",
+   "excavator",
+   "machining-f5",
+   "counting-f5",
+   "wind-f5"
+  ]
+ },
+ "chapters": [
+  {
+   "n": "01",
+   "title": "INDIA & NEPAL",
+   "from": 5.064,
+   "to": 6.664,
+   "seconds": 1.6,
+   "still": "nepal-reception",
+   "sfx": {
+    "from": 5.344,
+    "to": 5.604
+   },
+   "nextWord": 5.764
+  },
+  {
+   "n": "02",
+   "title": "THE INDUSTRIAL SHIFT",
+   "from": 31.778,
+   "to": 33.478,
+   "seconds": 1.7,
+   "still": "machining-f5",
+   "sfx": {
+    "from": 32.058,
+    "to": 32.318
+   },
+   "nextWord": 32.578
+  },
+  {
+   "n": "03",
+   "title": "THE BANKING SHIFT",
+   "from": 49.203,
+   "to": 50.903,
+   "seconds": 1.7,
+   "still": "counting-f5",
+   "sfx": {
+    "from": 49.483,
+    "to": 49.743
+   },
+   "nextWord": 50.003
+  },
+  {
+   "n": "04",
+   "title": "THE CLIMATE TALKS",
+   "from": 77.053,
+   "to": 78.754,
+   "seconds": 1.701,
+   "still": "wind-f5",
+   "sfx": {
+    "from": 77.333,
+    "to": 77.593
+   },
+   "nextWord": 77.854
+  },
+  {
+   "n": "05",
+   "title": "EUROPE & UKRAINE",
+   "from": 95.223,
+   "to": 96.922,
+   "seconds": 1.699,
+   "still": "pb-berlaymont",
+   "sfx": {
+    "from": 95.503,
+    "to": 95.763
+   },
+   "nextWord": 96.022
+  }
+ ]
+}

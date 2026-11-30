@@ -1,0 +1,68 @@
+{
+  "reel": "now-003-world-in-five-001",
+  "status": "final",
+  "approved": "2026-11-21 (editor: Draft 06 approved; Saturday recheck done; \"reverify & proceed to render\")",
+  "source": {
+    "file": "offpage/episodes/now/003-world-in-five-001/script.txt",
+    "sha256": "e2ef57912451a3f0ab4fcb8a04fdea1b10a1290ebfd8be1b3bcbc969351cb8c7",
+    "version": "Draft 06"
+  },
+  "pre": 0.3,
+  "tail": 0.4,
+  "lines": [
+    {
+      "key": "L1",
+      "scene": "opening",
+      "pauseAfter": 0.7,
+      "text": "Five stories. One world. Here's what mattered this week."
+    },
+    {
+      "key": "L2",
+      "scene": "ukraine",
+      "pauseAfter": 0.8,
+      "text": "Russia launched one of the largest missile and drone attacks of the war on Ukraine, with Ukrainian officials reporting more than 400 drones and around a hundred missiles. Three bridges in Kyiv were damaged. The prime minister initially reported eight deaths nationwide, including six in Kyiv. Kyiv's mayor later raised the capital's toll to seven, bringing the combined reported toll to at least nine. As diplomatic efforts continue, the attacks show how far the conflict remains from resolution."
+    },
+    {
+      "key": "L3",
+      "scene": "markets",
+      "pauseAfter": 0.8,
+      "text": "Nearly nine trillion dollars in global stock-market value has been wiped off since August's peak. Taiwan's market fell seventeen and a half per cent this week — its worst week in more than thirty years. Fears over AI valuations and worries about US interest rates are shaking investor confidence."
+    },
+    {
+      "key": "L4",
+      "scene": "anthropic",
+      "pauseAfter": 0.8,
+      "text": "AI company Anthropic has completed a record-breaking public offering. Its IPO generated approximately ninety-three and a half billion dollars in gross proceeds. A separate private placement brought the combined total to around one hundred and nineteen and a half billion. The scale reveals just how much capital is chasing artificial intelligence."
+    },
+    {
+      "key": "L5",
+      "scene": "myanmar",
+      "pauseAfter": 0.8,
+      "text": "The International Court of Justice has found that Myanmar committed genocide against the Rohingya. The ruling was decided by nine votes to six — the first time in the Court's history that it has held a state responsible for genocide. It marks a major moment for international justice, but accountability and protection for the Rohingya remain difficult challenges."
+    },
+    {
+      "key": "L6",
+      "scene": "gaza",
+      "pauseAfter": 0.8,
+      "text": "Winter is deepening Gaza's humanitarian emergency. UN agencies warn that funding shortages and access restrictions are limiting food and shelter assistance. More than one point seven million people remain displaced, while heavy rain has damaged already fragile shelters."
+    },
+    {
+      "key": "L7",
+      "scene": "close",
+      "pauseAfter": 0.6,
+      "text": "Five stories. Five reminders that what happens in one part of the world can affect us all."
+    },
+    {
+      "key": "L8",
+      "scene": "signoff",
+      "pauseAfter": 0.5,
+      "text": "This was THE WORLD IN FIVE — BY OFFPAGE."
+    },
+    {
+      "key": "L9",
+      "scene": "tagline",
+      "pauseAfter": 0,
+      "text": "OFFPAGE. Beyond the Obvious."
+    }
+  ]
+}

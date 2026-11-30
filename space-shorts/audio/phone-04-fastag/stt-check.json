@@ -1,0 +1,114 @@
+[
+ {
+  "beat": "hook",
+  "take": 1,
+  "stt": "Your car just paid a toll without stopping, and the sticker that did it doesn't even have a battery.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "tag",
+  "take": 1,
+  "stt": "That fast tag is just a tiny chip and an antenna. As you drive in, a reader above the lane fires radio waves at it",
+  "wordsOk": false,
+  "diff": [
+   "#1: \"fastag\" vs \"fast\"",
+   "#2: \"is\" vs \"tag\"",
+   "#3: \"just\" vs \"is\"",
+   "#4: \"a\" vs \"just\"",
+   "#5: \"tiny\" vs \"a\""
+  ],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "power",
+  "take": 1,
+  "stt": "Those waves power the chip for a split second, just long enough for it to send back one thing, its ID number.",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "number",
+  "take": 1,
+  "stt": "No balance, no name, just a number",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "plaza",
+  "take": 1,
+  "stt": "The toll plaza sends that number to its bank and on to the same organization that runs UPI, NPCI",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "lookup",
+  "take": 1,
+  "stt": "NPCI looks the number up, which vehicle, what type, which bank. Then it asks your bank to pay the toll",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "approved",
+  "take": 1,
+  "stt": "Approved. The barrier lifts and your phone gets an SMS",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "scale",
+  "take": 2,
+  "stt": "India does this over a crore times a day. That's more than a hundred cars every second",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "crore hundred",
+  "numbersHeard": "crore hundred",
+  "numbersOk": true
+ },
+ {
+  "beat": "cash",
+  "take": 1,
+  "stt": "And no fast tag. Pay in cash and you pay double",
+  "wordsOk": false,
+  "diff": [
+   "#2: \"fastag\" vs \"fast\"",
+   "#3: \"pay\" vs \"tag\"",
+   "#4: \"in\" vs \"pay\"",
+   "#5: \"cash\" vs \"in\"",
+   "#6: \"and\" vs \"cash\""
+  ],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "signature",
+  "take": 1,
+  "stt": "There's a whole world behind every payment. Send this to someone who drives on highways",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ }
+]

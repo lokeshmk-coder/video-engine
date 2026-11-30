@@ -1,0 +1,105 @@
+{
+  "positive_global_styles": [
+    "ambient electronic underscore",
+    "background music for narration",
+    "instrumental"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "drums",
+    "melody lead",
+    "loud",
+    "sudden changes"
+  ],
+  "sections": [
+    {
+      "section_name": "cold open",
+      "positive_local_styles": [
+        "soft night ambience",
+        "warm low synth pad",
+        "gentle anticipation",
+        "very sparse"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 30897,
+      "lines": []
+    },
+    {
+      "section_name": "qr pin trip",
+      "positive_local_styles": [
+        "steady soft pulse 90 bpm",
+        "warm pad",
+        "light curious arpeggio far in the background",
+        "calm"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 99605,
+      "lines": []
+    },
+    {
+      "section_name": "switch debit credit good news",
+      "positive_local_styles": [
+        "steady pulse 90 bpm",
+        "slightly fuller pad",
+        "subtle digital shimmer",
+        "confident, flowing"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 104350,
+      "lines": []
+    },
+    {
+      "section_name": "fails one rule",
+      "positive_local_styles": [
+        "minor-key pad",
+        "slow tense low pulse",
+        "slight unease",
+        "restrained, quiet"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 90542,
+      "lines": []
+    },
+    {
+      "section_name": "scale",
+      "positive_local_styles": [
+        "broad swelling pad",
+        "wider stereo",
+        "uplifting sense of scale",
+        "still unobtrusive"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 28178,
+      "lines": []
+    },
+    {
+      "section_name": "outro",
+      "positive_local_styles": [
+        "warm resolving pad",
+        "pulse fades away",
+        "gentle, settled ending"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 28409,
+      "lines": []
+    }
+  ]
+}

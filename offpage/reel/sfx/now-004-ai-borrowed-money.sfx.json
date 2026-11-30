@@ -1,0 +1,162 @@
+{
+ "note": "OFFPAGE NOW 004 sound design. Sounds are generated once with ElevenLabs Sound Effects (scripts/now/sfx-gen.mjs, the request code of paper/scripts/audio-gen.mjs) and kept unchanged in sfx/now-004-ai-borrowed-money/. Events are placed on narration words (scripts/now/sfx-bed.mjs); each event's level is set by measured loudness (target LUFS of the trimmed, faded clip), never by ear. No music under the narration.",
+ "sounds": [
+  {
+   "name": "open_hit",
+   "seconds": 2.5,
+   "prompt": "single deep cinematic low boom impact, dark and clean, short decay, no music, no voices"
+  },
+  {
+   "name": "server_room",
+   "seconds": 20,
+   "prompt": "data centre server room ambience, steady computer fans and air conditioning hum, constant, no voices, no music"
+  },
+  {
+   "name": "power_hum",
+   "seconds": 5,
+   "prompt": "electrical substation transformer hum, low steady electric buzz, no voices, no music"
+  },
+  {
+   "name": "paper_a",
+   "seconds": 1,
+   "prompt": "short crisp sheet of paper being torn and slid across a desk, close, dry"
+  },
+  {
+   "name": "paper_b",
+   "seconds": 1,
+   "prompt": "quick paper sheet swipe and soft slap onto a stack of paper, close, dry"
+  },
+  {
+   "name": "riser",
+   "seconds": 3,
+   "prompt": "subtle low tension riser building suspense, cinematic, smooth, no music, no voices"
+  },
+  {
+   "name": "deep_impact",
+   "seconds": 2.5,
+   "prompt": "deep heavy sub bass impact hit, cinematic boom, single hit, controlled tail, no music"
+  },
+  {
+   "name": "tension",
+   "seconds": 5,
+   "prompt": "dark low drone, restrained ominous tension, slowly swelling then fading, no music, no voices"
+  },
+  {
+   "name": "resolve",
+   "seconds": 3,
+   "prompt": "soft clean airy resolution swell with a gentle shimmer, calm, short, no music, no voices"
+  }
+ ],
+ "events": [
+  {
+   "sound": "open_hit",
+   "at": 0,
+   "lufs": -35,
+   "fadeOut": 0.6
+  },
+  {
+   "sound": "server_room",
+   "at": 0,
+   "until": [
+    "L5",
+    "interesting."
+   ],
+   "lufs": -47,
+   "fadeIn": 0.6,
+   "fadeOut": 1.6
+  },
+  {
+   "sound": "power_hum",
+   "cue": [
+    "L3",
+    "And"
+   ],
+   "offset": -0.2,
+   "dur": 3.2,
+   "lufs": -44,
+   "fadeIn": 0.4,
+   "fadeOut": 1.2
+  },
+  {
+   "sound": "paper_a",
+   "sceneStart": "infra",
+   "lufs": -38
+  },
+  {
+   "sound": "paper_b",
+   "sceneStart": "invest",
+   "lufs": -38
+  },
+  {
+   "sound": "riser",
+   "cue": [
+    "L6",
+    "305"
+   ],
+   "offset": -3,
+   "dur": 3,
+   "lufs": -44,
+   "fadeIn": 1,
+   "fadeOut": 0.1
+  },
+  {
+   "sound": "deep_impact",
+   "cue": [
+    "L6",
+    "305"
+   ],
+   "offset": -0.04,
+   "lufs": -31,
+   "fadeOut": 0.8
+  },
+  {
+   "sound": "paper_a",
+   "sceneStart": "share",
+   "lufs": -38
+  },
+  {
+   "sound": "paper_b",
+   "sceneStart": "ecosystem",
+   "lufs": -38
+  },
+  {
+   "sound": "paper_a",
+   "sceneStart": "bet",
+   "lufs": -38
+  },
+  {
+   "sound": "tension",
+   "cue": [
+    "L11",
+    "But"
+   ],
+   "offset": -0.2,
+   "dur": 4,
+   "lufs": -40,
+   "fadeIn": 0.6,
+   "fadeOut": 1.4
+  },
+  {
+   "sound": "paper_b",
+   "sceneStart": "impact",
+   "lufs": -38
+  },
+  {
+   "sound": "paper_a",
+   "sceneStart": "close",
+   "lufs": -38
+  },
+  {
+   "sound": "resolve",
+   "cue": [
+    "L14",
+    "financial"
+   ],
+   "offset": 0,
+   "dur": 3,
+   "lufs": -40,
+   "fadeIn": 0.3,
+   "fadeOut": 1.2
+  }
+ ]
+}

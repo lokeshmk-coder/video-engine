@@ -1,0 +1,63 @@
+{
+  "reel": "weekly-001-reel",
+  "status": "final",
+  "approved": "2026-11-28 (editor: weekly-001-full-preview-george-r2.mp3 approved as the final voiceover; frozen in narration/final/weekly-001-reel, see FROZEN.json)",
+  "source": {
+    "file": "offpage/episodes/weekly/001-week-of-28-nov-2026/reel/narration.draft.json",
+    "sha256": "9abe70e6bad09e7478442e319cee38eb1fff7c059245be06af0cb77b8a8fc9de",
+    "version": "rev 4"
+  },
+  "voice": "george",
+  "pre": 0.4,
+  "tail": 0.4,
+  "beats": {
+    "L1": "0.45 s between Announced / Approved / Deferred; 0.55 s before 'This is OFFPAGE Weekly.'",
+    "L2": "0.65 s after 'Most of it is credit.'",
+    "L4": "0.84 s before 'It does not automatically mean lower loan rates.'",
+    "L7": "0.75 s before 'Announced is not delivered.'"
+  },
+  "lines": [
+    {
+      "key": "L1",
+      "scene": "open",
+      "pauseAfter": 0.7,
+      "text": "Announced. Approved. Deferred. This is OFFPAGE Weekly."
+    },
+    {
+      "key": "L2",
+      "scene": "nepal",
+      "pauseAfter": 0.8,
+      "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed."
+    },
+    {
+      "key": "L3",
+      "scene": "equipment",
+      "pauseAfter": 0.8,
+      "text": "The Union Cabinet approved an eleven thousand crore rupee scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from twenty twenty-eight. Whether imports fall is something to measure later."
+    },
+    {
+      "key": "L4",
+      "scene": "rbi",
+      "pauseAfter": 0.8,
+      "text": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to ninety per cent of the required amount, down from ninety-nine per cent, provided the two-week average is met. This takes effect from the fortnight beginning the first of December, twenty twenty-six. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates."
+    },
+    {
+      "key": "L5",
+      "scene": "cop31",
+      "pauseAfter": 0.8,
+      "text": "At the COP thirty-one climate talks in Antalya, countries made progress on selected negotiating issues. But they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP thirty-two."
+    },
+    {
+      "key": "L6",
+      "scene": "eu",
+      "pauseAfter": 0.8,
+      "text": "European Council President António Costa said twenty-four of the EU's twenty-seven member states supported a proposed extra loan of up to forty-five billion euros for Ukraine in twenty twenty-seven. Support is not approval. The summit did not approve it, and leaders will return to it in December. The EU's next long-term budget, a separate question, was not settled either."
+    },
+    {
+      "key": "L7",
+      "scene": "close",
+      "pauseAfter": 0.6,
+      "text": "Five decisions. Few are finished. Announced is not delivered."
+    }
+  ]
+}

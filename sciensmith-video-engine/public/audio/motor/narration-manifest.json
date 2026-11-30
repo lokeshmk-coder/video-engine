@@ -1,0 +1,59 @@
+{
+  "video": "motor",
+  "fps": 30,
+  "generatedAt": "2026-08-25T19:27:25.259Z",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "modelId": "eleven_multilingual_v2",
+  "totalSeconds": 78.4195918367347,
+  "totalFrames": 2353,
+  "scenes": [
+    {
+      "id": "intro",
+      "characters": 97,
+      "durationSeconds": 6.347755102040816,
+      "durationFrames": 190,
+      "audioPath": "public/audio/motor/intro-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "magneticField",
+      "characters": 218,
+      "durationSeconds": 14.889795918367346,
+      "durationFrames": 447,
+      "audioPath": "public/audio/motor/magneticField-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "currentInCoil",
+      "characters": 224,
+      "durationSeconds": 14.471836734693877,
+      "durationFrames": 434,
+      "audioPath": "public/audio/motor/currentInCoil-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "forceOnWire",
+      "characters": 279,
+      "durationSeconds": 19.826938775510204,
+      "durationFrames": 595,
+      "audioPath": "public/audio/motor/forceOnWire-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "keepsSpinning",
+      "characters": 259,
+      "durationSeconds": 17.31918367346939,
+      "durationFrames": 520,
+      "audioPath": "public/audio/motor/keepsSpinning-narration.mp3",
+      "error": null
+    },
+    {
+      "id": "outro",
+      "characters": 81,
+      "durationSeconds": 5.564081632653061,
+      "durationFrames": 167,
+      "audioPath": "public/audio/motor/outro-narration.mp3",
+      "error": null
+    }
+  ]
+}

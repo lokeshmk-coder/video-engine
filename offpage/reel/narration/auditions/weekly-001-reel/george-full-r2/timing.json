@@ -1,0 +1,1651 @@
+{
+ "reel": "weekly-001-reel",
+ "mode": "preview r2 (NOT final; not frozen)",
+ "createdUtc": "2026-11-28T08:54:45.479Z",
+ "voice": {
+  "key": "george",
+  "name": "George - Warm, Captivating Storyteller",
+  "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+  "category": "premade",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 -> pcm 48 kHz stereo",
+ "script": {
+  "source": "offpage/episodes/weekly/001-week-of-28-nov-2026/reel/narration.draft.json",
+  "status": "rev 4 — L6 future tense approved by the editor (28 Nov); L4 approved RBI wording; voice George provisional; nothing frozen",
+  "sha256": "9abe70e6bad09e7478442e319cee38eb1fff7c059245be06af0cb77b8a8fc9de",
+  "pre": 0.4,
+  "tail": 0.4
+ },
+ "beats": {
+  "L1": "0.45 s between Announced / Approved / Deferred; 0.55 s before 'This is OFFPAGE Weekly.'",
+  "L2": "0.65 s after 'Most of it is credit.'",
+  "L4": "0.84 s before 'It does not automatically mean lower loan rates.'",
+  "L7": "0.75 s before 'Announced is not delivered.'"
+ },
+ "duration": 126.416,
+ "sha256": "b7e5e7694e2b537b610c1880866de1b397b9c18e8420467e4028a02127c46f12",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "open",
+   "text": "Announced. Approved. Deferred. This is OFFPAGE Weekly.",
+   "take": "r2 (4 pieces)",
+   "requestIds": [
+    "9T544Lgiv4x8OJaLBTAa",
+    "6CxVHdfgSwnZyGbHefYE",
+    "P2qsp4A6FmSyaZTP3l0z",
+    "RlwaKEJC2l6T8Wfb60A8"
+   ],
+   "clipStart": 0.4,
+   "clipDuration": 4.664,
+   "start": 0.4,
+   "end": 5.064,
+   "words": [
+    {
+     "w": "Announced.",
+     "start": 0.4,
+     "end": 1.097
+    },
+    {
+     "w": "Approved.",
+     "start": 1.321,
+     "end": 2.018
+    },
+    {
+     "w": "Deferred.",
+     "start": 2.257,
+     "end": 3.046
+    },
+    {
+     "w": "This",
+     "start": 3.299,
+     "end": 3.52
+    },
+    {
+     "w": "is",
+     "start": 3.566,
+     "end": 3.647
+    },
+    {
+     "w": "OFFPAGE",
+     "start": 3.729,
+     "end": 4.216
+    },
+    {
+     "w": "Weekly.",
+     "start": 4.263,
+     "end": 5.064
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "nepal",
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed.",
+   "take": "r2 (2 pieces)",
+   "requestIds": [
+    "WOq8qqXJiTxnuZ1vsFmh",
+    "YhjfFhAF46pJUd9nWQtg"
+   ],
+   "clipStart": 5.764,
+   "clipDuration": 26.013,
+   "start": 5.764,
+   "end": 31.778,
+   "words": [
+    {
+     "w": "India",
+     "start": 5.764,
+     "end": 6.194
+    },
+    {
+     "w": "has",
+     "start": 6.252,
+     "end": 6.356
+    },
+    {
+     "w": "announced",
+     "start": 6.403,
+     "end": 6.774
+    },
+    {
+     "w": "fifteen",
+     "start": 6.832,
+     "end": 7.25
+    },
+    {
+     "w": "thousand",
+     "start": 7.308,
+     "end": 7.703
+    },
+    {
+     "w": "crore",
+     "start": 7.784,
+     "end": 8.051
+    },
+    {
+     "w": "rupees",
+     "start": 8.074,
+     "end": 8.504
+    },
+    {
+     "w": "for",
+     "start": 8.55,
+     "end": 8.643
+    },
+    {
+     "w": "Nepal,",
+     "start": 8.69,
+     "end": 9.305
+    },
+    {
+     "w": "after",
+     "start": 9.468,
+     "end": 9.781
+    },
+    {
+     "w": "talks",
+     "start": 9.839,
+     "end": 10.129
+    },
+    {
+     "w": "with",
+     "start": 10.164,
+     "end": 10.292
+    },
+    {
+     "w": "Nepal's",
+     "start": 10.35,
+     "end": 10.78
+    },
+    {
+     "w": "Prime",
+     "start": 10.826,
+     "end": 11.058
+    },
+    {
+     "w": "Minister,",
+     "start": 11.081,
+     "end": 11.673
+    },
+    {
+     "w": "Balendra",
+     "start": 11.836,
+     "end": 12.324
+    },
+    {
+     "w": "Shah.",
+     "start": 12.37,
+     "end": 12.962
+    },
+    {
+     "w": "Most",
+     "start": 13.601,
+     "end": 13.833
+    },
+    {
+     "w": "of",
+     "start": 13.879,
+     "end": 13.937
+    },
+    {
+     "w": "it",
+     "start": 13.984,
+     "end": 14.065
+    },
+    {
+     "w": "is",
+     "start": 14.112,
+     "end": 14.193
+    },
+    {
+     "w": "credit.",
+     "start": 14.251,
+     "end": 15.006
+    },
+    {
+     "w": "Three",
+     "start": 15.245,
+     "end": 15.535
+    },
+    {
+     "w": "thousand",
+     "start": 15.582,
+     "end": 15.988
+    },
+    {
+     "w": "five",
+     "start": 16.069,
+     "end": 16.348
+    },
+    {
+     "w": "hundred",
+     "start": 16.383,
+     "end": 16.65
+    },
+    {
+     "w": "crore",
+     "start": 16.708,
+     "end": 17.056
+    },
+    {
+     "w": "is",
+     "start": 17.114,
+     "end": 17.219
+    },
+    {
+     "w": "in",
+     "start": 17.277,
+     "end": 17.346
+    },
+    {
+     "w": "grants,",
+     "start": 17.416,
+     "end": 18.089
+    },
+    {
+     "w": "for",
+     "start": 18.217,
+     "end": 18.356
+    },
+    {
+     "w": "post-disaster",
+     "start": 18.415,
+     "end": 19.192
+    },
+    {
+     "w": "reconstruction",
+     "start": 19.262,
+     "end": 20.04
+    },
+    {
+     "w": "and",
+     "start": 20.168,
+     "end": 20.342
+    },
+    {
+     "w": "new",
+     "start": 20.423,
+     "end": 20.574
+    },
+    {
+     "w": "infrastructure.",
+     "start": 20.644,
+     "end": 21.689
+    },
+    {
+     "w": "Eleven",
+     "start": 22.223,
+     "end": 22.606
+    },
+    {
+     "w": "thousand",
+     "start": 22.664,
+     "end": 23.035
+    },
+    {
+     "w": "five",
+     "start": 23.117,
+     "end": 23.395
+    },
+    {
+     "w": "hundred",
+     "start": 23.43,
+     "end": 23.709
+    },
+    {
+     "w": "crore",
+     "start": 23.755,
+     "end": 24.231
+    },
+    {
+     "w": "is",
+     "start": 24.359,
+     "end": 24.521
+    },
+    {
+     "w": "a",
+     "start": 24.556,
+     "end": 24.579
+    },
+    {
+     "w": "rupee",
+     "start": 24.637,
+     "end": 24.939
+    },
+    {
+     "w": "line",
+     "start": 24.997,
+     "end": 25.218
+    },
+    {
+     "w": "of",
+     "start": 25.253,
+     "end": 25.299
+    },
+    {
+     "w": "credit",
+     "start": 25.357,
+     "end": 25.682
+    },
+    {
+     "w": "for",
+     "start": 25.74,
+     "end": 25.845
+    },
+    {
+     "w": "energy",
+     "start": 25.915,
+     "end": 26.24
+    },
+    {
+     "w": "projects:",
+     "start": 26.298,
+     "end": 27.076
+    },
+    {
+     "w": "a",
+     "start": 27.54,
+     "end": 27.586
+    },
+    {
+     "w": "loan,",
+     "start": 27.668,
+     "end": 28.132
+    },
+    {
+     "w": "to",
+     "start": 28.26,
+     "end": 28.353
+    },
+    {
+     "w": "be",
+     "start": 28.411,
+     "end": 28.492
+    },
+    {
+     "w": "repaid.",
+     "start": 28.55,
+     "end": 29.27
+    },
+    {
+     "w": "The",
+     "start": 29.734,
+     "end": 29.85
+    },
+    {
+     "w": "projects",
+     "start": 29.897,
+     "end": 30.303
+    },
+    {
+     "w": "are",
+     "start": 30.338,
+     "end": 30.442
+    },
+    {
+     "w": "still",
+     "start": 30.466,
+     "end": 30.675
+    },
+    {
+     "w": "to",
+     "start": 30.733,
+     "end": 30.779
+    },
+    {
+     "w": "be",
+     "start": 30.837,
+     "end": 30.919
+    },
+    {
+     "w": "agreed.",
+     "start": 30.965,
+     "end": 31.778
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "equipment",
+   "text": "The Union Cabinet approved an eleven thousand crore rupee scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from twenty twenty-eight. Whether imports fall is something to measure later.",
+   "take": "reused from george-full",
+   "requestIds": [
+    "5uP1kcRzLdcS6fwB9Ii3"
+   ],
+   "clipStart": 32.578,
+   "clipDuration": 16.625,
+   "start": 32.578,
+   "end": 49.203,
+   "words": [
+    {
+     "w": "The",
+     "start": 32.578,
+     "end": 32.741
+    },
+    {
+     "w": "Union",
+     "start": 32.833,
+     "end": 33.1
+    },
+    {
+     "w": "Cabinet",
+     "start": 33.17,
+     "end": 33.565
+    },
+    {
+     "w": "approved",
+     "start": 33.611,
+     "end": 34.029
+    },
+    {
+     "w": "an",
+     "start": 34.064,
+     "end": 34.122
+    },
+    {
+     "w": "eleven",
+     "start": 34.18,
+     "end": 34.47
+    },
+    {
+     "w": "thousand",
+     "start": 34.528,
+     "end": 34.888
+    },
+    {
+     "w": "crore",
+     "start": 34.97,
+     "end": 35.272
+    },
+    {
+     "w": "rupee",
+     "start": 35.306,
+     "end": 35.678
+    },
+    {
+     "w": "scheme",
+     "start": 35.724,
+     "end": 36.165
+    },
+    {
+     "w": "to",
+     "start": 36.293,
+     "end": 36.398
+    },
+    {
+     "w": "make",
+     "start": 36.456,
+     "end": 36.618
+    },
+    {
+     "w": "more",
+     "start": 36.665,
+     "end": 36.85
+    },
+    {
+     "w": "construction",
+     "start": 36.897,
+     "end": 37.431
+    },
+    {
+     "w": "equipment",
+     "start": 37.477,
+     "end": 37.872
+    },
+    {
+     "w": "in",
+     "start": 37.919,
+     "end": 37.988
+    },
+    {
+     "w": "India.",
+     "start": 38.046,
+     "end": 38.638
+    },
+    {
+     "w": "That",
+     "start": 39.172,
+     "end": 39.405
+    },
+    {
+     "w": "is",
+     "start": 39.451,
+     "end": 39.544
+    },
+    {
+     "w": "a",
+     "start": 39.59,
+     "end": 39.614
+    },
+    {
+     "w": "budget",
+     "start": 39.672,
+     "end": 39.997
+    },
+    {
+     "w": "ceiling",
+     "start": 40.043,
+     "end": 40.368
+    },
+    {
+     "w": "over",
+     "start": 40.438,
+     "end": 40.635
+    },
+    {
+     "w": "eight",
+     "start": 40.705,
+     "end": 40.902
+    },
+    {
+     "w": "years,",
+     "start": 40.949,
+     "end": 41.483
+    },
+    {
+     "w": "not",
+     "start": 41.669,
+     "end": 41.854
+    },
+    {
+     "w": "money",
+     "start": 41.924,
+     "end": 42.156
+    },
+    {
+     "w": "spent.",
+     "start": 42.214,
+     "end": 42.76
+    },
+    {
+     "w": "Incentives",
+     "start": 43.05,
+     "end": 43.666
+    },
+    {
+     "w": "are",
+     "start": 43.7,
+     "end": 43.782
+    },
+    {
+     "w": "paid",
+     "start": 43.805,
+     "end": 44.049
+    },
+    {
+     "w": "only",
+     "start": 44.13,
+     "end": 44.362
+    },
+    {
+     "w": "from",
+     "start": 44.397,
+     "end": 44.525
+    },
+    {
+     "w": "twenty",
+     "start": 44.571,
+     "end": 44.873
+    },
+    {
+     "w": "twenty-eight.",
+     "start": 44.919,
+     "end": 45.686
+    },
+    {
+     "w": "Whether",
+     "start": 46.324,
+     "end": 46.626
+    },
+    {
+     "w": "imports",
+     "start": 46.696,
+     "end": 47.16
+    },
+    {
+     "w": "fall",
+     "start": 47.218,
+     "end": 47.497
+    },
+    {
+     "w": "is",
+     "start": 47.566,
+     "end": 47.648
+    },
+    {
+     "w": "something",
+     "start": 47.683,
+     "end": 47.984
+    },
+    {
+     "w": "to",
+     "start": 48.031,
+     "end": 48.089
+    },
+    {
+     "w": "measure",
+     "start": 48.147,
+     "end": 48.402
+    },
+    {
+     "w": "later.",
+     "start": 48.437,
+     "end": 49.203
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "rbi",
+   "text": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to ninety per cent of the required amount, down from ninety-nine per cent, provided the two-week average is met. This takes effect from the fortnight beginning the first of December, twenty twenty-six. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates.",
+   "take": "r2 (2 pieces)",
+   "requestIds": [
+    "3cdu0VUp9psUVzqMIIl5",
+    "ptmeA84OBhBb0qBo8jMg"
+   ],
+   "clipStart": 50.003,
+   "clipDuration": 27.05,
+   "start": 50.003,
+   "end": 77.053,
+   "words": [
+    {
+     "w": "The",
+     "start": 50.003,
+     "end": 50.166
+    },
+    {
+     "w": "RBI",
+     "start": 50.247,
+     "end": 50.758
+    },
+    {
+     "w": "has",
+     "start": 50.827,
+     "end": 50.943
+    },
+    {
+     "w": "eased",
+     "start": 51.025,
+     "end": 51.35
+    },
+    {
+     "w": "a",
+     "start": 51.385,
+     "end": 51.419
+    },
+    {
+     "w": "daily",
+     "start": 51.477,
+     "end": 51.768
+    },
+    {
+     "w": "rule",
+     "start": 51.837,
+     "end": 52.07
+    },
+    {
+     "w": "for",
+     "start": 52.104,
+     "end": 52.209
+    },
+    {
+     "w": "banks.",
+     "start": 52.255,
+     "end": 52.813
+    },
+    {
+     "w": "Banks",
+     "start": 53.277,
+     "end": 53.602
+    },
+    {
+     "w": "can",
+     "start": 53.649,
+     "end": 53.776
+    },
+    {
+     "w": "let",
+     "start": 53.823,
+     "end": 53.962
+    },
+    {
+     "w": "their",
+     "start": 53.997,
+     "end": 54.159
+    },
+    {
+     "w": "daily",
+     "start": 54.206,
+     "end": 54.496
+    },
+    {
+     "w": "CRR",
+     "start": 54.554,
+     "end": 55.088
+    },
+    {
+     "w": "balances",
+     "start": 55.146,
+     "end": 55.738
+    },
+    {
+     "w": "fall",
+     "start": 55.959,
+     "end": 56.203
+    },
+    {
+     "w": "to",
+     "start": 56.249,
+     "end": 56.319
+    },
+    {
+     "w": "ninety",
+     "start": 56.4,
+     "end": 56.702
+    },
+    {
+     "w": "per",
+     "start": 56.748,
+     "end": 56.853
+    },
+    {
+     "w": "cent",
+     "start": 56.888,
+     "end": 57.108
+    },
+    {
+     "w": "of",
+     "start": 57.155,
+     "end": 57.201
+    },
+    {
+     "w": "the",
+     "start": 57.236,
+     "end": 57.306
+    },
+    {
+     "w": "required",
+     "start": 57.364,
+     "end": 57.77
+    },
+    {
+     "w": "amount,",
+     "start": 57.793,
+     "end": 58.258
+    },
+    {
+     "w": "down",
+     "start": 58.513,
+     "end": 58.769
+    },
+    {
+     "w": "from",
+     "start": 58.827,
+     "end": 58.966
+    },
+    {
+     "w": "ninety-nine",
+     "start": 59.036,
+     "end": 59.535
+    },
+    {
+     "w": "per",
+     "start": 59.57,
+     "end": 59.674
+    },
+    {
+     "w": "cent,",
+     "start": 59.709,
+     "end": 60.092
+    },
+    {
+     "w": "provided",
+     "start": 60.231,
+     "end": 60.696
+    },
+    {
+     "w": "the",
+     "start": 60.742,
+     "end": 60.812
+    },
+    {
+     "w": "two-week",
+     "start": 60.858,
+     "end": 61.264
+    },
+    {
+     "w": "average",
+     "start": 61.334,
+     "end": 61.717
+    },
+    {
+     "w": "is",
+     "start": 61.764,
+     "end": 61.88
+    },
+    {
+     "w": "met.",
+     "start": 61.949,
+     "end": 62.402
+    },
+    {
+     "w": "This",
+     "start": 62.936,
+     "end": 63.145
+    },
+    {
+     "w": "takes",
+     "start": 63.203,
+     "end": 63.436
+    },
+    {
+     "w": "effect",
+     "start": 63.482,
+     "end": 63.807
+    },
+    {
+     "w": "from",
+     "start": 63.853,
+     "end": 63.981
+    },
+    {
+     "w": "the",
+     "start": 64.016,
+     "end": 64.086
+    },
+    {
+     "w": "fortnight",
+     "start": 64.144,
+     "end": 64.562
+    },
+    {
+     "w": "beginning",
+     "start": 64.62,
+     "end": 65.003
+    },
+    {
+     "w": "the",
+     "start": 65.061,
+     "end": 65.131
+    },
+    {
+     "w": "first",
+     "start": 65.189,
+     "end": 65.467
+    },
+    {
+     "w": "of",
+     "start": 65.514,
+     "end": 65.572
+    },
+    {
+     "w": "December,",
+     "start": 65.618,
+     "end": 66.21
+    },
+    {
+     "w": "twenty",
+     "start": 66.338,
+     "end": 66.686
+    },
+    {
+     "w": "twenty-six.",
+     "start": 66.733,
+     "end": 67.662
+    },
+    {
+     "w": "The",
+     "start": 68.3,
+     "end": 68.428
+    },
+    {
+     "w": "change",
+     "start": 68.486,
+     "end": 68.834
+    },
+    {
+     "w": "affects",
+     "start": 68.857,
+     "end": 69.206
+    },
+    {
+     "w": "the",
+     "start": 69.264,
+     "end": 69.333
+    },
+    {
+     "w": "daily",
+     "start": 69.391,
+     "end": 69.658
+    },
+    {
+     "w": "maintenance",
+     "start": 69.728,
+     "end": 70.181
+    },
+    {
+     "w": "requirement,",
+     "start": 70.227,
+     "end": 70.959
+    },
+    {
+     "w": "not",
+     "start": 71.121,
+     "end": 71.307
+    },
+    {
+     "w": "the",
+     "start": 71.342,
+     "end": 71.412
+    },
+    {
+     "w": "prescribed",
+     "start": 71.458,
+     "end": 71.969
+    },
+    {
+     "w": "CRR",
+     "start": 72.027,
+     "end": 72.654
+    },
+    {
+     "w": "rate.",
+     "start": 72.689,
+     "end": 73.687
+    },
+    {
+     "w": "It",
+     "start": 73.756,
+     "end": 73.907
+    },
+    {
+     "w": "does",
+     "start": 73.942,
+     "end": 74.069
+    },
+    {
+     "w": "not",
+     "start": 74.116,
+     "end": 74.244
+    },
+    {
+     "w": "automatically",
+     "start": 74.29,
+     "end": 74.894
+    },
+    {
+     "w": "mean",
+     "start": 74.963,
+     "end": 75.172
+    },
+    {
+     "w": "lower",
+     "start": 75.265,
+     "end": 75.497
+    },
+    {
+     "w": "loan",
+     "start": 75.544,
+     "end": 75.73
+    },
+    {
+     "w": "rates.",
+     "start": 75.811,
+     "end": 77.053
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "cop31",
+   "text": "At the COP thirty-one climate talks in Antalya, countries made progress on selected negotiating issues. But they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP thirty-two.",
+   "take": "reused from george-full",
+   "requestIds": [
+    "sgFlQDzy556mWgjGjNQg"
+   ],
+   "clipStart": 77.854,
+   "clipDuration": 17.369,
+   "start": 77.854,
+   "end": 95.223,
+   "words": [
+    {
+     "w": "At",
+     "start": 77.854,
+     "end": 78.017
+    },
+    {
+     "w": "the",
+     "start": 78.051,
+     "end": 78.121
+    },
+    {
+     "w": "COP",
+     "start": 78.191,
+     "end": 78.434
+    },
+    {
+     "w": "thirty-one",
+     "start": 78.516,
+     "end": 79.143
+    },
+    {
+     "w": "climate",
+     "start": 79.189,
+     "end": 79.584
+    },
+    {
+     "w": "talks",
+     "start": 79.607,
+     "end": 79.921
+    },
+    {
+     "w": "in",
+     "start": 79.967,
+     "end": 80.037
+    },
+    {
+     "w": "Antalya,",
+     "start": 80.095,
+     "end": 80.873
+    },
+    {
+     "w": "countries",
+     "start": 81.093,
+     "end": 81.511
+    },
+    {
+     "w": "made",
+     "start": 81.569,
+     "end": 81.755
+    },
+    {
+     "w": "progress",
+     "start": 81.801,
+     "end": 82.266
+    },
+    {
+     "w": "on",
+     "start": 82.324,
+     "end": 82.417
+    },
+    {
+     "w": "selected",
+     "start": 82.475,
+     "end": 82.904
+    },
+    {
+     "w": "negotiating",
+     "start": 82.962,
+     "end": 83.613
+    },
+    {
+     "w": "issues.",
+     "start": 83.682,
+     "end": 84.286
+    },
+    {
+     "w": "But",
+     "start": 84.692,
+     "end": 84.843
+    },
+    {
+     "w": "they",
+     "start": 84.878,
+     "end": 85.017
+    },
+    {
+     "w": "did",
+     "start": 85.064,
+     "end": 85.168
+    },
+    {
+     "w": "not",
+     "start": 85.215,
+     "end": 85.342
+    },
+    {
+     "w": "agree",
+     "start": 85.389,
+     "end": 85.691
+    },
+    {
+     "w": "the",
+     "start": 85.737,
+     "end": 85.818
+    },
+    {
+     "w": "overarching",
+     "start": 85.9,
+     "end": 86.538
+    },
+    {
+     "w": "cover",
+     "start": 86.608,
+     "end": 86.84
+    },
+    {
+     "w": "decision",
+     "start": 86.898,
+     "end": 87.351
+    },
+    {
+     "w": "led",
+     "start": 87.606,
+     "end": 87.815
+    },
+    {
+     "w": "by",
+     "start": 87.873,
+     "end": 87.99
+    },
+    {
+     "w": "the",
+     "start": 88.048,
+     "end": 88.117
+    },
+    {
+     "w": "presidency.",
+     "start": 88.164,
+     "end": 89.011
+    },
+    {
+     "w": "A",
+     "start": 89.418,
+     "end": 89.499
+    },
+    {
+     "w": "just",
+     "start": 89.627,
+     "end": 89.882
+    },
+    {
+     "w": "transition",
+     "start": 89.917,
+     "end": 90.428
+    },
+    {
+     "w": "mechanism",
+     "start": 90.486,
+     "end": 90.996
+    },
+    {
+     "w": "will",
+     "start": 91.089,
+     "end": 91.264
+    },
+    {
+     "w": "be",
+     "start": 91.31,
+     "end": 91.391
+    },
+    {
+     "w": "phased",
+     "start": 91.426,
+     "end": 91.751
+    },
+    {
+     "w": "in,",
+     "start": 91.821,
+     "end": 92.204
+    },
+    {
+     "w": "with",
+     "start": 92.459,
+     "end": 92.622
+    },
+    {
+     "w": "adoption",
+     "start": 92.657,
+     "end": 93.051
+    },
+    {
+     "w": "expected",
+     "start": 93.11,
+     "end": 93.667
+    },
+    {
+     "w": "at",
+     "start": 93.713,
+     "end": 93.829
+    },
+    {
+     "w": "COP",
+     "start": 93.887,
+     "end": 94.12
+    },
+    {
+     "w": "thirty-two.",
+     "start": 94.189,
+     "end": 95.223
+    }
+   ]
+  },
+  {
+   "key": "L6",
+   "scene": "eu",
+   "text": "European Council President António Costa said twenty-four of the EU's twenty-seven member states supported a proposed extra loan of up to forty-five billion euros for Ukraine in twenty twenty-seven. Support is not approval. The summit did not approve it, and leaders will return to it in December. The EU's next long-term budget, a separate question, was not settled either.",
+   "take": "r2 (1 piece)",
+   "requestIds": [
+    "pHCsj8GXT761SI77KdHo"
+   ],
+   "clipStart": 96.022,
+   "clipDuration": 24.845,
+   "start": 96.022,
+   "end": 120.867,
+   "words": [
+    {
+     "w": "European",
+     "start": 96.022,
+     "end": 96.626
+    },
+    {
+     "w": "Council",
+     "start": 96.695,
+     "end": 97.055
+    },
+    {
+     "w": "President",
+     "start": 97.113,
+     "end": 97.555
+    },
+    {
+     "w": "António",
+     "start": 97.624,
+     "end": 98.181
+    },
+    {
+     "w": "Costa",
+     "start": 98.251,
+     "end": 98.739
+    },
+    {
+     "w": "said",
+     "start": 99.029,
+     "end": 99.25
+    },
+    {
+     "w": "twenty-four",
+     "start": 99.284,
+     "end": 99.853
+    },
+    {
+     "w": "of",
+     "start": 99.911,
+     "end": 99.969
+    },
+    {
+     "w": "the",
+     "start": 100.016,
+     "end": 100.085
+    },
+    {
+     "w": "EU's",
+     "start": 100.155,
+     "end": 100.562
+    },
+    {
+     "w": "twenty-seven",
+     "start": 100.608,
+     "end": 101.246
+    },
+    {
+     "w": "member",
+     "start": 101.316,
+     "end": 101.56
+    },
+    {
+     "w": "states",
+     "start": 101.606,
+     "end": 102.001
+    },
+    {
+     "w": "supported",
+     "start": 102.222,
+     "end": 102.709
+    },
+    {
+     "w": "a",
+     "start": 102.744,
+     "end": 102.767
+    },
+    {
+     "w": "proposed",
+     "start": 102.825,
+     "end": 103.313
+    },
+    {
+     "w": "extra",
+     "start": 103.383,
+     "end": 103.743
+    },
+    {
+     "w": "loan",
+     "start": 103.789,
+     "end": 104.033
+    },
+    {
+     "w": "of",
+     "start": 104.126,
+     "end": 104.207
+    },
+    {
+     "w": "up",
+     "start": 104.253,
+     "end": 104.346
+    },
+    {
+     "w": "to",
+     "start": 104.393,
+     "end": 104.439
+    },
+    {
+     "w": "forty-five",
+     "start": 104.509,
+     "end": 105.113
+    },
+    {
+     "w": "billion",
+     "start": 105.147,
+     "end": 105.473
+    },
+    {
+     "w": "euros",
+     "start": 105.542,
+     "end": 105.972
+    },
+    {
+     "w": "for",
+     "start": 106.03,
+     "end": 106.134
+    },
+    {
+     "w": "Ukraine",
+     "start": 106.204,
+     "end": 106.831
+    },
+    {
+     "w": "in",
+     "start": 106.959,
+     "end": 107.086
+    },
+    {
+     "w": "twenty",
+     "start": 107.133,
+     "end": 107.434
+    },
+    {
+     "w": "twenty-seven.",
+     "start": 107.481,
+     "end": 108.352
+    },
+    {
+     "w": "Support",
+     "start": 108.886,
+     "end": 109.315
+    },
+    {
+     "w": "is",
+     "start": 109.362,
+     "end": 109.443
+    },
+    {
+     "w": "not",
+     "start": 109.501,
+     "end": 109.64
+    },
+    {
+     "w": "approval.",
+     "start": 109.687,
+     "end": 110.395
+    },
+    {
+     "w": "The",
+     "start": 110.859,
+     "end": 110.975
+    },
+    {
+     "w": "summit",
+     "start": 111.034,
+     "end": 111.382
+    },
+    {
+     "w": "did",
+     "start": 111.475,
+     "end": 111.626
+    },
+    {
+     "w": "not",
+     "start": 111.672,
+     "end": 111.788
+    },
+    {
+     "w": "approve",
+     "start": 111.823,
+     "end": 112.171
+    },
+    {
+     "w": "it,",
+     "start": 112.218,
+     "end": 112.508
+    },
+    {
+     "w": "and",
+     "start": 112.671,
+     "end": 112.821
+    },
+    {
+     "w": "leaders",
+     "start": 112.891,
+     "end": 113.181
+    },
+    {
+     "w": "will",
+     "start": 113.216,
+     "end": 113.344
+    },
+    {
+     "w": "return",
+     "start": 113.39,
+     "end": 113.704
+    },
+    {
+     "w": "to",
+     "start": 113.75,
+     "end": 113.808
+    },
+    {
+     "w": "it",
+     "start": 113.89,
+     "end": 113.971
+    },
+    {
+     "w": "in",
+     "start": 114.029,
+     "end": 114.099
+    },
+    {
+     "w": "December.",
+     "start": 114.157,
+     "end": 114.888
+    },
+    {
+     "w": "The",
+     "start": 115.352,
+     "end": 115.492
+    },
+    {
+     "w": "EU's",
+     "start": 115.573,
+     "end": 115.991
+    },
+    {
+     "w": "next",
+     "start": 116.061,
+     "end": 116.339
+    },
+    {
+     "w": "long-term",
+     "start": 116.409,
+     "end": 116.885
+    },
+    {
+     "w": "budget,",
+     "start": 116.943,
+     "end": 117.442
+    },
+    {
+     "w": "a",
+     "start": 117.57,
+     "end": 117.64
+    },
+    {
+     "w": "separate",
+     "start": 117.721,
+     "end": 118.058
+    },
+    {
+     "w": "question,",
+     "start": 118.092,
+     "end": 118.603
+    },
+    {
+     "w": "was",
+     "start": 118.673,
+     "end": 118.835
+    },
+    {
+     "w": "not",
+     "start": 118.893,
+     "end": 119.033
+    },
+    {
+     "w": "settled",
+     "start": 119.079,
+     "end": 119.416
+    },
+    {
+     "w": "either.",
+     "start": 119.462,
+     "end": 120.867
+    }
+   ]
+  },
+  {
+   "key": "L7",
+   "scene": "close",
+   "text": "Five decisions. Few are finished. Announced is not delivered.",
+   "take": "r2 (2 pieces)",
+   "requestIds": [
+    "VUMsDLIUsgYh63FNWkrm",
+    "HNp1pgm0gbIBCHwyCbAR"
+   ],
+   "clipStart": 121.668,
+   "clipDuration": 4.349,
+   "start": 121.668,
+   "end": 126.017,
+   "words": [
+    {
+     "w": "Five",
+     "start": 121.668,
+     "end": 121.97
+    },
+    {
+     "w": "decisions.",
+     "start": 122.005,
+     "end": 122.643
+    },
+    {
+     "w": "Few",
+     "start": 122.864,
+     "end": 123.084
+    },
+    {
+     "w": "are",
+     "start": 123.131,
+     "end": 123.224
+    },
+    {
+     "w": "finished.",
+     "start": 123.259,
+     "end": 123.944
+    },
+    {
+     "w": "Announced",
+     "start": 124.345,
+     "end": 124.844
+    },
+    {
+     "w": "is",
+     "start": 124.891,
+     "end": 124.972
+    },
+    {
+     "w": "not",
+     "start": 125.042,
+     "end": 125.181
+    },
+    {
+     "w": "delivered.",
+     "start": 125.227,
+     "end": 126.017
+    }
+   ]
+  }
+ ],
+ "beatsSet": {
+  "method": "silence at each requested boundary (−40 dB) replaced by the target length; no regeneration",
+  "measured": [
+   {
+    "line": "L1",
+    "between": "Announced. → Approved.",
+    "before": 0.536,
+    "target": 0.45,
+    "after": 0.45
+   },
+   {
+    "line": "L1",
+    "between": "Approved. → Deferred.",
+    "before": 0.52,
+    "target": 0.45,
+    "after": 0.45
+   },
+   {
+    "line": "L1",
+    "between": "Deferred. → This",
+    "before": 0.707,
+    "target": 0.55,
+    "after": 0.55
+   },
+   {
+    "line": "L2",
+    "between": "credit. → Three",
+    "before": 0.921,
+    "target": 0.65,
+    "after": 0.65
+   },
+   {
+    "line": "L4",
+    "between": "rate. → It",
+    "before": 1.471,
+    "target": 0.84,
+    "after": 0.84
+   },
+   {
+    "line": "L7",
+    "between": "finished. → Announced",
+    "before": 0.959,
+    "target": 0.75,
+    "after": 0.751
+   }
+  ]
+ }
+}

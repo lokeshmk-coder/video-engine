@@ -1,0 +1,37 @@
+{
+  "note": "OFFPAGE NOW narrator candidates (ElevenLabs, all in the account's voice library). 'primary' stays null until the editor approves an audition; after that every OFFPAGE NOW episode uses it unless changed explicitly.",
+  "primary": "alistair",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.95
+  },
+  "candidates": {
+    "alistair": {
+      "name": "Alistair – Clear, Neutral & Informative",
+      "voiceId": "l30f87tf05uxyknGdDw6",
+      "category": "professional",
+      "accent": "british"
+    },
+    "george": {
+      "name": "George - Warm, Captivating Storyteller",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "category": "premade",
+      "accent": "british"
+    },
+    "max": {
+      "name": "Max - eLearning, Documentary, Friendly",
+      "voiceId": "Gfpl8Yo74Is0W6cPUWWT",
+      "category": "professional",
+      "accent": "american"
+    }
+  },
+  "approved": {
+    "by": "editor",
+    "date": "2026-11-16",
+    "note": "Primary OFFPAGE NOW narrator: Alistair (l30f87tf05uxyknGdDw6), eleven_multilingual_v2 with the settings above. Use for every OFFPAGE NOW episode unless explicitly changed."
+  }
+}

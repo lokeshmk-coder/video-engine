@@ -1,0 +1,40 @@
+{
+ "reel": "now-004-ai-borrowed-money",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/now-004-ai-borrowed-money/timing.json",
+  "sha256": "3b8fab83c2b907bc2e5fc25092b2f7193e85aeeb7842a1e34f6705475408e189",
+  "spokenEnd": 67
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 67.5,
+ "end": 69,
+ "outroSeconds": 1.5,
+ "sections": {
+  "pulse": 7,
+  "build": 15,
+  "rise": 1,
+  "tail": 0
+ },
+ "buildAt": "reveal",
+ "hitBar": 23,
+ "hitBeat": 3,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-now-004-ai-borrowed-money-alistair.toml",
+ "presetSha256": "2af294628c9065a42210dd94019795bf408302ba6e9863d8d39e925d756345e3",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/now-004-ai-borrowed-money/alistair/now-tension-now-004-ai-borrowed-money-alistair-s1/now-tension-now-004-ai-borrowed-money-alistair-s1-pulse-sample-free.wav",
+   "sha256": "1df67d4513067092dfccca01c37b9790ff0ada1d38e3416cbe6d4035c27bee5e",
+   "analysis": [
+    "-13.99 LUFS, true peak -1.98 dBTP, 69.0 s",
+    "hit 67.50 s: logo hit",
+    "PASS integrated loudness: -13.99 (target -14.0)",
+    "PASS true peak: -1.98 (target -2.0)",
+    "PASS phone loudness loss: 3.85 (target <= 4.0)"
+   ]
+  }
+ }
+}

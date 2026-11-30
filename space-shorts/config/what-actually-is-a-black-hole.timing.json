@@ -1,0 +1,166 @@
+{
+  "id": "what-actually-is-a-black-hole",
+  "fps": 30,
+  "duration": 43.0132,
+  "frames": 1290,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 0.3
+    },
+    "question": {
+      "start": 0.3,
+      "end": 5.362
+    },
+    "explain_1": {
+      "start": 5.712,
+      "end": 9.3343
+    },
+    "explain_2": {
+      "start": 9.6343,
+      "end": 16.4145
+    },
+    "explain_3": {
+      "start": 16.7645,
+      "end": 24.6593
+    },
+    "payoff_1": {
+      "start": 25.0593,
+      "end": 32.304
+    },
+    "payoff_2": {
+      "start": 32.654,
+      "end": 34.8831
+    },
+    "cta": {
+      "start": 35.2831,
+      "end": 39.7413
+    },
+    "cta_sub": {
+      "start": 40.5413,
+      "end": 42.2132
+    },
+    "explain": {
+      "start": 5.712,
+      "end": 24.6593
+    },
+    "payoff": {
+      "start": 25.0593,
+      "end": 34.8831
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "silent": true,
+      "start": 0,
+      "end": 0.3,
+      "dur": 0.3
+    },
+    {
+      "beat": "question",
+      "key": "question",
+      "index": 0,
+      "start": 0.3,
+      "end": 5.362,
+      "dur": 5.062,
+      "chars": 84,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 5.712,
+      "end": 9.3343,
+      "dur": 3.6223,
+      "chars": 55,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 9.6343,
+      "end": 16.4145,
+      "dur": 6.7802,
+      "chars": 97,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_3",
+      "index": 3,
+      "start": 16.7645,
+      "end": 24.6593,
+      "dur": 7.8948,
+      "chars": 109,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 25.0593,
+      "end": 32.304,
+      "dur": 7.2446,
+      "chars": 113,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 32.654,
+      "end": 34.8831,
+      "dur": 2.2291,
+      "chars": 38,
+      "gapAfter": 0.4,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 35.2831,
+      "end": 39.7413,
+      "dur": 4.4582,
+      "chars": 71,
+      "gapAfter": 0,
+      "tail": 0.8
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 40.5413,
+      "end": 42.2132,
+      "dur": 1.6719,
+      "chars": 29,
+      "gapAfter": 0,
+      "tail": 0.8
+    }
+  ],
+  "voFile": "audio/what-actually-is-a-black-hole/vo.wav",
+  "voActualDuration": 43.0132,
+  "provider": "elevenlabs",
+  "voice": "Valf",
+  "voiceId": "nNXPmxHfg9PtGzFxr9Zd",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.4,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-06.",
+  "generatedAt": "2026-09-06T06:52:47.234Z"
+}

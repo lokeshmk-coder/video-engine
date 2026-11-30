@@ -1,0 +1,23 @@
+{
+  "target": {
+    "integrated": -14,
+    "truePeakMax": -1
+  },
+  "mix": {
+    "integrated": -14,
+    "lra": 4.5,
+    "truePeak": -1.5
+  },
+  "vo": {
+    "integrated": -22,
+    "lra": 3.5,
+    "truePeak": -4.7
+  },
+  "sfxCues": 44,
+  "bed": {
+    "voIntegrated": -22,
+    "bedIntegrated": -42.4,
+    "underVoDb": 20.4
+  },
+  "ok": true
+}

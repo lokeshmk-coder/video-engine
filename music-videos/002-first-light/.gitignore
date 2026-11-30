@@ -1,0 +1,12 @@
+# render outputs + review stills (frames/ and out/ are already ignored by space-shorts/.gitignore)
+frames-preview/
+review/
+*.log
+# derived plates (rebuilt by scripts/plates.mjs, cached per shot)
+plates/
+plates-preview/
+# raw stock footage + search cache — re-download with scripts/fetch-footage.mjs (ids in footage/footage.json)
+footage/cache/
+footage/candidates/
+# the release master (31.7 MB) — copy from the release folder; its SHA-256 is in music/release.json
+audio/*.wav

@@ -1,0 +1,9 @@
+The day a computer beat the world chess champion. May 1997: Garry Kasparov vs IBM's Deep Blue. In game one, Deep Blue reportedly hit a bug and couldn't finish evaluating a move — so it fell back to a move chosen by a simpler safety routine. Kasparov won that game anyway, but the strange move unsettled him. He lost game two, started suspecting IBM had human help, and resigned the deciding game after just nineteen moves. Deep Blue won the match 3½-2½ — the first time a computer beat a reigning world champion, in a match with normal time controls.
+
+Sources:
+Hsu, F-h. (2002). Behind Deep Blue: Building the Computer that Defeated the World Chess Champion. Princeton University Press.
+Silver, N. (2012). The Signal and the Noise. Penguin Press — Ch. 9 covers the game-one bug and its effect on Kasparov.
+IBM Research retrospective on Deep Blue: https://www.ibm.com/history/deep-blue
+
+Photos: Garry Kasparov by Gage Skidmore (CC BY-SA 2.0); IBM Deep Blue cabinet at the Computer History Museum by Anton Chiang (CC BY 2.0) — both via Wikimedia Commons, see assets/CREDITS.md. Chess data validated with chess.js. Voice: ElevenLabs.
+#chess #deepblue #kasparov #ai #shorts

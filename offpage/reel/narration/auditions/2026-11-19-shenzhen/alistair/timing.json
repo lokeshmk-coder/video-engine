@@ -1,0 +1,485 @@
+{
+ "reel": "2026-11-19-shenzhen",
+ "mode": "audition",
+ "createdUtc": "2026-11-16T06:42:33.464Z",
+ "voice": {
+  "key": "alistair",
+  "name": "Alistair – Clear, Neutral & Informative",
+  "voiceId": "l30f87tf05uxyknGdDw6",
+  "category": "professional",
+  "accent": "british"
+ },
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "outputFormat": "mp3_44100_128 (Starter tier maximum) -> pcm 48 kHz stereo",
+ "script": {
+  "pre": 0.25,
+  "tail": 0.4,
+  "sha256": "6150441948a09c720bc81214af59b6b0429d0968387b2e958e06528b5d91ee5a"
+ },
+ "duration": 28.978,
+ "sha256": "41d885d1879154a7a2f393f9331888666ff8c1cb12485b8184d09921800ad7a7",
+ "lines": [
+  {
+   "key": "L1",
+   "scene": "hook",
+   "text": "Three world leaders. One unprecedented meeting.",
+   "take": 1,
+   "requestId": "aRUo45J8jsEkI1OLPk0x",
+   "clipStart": 0.25,
+   "clipDuration": 2.833,
+   "start": 0.25,
+   "end": 3.083,
+   "words": [
+    {
+     "w": "Three",
+     "start": 0.25,
+     "end": 0.587
+    },
+    {
+     "w": "world",
+     "start": 0.633,
+     "end": 0.912
+    },
+    {
+     "w": "leaders.",
+     "start": 0.97,
+     "end": 1.376
+    },
+    {
+     "w": "One",
+     "start": 1.423,
+     "end": 1.597
+    },
+    {
+     "w": "unprecedented",
+     "start": 1.632,
+     "end": 2.305
+    },
+    {
+     "w": "meeting.",
+     "start": 2.351,
+     "end": 3.083
+    }
+   ]
+  },
+  {
+   "key": "L2",
+   "scene": "who",
+   "text": "On Thursday, Donald Trump, Xi Jinping and Vladimir Putin are scheduled to meet in Shenzhen, China, on the sidelines of the APEC summit.",
+   "take": 1,
+   "requestId": "LPejRoixdhlpAofwU1tP",
+   "clipStart": 3.633,
+   "clipDuration": 7.755,
+   "start": 3.633,
+   "end": 11.388,
+   "words": [
+    {
+     "w": "On",
+     "start": 3.633,
+     "end": 3.784
+    },
+    {
+     "w": "Thursday,",
+     "start": 3.842,
+     "end": 4.248
+    },
+    {
+     "w": "Donald",
+     "start": 4.283,
+     "end": 4.562
+    },
+    {
+     "w": "Trump,",
+     "start": 4.597,
+     "end": 4.922
+    },
+    {
+     "w": "Xi",
+     "start": 4.957,
+     "end": 5.142
+    },
+    {
+     "w": "Jinping",
+     "start": 5.2,
+     "end": 5.63
+    },
+    {
+     "w": "and",
+     "start": 5.7,
+     "end": 5.816
+    },
+    {
+     "w": "Vladimir",
+     "start": 5.874,
+     "end": 6.292
+    },
+    {
+     "w": "Putin",
+     "start": 6.338,
+     "end": 6.686
+    },
+    {
+     "w": "are",
+     "start": 6.744,
+     "end": 6.872
+    },
+    {
+     "w": "scheduled",
+     "start": 6.895,
+     "end": 7.255
+    },
+    {
+     "w": "to",
+     "start": 7.279,
+     "end": 7.325
+    },
+    {
+     "w": "meet",
+     "start": 7.383,
+     "end": 7.569
+    },
+    {
+     "w": "in",
+     "start": 7.615,
+     "end": 7.685
+    },
+    {
+     "w": "Shenzhen,",
+     "start": 7.766,
+     "end": 8.277
+    },
+    {
+     "w": "China,",
+     "start": 8.323,
+     "end": 8.857
+    },
+    {
+     "w": "on",
+     "start": 8.985,
+     "end": 9.09
+    },
+    {
+     "w": "the",
+     "start": 9.125,
+     "end": 9.194
+    },
+    {
+     "w": "sidelines",
+     "start": 9.252,
+     "end": 9.798
+    },
+    {
+     "w": "of",
+     "start": 9.844,
+     "end": 9.891
+    },
+    {
+     "w": "the",
+     "start": 9.926,
+     "end": 10.007
+    },
+    {
+     "w": "APEC",
+     "start": 10.135,
+     "end": 10.576
+    },
+    {
+     "w": "summit.",
+     "start": 10.645,
+     "end": 11.388
+    }
+   ]
+  },
+  {
+   "key": "L3",
+   "scene": "first",
+   "text": "It would be the first time the three have met together. Washington, Beijing and Moscow have all confirmed it.",
+   "take": 1,
+   "requestId": "ixFuVYTK9zH2vgp5rdlN",
+   "clipStart": 11.738,
+   "clipDuration": 5.619,
+   "start": 11.738,
+   "end": 17.357,
+   "words": [
+    {
+     "w": "It",
+     "start": 11.738,
+     "end": 11.877
+    },
+    {
+     "w": "would",
+     "start": 11.901,
+     "end": 12.017
+    },
+    {
+     "w": "be",
+     "start": 12.04,
+     "end": 12.098
+    },
+    {
+     "w": "the",
+     "start": 12.133,
+     "end": 12.202
+    },
+    {
+     "w": "first",
+     "start": 12.26,
+     "end": 12.516
+    },
+    {
+     "w": "time",
+     "start": 12.551,
+     "end": 12.771
+    },
+    {
+     "w": "the",
+     "start": 12.806,
+     "end": 12.876
+    },
+    {
+     "w": "three",
+     "start": 12.922,
+     "end": 13.154
+    },
+    {
+     "w": "have",
+     "start": 13.201,
+     "end": 13.317
+    },
+    {
+     "w": "met",
+     "start": 13.352,
+     "end": 13.514
+    },
+    {
+     "w": "together.",
+     "start": 13.561,
+     "end": 13.99
+    },
+    {
+     "w": "Washington,",
+     "start": 14.211,
+     "end": 14.733
+    },
+    {
+     "w": "Beijing",
+     "start": 14.78,
+     "end": 15.175
+    },
+    {
+     "w": "and",
+     "start": 15.209,
+     "end": 15.279
+    },
+    {
+     "w": "Moscow",
+     "start": 15.325,
+     "end": 15.697
+    },
+    {
+     "w": "have",
+     "start": 15.767,
+     "end": 15.929
+    },
+    {
+     "w": "all",
+     "start": 15.976,
+     "end": 16.231
+    },
+    {
+     "w": "confirmed",
+     "start": 16.289,
+     "end": 16.754
+    },
+    {
+     "w": "it.",
+     "start": 16.812,
+     "end": 17.357
+    }
+   ]
+  },
+  {
+   "key": "L4",
+   "scene": "watch",
+   "text": "US officials say nuclear arms and Iran are among the issues Trump expects to raise. Beijing has not disclosed an agenda.",
+   "take": 1,
+   "requestId": "0vGXoSD3lS8eF8eJHyv9",
+   "clipStart": 17.808,
+   "clipDuration": 7.616,
+   "start": 17.808,
+   "end": 25.424,
+   "words": [
+    {
+     "w": "US",
+     "start": 17.808,
+     "end": 18.18
+    },
+    {
+     "w": "officials",
+     "start": 18.226,
+     "end": 18.621
+    },
+    {
+     "w": "say",
+     "start": 18.667,
+     "end": 18.841
+    },
+    {
+     "w": "nuclear",
+     "start": 18.911,
+     "end": 19.282
+    },
+    {
+     "w": "arms",
+     "start": 19.341,
+     "end": 19.654
+    },
+    {
+     "w": "and",
+     "start": 19.689,
+     "end": 19.758
+    },
+    {
+     "w": "Iran",
+     "start": 19.793,
+     "end": 20.188
+    },
+    {
+     "w": "are",
+     "start": 20.269,
+     "end": 20.409
+    },
+    {
+     "w": "among",
+     "start": 20.432,
+     "end": 20.629
+    },
+    {
+     "w": "the",
+     "start": 20.676,
+     "end": 20.745
+    },
+    {
+     "w": "issues",
+     "start": 20.815,
+     "end": 21.117
+    },
+    {
+     "w": "Trump",
+     "start": 21.163,
+     "end": 21.442
+    },
+    {
+     "w": "expects",
+     "start": 21.57,
+     "end": 22.127
+    },
+    {
+     "w": "to",
+     "start": 22.162,
+     "end": 22.22
+    },
+    {
+     "w": "raise.",
+     "start": 22.301,
+     "end": 22.858
+    },
+    {
+     "w": "Beijing",
+     "start": 23.195,
+     "end": 23.567
+    },
+    {
+     "w": "has",
+     "start": 23.625,
+     "end": 23.729
+    },
+    {
+     "w": "not",
+     "start": 23.787,
+     "end": 23.926
+    },
+    {
+     "w": "disclosed",
+     "start": 23.973,
+     "end": 24.414
+    },
+    {
+     "w": "an",
+     "start": 24.449,
+     "end": 24.507
+    },
+    {
+     "w": "agenda.",
+     "start": 24.553,
+     "end": 25.424
+    }
+   ]
+  },
+  {
+   "key": "L5",
+   "scene": "question",
+   "text": "But what could this meeting mean for the world?",
+   "take": 1,
+   "requestId": "tEu3pbsktcGPyDTv235C",
+   "clipStart": 26.024,
+   "clipDuration": 2.554,
+   "start": 26.024,
+   "end": 28.578,
+   "words": [
+    {
+     "w": "But",
+     "start": 26.024,
+     "end": 26.21
+    },
+    {
+     "w": "what",
+     "start": 26.256,
+     "end": 26.407
+    },
+    {
+     "w": "could",
+     "start": 26.454,
+     "end": 26.604
+    },
+    {
+     "w": "this",
+     "start": 26.628,
+     "end": 26.755
+    },
+    {
+     "w": "meeting",
+     "start": 26.825,
+     "end": 27.115
+    },
+    {
+     "w": "mean",
+     "start": 27.185,
+     "end": 27.44
+    },
+    {
+     "w": "for",
+     "start": 27.51,
+     "end": 27.603
+    },
+    {
+     "w": "the",
+     "start": 27.638,
+     "end": 27.707
+    },
+    {
+     "w": "world?",
+     "start": 27.754,
+     "end": 28.578
+    }
+   ]
+  }
+ ]
+}

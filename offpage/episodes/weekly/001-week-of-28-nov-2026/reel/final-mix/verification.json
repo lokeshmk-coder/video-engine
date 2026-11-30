@@ -1,0 +1,30 @@
+{
+ "files": {
+  "measurements.json": "cb67fb76359d4dbdeccdf19946507fc0acd1995e7c66884c9f86dbda752effe9",
+  "stt-check.json": "fc7a0f09b81b31577e7e3105ed496b7cc5811ac4c089faa3fb3353169d8462f7",
+  "weekly-001-final-mix.mp3": "d6d361598714e532d83c5545804b4df0419eb786f7ea8bc8b44e8536b199a208",
+  "weekly-001-final-mix.pre-trim.wav": "b66f4e005c29d077f9062b1ec5e4b8a13c98971ec0e95ad2fd9ddf3166f439c7",
+  "weekly-001-final-mix.wav": "e8d6b17f9f47780c82145aca5f8be18c0b9b75aa46372efb3bc4e60abf61fa3b",
+  "weekly-001-final-music.mp3": "311e4f77c693e2107312769aa5de39244ea2489986468266605e553e8f0dac34",
+  "weekly-001-final-music.wav": "f501a58001a25e2bda134d718a8b72f98c7837e9851f83ecd209ca4a39fc791a",
+  "weekly-001-final-phone-speaker-audition.mp3": "0fc20fa26c86a24f4d008f293f50994428d43531a2d3b8c97ddfcf705c309b8c"
+ },
+ "truePeak": {
+  "weekly-001-final-mix.wav": {
+   "truePeakDbtp_8x": -2.3071,
+   "samplePeakDbfs": -2.3255,
+   "durationS": 128.0
+  },
+  "weekly-001-final-music.wav": {
+   "truePeakDbtp_8x": -4.6407,
+   "samplePeakDbfs": -4.6465,
+   "durationS": 128.0
+  }
+ },
+ "ceilingDbtp": -2.3,
+ "mixAtOrUnderCeiling": true,
+ "identicalToApprovedPreview": {
+  "mixWavBeforeCeilingTrim": true,
+  "musicWav": true
+ }
+}

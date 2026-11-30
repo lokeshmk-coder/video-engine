@@ -1,0 +1,246 @@
+{
+  "topic": "How a Simple Electric Motor Works",
+  "model": "(loaded from %USERPROFILE%/AppData/Local/Temp/claude/c--loki-terazion-videoengine/1d4bcf5e-ff0e-4e99-bc47-7da699c8cdd6/scratchpad/motor-plan.json)",
+  "generatedAt": "2026-08-25T16:20:27.082Z",
+  "videoId": "HowASimpleElectricMotorWorks",
+  "title": "How a Simple Electric Motor Works",
+  "summary": "This plan leans almost entirely on the existing electricity and magnets vocabulary: Magnet + FieldLines establish the fixed field (reused from How Magnets Work's \"field\" scene), Battery + Wire + Electron establish current in a coil (reused from How Electricity Flows), and the coiledWireD pattern gives the coil its wound shape. The one genuinely new idea is the motor effect itself — a current-carrying wire in a field feeling a force — which is approximated with two plain Arrows rather than ForceArrow, because ForceArrow's repel/attract framing is specifically about two magnet poles pushing/pulling each other, not about a force on a wire; stretching it here would misrepresent the physics. The commutator (the part that keeps the coil spinning continuously instead of just twitching once) has no real equivalent in the current library and is flagged below rather than faked.",
+  "newComponentsNeeded": [
+    {
+      "name": "Commutator",
+      "why": "A simple motor keeps spinning because a rotating split-ring contact reverses which way current flows through the coil every half-turn, which keeps the force pushing the same rotational direction instead of the coil just oscillating back and forth once. Nothing in the current library represents a rotating electrical contact or a current direction that flips on a repeating cycle — Wire's breakAt only opens a static gap once, and Electron has no notion of reversing its own direction mid-flow. This needs a dedicated small component (or a variant of Wire/Electron) before a motor video can show continuous rotation accurately instead of just implying it in narration."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "intro",
+      "role": "intro",
+      "text": "You flip a switch, and a motor spins up instantly. But what's actually pushing that shaft around?",
+      "visualSummary": "Full-screen title card opening the topic.",
+      "components": [
+        {
+          "kind": "component",
+          "name": "TitleCard",
+          "purpose": "Opening hook question, full-screen title naming the topic.",
+          "timing": "immediate",
+          "props": {
+            "title": "How a Simple Electric Motor Works"
+          }
+        }
+      ]
+    },
+    {
+      "id": "magneticField",
+      "role": "content",
+      "text": "Every simple motor starts with a fixed magnetic field: a pair of magnets, north facing south, with their field looping through the gap between them. On its own, that field doesn't do anything. It's waiting for current.",
+      "visualSummary": "Two magnets facing each other across a gap, with field lines arcing between them, same layout technique as How Magnets Work's \"field\" scene but with two magnets instead of one.",
+      "components": [
+        {
+          "kind": "component",
+          "name": "Magnet",
+          "purpose": "Left magnet, its N pole facing right into the gap where the coil will sit.",
+          "timing": "immediate",
+          "props": {
+            "x": 620,
+            "y": 540,
+            "rotation": 180
+          }
+        },
+        {
+          "kind": "component",
+          "name": "Magnet",
+          "purpose": "Right magnet, its S pole facing left into the same gap.",
+          "timing": "immediate",
+          "props": {
+            "x": 1300,
+            "y": 540,
+            "rotation": 180
+          }
+        },
+        {
+          "kind": "component",
+          "name": "FieldLines",
+          "purpose": "Arcs looping from the left magnet's N pole across the gap to the right magnet's S pole, establishing the field the coil will later sit inside.",
+          "timing": "early",
+          "props": {}
+        },
+        {
+          "kind": "component",
+          "name": "Label",
+          "purpose": "Names the field once the arcs have drawn in.",
+          "timing": "late",
+          "props": {
+            "text": "Magnetic Field",
+            "variant": "teal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "currentInCoil",
+      "role": "content",
+      "text": "Inside that gap sits a coil of wire, connected to a battery. The moment the circuit closes, current flows through every loop of the coil — the same current flow you've seen in a straight wire, just wound into a loop instead.",
+      "visualSummary": "A battery drives current through a wound coil of wire sitting in the gap between the two magnets; glowing dots flow around the coil's loops.",
+      "components": [
+        {
+          "kind": "component",
+          "name": "Battery",
+          "purpose": "Power source driving current into the coil.",
+          "timing": "immediate",
+          "props": {
+            "x": 300,
+            "y": 540
+          }
+        },
+        {
+          "kind": "component",
+          "name": "Wire",
+          "purpose": "Draws the coil's wound path sitting between the two magnets.",
+          "timing": "immediate",
+          "props": {
+            "note": "d string generated via the coiledWireD pattern below, not a straight path"
+          }
+        },
+        {
+          "kind": "pattern",
+          "name": "coiledWireD",
+          "purpose": "Generates the coil's spring-like SVG path d string for Wire to draw — same technique as How Magnets Work's realWorld electromagnet coil, just shaped to sit in the gap between the two field magnets instead of running along a straight top wire.",
+          "timing": "immediate"
+        },
+        {
+          "kind": "component",
+          "name": "Electron",
+          "purpose": "Shows current actually flowing around the coil's wound path once the circuit closes.",
+          "timing": "mid",
+          "props": {
+            "mode": "flow"
+          }
+        },
+        {
+          "kind": "component",
+          "name": "Label",
+          "purpose": "Names the coil.",
+          "timing": "late",
+          "props": {
+            "text": "Coil",
+            "variant": "orange"
+          }
+        }
+      ]
+    },
+    {
+      "id": "forceOnWire",
+      "role": "content",
+      "text": "Here's the part that's new: a current-carrying wire sitting inside a magnetic field feels a physical push — a real force, not just from the battery, but from the field itself. On one side of the coil, that push is upward. On the opposite side, wound the other way, it's downward.",
+      "visualSummary": "Two arrows appear on opposite sides of the coil, one pointing up and one pointing down, showing the force the field exerts on the current.",
+      "components": [
+        {
+          "kind": "component",
+          "name": "Arrow",
+          "purpose": "Force on the near side of the coil, pointing up — deliberately a plain Arrow rather than ForceArrow, since this is a force on a current-carrying wire from a field, not two magnet poles pushing on each other, which is specifically what ForceArrow depicts.",
+          "timing": "early",
+          "props": {
+            "color": "orange"
+          }
+        },
+        {
+          "kind": "component",
+          "name": "Arrow",
+          "purpose": "Force on the far side of the coil, pointing down — same reasoning as the arrow above.",
+          "timing": "early",
+          "props": {
+            "color": "orange"
+          }
+        },
+        {
+          "kind": "component",
+          "name": "Label",
+          "purpose": "Names the effect.",
+          "timing": "late",
+          "props": {
+            "text": "Force From the Field",
+            "variant": "orange"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keepsSpinning",
+      "role": "content",
+      "text": "Push one side up and the other down, and the coil doesn't just twitch — it turns. To keep turning instead of settling at the halfway point, something has to flip which side gets which push every half-turn. That's what lets one push become continuous rotation.",
+      "visualSummary": "Same magnet-and-coil setup, now with a rotation cue on the coil; narration flags the current-reversing mechanism this draft can't fully depict yet.",
+      "components": [
+        {
+          "kind": "component",
+          "name": "Magnet",
+          "purpose": "Left field magnet, reused unchanged from the magneticField scene.",
+          "timing": "immediate",
+          "props": {
+            "x": 620,
+            "y": 540,
+            "rotation": 180
+          }
+        },
+        {
+          "kind": "component",
+          "name": "Magnet",
+          "purpose": "Right field magnet, reused unchanged from the magneticField scene.",
+          "timing": "immediate",
+          "props": {
+            "x": 1300,
+            "y": 540,
+            "rotation": 180
+          }
+        },
+        {
+          "kind": "pattern",
+          "name": "coiledWireD",
+          "purpose": "Same coil shape as currentInCoil, kept on screen as the thing that's turning.",
+          "timing": "immediate"
+        },
+        {
+          "kind": "component",
+          "name": "Wire",
+          "purpose": "Draws the coil, reused from currentInCoil.",
+          "timing": "immediate",
+          "props": {}
+        },
+        {
+          "kind": "new",
+          "name": "Commutator",
+          "purpose": "Would show the rotating contact flipping current direction every half-turn, which is the actual mechanism that turns one push into continuous spin. This draft approximates the idea with narration + a label only, and flags it as a real gap rather than faking a visual for it — see newComponentsNeeded.",
+          "timing": "mid"
+        },
+        {
+          "kind": "component",
+          "name": "Label",
+          "purpose": "Names the (unshown) mechanism in words, since the visual for it doesn't exist yet.",
+          "timing": "late",
+          "props": {
+            "text": "Keeps Spinning",
+            "variant": "green"
+          }
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "role": "outro",
+      "text": "Same current, same field, same force — just arranged in a loop. Now go build one.",
+      "visualSummary": "Sciensmith wordmark on teal background, closing the video.",
+      "components": [
+        {
+          "kind": "component",
+          "name": "TitleCard",
+          "purpose": "Closing brand card.",
+          "timing": "immediate",
+          "props": {
+            "title": "Sciensmith",
+            "subtitle": "Learn it. Build it. Prove it.",
+            "variant": "dark"
+          }
+        }
+      ]
+    }
+  ]
+}

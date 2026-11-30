@@ -1,0 +1,486 @@
+{
+ "voice": "George - Warm, Captivating Storyteller",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.8,
+  "style": 0.15,
+  "use_speaker_boost": true,
+  "speed": 0.95
+ },
+ "duration": 126.416,
+ "speech": 125.62,
+ "wordsTotal": 291,
+ "lines": [
+  {
+   "key": "L1",
+   "take": "r2 (4 pieces)",
+   "seconds": 4.66,
+   "wpm": 90
+  },
+  {
+   "key": "L2",
+   "take": "r2 (2 pieces)",
+   "seconds": 26.01,
+   "wpm": 143
+  },
+  {
+   "key": "L3",
+   "take": "reused from george-full",
+   "seconds": 16.63,
+   "wpm": 155
+  },
+  {
+   "key": "L4",
+   "take": "r2 (2 pieces)",
+   "seconds": 27.05,
+   "wpm": 153
+  },
+  {
+   "key": "L5",
+   "take": "reused from george-full",
+   "seconds": 17.37,
+   "wpm": 145
+  },
+  {
+   "key": "L6",
+   "take": "r2 (1 piece)",
+   "seconds": 24.84,
+   "wpm": 142
+  },
+  {
+   "key": "L7",
+   "take": "r2 (2 pieces)",
+   "seconds": 4.35,
+   "wpm": 124
+  }
+ ],
+ "sentences": [
+  {
+   "line": "L1",
+   "text": "Announced.",
+   "words": 1,
+   "seconds": 0.7,
+   "wpm": 86,
+   "gapAfter": 0.22,
+   "innerPauses": []
+  },
+  {
+   "line": "L1",
+   "text": "Approved.",
+   "words": 1,
+   "seconds": 0.7,
+   "wpm": 86,
+   "gapAfter": 0.24,
+   "innerPauses": []
+  },
+  {
+   "line": "L1",
+   "text": "Deferred.",
+   "words": 1,
+   "seconds": 0.79,
+   "wpm": 76,
+   "gapAfter": 0.25,
+   "innerPauses": []
+  },
+  {
+   "line": "L1",
+   "text": "This is OFFPAGE Weekly.",
+   "words": 4,
+   "seconds": 1.77,
+   "wpm": 136,
+   "gapAfter": 0.7,
+   "innerPauses": []
+  },
+  {
+   "line": "L2",
+   "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah.",
+   "words": 17,
+   "seconds": 7.2,
+   "wpm": 142,
+   "gapAfter": 0.64,
+   "innerPauses": []
+  },
+  {
+   "line": "L2",
+   "text": "Most of it is credit.",
+   "words": 5,
+   "seconds": 1.4,
+   "wpm": 214,
+   "gapAfter": 0.24,
+   "innerPauses": []
+  },
+  {
+   "line": "L2",
+   "text": "Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure.",
+   "words": 14,
+   "seconds": 6.44,
+   "wpm": 130,
+   "gapAfter": 0.53,
+   "innerPauses": []
+  },
+  {
+   "line": "L2",
+   "text": "Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid.",
+   "words": 19,
+   "seconds": 7.05,
+   "wpm": 162,
+   "gapAfter": 0.46,
+   "innerPauses": []
+  },
+  {
+   "line": "L2",
+   "text": "The projects are still to be agreed.",
+   "words": 7,
+   "seconds": 2.04,
+   "wpm": 205,
+   "gapAfter": 0.8,
+   "innerPauses": []
+  },
+  {
+   "line": "L3",
+   "text": "The Union Cabinet approved an eleven thousand crore rupee scheme to make more construction equipment in India.",
+   "words": 17,
+   "seconds": 6.06,
+   "wpm": 168,
+   "gapAfter": 0.53,
+   "innerPauses": []
+  },
+  {
+   "line": "L3",
+   "text": "That is a budget ceiling over eight years, not money spent.",
+   "words": 11,
+   "seconds": 3.59,
+   "wpm": 184,
+   "gapAfter": 0.29,
+   "innerPauses": []
+  },
+  {
+   "line": "L3",
+   "text": "Incentives are paid only from twenty twenty-eight.",
+   "words": 7,
+   "seconds": 2.64,
+   "wpm": 159,
+   "gapAfter": 0.64,
+   "innerPauses": []
+  },
+  {
+   "line": "L3",
+   "text": "Whether imports fall is something to measure later.",
+   "words": 8,
+   "seconds": 2.88,
+   "wpm": 167,
+   "gapAfter": 0.8,
+   "innerPauses": []
+  },
+  {
+   "line": "L4",
+   "text": "The RBI has eased a daily rule for banks.",
+   "words": 9,
+   "seconds": 2.81,
+   "wpm": 192,
+   "gapAfter": 0.46,
+   "innerPauses": []
+  },
+  {
+   "line": "L4",
+   "text": "Banks can let their daily CRR balances fall to ninety per cent of the required amount, down from ninety-nine per cent, provided the two-week average is met.",
+   "words": 27,
+   "seconds": 9.13,
+   "wpm": 178,
+   "gapAfter": 0.53,
+   "innerPauses": []
+  },
+  {
+   "line": "L4",
+   "text": "This takes effect from the fortnight beginning the first of December, twenty twenty-six.",
+   "words": 13,
+   "seconds": 4.73,
+   "wpm": 165,
+   "gapAfter": 0.64,
+   "innerPauses": []
+  },
+  {
+   "line": "L4",
+   "text": "The change affects the daily maintenance requirement, not the prescribed CRR rate.",
+   "words": 12,
+   "seconds": 5.39,
+   "wpm": 134,
+   "gapAfter": 0.07,
+   "innerPauses": []
+  },
+  {
+   "line": "L4",
+   "text": "It does not automatically mean lower loan rates.",
+   "words": 8,
+   "seconds": 3.3,
+   "wpm": 146,
+   "gapAfter": 0.8,
+   "innerPauses": []
+  },
+  {
+   "line": "L5",
+   "text": "At the COP thirty-one climate talks in Antalya, countries made progress on selected negotiating issues.",
+   "words": 15,
+   "seconds": 6.43,
+   "wpm": 140,
+   "gapAfter": 0.41,
+   "innerPauses": []
+  },
+  {
+   "line": "L5",
+   "text": "But they did not agree the overarching cover decision led by the presidency.",
+   "words": 13,
+   "seconds": 4.32,
+   "wpm": 181,
+   "gapAfter": 0.41,
+   "innerPauses": []
+  },
+  {
+   "line": "L5",
+   "text": "A just transition mechanism will be phased in, with adoption expected at COP thirty-two.",
+   "words": 14,
+   "seconds": 5.8,
+   "wpm": 145,
+   "gapAfter": 0.8,
+   "innerPauses": []
+  },
+  {
+   "line": "L6",
+   "text": "European Council President António Costa said twenty-four of the EU's twenty-seven member states supported a proposed extra loan of up to forty-five billion euros for Ukraine in twenty twenty-seven.",
+   "words": 29,
+   "seconds": 12.33,
+   "wpm": 141,
+   "gapAfter": 0.53,
+   "innerPauses": []
+  },
+  {
+   "line": "L6",
+   "text": "Support is not approval.",
+   "words": 4,
+   "seconds": 1.51,
+   "wpm": 159,
+   "gapAfter": 0.46,
+   "innerPauses": []
+  },
+  {
+   "line": "L6",
+   "text": "The summit did not approve it, and leaders will return to it in December.",
+   "words": 14,
+   "seconds": 4.03,
+   "wpm": 208,
+   "gapAfter": 0.46,
+   "innerPauses": []
+  },
+  {
+   "line": "L6",
+   "text": "The EU's next long-term budget, a separate question, was not settled either.",
+   "words": 12,
+   "seconds": 5.52,
+   "wpm": 131,
+   "gapAfter": 0.8,
+   "innerPauses": []
+  },
+  {
+   "line": "L7",
+   "text": "Five decisions.",
+   "words": 2,
+   "seconds": 0.97,
+   "wpm": 123,
+   "gapAfter": 0.22,
+   "innerPauses": []
+  },
+  {
+   "line": "L7",
+   "text": "Few are finished.",
+   "words": 3,
+   "seconds": 1.08,
+   "wpm": 167,
+   "gapAfter": 0.4,
+   "innerPauses": []
+  },
+  {
+   "line": "L7",
+   "text": "Announced is not delivered.",
+   "words": 4,
+   "seconds": 1.67,
+   "wpm": 144,
+   "gapAfter": null,
+   "innerPauses": []
+  }
+ ],
+ "flags": [
+  "RUSHED? L6 208 wpm: \"The summit did not approve it, and leaders will return to it\"",
+  "NO BEAT between sentences in L1: \"Announced.\" → \"Approved.\" (0.22s)",
+  "NO BEAT between sentences in L1: \"Approved.\" → \"Deferred.\" (0.24s)",
+  "NO BEAT between sentences in L2: \"Most of it is credit.\" → \"Three thousand five hundred cr\" (0.24s)",
+  "NO BEAT between sentences in L4: \", not the prescribed CRR rate.\" → \"It does not automatically mean\" (0.07s)",
+  "NO BEAT between sentences in L7: \"Five decisions.\" → \"Few are finished.\" (0.22s)"
+ ],
+ "heard": [
+  {
+   "line": "L1",
+   "found": [
+    "Off-Page"
+   ],
+   "missing": [
+    "OFFPAGE",
+    "Offpage"
+   ]
+  },
+  {
+   "line": "L2",
+   "found": [
+    "15,000 crore",
+    "Balendra Shah",
+    "Nepal's Prime Minister",
+    "3,500 crore",
+    "11,500 crore",
+    "post-disaster"
+   ],
+   "missing": []
+  },
+  {
+   "line": "L3",
+   "found": [
+    "Union Cabinet",
+    "11,000 crore",
+    "eight years",
+    "2028"
+   ],
+   "missing": []
+  },
+  {
+   "line": "L4",
+   "found": [
+    "RBI",
+    "CRR",
+    "90%",
+    "99%",
+    "two-week",
+    "fortnight",
+    "1st of December 2026",
+    "prescribed CRR rate"
+   ],
+   "missing": []
+  },
+  {
+   "line": "L5",
+   "found": [
+    "COP31",
+    "Antalya",
+    "COP32",
+    "just transition"
+   ],
+   "missing": []
+  },
+  {
+   "line": "L6",
+   "found": [
+    "Antonio Costa",
+    "24",
+    "27",
+    "45 billion euros",
+    "2027",
+    "December",
+    "will return to it"
+   ],
+   "missing": [
+    "António Costa",
+    "returned to it"
+   ]
+  },
+  {
+   "line": "L7",
+   "found": [
+    "Five decisions",
+    "not delivered"
+   ],
+   "missing": [
+    "Few are finished"
+   ]
+  }
+ ],
+ "contrast": [
+  {
+   "word": "daily",
+   "dBvsMedian": 2.2,
+   "lengthVsMedian": 1.14
+  },
+  {
+   "word": "maintenance",
+   "dBvsMedian": 0.6,
+   "lengthVsMedian": 1.77
+  },
+  {
+   "word": "requirement,",
+   "dBvsMedian": -1.6,
+   "lengthVsMedian": 2.86
+  },
+  {
+   "word": "prescribed",
+   "dBvsMedian": -0.4,
+   "lengthVsMedian": 2
+  },
+  {
+   "word": "CRR",
+   "dBvsMedian": 1.8,
+   "lengthVsMedian": 2.09
+  },
+  {
+   "word": "rate.",
+   "dBvsMedian": -13.1,
+   "lengthVsMedian": 3.9
+  }
+ ],
+ "stt": [
+  {
+   "line": "L1",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "Announced, approved, deferred. This is Off-Page Weekly."
+  },
+  {
+   "line": "L2",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "India has announced 15,000 crore rupees for Nepal after talks with Nepal's Prime Minister Balendra Shah. Most of it is credit. 3,500 crore is in grants for post-disaster reconstruction and new infrastructure. 11,500 crore is a rupee line of credit for energy projects, a loan to be repaid. The projects are still to be agreed."
+  },
+  {
+   "line": "L3",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "The Union Cabinet approved an 11,000 crore rupee scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from 2028. Whether imports fall is something to measure later."
+  },
+  {
+   "line": "L4",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to 90% of the required amount, down from 99%, provided the two-week average is met. This takes effect from the fortnight beginning the 1st of December 2026. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates."
+  },
+  {
+   "line": "L5",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "At the COP31 climate talks in Antalya, countries made progress on selected negotiating issues, but they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP32."
+  },
+  {
+   "line": "L6",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "European Council President Antonio Costa said 24 of the EU's 27 member states supported a proposed extra loan of up to 45 billion euros for Ukraine in 2027. Support is not approval. The summit did not approve it, and leaders will return to it in December. The EU's next long-term budget, a separate question, was not settled either."
+  },
+  {
+   "line": "L7",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "Five decisions, few are finished. Announced is not delivered."
+  },
+  {
+   "line": "COMPLETE",
+   "wordsOk": true,
+   "diff": [],
+   "heard": "Announced, approved, deferred. This is Off Page Weekly. India has announced 15,000 crore rupees for Nepal after talks with Nepal's Prime Minister Balendra Shah. Most of it is credit. 3,500 crore is in grants for post-disaster reconstruction and new infrastructure. 11,500 crore is a rupee line of credit for energy projects, a loan to be repaid. The projects are still to be agreed. The Union Cabinet approved an 11,000 crore rupee scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from 2028. Whether imports fall is something to measure later. The RBI has eased a daily rule for banks. Banks can let their daily CRR balances fall to 90% of the required amount, down from 99%, provided the two-week average is met. This takes effect from the fortnight beginning the 1st of December 2026. The change affects the daily maintenance requirement, not the prescribed CRR rate. It does not automatically mean lower loan rates. At the COP31 climate talks in Antalya, countries made progress on selected negotiating issues, but they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP32. European Council President António Costa said 24 of the EU's 27 member states supported a proposed extra loan of up to 45 billion euros for Ukraine in 2027. Support is not approval. The summit did not approve it, and leaders will return to it in December. The EU's next long-term budget, a separate question, was not settled either. Five decisions, few are finished. Announced is not delivered."
+  }
+ ]
+}

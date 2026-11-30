@@ -1,0 +1,40 @@
+{
+ "reel": "files-001-electricity",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/files-001-electricity/timing.json",
+  "sha256": "0c2a0cd0ed3328a3523435b4dd4ee7c8e66866687321d6cdb13c6283f556b7a2",
+  "spokenEnd": 302.299
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 303,
+ "end": 304.5,
+ "outroSeconds": 1.5,
+ "sections": {
+  "pulse": 99,
+  "build": 1,
+  "rise": 2,
+  "tail": 0
+ },
+ "buildAt": "citylights",
+ "hitBar": 102,
+ "hitBeat": 1,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-files-001-electricity-alistair.toml",
+ "presetSha256": "30ada23bde28d4950908966b6a1b25e2cec2d63820847771ee8dc1c9ebeebf32",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/files-001-electricity/alistair/now-tension-files-001-electricity-alistair-s1/now-tension-files-001-electricity-alistair-s1-pulse-sample-free.wav",
+   "sha256": "ae023193b6f3c2a8629c47467d4fbaf631e82e3b159d9e53dc416f3d487c8acc",
+   "analysis": [
+    "-14.02 LUFS, true peak -2.02 dBTP, 306.0 s",
+    "hit 303.00 s: logo hit",
+    "PASS integrated loudness: -14.02 (target -14.0)",
+    "PASS true peak: -2.02 (target -2.0)",
+    "MISS phone loudness loss: 4.15 (target <= 4.0)"
+   ]
+  }
+ }
+}

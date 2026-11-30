@@ -1,0 +1,100 @@
+{
+  "id": "why-do-your-fingers-wrinkle-in-water",
+  "fps": 30,
+  "duration": 37.5625,
+  "frames": 1127,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 4.3654
+    },
+    "cold_open": {
+      "start": 4.5654,
+      "end": 10.6954
+    },
+    "mechanism": {
+      "start": 10.8954,
+      "end": 19.8584
+    },
+    "data": {
+      "start": 20.0584,
+      "end": 30.0429
+    },
+    "close": {
+      "start": 30.2429,
+      "end": 37.1625
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 4.3654,
+      "dur": 4.3654,
+      "chars": 78,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "cold_open",
+      "key": "cold_open",
+      "index": 0,
+      "start": 4.5654,
+      "end": 10.6954,
+      "dur": 6.1301,
+      "chars": 108,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "mechanism",
+      "key": "mechanism",
+      "index": 0,
+      "start": 10.8954,
+      "end": 19.8584,
+      "dur": 8.9629,
+      "chars": 136,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data",
+      "index": 0,
+      "start": 20.0584,
+      "end": 30.0429,
+      "dur": 9.9846,
+      "chars": 151,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "close",
+      "key": "close",
+      "index": 0,
+      "start": 30.2429,
+      "end": 37.1625,
+      "dur": 6.9196,
+      "chars": 117,
+      "gapAfter": 0,
+      "tail": 0.4
+    }
+  ],
+  "voFile": "audio/why-do-your-fingers-wrinkle-in-water/vo.wav",
+  "voActualDuration": 37.5625,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-27.",
+  "generatedAt": "2026-09-27T08:22:37.895Z"
+}

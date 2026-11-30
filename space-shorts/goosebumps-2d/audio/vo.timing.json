@@ -1,0 +1,191 @@
+{
+  "id": "your-goosebumps-are-ghost-fur",
+  "fps": 30,
+  "duration": 37.0837,
+  "frames": 1113,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 3.483
+    },
+    "mechanism_1": {
+      "start": 4.283,
+      "end": 6.6514
+    },
+    "mechanism_2": {
+      "start": 7.2314,
+      "end": 11.9219
+    },
+    "why": {
+      "start": 12.7219,
+      "end": 15.0903
+    },
+    "data_1": {
+      "start": 15.8903,
+      "end": 18.9089
+    },
+    "data_2": {
+      "start": 19.5289,
+      "end": 21.3401
+    },
+    "twist_1": {
+      "start": 22.1401,
+      "end": 25.8553
+    },
+    "twist_2": {
+      "start": 26.4153,
+      "end": 29.9447
+    },
+    "close_1": {
+      "start": 30.7447,
+      "end": 33.5776
+    },
+    "close_2": {
+      "start": 34.1976,
+      "end": 35.6837
+    },
+    "mechanism": {
+      "start": 4.283,
+      "end": 11.9219
+    },
+    "data": {
+      "start": 15.8903,
+      "end": 21.3401
+    },
+    "twist": {
+      "start": 22.1401,
+      "end": 29.9447
+    },
+    "close": {
+      "start": 30.7447,
+      "end": 35.6837
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 3.483,
+      "dur": 3.483,
+      "chars": 63,
+      "gapAfter": 0.8,
+      "tail": 0
+    },
+    {
+      "beat": "mechanism",
+      "key": "mechanism_1",
+      "index": 1,
+      "start": 4.283,
+      "end": 6.6514,
+      "dur": 2.3684,
+      "chars": 42,
+      "gapAfter": 0.58,
+      "tail": 0
+    },
+    {
+      "beat": "mechanism",
+      "key": "mechanism_2",
+      "index": 2,
+      "start": 7.2314,
+      "end": 11.9219,
+      "dur": 4.6904,
+      "chars": 69,
+      "gapAfter": 0.8,
+      "tail": 0
+    },
+    {
+      "beat": "why",
+      "key": "why",
+      "index": 0,
+      "start": 12.7219,
+      "end": 15.0903,
+      "dur": 2.3684,
+      "chars": 39,
+      "gapAfter": 0.8,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data_1",
+      "index": 1,
+      "start": 15.8903,
+      "end": 18.9089,
+      "dur": 3.0186,
+      "chars": 53,
+      "gapAfter": 0.62,
+      "tail": 0
+    },
+    {
+      "beat": "data",
+      "key": "data_2",
+      "index": 2,
+      "start": 19.5289,
+      "end": 21.3401,
+      "dur": 1.8112,
+      "chars": 27,
+      "gapAfter": 0.8,
+      "tail": 0
+    },
+    {
+      "beat": "twist",
+      "key": "twist_1",
+      "index": 1,
+      "start": 22.1401,
+      "end": 25.8553,
+      "dur": 3.7152,
+      "chars": 47,
+      "gapAfter": 0.56,
+      "tail": 0
+    },
+    {
+      "beat": "twist",
+      "key": "twist_2",
+      "index": 2,
+      "start": 26.4153,
+      "end": 29.9447,
+      "dur": 3.5294,
+      "chars": 60,
+      "gapAfter": 0.8,
+      "tail": 0
+    },
+    {
+      "beat": "close",
+      "key": "close_1",
+      "index": 1,
+      "start": 30.7447,
+      "end": 33.5776,
+      "dur": 2.8329,
+      "chars": 48,
+      "gapAfter": 0.62,
+      "tail": 0
+    },
+    {
+      "beat": "close",
+      "key": "close_2",
+      "index": 2,
+      "start": 34.1976,
+      "end": 35.6837,
+      "dur": 1.4861,
+      "chars": 16,
+      "gapAfter": 0,
+      "tail": 1.4
+    }
+  ],
+  "voFile": "goosebumps-2d/audio/vo.wav",
+  "voActualDuration": 37.0837,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-10-01.",
+  "generatedAt": "2026-10-01T09:54:48.309Z"
+}

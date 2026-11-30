@@ -1,0 +1,128 @@
+{
+ "createdUtc": "2026-11-28T16:11:20.415Z",
+ "status": "REVIEW RENDER 2 (documentary treatment) — not final, not locked",
+ "files": {
+  "review": {
+   "file": "weekly-001-review-2.mp4",
+   "sha256": "3a40fd5a1f1915042d31ffef1b3c4e686e202b0db309d23b7f873fbdcbcee3da",
+   "bytes": 171243168
+  },
+  "half": {
+   "file": "weekly-001-review-2-540x960.mp4",
+   "sha256": "f97790371d96673ee6e8a53b2081d3abd6ae061535e502a5f2c0b812e8f3854c",
+   "bytes": 11476990
+  },
+  "srt": "weekly-001-review-2.srt"
+ },
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "frames": 3840,
+  "expectedFrames": 3840,
+  "framesOk": true,
+  "codec": "h264 High yuv420p",
+  "crf": 16,
+  "seconds": 128
+ },
+ "audio": {
+  "codec": "aac 48000 Hz 2 ch 272 kb/s",
+  "seconds": 128,
+  "masterSeconds": 128,
+  "masterSha256": "e8d6b17f9f47780c82145aca5f8be18c0b9b75aa46372efb3bc4e60abf61fa3b",
+  "lufs": -16,
+  "truePeakDbtp": -2.3
+ },
+ "sync": {
+  "avDurationDifferenceMs": 0,
+  "audioOffsetVsMasterMs": 0,
+  "method": "cross-correlation of the decoded AAC with the master, first 10 s, 8 kHz (±10 ms search)"
+ },
+ "timeline": {
+  "end": 128,
+  "outroFrom": 126.667,
+  "scenes": [
+   {
+    "scene": "open",
+    "from": 0,
+    "to": 5.764
+   },
+   {
+    "scene": "nepal",
+    "from": 5.764,
+    "to": 32.578
+   },
+   {
+    "scene": "equipment",
+    "from": 32.578,
+    "to": 50.003
+   },
+   {
+    "scene": "rbi",
+    "from": 50.003,
+    "to": 77.854
+   },
+   {
+    "scene": "cop31",
+    "from": 77.854,
+    "to": 96.022
+   },
+   {
+    "scene": "eu",
+    "from": 96.022,
+    "to": 121.668
+   },
+   {
+    "scene": "close",
+    "from": 121.668,
+    "to": 126.667
+   }
+  ]
+ },
+ "subtitles": {
+  "chunks": 80,
+  "textMatchesScript": true,
+  "overlaps": 0,
+  "shortestSeconds": 0.8,
+  "longestChars": 30
+ },
+ "blackFrames": [],
+ "stt": {
+  "wordForWord": false,
+  "diff": [
+   "#260: \"\" vs \"music\""
+  ]
+ },
+ "media": {
+  "shots": 27,
+  "clips": [
+   "press",
+   "excavator",
+   "eu-flag",
+   "kathmandu",
+   "rebuild",
+   "hydro",
+   "power-lines",
+   "pb-india-construction",
+   "tunnel",
+   "welding",
+   "assembly",
+   "machining",
+   "counting",
+   "mumbai",
+   "solar",
+   "wind",
+   "pb-eu-flags-brussels",
+   "eu-flags-building"
+  ],
+  "stills": [
+   "nepal-meeting",
+   "nepal-reception",
+   "rbi-mumbai",
+   "cop31-plenary",
+   "costa-kyiv",
+   "pb-berlaymont",
+   "excavator"
+  ]
+ }
+}

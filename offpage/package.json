@@ -1,0 +1,21 @@
+{
+  "name": "offpage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OFFPAGEMEDIA production: brand layer, shared tools and the paper engine. Independent of space-shorts, sciensmith-video-engine and music-videos.",
+  "scripts": {
+    "verify": "node tools/verify-env.mjs",
+    "capture": "node paper/scripts/capture.mjs",
+    "qa": "node paper/scripts/qa.mjs",
+    "vo": "node paper/scripts/vo.mjs",
+    "audio": "node paper/scripts/audio-gen.mjs",
+    "mix": "node paper/scripts/mix.mjs",
+    "encode": "node paper/scripts/encode.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1",
+    "ffmpeg-static": "5.2.0",
+    "ffprobe-static": "3.1.0"
+  }
+}

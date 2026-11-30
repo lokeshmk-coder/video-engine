@@ -1,0 +1,40 @@
+{
+ "reel": "discover-002-why-do-we-dream",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/discover-002-why-do-we-dream/timing.json",
+  "sha256": "814b0a61d9c05b53c8c0397d542293e75fc85716355a76c749f5b17805fcd251",
+  "spokenEnd": 57.72
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 58.5,
+ "end": 60,
+ "outroSeconds": 1.5,
+ "sections": {
+  "pulse": 4,
+  "build": 15,
+  "rise": 1,
+  "tail": 0
+ },
+ "buildAt": "rem",
+ "hitBar": 20,
+ "hitBeat": 3,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-discover-002-why-do-we-dream-alistair.toml",
+ "presetSha256": "f7729cfa388232e089c3b774e4d8f1ea0f5df9333b45236d04f4ec9efeceb007",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/discover-002-why-do-we-dream/alistair/now-tension-discover-002-why-do-we-dream-alistair-s1/now-tension-discover-002-why-do-we-dream-alistair-s1-pulse-sample-free.wav",
+   "sha256": "dea1478cbd7578c3010a90a8df43cb79aa81b1c4ff157a5eb063d513bcf7603f",
+   "analysis": [
+    "-13.99 LUFS, true peak -2.3 dBTP, 60.0 s",
+    "hit 58.50 s: logo hit",
+    "PASS integrated loudness: -13.99 (target -14.0)",
+    "PASS true peak: -2.3 (target -2.0)",
+    "PASS phone loudness loss: 3.83 (target <= 4.0)"
+   ]
+  }
+ }
+}

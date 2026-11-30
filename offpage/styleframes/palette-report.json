@@ -1,0 +1,20 @@
+{
+ "now": {
+  "samples": 296229,
+  "meanDistance": 1.35,
+  "maxDistance": 52.7,
+  "shareBeyond24": 0.328
+ },
+ "discover": {
+  "samples": 296229,
+  "meanDistance": 1.37,
+  "maxDistance": 55.4,
+  "shareBeyond24": 0.141
+ },
+ "files": {
+  "samples": 296229,
+  "meanDistance": 3.46,
+  "maxDistance": 55.5,
+  "shareBeyond24": 0.293
+ }
+}

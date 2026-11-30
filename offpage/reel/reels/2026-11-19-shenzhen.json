@@ -1,0 +1,212 @@
+{
+  "id": "2026-11-19-shenzhen",
+  "category": "now",
+  "format": "9x16",
+  "fps": 30,
+  "status": "final",
+  "copy": {
+    "badge": "OFFPAGE NOW",
+    "dateline": "SHENZHEN · THURSDAY 19 NOV 2026",
+    "strap": "CONFIRMED BY WASHINGTON, BEIJING AND MOSCOW",
+    "headline": [
+      {
+        "t": "THREE LEADERS."
+      },
+      {
+        "t": "ONE ROOM.",
+        "hl": true
+      },
+      {
+        "t": "A WORLD WATCHING."
+      }
+    ],
+    "summary": null,
+    "photoTag": "FILE PHOTO",
+    "photoNote": "Individual file photographs (2025). Not taken at the meeting.",
+    "watch": {
+      "title": "WHAT TO WATCH",
+      "groups": [
+        {
+          "label": "US OFFICIALS SAY",
+          "lines": [
+            {
+              "t": "Nuclear arms and Iran are expected topics for Trump.",
+              "hl": [
+                "Nuclear arms",
+                "Iran"
+              ]
+            },
+            {
+              "t": "Ukraine is not expected to be discussed."
+            }
+          ]
+        },
+        {
+          "label": "CHINA'S FOREIGN MINISTRY",
+          "lines": [
+            {
+              "t": "Has not disclosed the meeting's agenda."
+            }
+          ]
+        }
+      ]
+    },
+    "credits": "Photos: White House (Trump); President's Office, Maldives (Xi); Kremlin.ru (Putin). CC BY 4.0 (Xi, Putin). Modified."
+  },
+  "portraits": [
+    {
+      "key": "trump",
+      "country": "UNITED STATES",
+      "name": "DONALD TRUMP",
+      "source": "assets/imagery/news/trump-official-portrait-2025.jpg",
+      "sha256": "6da6d96e6c4441b60b51ac22b2e534faa98186c99d61148ebd7aa92b4f2c1fa0",
+      "crop": [
+        0,
+        200,
+        1638,
+        1260
+      ],
+      "tone": {
+        "contrast": 1.2,
+        "gamma": 0.72
+      }
+    },
+    {
+      "key": "xi",
+      "country": "CHINA",
+      "name": "XI JINPING",
+      "source": "assets/imagery/news/xi-sco-banquet-2025-08-31-maldives-presidency.jpg",
+      "sha256": "6e4d43321714349293d71b70649b776450c9aea07c77d324228acefb8bf28a94",
+      "crop": [
+        3533,
+        1520,
+        780,
+        600
+      ],
+      "tone": {
+        "contrast": 1.3,
+        "gamma": 1
+      }
+    },
+    {
+      "key": "putin",
+      "country": "RUSSIA",
+      "name": "VLADIMIR PUTIN",
+      "source": "assets/imagery/news/putin-kremlin-2025-07-16.jpg",
+      "sha256": "1b3a28b979a0f8a6a6b1226ee2563aa2d7799cceb0eb15df63faa54ebf18ec28",
+      "crop": [
+        0,
+        40,
+        1692,
+        1300
+      ],
+      "tone": {
+        "contrast": 1.25,
+        "gamma": 0.85
+      }
+    }
+  ],
+  "mode": "narrated",
+  "narration": {
+    "script": "narration/2026-11-19-shenzhen.script.json",
+    "voices": "narration/voices.json"
+  },
+  "cues": {
+    "note": "Each element appears on a word of the narration: [line, word] = that word's start; \"word>\" = its end; \"@start\"/\"@end\" = the line's first/last word.",
+    "headline": [
+      [
+        "L1",
+        "three"
+      ],
+      [
+        "L1",
+        "one"
+      ],
+      [
+        "L1",
+        "@end"
+      ]
+    ],
+    "highlight": [
+      "L1",
+      "unprecedented"
+    ],
+    "dateline": [
+      "L2",
+      "shenzhen"
+    ],
+    "portraits": [
+      [
+        "L2",
+        "donald"
+      ],
+      [
+        "L2",
+        "xi"
+      ],
+      [
+        "L2",
+        "vladimir"
+      ]
+    ],
+    "photoNote": [
+      "L2",
+      "@end"
+    ],
+    "strap": [
+      "L3",
+      "washington"
+    ],
+    "watch": [
+      "L4",
+      "us"
+    ],
+    "watchLines": [
+      [
+        "L4",
+        "nuclear"
+      ],
+      [
+        "L4",
+        "among"
+      ],
+      [
+        "L4",
+        "beijing"
+      ]
+    ],
+    "credits": [
+      "L5",
+      "@start"
+    ]
+  },
+  "camera": {
+    "startScale": 1.04
+  },
+  "subtitles": {
+    "maxChars": 30,
+    "maxWords": 6,
+    "minSeconds": 0.8,
+    "px": 44,
+    "highlight": [
+      "unprecedented",
+      "Thursday",
+      "first time",
+      "nuclear arms",
+      "Iran",
+      "not disclosed"
+    ],
+    "keepTogether": [
+      "Donald Trump",
+      "Xi Jinping",
+      "Vladimir Putin",
+      "APEC summit",
+      "US officials"
+    ]
+  },
+  "audio": {
+    "voice": "alistair",
+    "palette": "pulse",
+    "approved": "2026-11-16"
+  }
+}

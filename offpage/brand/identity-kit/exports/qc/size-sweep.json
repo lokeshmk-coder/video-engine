@@ -1,0 +1,950 @@
+{
+ "primary": [
+  {
+   "width": 40,
+   "cap": 8.7,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 0.78,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.59,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.42,
+    "pass": false
+   },
+   "O|F gap": {
+    "value": 0.43,
+    "pass": false
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": false
+  },
+  {
+   "width": 48,
+   "cap": 10.4,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.28,
+    "pass": false
+   },
+   "E arm gaps": {
+    "value": 0.87,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.63,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.43,
+    "pass": false
+   },
+   "full stop": {
+    "value": "241,207,76",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.99,
+    "pass": true
+   },
+   "all": false
+  },
+  {
+   "width": 56,
+   "cap": 12.2,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 0.96,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.89,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.67,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.46,
+    "pass": false
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.98,
+    "pass": true
+   },
+   "all": false
+  },
+  {
+   "width": 64,
+   "cap": 13.9,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 0.9,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.93,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.57,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.53,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.99,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 72,
+   "cap": 15.7,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.65,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.7,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.98,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.97,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 80,
+   "cap": 17.4,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.65,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.99,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 88,
+   "cap": 19.1,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.77,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 96,
+   "cap": 20.9,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.95,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.9,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 112,
+   "cap": 24.3,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.83,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.78,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 128,
+   "cap": 27.8,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.96,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 160,
+   "cap": 34.8,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.95,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  }
+ ],
+ "reverse": [
+  {
+   "width": 40,
+   "cap": 8.7,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 0.79,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.6,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.43,
+    "pass": false
+   },
+   "O|F gap": {
+    "value": 0.43,
+    "pass": false
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": false
+  },
+  {
+   "width": 48,
+   "cap": 10.4,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.28,
+    "pass": false
+   },
+   "E arm gaps": {
+    "value": 0.87,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.64,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.44,
+    "pass": false
+   },
+   "full stop": {
+    "value": "221,187,57",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.94,
+    "pass": true
+   },
+   "all": false
+  },
+  {
+   "width": 56,
+   "cap": 12.2,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 0.97,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.89,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.68,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.47,
+    "pass": false
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.93,
+    "pass": true
+   },
+   "all": false
+  },
+  {
+   "width": 64,
+   "cap": 13.9,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 0.91,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.93,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.58,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.54,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.95,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 72,
+   "cap": 15.7,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.65,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.71,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.99,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.84,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 80,
+   "cap": 17.4,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.65,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 0.96,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 88,
+   "cap": 19.1,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.78,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 96,
+   "cap": 20.9,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 0.95,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.91,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 112,
+   "cap": 24.3,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.84,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 0.78,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 128,
+   "cap": 27.8,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.96,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  },
+  {
+   "width": 160,
+   "cap": 34.8,
+   "O counter": {
+    "value": 1,
+    "pass": true
+   },
+   "P counter": {
+    "value": 1,
+    "pass": true
+   },
+   "A counter": {
+    "value": 1,
+    "pass": true
+   },
+   "E arm gaps": {
+    "value": 1,
+    "pass": true
+   },
+   "F2|P gap": {
+    "value": 0.95,
+    "pass": true
+   },
+   "O|F gap": {
+    "value": 1,
+    "pass": true
+   },
+   "full stop": {
+    "value": "241,204,61",
+    "pass": true
+   },
+   "E|stop gap": {
+    "value": 1,
+    "pass": true
+   },
+   "all": true
+  }
+ ],
+ "odot": [
+  {
+   "size": 12,
+   "counter": "23,23,23",
+   "ring": "231,227,217",
+   "dot": "223,189,57",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 16,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 20,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 24,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 28,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 32,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 48,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  }
+ ],
+ "odotSmallCut": [
+  {
+   "size": 12,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 16,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 20,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 24,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  },
+  {
+   "size": 32,
+   "counter": "23,23,23",
+   "ring": "241,237,226",
+   "dot": "241,204,61",
+   "O counter dark": true,
+   "O ring light": true,
+   "dot yellow": true,
+   "all": true
+  }
+ ],
+ "minimum": {
+  "wordmarkPrimary": 64,
+  "wordmarkReverse": 64,
+  "odot": 12,
+  "odotSmallCut": 12
+ }
+}

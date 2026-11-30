@@ -1,0 +1,28 @@
+{
+  "key": "pexels:7252265",
+  "source": "pexels",
+  "kind": "video",
+  "id": 7252265,
+  "sourceUrl": "https://www.pexels.com/video/close-up-footage-of-a-person-getting-ticket-from-the-machine-7252265/",
+  "downloadUrl": "https://videos.pexels.com/video-files/7252265/7252265-uhd_3840_2160_25fps.mp4",
+  "author": "MART  PRODUCTION",
+  "authorUrl": "https://www.pexels.com/@mart-production",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 3840,
+  "height": 2160,
+  "fps": 25,
+  "duration": 9.68,
+  "searchQueries": [
+    "A: inserting card atm machine",
+    "D: atm",
+    "D: atm machine",
+    "D: automated teller machine",
+    "D: cashpoint",
+    "D: 24 hour atm"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-01/pexels-7252265.mp4",
+  "sha256": "1ef1dc1df46f0f88a066051c6a818412180753666a67be973c64668b85d54546",
+  "downloaded": "2026-11-05"
+}

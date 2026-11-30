@@ -1,0 +1,121 @@
+{
+  "positive_global_styles": [
+    "light warm lo-fi café underscore",
+    "soft keys and gentle synth",
+    "background music for narration",
+    "instrumental"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "loud drums",
+    "melody lead",
+    "loud",
+    "sudden changes",
+    "dark"
+  ],
+  "sections": [
+    {
+      "section_name": "hook",
+      "positive_local_styles": [
+        "warm café morning",
+        "soft felt piano and gentle electric piano",
+        "curious, light",
+        "sparse"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 6569,
+      "lines": []
+    },
+    {
+      "section_name": "field and coil",
+      "positive_local_styles": [
+        "soft pulsing synth pad under warm keys 96 bpm",
+        "gentle plucked arpeggio",
+        "wondering, discovery",
+        "light"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 16072,
+      "lines": []
+    },
+    {
+      "section_name": "distance and conversation",
+      "positive_local_styles": [
+        "light steady pulse 96 bpm",
+        "warm keys with soft plucks",
+        "clever, playful, focused",
+        "light"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 16257,
+      "lines": []
+    },
+    {
+      "section_name": "replay",
+      "positive_local_styles": [
+        "slightly darker",
+        "muted pulse",
+        "a little suspense",
+        "quiet"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 4205,
+      "lines": []
+    },
+    {
+      "section_name": "phone",
+      "positive_local_styles": [
+        "bright warm lift",
+        "soft arpeggio returns",
+        "confident",
+        "light"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 7687,
+      "lines": []
+    },
+    {
+      "section_name": "bank",
+      "positive_local_styles": [
+        "quick light momentum",
+        "pulse builds a little",
+        "resolving to a warm major chord"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 4530,
+      "lines": []
+    },
+    {
+      "section_name": "outro",
+      "positive_local_styles": [
+        "warm café morning resolution",
+        "felt piano",
+        "gentle, settled ending"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "heavy drums"
+      ],
+      "duration_ms": 8255,
+      "lines": []
+    }
+  ]
+}

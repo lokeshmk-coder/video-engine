@@ -1,0 +1,18 @@
+{
+ "checkedUtc": "2026-11-19T17:15:16.494Z",
+ "model": "scribe_v1",
+ "narrationSha256": "672920af6e956ae40fb02921be2a80d83ff21a23302a0574d296f81881e433ca",
+ "scriptSha256": "9774aa5090b3d2917a37d607ba70734de364124a9b507c36f132afc7b9c6d87a",
+ "wordsOk": true,
+ "diff": [],
+ "compare": {
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "three one four 19 four three four",
+  "numbersHeard": "three one four 19 four three four",
+  "numbersOk": true
+ },
+ "heard": "Three of the world's most powerful leaders, one historic meeting, and a declaration with just four main points. On November nineteenth, Donald Trump, Xi Jinping, and Vladimir Putin met in Shenzhen for their first-ever trilateral summit. After the talks, they issued a joint declaration. First, they called for reforming the United Nations. Second, they proposed increasing the production and supply of refined petroleum products. Third, they affirmed the importance of state consent and respect for the immunities of state officials. They also agreed that the International Criminal Court and similar bodies must not abuse their jurisdiction. And fourth, they pledged dialogue to reduce nuclear risks and prevent nuclear proliferation. But here's what matters just as much. The declaration did not set out a detailed plan for resolving the conflicts in Ukraine or the Middle East. China's Ministry of Foreign Affairs separately reported that the leaders exchanged views on the Ukraine crisis and the Middle East situation. Neither issue appears in the four-point declaration. So was this a breakthrough? It was a significant diplomatic moment, but turning these statements into concrete action is another challenge entirely. Three leaders met. Four points were agreed. The consequences are still to come.",
+ "note": "Per-line STT of L7 heard \"pledge dialogue\" on all 3 takes (the -d of pledged elides into dialogue). STT of the whole narration hears \"pledged dialogue\": the take is kept. \"November 19\" is spoken \"November nineteenth\" (date reading).",
+ "normalisation": "\"nineteenth\" -> \"19\" (spoken date form; the comparator does not treat ordinals as numbers)"
+}

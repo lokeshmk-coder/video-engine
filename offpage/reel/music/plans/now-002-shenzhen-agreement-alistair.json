@@ -1,0 +1,40 @@
+{
+ "reel": "now-002-shenzhen-agreement",
+ "voice": "alistair",
+ "narration": {
+  "timing": "reel/narration/final/now-002-shenzhen-agreement/timing.json",
+  "sha256": "672920af6e956ae40fb02921be2a80d83ff21a23302a0574d296f81881e433ca",
+  "spokenEnd": 80.079
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 81,
+ "end": 82.5,
+ "outroSeconds": 1.5,
+ "sections": {
+  "pulse": 5,
+  "build": 20,
+  "rise": 3,
+  "tail": 0
+ },
+ "buildAt": "declaration",
+ "hitBar": 28,
+ "hitBeat": 1,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-now-002-shenzhen-agreement-alistair.toml",
+ "presetSha256": "19191c311d9dc2ad2918a378a15429b61dd3f225c29d7d9b092eeb64af911459",
+ "engine": "02b5535",
+ "renders": {
+  "pulse": {
+   "wav": "reel/music/renders/now-002-shenzhen-agreement/alistair/now-tension-now-002-shenzhen-agreement-alistair-s1/now-tension-now-002-shenzhen-agreement-alistair-s1-pulse-sample-free.wav",
+   "sha256": "a925ce89d3a5fff5b07e86d4c6a779cfa84ec558e651c7a4a4477fda856dd454",
+   "analysis": [
+    "-14.0 LUFS, true peak -2.4 dBTP, 84.0 s",
+    "hit 81.00 s: logo hit",
+    "PASS integrated loudness: -14.0 (target -14.0)",
+    "PASS true peak: -2.4 (target -2.0)",
+    "PASS phone loudness loss: 3.72 (target <= 4.0)"
+   ]
+  }
+ }
+}

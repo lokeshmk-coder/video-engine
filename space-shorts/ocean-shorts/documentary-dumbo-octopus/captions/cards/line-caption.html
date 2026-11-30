@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap');
+
+  /* Inter, not Space Grotesk, for the caption body — Space Grotesk's
+     geometric/display letterforms (used for the depth-card stat and
+     card headlines) get harder to read at this size across a full
+     sentence; Inter is the brand's designated body font and holds up
+     better for continuous reading. */
+
+  /* REFORMATTED for 1920x1080 landscape (was 1080x1920 vertical).
+     The vertical version stretched the bar to 88% of frame WIDTH
+     (952px of 1080) because the frame itself was narrow — a bar that
+     wide reads fine on a phone-shaped canvas. Copying that same
+     left:64/right:64 inset onto a 1920-wide canvas would produce a
+     1792px-wide bar: technically still "88% of width" but now a long
+     thin ribbon stretched almost edge-to-edge, which is NOT how
+     landscape subtitles read (broadcast/YouTube convention keeps a
+     comfortable max-width and real side margins even on a wide frame,
+     since the eye has to travel much further edge-to-edge at 1920
+     than it did at 1080). Fixed with a max-width cap (1300px, ~68% of
+     1920) instead of a percentage inset, so the bar sizes to its own
+     text up to a sensible ceiling rather than always stretching to
+     match the frame. Verified against both a short line and one of
+     the longest real lines in this script (gulf-of-mexico's) — see
+     render-caption-check.mjs. */
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1920px; height: 1080px;
+    background: transparent; /* composited over footage/stills */
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  /* Deliberately NOT the stat beat's full-width bottom-gradient-panel
+     language (that's reserved for the data-card treatment) — a
+     floating rounded bar reads as "captions," not "another stat card".
+     Bottom margin (90px) scaled proportionally from the vertical
+     version's 160px/1920-tall frame (≈8.3% of height) onto this
+     1080-tall one, landing at a comfortable clearance from the edge
+     without the huge dead space a literal 160px would leave here. */
+  .caption-bar {
+    max-width: 1300px;
+    margin: 0 auto 90px;
+    background: rgba(30, 41, 59, 0.78); /* ink, semi-transparent — legible over both bright sand and dark water footage */
+    border: 1px solid rgba(247, 245, 240, 0.14); /* faint paper edge — found necessary once the map-transition beats started using this bar over a background that's ALSO near-ink; without an edge the bar became invisible as a shape (text still legible, but no longer read as a distinct floating card) */
+    border-radius: 22px;
+    padding: 26px 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .caption-text {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 1.35;
+    color: #F7F5F0; /* warm paper */
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="caption-bar">
+    <div class="caption-text" id="caption-text">Caption text goes here.</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; background: #1E293B; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<script src="../../../node_modules/three/build/three.min.js"></script>
+<script>
+  /*
+   * PRODUCTION version of the hook/payoff 3D illustrative segment.
+   * Promoted from test-scene.html after concept approval. Still
+   * deliberately standalone (NOT wired into rig.js/GSAP/SR_renderFrame —
+   * see ../rig3d/README.md for why) — this is one ~9s abstract moment,
+   * not a scene needing the full Space-vertical engine.
+   *
+   * Two fixes made vs. the direction-check version:
+   *   1. Framing: camera distance increased (12->16) and sprite
+   *      scale/separation reduced so both forms sit fully inside the
+   *      1080x1920 frame at MAXIMUM separation (t=0), with margin, on
+   *      all four edges — verified by rendering, not just computed
+   *      (see ../rig3d/README.md's framing-check note). The old
+   *      version placed sprite centers near/past the edge of the
+   *      visible frustum, which is what clipped and read as "low".
+   *   2. Background point-glow field REMOVED — confirmed in the
+   *      direction-check pass it wasn't visibly contributing at this
+   *      camera distance; carrying it forward unexamined would be
+   *      exactly the overbuilding the brief warned against.
+   *
+   * TIMING: driven in real SECONDS now, not an abstract t in [0,1].
+   * window.configureTiming(totalSec, approachSec) sets the two phase
+   * boundaries; window.setProgressSeconds(tSec) renders that instant.
+   * approachSec is when forms are fully merged into the steady fused
+   * glow; everything after that is a gentle steady-state hold (safe to
+   * loop if actual measured VO ever runs a hair longer than rendered).
+   */
+  function glowTexture(hex) {
+    const c = document.createElement('canvas');
+    c.width = c.height = 256;
+    const ctx = c.getContext('2d');
+    const g = ctx.createRadialGradient(128, 128, 0, 128, 128, 128);
+    g.addColorStop(0, hex + 'ff');
+    g.addColorStop(0.35, hex + 'cc');
+    g.addColorStop(1, hex + '00');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 256, 256);
+    return new THREE.CanvasTexture(c);
+  }
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(45, 1080 / 1920, 0.1, 100);
+  camera.position.set(0, 0, 16);
+  camera.lookAt(0, 0, 0);
+
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setSize(1080, 1920);
+  document.body.appendChild(renderer.domElement);
+
+  function makeForm(hex, w, h) {
+    const mat = new THREE.SpriteMaterial({ map: glowTexture(hex), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false });
+    const s = new THREE.Sprite(mat);
+    s.scale.set(w, h, 1);
+    return s;
+  }
+  const BASE_W = 3.4, BASE_H = 2.1;
+  const male = makeForm('#F7F5F0', BASE_W, BASE_H);   // warm paper
+  const female = makeForm('#F2994A', BASE_W, BASE_H); // brand orange
+  scene.add(male, female);
+
+  const FUSED_W = 4.0, FUSED_H = 2.5;
+  const fused = makeForm('#0F6E8C', FUSED_W, FUSED_H);
+  fused.material.opacity = 0;
+  scene.add(fused);
+
+  const START_X = 2.0;
+
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function smooth(t) { return t * t * (3 - 2 * t); }
+  function clamp01(t) { return Math.max(0, Math.min(1, t)); }
+
+  // Phase boundaries in SECONDS — set by configureTiming() before render.
+  let APPROACH_SEC = 4.0; // hook's target length: forms visibly closing the gap
+  let MERGE_SEC = 3.0;    // additional seconds (after APPROACH_SEC) to fully fuse
+  window.configureTiming = function (approachSec, mergeSec) {
+    APPROACH_SEC = approachSec;
+    MERGE_SEC = mergeSec;
+  };
+
+  window.setProgressSeconds = function (tSec) {
+    const approach = smooth(clamp01(tSec / APPROACH_SEC));
+    const mergeT = smooth(clamp01((tSec - APPROACH_SEC) / MERGE_SEC));
+
+    const x = lerp(START_X, 0, approach);
+    male.position.set(-x, 0.15, 0);
+    female.position.set(x, -0.15, 0);
+
+    const sepOpacity = 1 - mergeT;
+    male.material.opacity = sepOpacity;
+    female.material.opacity = sepOpacity;
+    fused.material.opacity = mergeT;
+
+    // gentle shared pulse (period ~2.6s) so held frames still read as "alive"
+    const pulse = 1 + 0.04 * Math.sin(tSec * (Math.PI * 2 / 2.6));
+    male.scale.set(BASE_W * pulse, BASE_H * pulse, 1);
+    female.scale.set(BASE_W * pulse, BASE_H * pulse, 1);
+    fused.scale.set(FUSED_W * (1 + 0.03 * Math.sin(tSec * (Math.PI * 2 / 2.6) + 1)), FUSED_H, 1);
+
+    renderer.render(scene, camera);
+  };
+
+  window.setProgressSeconds(0);
+  window.SCENE_READY = true;
+</script>
+</body>
+</html>

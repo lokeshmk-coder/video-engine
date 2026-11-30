@@ -1,0 +1,28 @@
+{
+  "name": "space-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable Three.js rig for animated science YouTube Shorts (config-driven beats + camera + VO).",
+  "scripts": {
+    "preview": "node scripts/serve.mjs",
+    "tts": "node scripts/tts.mjs",
+    "capture": "node scripts/capture.mjs",
+    "mux": "node scripts/mux.mjs",
+    "build": "node scripts/build.mjs",
+    "ocean:cards": "node ocean-shorts/video-01-dumbo-octopus/scripts/render-card.mjs --all",
+    "ocean:check-footage": "node ocean-shorts/video-01-dumbo-octopus/scripts/check-footage.mjs",
+    "ocean:review": "node ocean-shorts/video-01-dumbo-octopus/scripts/caption-still.mjs",
+    "ocean:tts": "node ocean-shorts/video-01-dumbo-octopus/scripts/tts.mjs",
+    "ocean:assemble": "node ocean-shorts/video-01-dumbo-octopus/scripts/assemble.mjs"
+  },
+  "dependencies": {
+    "three": "0.128.0",
+    "gsap": "3.12.5"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1",
+    "ffmpeg-static": "5.2.0",
+    "ffprobe-static": "3.1.0"
+  }
+}

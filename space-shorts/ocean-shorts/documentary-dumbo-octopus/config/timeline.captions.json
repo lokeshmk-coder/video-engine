@@ -1,0 +1,140 @@
+{
+  "arctic": [
+    {
+      "text": "This one was filmed nearly 3,000 feet down, under the ice of the Chukchi Borderlands, in the Arctic Ocean.",
+      "start": 0.12,
+      "end": 7.36,
+      "card": "line-caption-arctic-0.png"
+    },
+    {
+      "text": "Dumbo octopuses don't swim like normal octopuses — they don't jet-propel.",
+      "start": 7.36,
+      "end": 11.42,
+      "card": "line-caption-arctic-1.png"
+    },
+    {
+      "text": "They fly, flapping ear-like fins instead.",
+      "start": 11.42,
+      "end": 14.47,
+      "card": "line-caption-arctic-2.png"
+    },
+    {
+      "text": "It's slower.",
+      "start": 14.47,
+      "end": 15.35,
+      "card": "line-caption-arctic-3.png"
+    },
+    {
+      "text": "It's stranger.",
+      "start": 15.35,
+      "end": 16.22,
+      "card": "line-caption-arctic-4.png"
+    },
+    {
+      "text": "And down here, where nothing's in a hurry, it works just fine.",
+      "start": 16.22,
+      "end": 20.34,
+      "card": "line-caption-arctic-5.png"
+    },
+    {
+      "text": "And they're not picky eaters.",
+      "start": 20.34,
+      "end": 22.3,
+      "card": "line-caption-arctic-6.png"
+    },
+    {
+      "text": "Dumbo octopuses swallow their prey whole — worms, crustaceans, anything small enough to fit — because at this depth, you don't waste energy chewing.",
+      "start": 22.3,
+      "end": 32.043542,
+      "card": "line-caption-arctic-7.png"
+    }
+  ],
+  "gulf-of-mexico": [
+    {
+      "text": "This one's been nicknamed the 'croissant octopus' — because of this.",
+      "start": 0.12,
+      "end": 4.27,
+      "card": "line-caption-gulf-of-mexico-0.png"
+    },
+    {
+      "text": "Its legs, coiled up like pastry.",
+      "start": 4.27,
+      "end": 6.56,
+      "card": "line-caption-gulf-of-mexico-1.png"
+    },
+    {
+      "text": "Nobody had ever documented this posture before.",
+      "start": 6.56,
+      "end": 9.7,
+      "card": "line-caption-gulf-of-mexico-2.png"
+    },
+    {
+      "text": "Scientists still aren't entirely sure why it does this — maybe resting, maybe conserving energy a mile below the surface.",
+      "start": 9.7,
+      "end": 16.96,
+      "card": "line-caption-gulf-of-mexico-3.png"
+    },
+    {
+      "text": "What we do know: dumbo octopuses have almost no muscle.",
+      "start": 16.96,
+      "end": 20.67,
+      "card": "line-caption-gulf-of-mexico-4.png"
+    },
+    {
+      "text": "Their bodies are closer to jelly than flesh.",
+      "start": 20.67,
+      "end": 23.44,
+      "card": "line-caption-gulf-of-mexico-5.png"
+    },
+    {
+      "text": "Every movement here is slow, deliberate, and cheap — because down here, calories are precious.",
+      "start": 23.44,
+      "end": 29.04,
+      "card": "line-caption-gulf-of-mexico-6.png"
+    },
+    {
+      "text": "Those fins aren't just for swimming, either.",
+      "start": 29.16,
+      "end": 31.36,
+      "card": "line-caption-gulf-of-mexico-7.png"
+    },
+    {
+      "text": "The fingerlike cirri lining their arms help them feel for prey in total darkness — this animal has never once seen daylight, and never needs to.",
+      "start": 31.36,
+      "end": 39.938333,
+      "card": "line-caption-gulf-of-mexico-8.png"
+    }
+  ],
+  "stepping-stones": [
+    {
+      "text": "This species has only ever been seen a handful of times — known from just four damaged specimens, ever collected, before this footage.",
+      "start": 0.1,
+      "end": 8.91,
+      "card": "line-caption-stepping-stones-0.png"
+    },
+    {
+      "text": "Scientists believe it might be the largest cirrate octopus species alive.",
+      "start": 8.91,
+      "end": 13.49,
+      "card": "line-caption-stepping-stones-1.png"
+    },
+    {
+      "text": "And here it is, caught alive on camera, above a seamount most humans will never know exists.",
+      "start": 13.49,
+      "end": 19.05,
+      "card": "line-caption-stepping-stones-2.png"
+    },
+    {
+      "text": "Scientists still aren't sure how many species like this are out there.",
+      "start": 19.05,
+      "end": 24.43,
+      "card": "line-caption-stepping-stones-3.png"
+    },
+    {
+      "text": "Every expedition that finds one adds a data point to a map that's still mostly blank.",
+      "start": 24.43,
+      "end": 30.882542,
+      "card": "line-caption-stepping-stones-4.png"
+    }
+  ]
+}

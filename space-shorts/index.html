@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Space Shorts — rig</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #02030a; overflow: hidden; }
+  /* #stage is sized to the exact render resolution by the rig */
+  #stage {
+    position: absolute; top: 0; left: 0;
+    transform-origin: top left;
+    overflow: hidden;
+  }
+  /* the WebGL canvas sits UNDER the caption/overlay DOM */
+  #scene { position: absolute; top: 0; left: 0; z-index: 1; display: block; }
+  #ui {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 5;
+    pointer-events: none;
+  }
+  /* preview convenience: scale the 1080x1920 stage to fit the window */
+  body.preview #stage { }
+  #hint {
+    position: fixed; left: 12px; bottom: 10px; z-index: 50;
+    font: 12px/1.4 Arial, sans-serif; color: #7788aa; pointer-events: none;
+  }
+  body.render #hint { display: none; }
+  /* Inside Your Phone: vendored monospace (OFL) — assets/fonts/CREDITS.md */
+  @font-face { font-family: 'JetBrains Mono'; src: url('assets/fonts/JetBrainsMono-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; }
+</style>
+</head>
+<body>
+  <div id="stage"><div id="ui"></div></div>
+  <div id="hint">preview — loops in real time. &nbsp;?video=&lt;config id&gt; &nbsp;·&nbsp; ?mode=render</div>
+
+  <!-- three r128 (global THREE) -->
+  <script src="node_modules/three/build/three.min.js"></script>
+  <!-- post-processing (attach to THREE.*) — shaders before passes -->
+  <script src="node_modules/three/examples/js/shaders/CopyShader.js"></script>
+  <script src="node_modules/three/examples/js/shaders/LuminosityHighPassShader.js"></script>
+  <script src="node_modules/three/examples/js/postprocessing/EffectComposer.js"></script>
+  <script src="node_modules/three/examples/js/postprocessing/RenderPass.js"></script>
+  <script src="node_modules/three/examples/js/postprocessing/ShaderPass.js"></script>
+  <script src="node_modules/three/examples/js/postprocessing/MaskPass.js"></script>
+  <script src="node_modules/three/examples/js/postprocessing/UnrealBloomPass.js"></script>
+  <!-- gsap (global gsap) -->
+  <script src="node_modules/gsap/dist/gsap.min.js"></script>
+  <!-- gltf loader (attaches THREE.GLTFLoader) — needed by rig/brain-scene.js -->
+  <script src="node_modules/three/examples/js/loaders/GLTFLoader.js"></script>
+
+  <!-- rig engine (no video-specific content) -->
+  <script src="rig/prng.js"></script>
+  <script src="rig/starfield.js"></script>
+  <script src="rig/celestial-body.js"></script>
+  <script src="rig/black-hole.js"></script>
+  <script src="rig/breakup-sequence.js"></script>
+  <script src="rig/atpSynthase.js"></script>
+  <script src="rig/brain-scene.js"></script>
+  <script src="rig/robotic-tickle-scene.js"></script>
+  <script src="rig/finger-wrinkle.js"></script>
+  <script src="rig/chess-scene.js"></script>
+  <script src="rig/orbit-ring.js"></script>
+  <script src="rig/particle-burst.js"></script>
+  <script src="rig/ring-diagram.js"></script>
+  <script src="rig/cannonball-diagram.js"></script>
+  <script src="rig/scale-comparison-diagram.js"></script>
+  <script src="rig/photo-panel.js"></script>
+  <script src="rig/nearest-diagram.js"></script>
+  <script src="rig/gps-disruption-diagram.js"></script>
+  <script src="rig/atmosphere-composition-diagram.js"></script>
+  <script src="rig/atp-comparison-diagram.js"></script>
+  <script src="rig/pulse-glow-overlay.js"></script>
+  <script src="rig/heat-title-overlay.js"></script>
+  <script src="rig/capsaicin-thermometer-diagram.js"></script>
+  <script src="rig/finger-cutaway-diagram.js"></script>
+  <script src="rig/chess-data-diagram.js"></script>
+  <script src="rig/yawn-counter.js"></script>
+  <script src="rig/voice-paths.js"></script>
+  <script src="rig/nerve-path.js"></script>
+  <script src="rig/slam-word.js"></script>
+  <script src="rig/second-sun.js"></script>
+  <script src="rig/binary-orbit.js"></script>
+  <script src="rig/double-shadow.js"></script>
+  <!-- Evolution's Leftovers series template + episode components -->
+  <script src="rig/leftovers-series.js"></script>
+  <script src="rig/series-badge.js"></script>
+  <script src="rig/blind-spot-test-card.js"></script>
+  <script src="rig/series-callout.js"></script>
+  <script src="rig/series-signature.js"></script>
+  <script src="rig/series-hook-title.js"></script>
+  <script src="rig/eye-anatomy-scene.js"></script>
+  <script src="rig/moon-count-diagram.js"></script>
+  <script src="rig/eye-compare-diagram.js"></script>
+  <script src="rig/goosebump-surface.js"></script>
+  <script src="rig/follicle-section.js"></script>
+  <script src="rig/follicle-compare.js"></script>
+  <script src="rig/deep-time-line.js"></script>
+  <script src="rig/dna-helix.js"></script>
+  <script src="rig/animal-grid.js"></script>
+  <script src="rig/scurvy-voyage.js"></script>
+  <script src="rig/middle-ear.js"></script>
+  <script src="rig/ossicle-compare.js"></script>
+  <script src="rig/synapsid-skull.js"></script>
+  <script src="rig/nerve-detour.js"></script>
+  <script src="rig/fish-to-mammal.js"></script>
+  <script src="rig/giraffe-detour.js"></script>
+  <script src="rig/arch-embryos.js"></script>
+  <script src="rig/arch-map.js"></script>
+  <script src="rig/blueprint-tree.js"></script>
+  <!-- Inside Your Phone series template + shared components + episode scenes -->
+  <script src="rig/phone-series.js"></script>
+  <script src="rig/honesty-label.js"></script>
+  <script src="rig/number-readout.js"></script>
+  <script src="rig/orbit-shell.js"></script>
+  <script src="rig/clock-dials.js"></script>
+  <script src="rig/captions.js"></script>
+  <script src="rig/camera-rig.js"></script>
+  <script src="rig/rig.js"></script>
+
+  <script>
+    (async function boot() {
+      const params = new URLSearchParams(location.search);
+      const mode = params.get('mode') || 'preview';
+      document.body.classList.add(mode === 'render' ? 'render' : 'preview');
+
+      // which video — ?video=<config id>, default the first short
+      const videoId = params.get('video') || 'why-space-is-silent';
+      await new Promise((res, rej) => {
+        const s = document.createElement('script');
+        s.src = 'config/' + videoId + '.js';
+        s.onload = res;
+        s.onerror = () => rej(new Error('config not found: ' + s.src));
+        document.head.appendChild(s);
+      });
+
+      // measured timing if the build has run; otherwise the config estimate
+      let timing = null;
+      try {
+        const res = await fetch('config/' + SR_CONFIG.meta.id + '.timing.json', { cache: 'no-store' });
+        if (res.ok) timing = await res.json();
+      } catch (e) { /* file:// or not built yet */ }
+      if (!timing) {
+        timing = SR_CONFIG.estimatedTiming;
+        console.warn('[rig] using ESTIMATED timing (run `npm run build` for measured VO timing)');
+      }
+      timing.fps = timing.fps || SR_CONFIG.render.fps;
+
+      const rig = window.SR.createRig(SR_CONFIG, timing);
+      window.__rig = rig;
+
+      // preview: fit the fixed-res stage into the browser window
+      if (mode !== 'render') {
+        const fit = () => {
+          const s = Math.min(innerWidth / rig.meta.width, innerHeight / rig.meta.height);
+          document.getElementById('stage').style.transform = 'scale(' + s + ')';
+        };
+        fit();
+        addEventListener('resize', fit);
+      }
+    })();
+  </script>
+</body>
+</html>

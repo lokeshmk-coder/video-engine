@@ -1,0 +1,31 @@
+{
+ "checkedUtc": "2026-11-21T14:44:43.647Z",
+ "model": "scribe_v1",
+ "passes": 2,
+ "passesIdentical": true,
+ "narrationSha256": "e326ba6b1631bf3eb81839d6c720a88af5ab56c3f1055b48121b5acafcbc9db2",
+ "scriptSha256": "e2ef57912451a3f0ab4fcb8a04fdea1b10a1290ebfd8be1b3bcbc969351cb8c7",
+ "wordsOk": false,
+ "diff": [
+  "#90: \"augusts\" vs \"august\""
+ ],
+ "compare": {
+  "wordsOk": false,
+  "diff": [
+   "#90: \"augusts\" vs \"august\""
+  ],
+  "numbersScript": "five one one 400 hundred three eight six seven nine nine seventeen thirty ninety three one hundred nineteen nine six one seven million five five one five",
+  "numbersHeard": "five one one four hundred hundred three eight six seven nine nine seventeen thirty ninety three one hundred nineteen nine six one seven million five five one five",
+  "numbersOk": false
+ },
+ "compareIgnoringAugustPossessive": {
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "five one one 400 hundred three eight six seven nine nine seventeen thirty ninety three one hundred nineteen nine six one seven million five five one five",
+  "numbersHeard": "five one one four hundred hundred three eight six seven nine nine seventeen thirty ninety three one hundred nineteen nine six one seven million five five one five",
+  "numbersOk": false
+ },
+ "heard": "Five stories, one world. Here's what mattered this week. Russia launched one of the largest missile and drone attacks of the war on Ukraine, with Ukrainian officials reporting more than four hundred drones and around a hundred missiles. Three bridges in Kyiv were damaged. The prime minister initially reported eight deaths nationwide, including six in Kyiv. Kyiv's mayor later raised the capital's toll to seven, bringing the combined reported toll to at least nine. As diplomatic efforts continue, the attacks show how far the conflict remains from resolution. Nearly nine trillion dollars in global stock market value has been wiped off since August peak. Taiwan's market fell seventeen and a half percent this week, its worst week in more than thirty years. Fears over AI valuations and worries about US interest rates are shaking investor confidence. AI company Anthropic has completed a record-breaking public offering. Its IPO generated approximately ninety-three and a half billion dollars in gross proceeds. A separate private placement brought the combined total to around one hundred and nineteen and a half billion. The scale reveals just how much capital is chasing artificial intelligence. The International Court of Justice has found that Myanmar committed genocide against the Rohingya. The ruling was decided by nine votes to six, the first time in the court's history that it has held a state responsible for genocide. It marks a major moment for international justice, but accountability and protection for the Rohingya remain difficult challenges. Winter is deepening Gaza's humanitarian emergency. UN agencies warn that funding shortages and access restrictions are limiting food and shelter assistance. More than one point seven million people remain displaced, while heavy rain has damaged already fragile shelters. Five stories, five reminders that what happens in one part of the world can affect us all. This was The World in 5 by OffPage. OffPage, beyond the obvious.",
+ "normalisation": "\"per cent\" = \"percent\"; \"OffPage\"/\"Off page\" = \"OFFPAGE\"; \"5\" = \"five\" (in \"The World in 5\"); comparator already folds \"$9 trillion\" handling per line",
+ "note": "All 5 STT passes (3 per-line takes of L3, 2 full passes) hear \"since August peak\" for the script's \"since August's peak\": the possessive -s is elided after -st in this take. Every other possessive is heard. Flagged for the editor; the take is kept provisionally."
+}

@@ -1,0 +1,24 @@
+{
+  "key": "pexels:9046237",
+  "source": "pexels",
+  "kind": "video",
+  "id": 9046237,
+  "sourceUrl": "https://www.pexels.com/video/person-ordering-at-the-counter-9046237/",
+  "downloadUrl": "https://videos.pexels.com/video-files/9046237/9046237-uhd_2160_3840_24fps.mp4",
+  "author": "Mike Jones",
+  "authorUrl": "https://www.pexels.com/@mike-jones",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2160,
+  "height": 3840,
+  "fps": 23.98,
+  "duration": 10.01,
+  "searchQueries": [
+    "C: coffee cup counter cafe",
+    "D: busy coffee shop counter"
+  ],
+  "shot": "D",
+  "file": "assets/footage/hidden-02/pexels-9046237.mp4",
+  "sha256": "9f9d9def39ab653e232a3b958547c45ff784e94ebf27afd2576c6ce8cc48f88a",
+  "downloaded": "2026-11-12"
+}

@@ -1,0 +1,27 @@
+{
+  "timeout-glitch": {
+    "prompt": "short digital glitch stutter, signal dropping out, crackle then silence, subtle",
+    "duration_seconds": 1,
+    "prompt_influence": 0.5
+  },
+  "calendar-flip": {
+    "prompt": "single paper calendar page flipping over, crisp, close",
+    "duration_seconds": 0.8,
+    "prompt_influence": 0.5
+  },
+  "reversal-whoosh": {
+    "prompt": "smooth reverse whoosh swooping back home, soft and reassuring, ends with a gentle settle",
+    "duration_seconds": 1.6,
+    "prompt_influence": 0.5
+  },
+  "warning-buzz": {
+    "prompt": "short low electronic warning buzz, two pulses, not harsh",
+    "duration_seconds": 0.9,
+    "prompt_influence": 0.5
+  },
+  "stamp": {
+    "prompt": "heavy rubber stamp slammed onto paper on a desk, single thud",
+    "duration_seconds": 0.7,
+    "prompt_influence": 0.5
+  }
+}

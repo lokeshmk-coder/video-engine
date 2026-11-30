@@ -1,0 +1,43 @@
+Wrote music\renders\candidates\offpage-shenzhen-tension-s1\offpage-shenzhen-tension-s1.mid (D phrygian, 80 BPM, motif 92.5/100, v2 93.1)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s1\offpage-shenzhen-tension-s1-sample-free.wav in 20.0 s
+  -14.04 LUFS, true peak -1.26 dBTP, 20.6 s
+  energy: <250 Hz 95%, 250 Hz-4 kHz 5% (1-4 kHz 0.4%), >4 kHz 0.70%; centroid 164 Hz power, 2270 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s2\offpage-shenzhen-tension-s2.mid (D phrygian, 80 BPM, motif 90.7/100, v2 91.5)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s2\offpage-shenzhen-tension-s2-sample-free.wav in 21.2 s
+  -14.1 LUFS, true peak -1.28 dBTP, 20.6 s
+  energy: <250 Hz 93%, 250 Hz-4 kHz 6% (1-4 kHz 0.5%), >4 kHz 0.82%; centroid 185 Hz power, 2283 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s3\offpage-shenzhen-tension-s3.mid (D phrygian, 80 BPM, motif 92.5/100, v2 93.1)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s3\offpage-shenzhen-tension-s3-sample-free.wav in 20.3 s
+  -14.0 LUFS, true peak -1.39 dBTP, 20.6 s
+  energy: <250 Hz 95%, 250 Hz-4 kHz 5% (1-4 kHz 0.5%), >4 kHz 0.85%; centroid 184 Hz power, 2309 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s4\offpage-shenzhen-tension-s4.mid (D phrygian, 80 BPM, motif 98.0/100, v2 98.2)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s4\offpage-shenzhen-tension-s4-sample-free.wav in 20.3 s
+  -14.03 LUFS, true peak -1.27 dBTP, 20.6 s
+  energy: <250 Hz 95%, 250 Hz-4 kHz 5% (1-4 kHz 0.4%), >4 kHz 0.81%; centroid 178 Hz power, 2296 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s5\offpage-shenzhen-tension-s5.mid (D phrygian, 80 BPM, motif 94.1/100, v2 94.6)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s5\offpage-shenzhen-tension-s5-sample-free.wav in 23.3 s
+  -14.0 LUFS, true peak -1.42 dBTP, 20.6 s
+  energy: <250 Hz 95%, 250 Hz-4 kHz 4% (1-4 kHz 0.4%), >4 kHz 0.74%; centroid 170 Hz power, 2257 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s6\offpage-shenzhen-tension-s6.mid (D phrygian, 80 BPM, motif 95.0/100, v2 95.5)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s6\offpage-shenzhen-tension-s6-sample-free.wav in 30.8 s
+  -14.0 LUFS, true peak -1.49 dBTP, 20.6 s
+  energy: <250 Hz 94%, 250 Hz-4 kHz 5% (1-4 kHz 0.5%), >4 kHz 0.93%; centroid 194 Hz power, 2305 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s7\offpage-shenzhen-tension-s7.mid (D phrygian, 80 BPM, motif 89.6/100, v2 90.5)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s7\offpage-shenzhen-tension-s7-sample-free.wav in 39.5 s
+  -14.01 LUFS, true peak -1.28 dBTP, 20.6 s
+  energy: <250 Hz 94%, 250 Hz-4 kHz 5% (1-4 kHz 0.5%), >4 kHz 0.87%; centroid 188 Hz power, 2312 Hz frame
+Wrote music\renders\candidates\offpage-shenzhen-tension-s8\offpage-shenzhen-tension-s8.mid (D phrygian, 80 BPM, motif 88.5/100, v2 89.5)
+Wrote music\renders\candidates\offpage-shenzhen-tension-s8\offpage-shenzhen-tension-s8-sample-free.wav in 27.5 s
+  -14.0 LUFS, true peak -1.77 dBTP, 20.6 s
+  energy: <250 Hz 95%, 250 Hz-4 kHz 4% (1-4 kHz 0.5%), >4 kHz 0.88%; centroid 188 Hz power, 2289 Hz frame
+offpage-shenzhen-tension: seeds by motif rubric score (best first; v2 adds contrast)
+
+  seed    4   98.0  v2  98.2  D phrygian       80 BPM  degrees 4 5 -2 4 5 4
+  seed    6   95.0  v2  95.5  D phrygian       80 BPM  degrees 0 1 8 0 1 0
+  seed    5   94.1  v2  94.6  D phrygian       80 BPM  degrees 2 3 3 2 2 3 7 6
+  seed    1   92.5  v2  93.1  D phrygian       80 BPM  degrees -3 -1 -1 -1 -3 -2 2 1
+  seed    3   92.5  v2  93.1  D phrygian       80 BPM  degrees 2 2 3 5 2 2 3 7
+  seed    2   90.7  v2  91.5  D phrygian       80 BPM  degrees 0 4 4 0 2 1
+  seed    7   89.6  v2  90.5  D phrygian       80 BPM  degrees 2 1 -2 -3 -2 2 1 0 -2 -3
+  seed    8   88.5  v2  89.5  D phrygian       80 BPM  degrees 2 1 -1 -2 2 1 -3 -3
+

@@ -1,0 +1,98 @@
+{
+  "reel": "now-004-ai-borrowed-money-r2",
+  "status": "final",
+  "approved": "2026-11-27 (editor: revision 2 — spoken OFFPAGE tagline removed; all other wording unchanged)",
+  "source": {
+    "file": "offpage/episodes/now/004-ai-boom-borrowed-money/script.rev2.txt",
+    "sha256": "c885818b8478cead33078e79130a015d7c9231f2d49a6bc975ce3c01cbd8b5f0",
+    "version": "revision 2"
+  },
+  "pre": 0.3,
+  "tail": 0.4,
+  "lines": [
+    {
+      "key": "L1",
+      "scene": "hook",
+      "pauseAfter": 0.6,
+      "text": "The AI revolution is costing more than you think."
+    },
+    {
+      "key": "L2",
+      "scene": "infra",
+      "pauseAfter": 0.35,
+      "text": "Behind every powerful AI model, there's an enormous physical infrastructure."
+    },
+    {
+      "key": "L3",
+      "scene": "infra",
+      "pauseAfter": 0.6,
+      "text": "Data centres. Thousands of servers. Advanced chips. And electricity."
+    },
+    {
+      "key": "L4",
+      "scene": "invest",
+      "pauseAfter": 0.4,
+      "text": "And building all of it requires extraordinary amounts of money."
+    },
+    {
+      "key": "L5",
+      "scene": "invest",
+      "pauseAfter": 0.85,
+      "text": "Here's where things get interesting."
+    },
+    {
+      "key": "L6",
+      "scene": "reveal",
+      "pauseAfter": 0.6,
+      "text": "According to the Bank of England, major technology companies known as hyperscalers are expected to issue more than 305 billion dollars in bonds in 2026 alone."
+    },
+    {
+      "key": "L7",
+      "scene": "share",
+      "pauseAfter": 0.5,
+      "text": "That's roughly 8% of all global investment-grade bond issuance."
+    },
+    {
+      "key": "L8",
+      "scene": "ecosystem",
+      "pauseAfter": 0.65,
+      "text": "And that share rises considerably when you include the wider AI-related issuer ecosystem."
+    },
+    {
+      "key": "L9",
+      "scene": "bet",
+      "pauseAfter": 0.35,
+      "text": "Why does this matter?"
+    },
+    {
+      "key": "L10",
+      "scene": "bet",
+      "pauseAfter": 0.6,
+      "text": "Because investors are betting that today's massive AI spending will generate enormous profits tomorrow."
+    },
+    {
+      "key": "L11",
+      "scene": "risk",
+      "pauseAfter": 0.9,
+      "text": "But what happens if those returns fall short?"
+    },
+    {
+      "key": "L12",
+      "scene": "impact",
+      "pauseAfter": 0.4,
+      "text": "The technology might still transform the world."
+    },
+    {
+      "key": "L13",
+      "scene": "impact",
+      "pauseAfter": 0.65,
+      "text": "Yet the financial consequences could reach far beyond Silicon Valley."
+    },
+    {
+      "key": "L14",
+      "scene": "close",
+      "pauseAfter": 0,
+      "text": "The AI revolution isn't just a technology story anymore. It's a financial story."
+    }
+  ]
+}

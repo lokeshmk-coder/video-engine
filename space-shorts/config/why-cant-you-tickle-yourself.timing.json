@@ -1,0 +1,23 @@
+{
+  "id": "why-cant-you-tickle-yourself",
+  "fps": 30,
+  "duration": 31.0464,
+  "frames": 931,
+  "beats": {
+    "hook": { "start": 0, "end": 4.226 },
+    "explain": { "start": 4.526, "end": 9.2165 },
+    "study": { "start": 9.5665, "end": 20.5263 },
+    "disrupt": { "start": 20.8763, "end": 25.2881 },
+    "close": { "start": 25.5881, "end": 30.0464 }
+  },
+  "voFile": "audio/why-cant-you-tickle-yourself/vo.wav",
+  "voActualDuration": 30.99,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": { "stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": true },
+  "placeholder": false,
+  "note": "RECONSTRUCTED 2026-09-26: the original timing.json + per-line alignment were accidentally overwritten by two unintended `npm run tts` re-runs (via `node scripts/build.mjs`), in violation of the VO freeze. beats/duration/fps were restored from values already hardcoded/documented in config/why-cant-you-tickle-yourself.js (LANDS_AT, ROBOT_ARM_AT, etc. and the WORD_CAPTIONS chunk timings all reference these exact absolute seconds). vo.wav was recovered by extracting the audio track back out of the last known-good render (out/why-cant-you-tickle-yourself.mp4, built before the corruption) since the original vo.wav was also overwritten. Per-line character alignment data is NOT recoverable and is not reconstructed here — it is not read at render time (only .beats/.duration/.fps are), and every derived constant that used to depend on it is already baked into the config as literal seconds.",
+  "generatedAt": "RECONSTRUCTED-not-a-real-generation"
+}

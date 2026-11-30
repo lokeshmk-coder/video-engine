@@ -1,0 +1,23 @@
+{
+  "key": "pexels:27756998",
+  "source": "pexels",
+  "kind": "video",
+  "id": 27756998,
+  "sourceUrl": "https://www.pexels.com/video/video-27756998/",
+  "downloadUrl": "https://videos.pexels.com/video-files/27756998/12218279_2160_3840_60fps.mp4",
+  "author": "Ahad Farooq",
+  "authorUrl": "https://www.pexels.com/@ahad-farooq-365654862",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 2160,
+  "height": 3840,
+  "fps": 59.94,
+  "duration": 7.16,
+  "searchQueries": [
+    "D: man driving car at night hand on wheel"
+  ],
+  "shot": "D",
+  "file": "assets/footage/phone-04/pexels-27756998.mp4",
+  "sha256": "67943aac91c1b7f3644ab3f6bc11ced27275b27afcd529f634ae25dcd825aba5",
+  "downloaded": "2026-11-04"
+}

@@ -1,0 +1,83 @@
+{
+ "open_hit": {
+  "prompt": "single deep cinematic low boom impact, dark and clean, short decay, no music, no voices",
+  "duration_seconds": 2.5,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:08.616Z",
+  "sha256": "bc0bfec194b65804a32f409ffe7a09312cfbd4fc02afd01579fc45fae236d999",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "server_room": {
+  "prompt": "data centre server room ambience, steady computer fans and air conditioning hum, constant, no voices, no music",
+  "duration_seconds": 20,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:12.112Z",
+  "sha256": "8aa771507cdbc497c93528d350d694e67585de6f39ac0cbf4dda2728a38ac2a9",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "power_hum": {
+  "prompt": "electrical substation transformer hum, low steady electric buzz, no voices, no music",
+  "duration_seconds": 5,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:14.764Z",
+  "sha256": "c1cbb6db2e1e588467c1ffb5f4a3b935cab1fba6766f43a724d72b068e3b5635",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "paper_a": {
+  "prompt": "short crisp sheet of paper being torn and slid across a desk, close, dry",
+  "duration_seconds": 1,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:16.361Z",
+  "sha256": "f413de1b7c7cea27d1d94f62ad41c5a046d24617d88582ed103402c1a160b25b",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "paper_b": {
+  "prompt": "quick paper sheet swipe and soft slap onto a stack of paper, close, dry",
+  "duration_seconds": 1,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:18.225Z",
+  "sha256": "e151e15e789cb0fa24d19f516d69c697e167ca45c331124001bb5f5dc7ab6c24",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "riser": {
+  "prompt": "subtle low tension riser building suspense, cinematic, smooth, no music, no voices",
+  "duration_seconds": 3,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:20.031Z",
+  "sha256": "ddaaa84b0443edfdfadf86140048822e60e76915cd96bc489b2d59bd24d79e8f",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "deep_impact": {
+  "prompt": "deep heavy sub bass impact hit, cinematic boom, single hit, controlled tail, no music",
+  "duration_seconds": 2.5,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:22.312Z",
+  "sha256": "7d667f3e58ea538d5c01d33c565a011578d08653b4ff691e28a10a87efa026d0",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "tension": {
+  "prompt": "dark low drone, restrained ominous tension, slowly swelling then fading, no music, no voices",
+  "duration_seconds": 5,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:24.953Z",
+  "sha256": "7a71aa8ddb03d39c9cc70b5f29d7e019b413f0e8fe7eab74bd81a7eef4bb80a4",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ },
+ "resolve": {
+  "prompt": "soft clean airy resolution swell with a gentle shimmer, calm, short, no music, no voices",
+  "duration_seconds": 3,
+  "prompt_influence": 0.5,
+  "requestId": null,
+  "createdUtc": "2026-11-27T04:31:26.754Z",
+  "sha256": "98a9acb0f867076b8a8d76515e529846b45b3622d23f89fe8ee26021b3347214",
+  "source": "ElevenLabs Sound Effects (sound-generation API, mp3_44100_128)"
+ }
+}

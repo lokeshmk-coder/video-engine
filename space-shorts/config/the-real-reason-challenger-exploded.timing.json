@@ -1,0 +1,168 @@
+{
+  "id": "the-real-reason-challenger-exploded",
+  "fps": 30,
+  "duration": 45.3784,
+  "frames": 1361,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 8.9165
+    },
+    "accepted": {
+      "start": 9.2165,
+      "end": 13.4425
+    },
+    "reframe": {
+      "start": 13.7425,
+      "end": 17.4577
+    },
+    "reveal_1": {
+      "start": 17.7577,
+      "end": 21.5658
+    },
+    "reveal_2": {
+      "start": 21.7658,
+      "end": 28.0352
+    },
+    "gutpunch_1": {
+      "start": 28.3352,
+      "end": 33.6758
+    },
+    "gutpunch_2": {
+      "start": 33.9258,
+      "end": 40.0095
+    },
+    "close": {
+      "start": 40.3595,
+      "end": 43.1459
+    },
+    "cta": {
+      "start": 43.4459,
+      "end": 44.9784
+    },
+    "reveal": {
+      "start": 17.7577,
+      "end": 28.0352
+    },
+    "gutpunch": {
+      "start": 28.3352,
+      "end": 40.0095
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 8.9165,
+      "dur": 8.9165,
+      "chars": 124,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "accepted",
+      "key": "accepted",
+      "index": 0,
+      "start": 9.2165,
+      "end": 13.4425,
+      "dur": 4.226,
+      "chars": 69,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "reframe",
+      "key": "reframe",
+      "index": 0,
+      "start": 13.7425,
+      "end": 17.4577,
+      "dur": 3.7152,
+      "chars": 68,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "reveal",
+      "key": "reveal_1",
+      "index": 1,
+      "start": 17.7577,
+      "end": 21.5658,
+      "dur": 3.8081,
+      "chars": 59,
+      "gapAfter": 0.2,
+      "tail": 0
+    },
+    {
+      "beat": "reveal",
+      "key": "reveal_2",
+      "index": 2,
+      "start": 21.7658,
+      "end": 28.0352,
+      "dur": 6.2694,
+      "chars": 94,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "gutpunch",
+      "key": "gutpunch_1",
+      "index": 1,
+      "start": 28.3352,
+      "end": 33.6758,
+      "dur": 5.3406,
+      "chars": 92,
+      "gapAfter": 0.25,
+      "tail": 0
+    },
+    {
+      "beat": "gutpunch",
+      "key": "gutpunch_2",
+      "index": 2,
+      "start": 33.9258,
+      "end": 40.0095,
+      "dur": 6.0836,
+      "chars": 107,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "close",
+      "key": "close",
+      "index": 0,
+      "start": 40.3595,
+      "end": 43.1459,
+      "dur": 2.7864,
+      "chars": 46,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 43.4459,
+      "end": 44.9784,
+      "dur": 1.5325,
+      "chars": 26,
+      "gapAfter": 0,
+      "tail": 0.4
+    }
+  ],
+  "voFile": "audio/the-real-reason-challenger-exploded/vo.wav",
+  "voActualDuration": 45.3784,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-15.",
+  "generatedAt": "2026-09-15T16:59:42.366Z"
+}

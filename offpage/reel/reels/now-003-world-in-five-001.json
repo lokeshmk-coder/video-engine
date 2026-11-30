@@ -1,0 +1,104 @@
+{
+  "id": "now-003-world-in-five-001",
+  "category": "now",
+  "format": "9x16",
+  "fps": 30,
+  "mode": "explainer",
+  "sceneSet": "n3.",
+  "status": "final",
+  "title": "THE WORLD IN FIVE — Episode 001",
+  "masthead": { "badge": "THE WORLD IN FIVE", "issue": "001 · 22 NOV 2026" },
+  "narration": { "script": "narration/now-003-world-in-five-001.script.json", "voices": "narration/voices.json", "draft": "offpage/episodes/now/003-world-in-five-001/script.txt" },
+  "audio": { "voice": "alistair", "palette": "pulse", "buildAt": "ukraine", "musicUnderNarration": false },
+  "portraits": [],
+  "scenes": {
+    "opening": {
+      "title": ["THE WORLD", "IN FIVE"],
+      "strap": "FIVE STORIES · ONE WORLD", "strapCue": ["L1", "One"],
+      "rows": ["UKRAINE", "GLOBAL MARKETS", "ANTHROPIC", "MYANMAR", "GAZA"],
+      "week": "THE WEEK TO 21 NOVEMBER 2026", "weekCue": ["L1", "week."]
+    },
+    "ukraine": {
+      "kicker": "01 / 05 · UKRAINE", "head": "A massive air attack",
+      "drones": ["400+", "DRONES"], "dronesCue": ["L2", "400"],
+      "missiles": ["~100", "MISSILES"], "missilesCue": ["L2", "missiles."],
+      "bridges": ["3", "KYIV BRIDGES DAMAGED"], "bridgesCue": ["L2", "bridges"],
+      "toll": {
+        "label": "REPORTED DEATHS · OFFICIAL FIGURES",
+        "rows": [
+          { "who": "PRIME MINISTER, FIRST COUNT", "what": "Nationwide (6 in Kyiv)", "n": "8", "cue": ["L2", "initially"] },
+          { "who": "KYIV MAYOR, LATER", "what": "Kyiv", "n": "7", "cue": ["L2", "mayor"] },
+          { "who": "COMBINED REPORTED TOLL", "what": "At least", "n": "9", "cue": ["L2", "combined"] }
+        ]
+      },
+      "far": "FAR FROM RESOLUTION", "farCue": ["L2", "resolution."],
+      "source": "SOURCES: UA AIR FORCE, PM, KYIV MAYOR · 20 NOV"
+    },
+    "markets": {
+      "kicker": "02 / 05 · GLOBAL MARKETS", "head": "A global selloff",
+      "global": ["NEARLY $9 TRILLION", "WIPED OFF WORLD STOCKS SINCE AUGUST'S PEAK"], "globalCue": ["L3", "trillion"],
+      "taiwan": { "label": "TAIWAN · TAIEX", "fig": "−17.5%", "when": "THIS WEEK" }, "taiwanCue": ["L3", "Taiwan's"],
+      "worst": "WORST WEEK IN 30+ YEARS", "worstCue": ["L3", "worst"],
+      "fears": [
+        { "t": "FEARS: AI VALUATIONS", "cue": ["L3", "valuations"] },
+        { "t": "WORRIES: US INTEREST RATES", "cue": ["L3", "interest"] }
+      ],
+      "source": "SOURCES: REUTERS · CNA (TAIWAN) · 20 NOV"
+    },
+    "anthropic": {
+      "kicker": "03 / 05 · ANTHROPIC", "head": "A record IPO",
+      "record": "RECORD-BREAKING IPO", "recordCue": ["L4", "record-breaking"],
+      "sum": [
+        { "fig": "$93.5B", "label": "IPO · GROSS PROCEEDS, APPROX.", "cue": ["L4", "ninety-three"] },
+        { "fig": "$26.0B", "label": "SEPARATE PRIVATE PLACEMENT", "cue": ["L4", "separate"] },
+        { "fig": "$119.5B", "label": "COMBINED · GROSS, APPROX.", "cue": ["L4", "combined"] }
+      ],
+      "source": "SOURCES: ANTHROPIC · CNBC · NOT A VALUATION"
+    },
+    "myanmar": {
+      "kicker": "04 / 05 · MYANMAR", "head": "A ruling on genocide",
+      "court": "INTERNATIONAL COURT OF JUSTICE", "case": "THE GAMBIA v. MYANMAR · 19 NOV 2026", "courtCue": ["L5", "International"],
+      "vote": "9–6", "voteCue": ["L5", "nine"], "voteLabel": "15 JUDGES · 9 IN FAVOUR, 6 AGAINST",
+      "chips": [
+        { "t": "FIRST STATE HELD RESPONSIBLE", "cue": ["L5", "first"] },
+        { "t": "STATE RESPONSIBILITY, NOT A TRIAL", "cue": ["L5", "state"] },
+        { "t": "ACCOUNTABILITY: A CHALLENGE", "cue": ["L5", "accountability"] }
+      ],
+      "source": "SOURCE: ICJ JUDGMENT, 19 NOV 2026"
+    },
+    "gaza": {
+      "kicker": "05 / 05 · GAZA", "head": "Winter deepens the crisis",
+      "limits": [
+        { "t": "FUNDING SHORTAGES", "cue": ["L6", "funding"] },
+        { "t": "ACCESS RESTRICTIONS", "cue": ["L6", "access"] },
+        { "t": "FOOD & SHELTER AID LIMITED", "cue": ["L6", "limiting"] }
+      ],
+      "displaced": ["1.7M+", "PEOPLE STILL DISPLACED"], "displacedCue": ["L6", "million"],
+      "rain": "HEAVY RAIN · FRAGILE SHELTERS DAMAGED", "rainCue": ["L6", "rain"],
+      "source": "SOURCES: IOM / WFP, 17 NOV 2026"
+    },
+    "close": {
+      "lines": [
+        { "t": "Five stories.", "cue": ["L7", "Five"] },
+        { "t": "Five reminders that", "cue": ["L7", "reminders"] },
+        { "t": "what happens in one", "cue": ["L7", "what"] },
+        { "t": "part of the world", "cue": ["L7", "part"] },
+        { "t": "can affect us all.", "cue": ["L7", "affect"] }
+      ],
+      "highlight": "can affect us all.", "highlightCue": ["L7", "all."]
+    },
+    "signoff": {
+      "title": ["THE WORLD", "IN FIVE"],
+      "by": "BY OFFPAGE", "byCue": ["L8", "BY"]
+    },
+    "tagline": {
+      "lines": ["Beyond the", "Obvious."], "highlight": "Obvious."
+    }
+  },
+  "qaKeys": [["opening", "L1", 0.6], ["ukraine", "L2", -0.2], ["markets", "L3", -0.2], ["anthropic", "L4", -0.2], ["myanmar", "L5", -0.2], ["gaza", "L6", -0.2]],
+  "coverAt": 3.6,
+  "camera": { "startScale": 1.0 },
+  "subtitles": { "maxChars": 30, "maxWords": 6, "minSeconds": 0.8, "px": 44,
+    "keepTogether": ["drone attacks", "Ukrainian officials", "400 drones", "a hundred missiles", "Three bridges", "prime minister", "eight deaths", "six in Kyiv", "Kyiv's mayor", "at least nine", "nine trillion dollars", "stock-market value", "August's peak", "seventeen and a half", "per cent", "thirty years", "AI valuations", "US interest rates", "investor confidence", "public offering", "ninety-three and a half", "billion dollars", "gross proceeds", "private placement", "one hundred and nineteen", "artificial intelligence", "International Court of Justice", "nine votes to six", "international justice", "difficult challenges", "humanitarian emergency", "UN agencies", "funding shortages", "access restrictions", "shelter assistance", "one point seven million", "heavy rain", "fragile shelters", "THE WORLD IN FIVE", "Beyond the Obvious."],
+    "highlight": [] }
+}

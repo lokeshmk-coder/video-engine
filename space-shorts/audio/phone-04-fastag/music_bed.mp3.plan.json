@@ -1,0 +1,105 @@
+{
+  "positive_global_styles": [
+    "ambient electronic underscore",
+    "background music for narration",
+    "instrumental"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "drums",
+    "melody lead",
+    "loud",
+    "sudden changes"
+  ],
+  "sections": [
+    {
+      "section_name": "hook and tag",
+      "positive_local_styles": [
+        "night highway ambience",
+        "warm low synth pad",
+        "gentle curiosity",
+        "sparse"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 13182,
+      "lines": []
+    },
+    {
+      "section_name": "power and number",
+      "positive_local_styles": [
+        "precise soft pulse 92 bpm",
+        "delicate digital shimmer",
+        "wonder at something tiny",
+        "light"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 9012,
+      "lines": []
+    },
+    {
+      "section_name": "plaza to npci to bank",
+      "positive_local_styles": [
+        "steady pulse 92 bpm",
+        "fuller warm pad",
+        "flowing, purposeful",
+        "calm"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 16258,
+      "lines": []
+    },
+    {
+      "section_name": "approved and scale",
+      "positive_local_styles": [
+        "confident lift",
+        "bright warm pad",
+        "scale and motion",
+        "open"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 8734,
+      "lines": []
+    },
+    {
+      "section_name": "cash",
+      "positive_local_styles": [
+        "drier pulse",
+        "slight tension",
+        "matter of fact",
+        "quiet"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 3276,
+      "lines": []
+    },
+    {
+      "section_name": "outro",
+      "positive_local_styles": [
+        "warm resolving pad",
+        "pulse fades away",
+        "gentle, settled ending"
+      ],
+      "negative_local_styles": [
+        "vocals",
+        "drums"
+      ],
+      "duration_ms": 5962,
+      "lines": []
+    }
+  ]
+}

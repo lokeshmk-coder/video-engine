@@ -1,0 +1,351 @@
+{
+ "note": "OFFPAGE WEEKLY 001, concept A REFINED PREVIEW r2 (editor selection 28 Nov). Changes from audition A: transition notes 3 sixteenths (was 10); closing signature as eighth notes starting on the first beat >= 0.25 s after the last word, final chord from that bar, reel end ~128 s; a quiet upper-mid pad layer (octave 5, ~590-880 Hz) for phone audibility, left out under RBI. PREVIEW ONLY.",
+ "concept": "A",
+ "title": "Understated cinematic documentary",
+ "base": "music/presets/weekly-a-r2.base.toml",
+ "palette": "weekly",
+ "seed": 1,
+ "bpm": 72,
+ "hitAfter": 0.25,
+ "outro": 1.34,
+ "signature": {
+  "description": "WEEKLY signature: three notes that stack: tonic, tonic + fifth, the full minor triad (decisions piling up), felt piano with a faint bell.",
+  "notes": [
+   {
+    "voicing": "root",
+    "octave": 4,
+    "level": 60
+   },
+   {
+    "voicing": "root_fifth",
+    "octave": 4,
+    "level": 62
+   },
+   {
+    "voicing": "triad",
+    "octave": 4,
+    "level": 64
+   }
+  ],
+  "length": 14
+ },
+ "transition": {
+  "voicing": "root",
+  "octave": 5,
+  "level": 50,
+  "length": 3,
+  "offset": 0.14
+ },
+ "sections": [
+  {
+   "scene": "open",
+   "type": "open",
+   "label": "Open - the WEEKLY signature on the three words",
+   "chords": "i",
+   "energy": 0.2,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 54
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 1,
+     "rhythm": "x...............",
+     "length": 10,
+     "level": 62,
+     "bars": [
+      1,
+      1
+     ]
+    }
+   ],
+   "signatureCues": [
+    [
+     "L1",
+     "Announced."
+    ],
+    [
+     "L1",
+     "Approved."
+    ],
+    [
+     "L1",
+     "Deferred."
+    ]
+   ]
+  },
+  {
+   "scene": "nepal",
+   "type": "nepal",
+   "label": "Nepal - the bed settles; pad and heartbeat",
+   "chords": "i VI",
+   "energy": 0.3,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 58
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 42
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 2,
+     "rhythm": "x.......x.......",
+     "length": 6,
+     "level": 48
+    },
+    {
+     "part": "drone",
+     "track": "strings",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 5,
+     "level": 40
+    }
+   ]
+  },
+  {
+   "scene": "equipment",
+   "type": "equipment",
+   "label": "Equipment - harmony moves (VI to VII), same bed",
+   "chords": "VI VII",
+   "energy": 0.32,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 58
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 42
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 2,
+     "rhythm": "x.......x.......",
+     "length": 6,
+     "level": 48
+    },
+    {
+     "part": "drone",
+     "track": "strings",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 5,
+     "level": 40
+    }
+   ]
+  },
+  {
+   "scene": "rbi",
+   "type": "rbi",
+   "label": "RBI - thinner under the technical explanation (no upper pad)",
+   "chords": "i iv",
+   "energy": 0.25,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 56
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 2,
+     "rhythm": "x...............",
+     "length": 6,
+     "level": 44
+    }
+   ]
+  },
+  {
+   "scene": "cop31",
+   "type": "cop31",
+   "label": "COP31 - wider, open voicing (VI to III)",
+   "chords": "VI III",
+   "energy": 0.3,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 57
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 40
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 2,
+     "rhythm": "x.......x.......",
+     "length": 6,
+     "level": 46
+    },
+    {
+     "part": "drone",
+     "track": "strings",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 5,
+     "level": 40
+    }
+   ]
+  },
+  {
+   "scene": "eu",
+   "type": "eu",
+   "label": "EU - unresolved (iv to VII), heading home",
+   "chords": "iv VII",
+   "energy": 0.3,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 57
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 40
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 2,
+     "rhythm": "x.......x.......",
+     "length": 6,
+     "level": 46
+    },
+    {
+     "part": "drone",
+     "track": "strings",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 5,
+     "level": 40
+    }
+   ]
+  },
+  {
+   "scene": "close",
+   "type": "close",
+   "label": "Close - the heartbeat stops; only the bed, leaving space for 'Announced is not delivered'",
+   "chords": "VII i",
+   "energy": 0.2,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 52
+    },
+    {
+     "part": "drone",
+     "track": "strings",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 5,
+     "level": 40
+    }
+   ]
+  },
+  {
+   "outro": true,
+   "type": "outro",
+   "label": "OFFPAGE WEEKLY signature returns and resolves on the tonic",
+   "chords": "i",
+   "energy": 0.35,
+   "layers": [
+    {
+     "part": "drone",
+     "degrees": [
+      0,
+      4
+     ],
+     "octave": 3,
+     "level": 56
+    },
+    {
+     "part": "chords",
+     "voicing": "triad",
+     "octave": 3,
+     "level": 46
+    },
+    {
+     "part": "chords",
+     "track": "bass808",
+     "voicing": "root",
+     "octave": 1,
+     "rhythm": "x...............",
+     "length": 16,
+     "level": 58
+    }
+   ],
+   "signatureSteps": [
+    0,
+    2,
+    4
+   ]
+  }
+ ]
+}

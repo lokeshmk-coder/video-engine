@@ -1,0 +1,56 @@
+{
+  "reel": "weekly-001-reel",
+  "status": "preview — audition take for the editor; NOT frozen, NOT final",
+  "approved": "2026-11-28 (editor: Alistair provisionally approved for WEEKLY; voice preview requested before the full voiceover)",
+  "source": {
+    "file": "offpage/episodes/weekly/001-week-of-28-nov-2026/reel/narration.draft.json",
+    "sha256": "56c1c305a7d3f45a06a7fe3f34dba2a23776f2caae12e08fd124a2cfa32b8518",
+    "version": "rev 2"
+  },
+  "pre": 0.4,
+  "tail": 0.4,
+  "lines": [
+    {
+      "key": "L1",
+      "scene": "open",
+      "pauseAfter": 0.7,
+      "text": "Announced. Approved. Deferred. This is OFFPAGE Weekly."
+    },
+    {
+      "key": "L2",
+      "scene": "nepal",
+      "pauseAfter": 0.8,
+      "text": "India has announced fifteen thousand crore rupees for Nepal, after talks with Nepal's Prime Minister, Balendra Shah. Most of it is credit. Three thousand five hundred crore is in grants, for post-disaster reconstruction and new infrastructure. Eleven thousand five hundred crore is a rupee line of credit for energy projects: a loan, to be repaid. The projects are still to be agreed."
+    },
+    {
+      "key": "L3",
+      "scene": "equipment",
+      "pauseAfter": 0.8,
+      "text": "The Union Cabinet approved an eleven thousand crore rupee scheme to make more construction equipment in India. That is a budget ceiling over eight years, not money spent. Incentives are paid only from twenty twenty-eight. Whether imports fall is something to measure later."
+    },
+    {
+      "key": "L4",
+      "scene": "rbi",
+      "pauseAfter": 0.8,
+      "text": "The RBI has eased a daily rule for banks. The cash they hold with it each day can dip to ninety per cent of the requirement, down from ninety-nine, if the two-week average is met. The revised daily maintenance requirement takes effect from the fortnight beginning the first of December, twenty twenty-six. It is not a cut in the reserve ratio, and does not by itself change loan rates."
+    },
+    {
+      "key": "L5",
+      "scene": "cop31",
+      "pauseAfter": 0.8,
+      "text": "At the COP thirty-one climate talks in Antalya, countries made progress on selected negotiating issues. But they did not agree the overarching cover decision led by the presidency. A just transition mechanism will be phased in, with adoption expected at COP thirty-two."
+    },
+    {
+      "key": "L6",
+      "scene": "eu",
+      "pauseAfter": 0.8,
+      "text": "European Council President António Costa said twenty-four of the EU's twenty-seven member states supported a proposed extra loan of up to forty-five billion euros for Ukraine in twenty twenty-seven. Support is not approval: the summit did not approve it, and leaders return to it in December. The EU's next long-term budget, a separate question, was not settled either."
+    },
+    {
+      "key": "L7",
+      "scene": "close",
+      "pauseAfter": 0.6,
+      "text": "Five decisions. Few are finished. Announced is not delivered."
+    }
+  ]
+}

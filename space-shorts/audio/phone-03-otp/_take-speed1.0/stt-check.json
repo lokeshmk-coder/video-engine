@@ -1,0 +1,102 @@
+[
+ {
+  "beat": "hook",
+  "take": 1,
+  "stt": "Before this OTP reached your phone, a telecom company checked it letter by letter. Here's why",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "pay",
+  "take": 1,
+  "stt": "You tap pay. Your bank's server makes up a random code and remembers it for just a few minutes",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "relay",
+  "take": 1,
+  "stt": "It hands the message to an SMS company which passes it to your mobile operator",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "dlt",
+  "take": 1,
+  "stt": "And here's the step most people don't know. In India, every business SMS must match a template registered in advance. The operator compares it character by character. One extra space and it's blocked",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "one",
+  "numbersHeard": "one",
+  "numbersOk": true
+ },
+ {
+  "beat": "sender",
+  "take": 1,
+  "stt": "It's also why a random sender can't use your bank's name",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "tower",
+  "take": 1,
+  "stt": "Then it goes out from a tower near you and your phone buzzes",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "name",
+  "take": 1,
+  "stt": "Look at the sender name. The letter at the end tells you what it is. T for transactions, S for service, P for promotions, G for government",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "back",
+  "take": 2,
+  "stt": "You type the code, it races back to your bank, and the bank checks. Same code, still in time. Payment approved",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "scam",
+  "take": 1,
+  "stt": "And remember, that code is the key to your account. No bank will ever ask you for it. Anyone who does is a scammer",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ },
+ {
+  "beat": "signature",
+  "take": 1,
+  "stt": "There's a whole world inside your phone. Send this to someone who shares OTPs too easily",
+  "wordsOk": true,
+  "diff": [],
+  "numbersScript": "",
+  "numbersHeard": "",
+  "numbersOk": true
+ }
+]

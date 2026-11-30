@@ -1,0 +1,157 @@
+{
+  "id": "why-your-cells-needed-an-invader",
+  "fps": 30,
+  "duration": 39.804,
+  "frames": 1194,
+  "beats": {
+    "hook_1": {
+      "start": 0,
+      "end": 5.5728
+    },
+    "hook_2": {
+      "start": 5.8528,
+      "end": 9.2894
+    },
+    "explain_1": {
+      "start": 9.6094,
+      "end": 16.2967
+    },
+    "explain_2": {
+      "start": 16.5967,
+      "end": 23.4234
+    },
+    "payoff_1": {
+      "start": 23.7434,
+      "end": 27.9694
+    },
+    "payoff_2": {
+      "start": 28.2694,
+      "end": 30.7772
+    },
+    "cta": {
+      "start": 31.1272,
+      "end": 36.1891
+    },
+    "cta_sub": {
+      "start": 36.7891,
+      "end": 39.204
+    },
+    "hook": {
+      "start": 0,
+      "end": 9.2894
+    },
+    "explain": {
+      "start": 9.6094,
+      "end": 23.4234
+    },
+    "payoff": {
+      "start": 23.7434,
+      "end": 30.7772
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook_1",
+      "index": 1,
+      "start": 0,
+      "end": 5.5728,
+      "dur": 5.5728,
+      "chars": 90,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "hook",
+      "key": "hook_2",
+      "index": 2,
+      "start": 5.8528,
+      "end": 9.2894,
+      "dur": 3.4366,
+      "chars": 62,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 9.6094,
+      "end": 16.2967,
+      "dur": 6.6874,
+      "chars": 99,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 16.5967,
+      "end": 23.4234,
+      "dur": 6.8267,
+      "chars": 96,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_1",
+      "index": 1,
+      "start": 23.7434,
+      "end": 27.9694,
+      "dur": 4.226,
+      "chars": 58,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff_2",
+      "index": 2,
+      "start": 28.2694,
+      "end": 30.7772,
+      "dur": 2.5078,
+      "chars": 35,
+      "gapAfter": 0.35,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 31.1272,
+      "end": 36.1891,
+      "dur": 5.062,
+      "chars": 77,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 36.7891,
+      "end": 39.204,
+      "dur": 2.4149,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/why-your-cells-needed-an-invader/vo.wav",
+  "voActualDuration": 39.804,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-20.",
+  "generatedAt": "2026-09-20T12:11:13.000Z"
+}

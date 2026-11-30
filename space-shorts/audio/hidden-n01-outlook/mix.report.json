@@ -1,0 +1,26 @@
+{
+  "target": {
+    "integrated": -14,
+    "truePeakMax": -1
+  },
+  "mix": {
+    "integrated": -14,
+    "lra": 2.8,
+    "truePeak": -1.5
+  },
+  "vo": {
+    "integrated": -19.1,
+    "lra": 3.2,
+    "truePeak": -4
+  },
+  "voSha256": "eb41a785d815dc1a0d9768f03d095f47d31d20b440aa9022ab6036f521f45aa8",
+  "duration": 66.498,
+  "sfxCues": 65,
+  "missing": [],
+  "bed": {
+    "voIntegrated": -19.1,
+    "bedIntegrated": -39.7,
+    "underVoDb": 20.6
+  },
+  "ok": true
+}

@@ -1,0 +1,23 @@
+{
+  "key": "pexels-photo:6214377",
+  "source": "pexels",
+  "kind": "photo",
+  "id": 6214377,
+  "sourceUrl": "https://www.pexels.com/photo/black-smartphone-on-green-table-6214377/",
+  "downloadUrl": "https://images.pexels.com/photos/6214377/pexels-photo-6214377.jpeg",
+  "author": "Nataliya Vaitkevich",
+  "authorUrl": "https://www.pexels.com/@n-voitkevich",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 4160,
+  "height": 6240,
+  "fps": null,
+  "duration": null,
+  "searchQueries": [
+    "E: credit card chip"
+  ],
+  "shot": "E",
+  "file": "assets/footage/hidden-01/pexels-photo-6214377.jpg",
+  "sha256": "75b59773bf4aa627cbcd55d1f824c0598e3467f73c1cee2e556e826f82396fe5",
+  "downloaded": "2026-11-05"
+}

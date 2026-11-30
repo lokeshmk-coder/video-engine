@@ -1,0 +1,119 @@
+{
+  "id": "every-complex-cell-runs-on-captured-bacteria",
+  "fps": 30,
+  "duration": 38.1323,
+  "frames": 1144,
+  "beats": {
+    "hook": {
+      "start": 0,
+      "end": 7.9877
+    },
+    "explain_1": {
+      "start": 8.2877,
+      "end": 16.4611
+    },
+    "explain_2": {
+      "start": 16.7411,
+      "end": 22.3603
+    },
+    "payoff": {
+      "start": 22.6803,
+      "end": 29.7392
+    },
+    "cta": {
+      "start": 30.0592,
+      "end": 34.471
+    },
+    "cta_sub": {
+      "start": 35.071,
+      "end": 37.5323
+    },
+    "explain": {
+      "start": 8.2877,
+      "end": 22.3603
+    }
+  },
+  "lines": [
+    {
+      "beat": "hook",
+      "key": "hook",
+      "index": 0,
+      "start": 0,
+      "end": 7.9877,
+      "dur": 7.9877,
+      "chars": 128,
+      "gapAfter": 0.3,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_1",
+      "index": 1,
+      "start": 8.2877,
+      "end": 16.4611,
+      "dur": 8.1734,
+      "chars": 129,
+      "gapAfter": 0.28,
+      "tail": 0
+    },
+    {
+      "beat": "explain",
+      "key": "explain_2",
+      "index": 2,
+      "start": 16.7411,
+      "end": 22.3603,
+      "dur": 5.6192,
+      "chars": 88,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "payoff",
+      "key": "payoff",
+      "index": 0,
+      "start": 22.6803,
+      "end": 29.7392,
+      "dur": 7.0589,
+      "chars": 112,
+      "gapAfter": 0.32,
+      "tail": 0
+    },
+    {
+      "beat": "cta",
+      "key": "cta",
+      "index": 0,
+      "start": 30.0592,
+      "end": 34.471,
+      "dur": 4.4118,
+      "chars": 76,
+      "gapAfter": 0,
+      "tail": 0.6
+    },
+    {
+      "beat": "cta_sub",
+      "key": "cta_sub",
+      "index": 0,
+      "start": 35.071,
+      "end": 37.5323,
+      "dur": 2.4613,
+      "chars": 42,
+      "gapAfter": 0,
+      "tail": 0.6
+    }
+  ],
+  "voFile": "audio/every-complex-cell-runs-on-captured-bacteria/vo.wav",
+  "voActualDuration": 38.1323,
+  "provider": "elevenlabs",
+  "voice": "Tony",
+  "voiceId": "1OaX9RPWpMIJElNXQlIp",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true
+  },
+  "placeholder": false,
+  "note": "Real TTS (elevenlabs). Regenerated 2026-09-20.",
+  "generatedAt": "2026-09-20T12:35:37.507Z"
+}

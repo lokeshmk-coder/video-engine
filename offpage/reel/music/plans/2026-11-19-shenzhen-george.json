@@ -1,0 +1,61 @@
+{
+ "reel": "2026-11-19-shenzhen",
+ "voice": "george",
+ "narration": {
+  "timing": "reel/narration/auditions/2026-11-19-shenzhen/george/timing.json",
+  "sha256": "55315dd9a28bd596659f62ad93513edf410ce4669e8d0e091a82d310ebfd1f72",
+  "spokenEnd": 30.854
+ },
+ "bpm": 80,
+ "bar": 3,
+ "hit": 31.5,
+ "end": 33,
+ "outroSeconds": 1.5,
+ "sections": {
+  "pulse": 4,
+  "build": 5,
+  "rise": 2,
+  "tail": 0
+ },
+ "hitBar": 11,
+ "hitBeat": 3,
+ "seed": 1,
+ "preset": "reel/music/presets/now-tension-2026-11-19-shenzhen-george.toml",
+ "presetSha256": "4baf7a3233da5ced2c914b48632de5e7536dc35a61f9ac6241e22d58b7ea3663",
+ "engine": "02b5535",
+ "renders": {
+  "clock": {
+   "wav": "reel/music/renders/2026-11-19-shenzhen/george/now-tension-2026-11-19-shenzhen-george-s1/now-tension-2026-11-19-shenzhen-george-s1-clock-sample-free.wav",
+   "sha256": "a3d8f68a6628246b7256fb253245343ef1ca5862fa522250eb072c087d1a7b3e",
+   "analysis": [
+    "-14.12 LUFS, true peak -2.03 dBTP, 33.0 s",
+    "hit 31.50 s: logo hit",
+    "PASS integrated loudness: -14.12 (target -14.0)",
+    "PASS true peak: -2.03 (target -2.0)",
+    "PASS phone loudness loss: 3.37 (target <= 4.0)"
+   ]
+  },
+  "strings": {
+   "wav": "reel/music/renders/2026-11-19-shenzhen/george/now-tension-2026-11-19-shenzhen-george-s1/now-tension-2026-11-19-shenzhen-george-s1-strings-sample-free.wav",
+   "sha256": "b50dc52963347e764a6157aefa8a5d938c62cff5a9ae0af9084c1fa0639dc206",
+   "analysis": [
+    "-14.1 LUFS, true peak -2.05 dBTP, 33.0 s",
+    "hit 31.50 s: logo hit",
+    "PASS integrated loudness: -14.1 (target -14.0)",
+    "PASS true peak: -2.05 (target -2.0)",
+    "PASS phone loudness loss: 3.17 (target <= 4.0)"
+   ]
+  },
+  "pulse": {
+   "wav": "reel/music/renders/2026-11-19-shenzhen/george/now-tension-2026-11-19-shenzhen-george-s1/now-tension-2026-11-19-shenzhen-george-s1-pulse-sample-free.wav",
+   "sha256": "86675fc47147f800c02881302846e080ce1e1f199aa7bcb746daa5bd231c9a4d",
+   "analysis": [
+    "-13.98 LUFS, true peak -2.26 dBTP, 33.0 s",
+    "hit 31.50 s: logo hit",
+    "PASS integrated loudness: -13.98 (target -14.0)",
+    "PASS true peak: -2.26 (target -2.0)",
+    "PASS phone loudness loss: 3.88 (target <= 4.0)"
+   ]
+  }
+ }
+}

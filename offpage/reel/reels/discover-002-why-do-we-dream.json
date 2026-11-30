@@ -1,0 +1,76 @@
+{
+  "id": "discover-002-why-do-we-dream",
+  "category": "discover",
+  "format": "9x16",
+  "fps": 30,
+  "mode": "explainer",
+  "sceneSet": "d2.",
+  "status": "final",
+  "title": "Why do we dream?",
+  "masthead": { "badge": "OFFPAGE DISCOVER", "issue": "002 · EXPLAINER" },
+  "narration": { "script": "narration/discover-002-why-do-we-dream.script.json", "voices": "narration/voices.json", "draft": "offpage/episodes/discover/002-why-do-we-dream/script.draft02.txt" },
+  "audio": { "voice": "alistair", "palette": "pulse", "buildAt": "rem", "musicUnderNarration": false },
+  "portraits": [],
+  "coverAt": 11.0,
+  "qaKeys": [["hook", "L2", 0.3], ["rem", "L4", -0.2], ["nrem", "L5", 0.3], ["links", "L6", -0.2], ["mystery", "L8", 0.4], ["close", "L11", 0.2]],
+  "scenes": {
+    "hook": {
+      "title": ["WHY DO", "WE DREAM?"], "titleHighlight": "WE DREAM?", "highlightCue": ["L3", "why"],
+      "bubblesCue": ["L1", "creates"], "cloudCue": ["L1", "worlds"],
+      "cards": [
+        { "label": "FLYING", "icon": "fly", "cue": ["L2", "fly,"] },
+        { "label": "OLD MEMORIES", "icon": "memory", "cue": ["L2", "memories,"] },
+        { "label": "UNREAL PLACES", "icon": "door", "cue": ["L2", "somewhere"] }
+      ]
+    },
+    "rem": {
+      "kicker": "01 · REM SLEEP", "head": "The brain gets busy",
+      "vividChip": "REM SLEEP · MOST VIVID DREAMS", "vividCue": ["L4", "vivid"],
+      "activeCue": ["L4", "surprisingly"],
+      "regions": [
+        { "key": "vision", "label": "VISION · MORE ACTIVE", "cue": ["L4", "vision"] },
+        { "key": "emotion", "label": "EMOTION · MORE ACTIVE", "cue": ["L4", "emotion"] },
+        { "key": "decision", "label": "DECISION-MAKING · LESS ACTIVE", "cue": ["L4", "less"] }
+      ],
+      "notes": ["SOURCES: BRAUN ET AL. 1998 · MAQUET ET AL. 1996", "ILLUSTRATION · NOT A BRAIN SCAN"]
+    },
+    "nrem": {
+      "kicker": "02 · NOT ONLY REM", "head": "Dreams outside REM",
+      "rows": ["REM", "NON-REM · LIGHT", "NON-REM · DEEP"], "axis": "FALLING ASLEEP  →  MORNING",
+      "remCloudsCue": ["L5", "something"], "nremCue": ["L5", "non-REM"],
+      "chip": "DREAMS IN NON-REM SLEEP TOO", "chipCue": ["L5", "non-REM"],
+      "notes": ["SOURCES: SICLARI ET AL. 2017 · NIELSEN 2000", "ILLUSTRATIVE NIGHT · NOT REAL DATA"]
+    },
+    "links": {
+      "kicker": "03 · WHAT STUDIES FOUND", "head": "Memory and emotion",
+      "centre": "DREAMING", "centreCue": ["L6", "dreaming,"],
+      "nodes": [
+        { "label": "MEMORY", "cue": ["L6", "memory"] },
+        { "label": "EMOTION", "cue": ["L6", "emotional"] }
+      ],
+      "linksChip": "LINKS, NOT PROOF", "linksCue": ["L6", "processing."],
+      "hypothesis": "ONE POSSIBILITY", "hypothesisCue": ["L6", "possibility"],
+      "tags": [
+        { "t": "EXPERIENCES", "cue": ["L6", "experiences"] },
+        { "t": "EMOTIONS", "cue": ["L6", "emotions."] }
+      ],
+      "notes": ["SOURCES: WAMSLEY ET AL. 2010 · TSUNEMATSU 2023"]
+    },
+    "mystery": {
+      "kicker": "04 · THE OPEN QUESTION", "head": "Not solved yet",
+      "file": "WHY DO WE DREAM?", "status": "STATUS: OPEN", "statusCue": ["L7", "solved"],
+      "ideas": ["MEMORY PROCESSING?", "EMOTIONAL PROCESSING?", "SOMETHING ELSE?"],
+      "stamp": "NO ACCEPTED EXPLANATION", "stampCue": ["L8", "universally"],
+      "notes": ["SOURCES: TSUNEMATSU 2023 · PICARD-DELAND ET AL. 2023"]
+    },
+    "close": {
+      "known": "THE SLEEPING BRAIN", "knownLines": ["Better understood", "than ever."], "knownCue": ["L9", "understand"],
+      "why": "WHY IT CREATES THESE WORLDS", "whyCue": ["L10", "reason"],
+      "whyLines": ["Still a", "mystery."], "whyLinesCue": ["L11", "That's"], "highlight": "mystery.", "highlightCue": ["L11", "mystery."]
+    }
+  },
+  "camera": { "startScale": 1.0 },
+  "subtitles": { "maxChars": 30, "maxWords": 6, "minSeconds": 0.8, "px": 44,
+    "keepTogether": ["entire worlds", "old memories", "REM sleep", "non-REM sleep", "decision-making", "emotional processing", "accepted explanation","sleeping brain", "these worlds"],
+    "highlight": ["REM sleep", "non-REM sleep", "still a mystery"] }
+}

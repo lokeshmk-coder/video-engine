@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>doodle renderer</title>
+<style>
+  @font-face { font-family: "Patrick Hand"; src: url("fonts/PatrickHand-Regular.ttf") format("truetype"); }
+  html, body { margin: 0; background: #222; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="vendor/rough.js"></script>
+<script>
+  // ?ep=<episode>  (timing first: the episode reads window.DOODLE_TIMING at load)
+  const EP = new URLSearchParams(location.search).get('ep') || 'hidden-n01';
+  const load = (src) => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('load ' + src)); document.head.appendChild(s); });
+  window.DOODLE_READY = (async () => {
+    await load(`episodes/${EP}.timing.js`);
+    await load('js/engine.js');
+    await load('js/chars.js');
+    await load(`episodes/${EP}.js`);
+    await document.fonts.load('60px "Patrick Hand"', 'AZaz09');
+    await document.fonts.ready;
+    DOODLE.init(document.getElementById('c'));
+    // dev preview: ?play=1 plays in real time, ?f=<frame> shows one frame
+    const q = new URLSearchParams(location.search);
+    if (q.get('play')) { const t0 = performance.now(); const tick = () => { const f = Math.floor((performance.now() - t0) / 1000 * DOODLE.FPS) % DOODLE.frames(); DOODLE.renderFrame(f); requestAnimationFrame(tick); }; tick(); }
+    else DOODLE.renderFrame(parseInt(q.get('f') || '0', 10));
+    return true;
+  })();
+</script>
+</body>
+</html>

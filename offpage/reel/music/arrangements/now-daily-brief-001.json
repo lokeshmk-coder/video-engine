@@ -1,0 +1,27 @@
+{
+ "note": "OFFPAGE NOW DAILY BRIEF 001 arrangement: subtle cinematic news bed in the approved NOW ambient palette (now-ambient.base.toml, as NOW 004 r2). One section per story; a steady arp pulse carries the roundup, the pad shifts colour per story, no stingers on the Ebola story. One accent: a single lead note on '7.9'. Hit at the first downbeat at least 0.4 s after the last word.",
+ "base": "music/presets/now-ambient.base.toml",
+ "palette": "ambient",
+ "seed": 1,
+ "hitAfter": 0.4,
+ "outro": 1.5,
+ "sections": [
+  { "scene": "opening", "type": "opening", "label": "Opening - pulse starts on the title", "chords": "i", "energy": 0.35,
+    "layers": [ { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 62 }, { "part": "arp", "pattern": [0, 7, 12, 7], "octave": 4, "level": 54 }, { "part": "sub_boom", "at": ["1:1"], "beats": 3, "level": 70 } ] },
+  { "scene": "india", "type": "india", "label": "01 India - steady pulse", "chords": "i i VI VII", "energy": 0.4,
+    "layers": [ { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 64 }, { "part": "arp", "pattern": [0, 7, 12, 7], "octave": 4, "level": 55 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 48 } ] },
+  { "scene": "business", "type": "business", "label": "02 Business - pad warms", "chords": "VI VII i i", "energy": 0.42,
+    "layers": [ { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 64 }, { "part": "arp", "pattern": [0, 7, 12, 7], "octave": 4, "level": 55 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 50 } ] },
+  { "scene": "economy", "type": "economy", "label": "03 Economy - restrained lift, one note on 7.9", "chords": "III VII i VI", "energy": 0.5,
+    "layers": [ { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 65 }, { "part": "arp", "pattern": [0, 7, 12, 7], "octave": 4, "level": 57 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 52 } ],
+    "accents": [ { "cue": ["L7", "7.9"], "mark": "7.9 accent", "note": true, "layer": { "part": "chords", "voicing": "root", "octave": 5, "level": 58, "length": 8 } } ] },
+  { "scene": "world", "type": "world", "label": "04 World - thinner and darker, no rhythm accent", "chords": "i VI", "energy": 0.35,
+    "layers": [ { "part": "drone", "degrees": [0], "octave": 2, "level": 64 }, { "part": "arp", "pattern": [0, 0, 7, 0], "octave": 3, "level": 46 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 48 } ] },
+  { "scene": "sports", "type": "sports", "label": "05 Sports - movement returns", "chords": "VI VII i", "energy": 0.45,
+    "layers": [ { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 64 }, { "part": "arp", "pattern": [0, 7, 12, 7], "octave": 4, "level": 56 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 50 } ] },
+  { "scene": "closing", "type": "closing", "label": "Closing - the pulse stops, the pad resolves on i", "chords": "VII i", "energy": 0.3,
+    "layers": [ { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 60 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 50 } ] },
+  { "outro": true, "type": "outro", "label": "OFFPAGE signature - D A D' A' on felt piano and bell over the tonic", "chords": "i", "energy": 0.4,
+    "layers": [ { "part": "arp", "track": "lead", "pattern": [0, 7, 12, 19], "octave": 4, "level": 82, "mark": "logo hit" }, { "part": "drone", "degrees": [0, 4], "octave": 3, "level": 62 }, { "part": "chords", "voicing": "triad", "octave": 3, "level": 50 }, { "part": "sub_boom", "at": ["1:1"], "beats": 3, "level": 70 } ] }
+ ]
+}

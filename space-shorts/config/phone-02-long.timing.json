@@ -1,0 +1,5672 @@
+{
+ "fps": 30,
+ "duration": 381.981,
+ "placeholder": false,
+ "frozenAt": "2026-11-03T15:08:12.373Z",
+ "voice": {
+  "name": "Varsha - Warm and Clear",
+  "voiceId": "kL06KYMvPY56NluIQ72m",
+  "modelId": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.8,
+   "style": 0.25,
+   "use_speaker_boost": true,
+   "speed": 1
+  },
+  "soundbox": {
+   "name": "Tripti - Calm and Experienced",
+   "voiceId": "MwUMLXurEzSN7bIfIdXF",
+   "file": "out/phone-02/audition/soundbox_L11.wav"
+  }
+ },
+ "sha256": "39632d11209cecdba8c72a7584ca35856b781fafd7e741fccd483819bd22380b",
+ "beats": {
+  "p1": {
+   "start": 0.3,
+   "end": 7.452
+  },
+  "p2": {
+   "start": 7.802,
+   "end": 30.697
+  },
+  "p3": {
+   "start": 31.497,
+   "end": 51.095
+  },
+  "p4": {
+   "start": 51.444,
+   "end": 68.905
+  },
+  "p5": {
+   "start": 69.706,
+   "end": 74.211
+  },
+  "p6": {
+   "start": 74.56,
+   "end": 94.483
+  },
+  "p7": {
+   "start": 94.833,
+   "end": 97.062
+  },
+  "p8": {
+   "start": 97.862,
+   "end": 114.07
+  },
+  "p9": {
+   "start": 114.42,
+   "end": 130.302
+  },
+  "p10": {
+   "start": 131.102,
+   "end": 149.121
+  },
+  "p11": {
+   "start": 149.471,
+   "end": 158.759
+  },
+  "p12": {
+   "start": 159.109,
+   "end": 170.58
+  },
+  "p13": {
+   "start": 171.38,
+   "end": 183.083
+  },
+  "p14": {
+   "start": 183.432,
+   "end": 191.745
+  },
+  "p15": {
+   "start": 192.095,
+   "end": 198.364
+  },
+  "p16": {
+   "start": 198.715,
+   "end": 206.378
+  },
+  "p17": {
+   "start": 207.177,
+   "end": 213.028
+  },
+  "p18": {
+   "start": 213.379,
+   "end": 222.156
+  },
+  "p18b": {
+   "start": 222.606,
+   "end": 223.686
+  },
+  "p19": {
+   "start": 224.342,
+   "end": 234.652
+  },
+  "p20": {
+   "start": 235.452,
+   "end": 242.372
+  },
+  "p21": {
+   "start": 242.721,
+   "end": 254.702
+  },
+  "p22": {
+   "start": 255.053,
+   "end": 271.028
+  },
+  "p23": {
+   "start": 271.378,
+   "end": 287.075
+  },
+  "p24": {
+   "start": 287.875,
+   "end": 292.38
+  },
+  "p25": {
+   "start": 292.729,
+   "end": 311.537
+  },
+  "p26": {
+   "start": 311.888,
+   "end": 322.987
+  },
+  "p27": {
+   "start": 323.337,
+   "end": 325.195
+  },
+  "p28": {
+   "start": 325.994,
+   "end": 342.155
+  },
+  "p29": {
+   "start": 342.505,
+   "end": 353.372
+  },
+  "p30": {
+   "start": 354.172,
+   "end": 368.522
+  },
+  "p31": {
+   "start": 368.872,
+   "end": 373.98
+  }
+ },
+ "lines": [
+  {
+   "beat": "p1",
+   "text": "You scan a QR code, type four digits, and two seconds later, the speaker at the chai shop says, \"Twenty rupees received.\"",
+   "script": "You scan a QR code, type four digits, and two seconds later, the speaker at the chai shop says, \"Twenty rupees received.\"",
+   "chapter": "cold",
+   "clipStart": 0.3,
+   "clipDuration": 7.152,
+   "start": 0.3,
+   "end": 7.452,
+   "spoken": 7.152,
+   "words": [
+    {
+     "w": "You",
+     "start": 0.3,
+     "end": 0.463
+    },
+    {
+     "w": "scan",
+     "start": 0.521,
+     "end": 0.788
+    },
+    {
+     "w": "a",
+     "start": 0.857,
+     "end": 0.88
+    },
+    {
+     "w": "QR",
+     "start": 0.973,
+     "end": 1.206
+    },
+    {
+     "w": "code,",
+     "start": 1.322,
+     "end": 1.624
+    },
+    {
+     "w": "type",
+     "start": 1.751,
+     "end": 2.007
+    },
+    {
+     "w": "four",
+     "start": 2.053,
+     "end": 2.216
+    },
+    {
+     "w": "digits,",
+     "start": 2.285,
+     "end": 2.715
+    },
+    {
+     "w": "and",
+     "start": 2.761,
+     "end": 2.912
+    },
+    {
+     "w": "two",
+     "start": 2.959,
+     "end": 3.075
+    },
+    {
+     "w": "seconds",
+     "start": 3.133,
+     "end": 3.435
+    },
+    {
+     "w": "later,",
+     "start": 3.481,
+     "end": 3.806
+    },
+    {
+     "w": "the",
+     "start": 3.829,
+     "end": 3.899
+    },
+    {
+     "w": "speaker",
+     "start": 3.946,
+     "end": 4.34
+    },
+    {
+     "w": "at",
+     "start": 4.375,
+     "end": 4.445
+    },
+    {
+     "w": "the",
+     "start": 4.48,
+     "end": 4.549
+    },
+    {
+     "w": "chai",
+     "start": 4.607,
+     "end": 4.816
+    },
+    {
+     "w": "shop",
+     "start": 4.863,
+     "end": 5.072
+    },
+    {
+     "w": "says,",
+     "start": 5.13,
+     "end": 5.559
+    },
+    {
+     "w": "\"Twenty",
+     "start": 5.733,
+     "end": 6.151
+    },
+    {
+     "w": "rupees",
+     "start": 6.209,
+     "end": 6.627
+    },
+    {
+     "w": "received.\"",
+     "start": 6.685,
+     "end": 7.452
+    }
+   ]
+  },
+  {
+   "beat": "p2",
+   "text": "In those two seconds, your twenty rupees passed through four different organisations, crossed the city as light, and got checked, debited and credited. Today, we'll freeze those two seconds and follow your money all the way. And by the end, you'll know why some payments fail, what happens to your money when they do, and the one rule that keeps scammers away from your account.",
+   "script": "In those two seconds, your twenty rupees passed through four different organisations, crossed the city as light, and got checked, debited and credited. Today, we'll freeze those two seconds and follow your money all the way. And by the end, you'll know why some payments fail, what happens to your money when they do, and the one rule that keeps scammers away from your account.",
+   "chapter": "cold",
+   "clipStart": 7.802,
+   "clipDuration": 22.895,
+   "start": 7.802,
+   "end": 30.697,
+   "spoken": 22.895,
+   "words": [
+    {
+     "w": "In",
+     "start": 7.802,
+     "end": 7.941
+    },
+    {
+     "w": "those",
+     "start": 7.988,
+     "end": 8.174
+    },
+    {
+     "w": "two",
+     "start": 8.208,
+     "end": 8.336
+    },
+    {
+     "w": "seconds,",
+     "start": 8.417,
+     "end": 8.847
+    },
+    {
+     "w": "your",
+     "start": 8.893,
+     "end": 9.044
+    },
+    {
+     "w": "twenty",
+     "start": 9.079,
+     "end": 9.358
+    },
+    {
+     "w": "rupees",
+     "start": 9.416,
+     "end": 9.892
+    },
+    {
+     "w": "passed",
+     "start": 10.333,
+     "end": 10.623
+    },
+    {
+     "w": "through",
+     "start": 10.658,
+     "end": 10.879
+    },
+    {
+     "w": "four",
+     "start": 10.948,
+     "end": 11.122
+    },
+    {
+     "w": "different",
+     "start": 11.157,
+     "end": 11.471
+    },
+    {
+     "w": "organisations,",
+     "start": 11.517,
+     "end": 12.504
+    },
+    {
+     "w": "crossed",
+     "start": 12.783,
+     "end": 13.131
+    },
+    {
+     "w": "the",
+     "start": 13.154,
+     "end": 13.235
+    },
+    {
+     "w": "city",
+     "start": 13.282,
+     "end": 13.561
+    },
+    {
+     "w": "as",
+     "start": 13.63,
+     "end": 13.816
+    },
+    {
+     "w": "light,",
+     "start": 13.932,
+     "end": 14.292
+    },
+    {
+     "w": "and",
+     "start": 14.373,
+     "end": 14.559
+    },
+    {
+     "w": "got",
+     "start": 14.629,
+     "end": 14.803
+    },
+    {
+     "w": "checked,",
+     "start": 14.861,
+     "end": 15.325
+    },
+    {
+     "w": "debited",
+     "start": 15.534,
+     "end": 16.01
+    },
+    {
+     "w": "and",
+     "start": 16.068,
+     "end": 16.208
+    },
+    {
+     "w": "credited.",
+     "start": 16.266,
+     "end": 16.869
+    },
+    {
+     "w": "Today,",
+     "start": 17.253,
+     "end": 17.647
+    },
+    {
+     "w": "we'll",
+     "start": 17.682,
+     "end": 17.914
+    },
+    {
+     "w": "freeze",
+     "start": 17.996,
+     "end": 18.297
+    },
+    {
+     "w": "those",
+     "start": 18.332,
+     "end": 18.553
+    },
+    {
+     "w": "two",
+     "start": 18.588,
+     "end": 18.727
+    },
+    {
+     "w": "seconds",
+     "start": 18.797,
+     "end": 19.18
+    },
+    {
+     "w": "and",
+     "start": 19.226,
+     "end": 19.366
+    },
+    {
+     "w": "follow",
+     "start": 19.447,
+     "end": 19.749
+    },
+    {
+     "w": "your",
+     "start": 19.818,
+     "end": 19.934
+    },
+    {
+     "w": "money",
+     "start": 19.981,
+     "end": 20.178
+    },
+    {
+     "w": "all",
+     "start": 20.259,
+     "end": 20.457
+    },
+    {
+     "w": "the",
+     "start": 20.515,
+     "end": 20.596
+    },
+    {
+     "w": "way.",
+     "start": 20.654,
+     "end": 20.944
+    },
+    {
+     "w": "And",
+     "start": 21.223,
+     "end": 21.386
+    },
+    {
+     "w": "by",
+     "start": 21.455,
+     "end": 21.583
+    },
+    {
+     "w": "the",
+     "start": 21.653,
+     "end": 21.746
+    },
+    {
+     "w": "end,",
+     "start": 21.839,
+     "end": 22.315
+    },
+    {
+     "w": "you'll",
+     "start": 22.64,
+     "end": 22.86
+    },
+    {
+     "w": "know",
+     "start": 22.907,
+     "end": 23.046
+    },
+    {
+     "w": "why",
+     "start": 23.116,
+     "end": 23.278
+    },
+    {
+     "w": "some",
+     "start": 23.348,
+     "end": 23.534
+    },
+    {
+     "w": "payments",
+     "start": 23.58,
+     "end": 23.975
+    },
+    {
+     "w": "fail,",
+     "start": 24.033,
+     "end": 24.486
+    },
+    {
+     "w": "what",
+     "start": 24.997,
+     "end": 25.182
+    },
+    {
+     "w": "happens",
+     "start": 25.24,
+     "end": 25.577
+    },
+    {
+     "w": "to",
+     "start": 25.635,
+     "end": 25.705
+    },
+    {
+     "w": "your",
+     "start": 25.763,
+     "end": 25.879
+    },
+    {
+     "w": "money",
+     "start": 25.937,
+     "end": 26.158
+    },
+    {
+     "w": "when",
+     "start": 26.216,
+     "end": 26.367
+    },
+    {
+     "w": "they",
+     "start": 26.413,
+     "end": 26.506
+    },
+    {
+     "w": "do,",
+     "start": 26.552,
+     "end": 26.959
+    },
+    {
+     "w": "and",
+     "start": 27.168,
+     "end": 27.319
+    },
+    {
+     "w": "the",
+     "start": 27.365,
+     "end": 27.435
+    },
+    {
+     "w": "one",
+     "start": 27.504,
+     "end": 27.678
+    },
+    {
+     "w": "rule",
+     "start": 27.725,
+     "end": 27.969
+    },
+    {
+     "w": "that",
+     "start": 28.004,
+     "end": 28.143
+    },
+    {
+     "w": "keeps",
+     "start": 28.201,
+     "end": 28.456
+    },
+    {
+     "w": "scammers",
+     "start": 28.48,
+     "end": 29.06
+    },
+    {
+     "w": "away",
+     "start": 29.176,
+     "end": 29.466
+    },
+    {
+     "w": "from",
+     "start": 29.524,
+     "end": 29.675
+    },
+    {
+     "w": "your",
+     "start": 29.733,
+     "end": 29.873
+    },
+    {
+     "w": "account.",
+     "start": 29.942,
+     "end": 30.697
+    }
+   ]
+  },
+  {
+   "beat": "p3",
+   "text": "It starts with that black-and-white square. A QR code isn't a picture. It's text, written in a pattern your camera can read. Scan a shop's U P I code and that text says something like: pay murugan dot tea at bank, name: Murugan Tea Stall.",
+   "script": "It starts with that black-and-white square. A QR code isn't a picture. It's text, written in a pattern your camera can read. Scan a shop's UPI code and that text says something like: pay murugan dot tea at bank, name: Murugan Tea Stall.",
+   "chapter": "ch1",
+   "clipStart": 31.497,
+   "clipDuration": 19.598,
+   "start": 31.497,
+   "end": 51.095,
+   "spoken": 19.598,
+   "words": [
+    {
+     "w": "It",
+     "start": 31.497,
+     "end": 31.648
+    },
+    {
+     "w": "starts",
+     "start": 31.694,
+     "end": 32.077
+    },
+    {
+     "w": "with",
+     "start": 32.136,
+     "end": 32.286
+    },
+    {
+     "w": "that",
+     "start": 32.333,
+     "end": 32.495
+    },
+    {
+     "w": "black-and-white",
+     "start": 32.588,
+     "end": 33.32
+    },
+    {
+     "w": "square.",
+     "start": 33.343,
+     "end": 33.9
+    },
+    {
+     "w": "A",
+     "start": 34.179,
+     "end": 34.26
+    },
+    {
+     "w": "QR",
+     "start": 34.388,
+     "end": 34.69
+    },
+    {
+     "w": "code",
+     "start": 34.841,
+     "end": 35.27
+    },
+    {
+     "w": "isn't",
+     "start": 35.386,
+     "end": 35.746
+    },
+    {
+     "w": "a",
+     "start": 35.793,
+     "end": 35.828
+    },
+    {
+     "w": "picture.",
+     "start": 35.886,
+     "end": 36.478
+    },
+    {
+     "w": "It's",
+     "start": 36.919,
+     "end": 37.139
+    },
+    {
+     "w": "text,",
+     "start": 37.232,
+     "end": 37.801
+    },
+    {
+     "w": "written",
+     "start": 37.894,
+     "end": 38.242
+    },
+    {
+     "w": "in",
+     "start": 38.3,
+     "end": 38.37
+    },
+    {
+     "w": "a",
+     "start": 38.417,
+     "end": 38.44
+    },
+    {
+     "w": "pattern",
+     "start": 38.521,
+     "end": 39.09
+    },
+    {
+     "w": "your",
+     "start": 39.218,
+     "end": 39.392
+    },
+    {
+     "w": "camera",
+     "start": 39.45,
+     "end": 39.856
+    },
+    {
+     "w": "can",
+     "start": 39.914,
+     "end": 40.065
+    },
+    {
+     "w": "read.",
+     "start": 40.135,
+     "end": 40.541
+    },
+    {
+     "w": "Scan",
+     "start": 41.238,
+     "end": 41.574
+    },
+    {
+     "w": "a",
+     "start": 41.644,
+     "end": 41.667
+    },
+    {
+     "w": "shop's",
+     "start": 41.737,
+     "end": 42.085
+    },
+    {
+     "w": "U",
+     "start": 42.213,
+     "end": 42.329
+    },
+    {
+     "w": "P",
+     "start": 42.422,
+     "end": 42.457
+    },
+    {
+     "w": "I",
+     "start": 42.608,
+     "end": 42.724
+    },
+    {
+     "w": "code",
+     "start": 42.852,
+     "end": 43.27
+    },
+    {
+     "w": "and",
+     "start": 43.478,
+     "end": 43.687
+    },
+    {
+     "w": "that",
+     "start": 43.746,
+     "end": 43.955
+    },
+    {
+     "w": "text",
+     "start": 44.036,
+     "end": 44.442
+    },
+    {
+     "w": "says",
+     "start": 44.523,
+     "end": 44.767
+    },
+    {
+     "w": "something",
+     "start": 44.814,
+     "end": 45.197
+    },
+    {
+     "w": "like:",
+     "start": 45.266,
+     "end": 45.754
+    },
+    {
+     "w": "pay",
+     "start": 46.265,
+     "end": 46.532
+    },
+    {
+     "w": "murugan",
+     "start": 46.613,
+     "end": 47.182
+    },
+    {
+     "w": "dot",
+     "start": 47.461,
+     "end": 47.751
+    },
+    {
+     "w": "tea",
+     "start": 47.809,
+     "end": 48.018
+    },
+    {
+     "w": "at",
+     "start": 48.041,
+     "end": 48.134
+    },
+    {
+     "w": "bank,",
+     "start": 48.204,
+     "end": 48.703
+    },
+    {
+     "w": "name:",
+     "start": 48.877,
+     "end": 49.342
+    },
+    {
+     "w": "Murugan",
+     "start": 49.551,
+     "end": 50.085
+    },
+    {
+     "w": "Tea",
+     "start": 50.177,
+     "end": 50.352
+    },
+    {
+     "w": "Stall.",
+     "start": 50.375,
+     "end": 51.095
+    }
+   ]
+  },
+  {
+   "beat": "p4",
+   "text": "That's the shopkeeper's U P I ID. Think of it as an address, not an account number. His account number and bank details stay hidden; the ID only points to them. That's the first clever idea in U P I: you can pay anyone without knowing anything private about them.",
+   "script": "That's the shopkeeper's UPI ID. Think of it as an address, not an account number. His account number and bank details stay hidden; the ID only points to them. That's the first clever idea in UPI: you can pay anyone without knowing anything private about them.",
+   "chapter": "ch1",
+   "clipStart": 51.444,
+   "clipDuration": 17.461,
+   "start": 51.444,
+   "end": 68.905,
+   "spoken": 17.461,
+   "words": [
+    {
+     "w": "That's",
+     "start": 51.444,
+     "end": 51.734
+    },
+    {
+     "w": "the",
+     "start": 51.792,
+     "end": 51.862
+    },
+    {
+     "w": "shopkeeper's",
+     "start": 51.92,
+     "end": 52.593
+    },
+    {
+     "w": "U",
+     "start": 52.709,
+     "end": 52.884
+    },
+    {
+     "w": "P",
+     "start": 52.977,
+     "end": 53.023
+    },
+    {
+     "w": "I",
+     "start": 53.197,
+     "end": 53.313
+    },
+    {
+     "w": "ID.",
+     "start": 53.522,
+     "end": 54.01
+    },
+    {
+     "w": "Think",
+     "start": 54.138,
+     "end": 54.381
+    },
+    {
+     "w": "of",
+     "start": 54.428,
+     "end": 54.521
+    },
+    {
+     "w": "it",
+     "start": 54.59,
+     "end": 54.73
+    },
+    {
+     "w": "as",
+     "start": 54.811,
+     "end": 55.008
+    },
+    {
+     "w": "an",
+     "start": 55.066,
+     "end": 55.136
+    },
+    {
+     "w": "address,",
+     "start": 55.217,
+     "end": 55.763
+    },
+    {
+     "w": "not",
+     "start": 55.821,
+     "end": 55.984
+    },
+    {
+     "w": "an",
+     "start": 56.03,
+     "end": 56.088
+    },
+    {
+     "w": "account",
+     "start": 56.123,
+     "end": 56.483
+    },
+    {
+     "w": "number.",
+     "start": 56.552,
+     "end": 57.052
+    },
+    {
+     "w": "His",
+     "start": 57.33,
+     "end": 57.481
+    },
+    {
+     "w": "account",
+     "start": 57.516,
+     "end": 57.841
+    },
+    {
+     "w": "number",
+     "start": 57.911,
+     "end": 58.224
+    },
+    {
+     "w": "and",
+     "start": 58.305,
+     "end": 58.456
+    },
+    {
+     "w": "bank",
+     "start": 58.526,
+     "end": 58.747
+    },
+    {
+     "w": "details",
+     "start": 58.805,
+     "end": 59.176
+    },
+    {
+     "w": "stay",
+     "start": 59.199,
+     "end": 59.408
+    },
+    {
+     "w": "hidden;",
+     "start": 59.478,
+     "end": 59.989
+    },
+    {
+     "w": "the",
+     "start": 60.268,
+     "end": 60.36
+    },
+    {
+     "w": "ID",
+     "start": 60.477,
+     "end": 60.744
+    },
+    {
+     "w": "only",
+     "start": 61.069,
+     "end": 61.347
+    },
+    {
+     "w": "points",
+     "start": 61.417,
+     "end": 61.696
+    },
+    {
+     "w": "to",
+     "start": 61.742,
+     "end": 61.8
+    },
+    {
+     "w": "them.",
+     "start": 61.881,
+     "end": 62.23
+    },
+    {
+     "w": "That's",
+     "start": 62.926,
+     "end": 63.182
+    },
+    {
+     "w": "the",
+     "start": 63.217,
+     "end": 63.298
+    },
+    {
+     "w": "first",
+     "start": 63.356,
+     "end": 63.6
+    },
+    {
+     "w": "clever",
+     "start": 63.646,
+     "end": 63.971
+    },
+    {
+     "w": "idea",
+     "start": 64.052,
+     "end": 64.378
+    },
+    {
+     "w": "in",
+     "start": 64.447,
+     "end": 64.54
+    },
+    {
+     "w": "U",
+     "start": 64.656,
+     "end": 64.772
+    },
+    {
+     "w": "P",
+     "start": 64.854,
+     "end": 64.9
+    },
+    {
+     "w": "I:",
+     "start": 65.074,
+     "end": 65.376
+    },
+    {
+     "w": "you",
+     "start": 65.585,
+     "end": 65.678
+    },
+    {
+     "w": "can",
+     "start": 65.736,
+     "end": 65.864
+    },
+    {
+     "w": "pay",
+     "start": 65.945,
+     "end": 66.131
+    },
+    {
+     "w": "anyone",
+     "start": 66.212,
+     "end": 66.595
+    },
+    {
+     "w": "without",
+     "start": 66.63,
+     "end": 66.908
+    },
+    {
+     "w": "knowing",
+     "start": 66.967,
+     "end": 67.234
+    },
+    {
+     "w": "anything",
+     "start": 67.303,
+     "end": 67.652
+    },
+    {
+     "w": "private",
+     "start": 67.721,
+     "end": 68.093
+    },
+    {
+     "w": "about",
+     "start": 68.116,
+     "end": 68.36
+    },
+    {
+     "w": "them.",
+     "start": 68.406,
+     "end": 68.905
+    }
+   ]
+  },
+  {
+   "beat": "p5",
+   "text": "Then you type your U P I PIN. This is the most important moment of the whole journey.",
+   "script": "Then you type your UPI PIN. This is the most important moment of the whole journey.",
+   "chapter": "ch2",
+   "clipStart": 69.706,
+   "clipDuration": 4.505,
+   "start": 69.706,
+   "end": 74.211,
+   "spoken": 4.505,
+   "words": [
+    {
+     "w": "Then",
+     "start": 69.706,
+     "end": 69.903
+    },
+    {
+     "w": "you",
+     "start": 69.95,
+     "end": 70.019
+    },
+    {
+     "w": "type",
+     "start": 70.089,
+     "end": 70.333
+    },
+    {
+     "w": "your",
+     "start": 70.368,
+     "end": 70.472
+    },
+    {
+     "w": "U",
+     "start": 70.53,
+     "end": 70.646
+    },
+    {
+     "w": "P",
+     "start": 70.704,
+     "end": 70.739
+    },
+    {
+     "w": "I",
+     "start": 70.89,
+     "end": 70.948
+    },
+    {
+     "w": "PIN.",
+     "start": 71.064,
+     "end": 71.401
+    },
+    {
+     "w": "This",
+     "start": 71.517,
+     "end": 71.691
+    },
+    {
+     "w": "is",
+     "start": 71.749,
+     "end": 71.819
+    },
+    {
+     "w": "the",
+     "start": 71.865,
+     "end": 71.935
+    },
+    {
+     "w": "most",
+     "start": 71.982,
+     "end": 72.167
+    },
+    {
+     "w": "important",
+     "start": 72.214,
+     "end": 72.632
+    },
+    {
+     "w": "moment",
+     "start": 72.678,
+     "end": 72.968
+    },
+    {
+     "w": "of",
+     "start": 73.003,
+     "end": 73.073
+    },
+    {
+     "w": "the",
+     "start": 73.119,
+     "end": 73.189
+    },
+    {
+     "w": "whole",
+     "start": 73.235,
+     "end": 73.468
+    },
+    {
+     "w": "journey.",
+     "start": 73.514,
+     "end": 74.211
+    }
+   ]
+  },
+  {
+   "beat": "p6",
+   "text": "Your PIN never travels as plain numbers. Before it leaves your phone, it's encrypted by a secure module built by N P C I, the organisation that runs U P I. The payment app you're using can't read it. The networks in between can't read it. Only one place in the world can unlock it: your own bank.",
+   "script": "Your PIN never travels as plain numbers. Before it leaves your phone, it's encrypted by a secure module built by NPCI, the organisation that runs UPI. The payment app you're using can't read it. The networks in between can't read it. Only one place in the world can unlock it: your own bank.",
+   "chapter": "ch2",
+   "clipStart": 74.56,
+   "clipDuration": 19.923,
+   "start": 74.56,
+   "end": 94.483,
+   "spoken": 19.923,
+   "words": [
+    {
+     "w": "Your",
+     "start": 74.56,
+     "end": 74.792
+    },
+    {
+     "w": "PIN",
+     "start": 74.873,
+     "end": 75.175
+    },
+    {
+     "w": "never",
+     "start": 75.617,
+     "end": 75.849
+    },
+    {
+     "w": "travels",
+     "start": 75.884,
+     "end": 76.29
+    },
+    {
+     "w": "as",
+     "start": 76.336,
+     "end": 76.418
+    },
+    {
+     "w": "plain",
+     "start": 76.487,
+     "end": 76.708
+    },
+    {
+     "w": "numbers.",
+     "start": 76.754,
+     "end": 77.3
+    },
+    {
+     "w": "Before",
+     "start": 77.393,
+     "end": 77.776
+    },
+    {
+     "w": "it",
+     "start": 77.822,
+     "end": 77.892
+    },
+    {
+     "w": "leaves",
+     "start": 77.95,
+     "end": 78.159
+    },
+    {
+     "w": "your",
+     "start": 78.194,
+     "end": 78.333
+    },
+    {
+     "w": "phone,",
+     "start": 78.368,
+     "end": 78.647
+    },
+    {
+     "w": "it's",
+     "start": 78.67,
+     "end": 78.821
+    },
+    {
+     "w": "encrypted",
+     "start": 78.867,
+     "end": 79.378
+    },
+    {
+     "w": "by",
+     "start": 79.436,
+     "end": 79.552
+    },
+    {
+     "w": "a",
+     "start": 79.61,
+     "end": 79.645
+    },
+    {
+     "w": "secure",
+     "start": 79.692,
+     "end": 80.052
+    },
+    {
+     "w": "module",
+     "start": 80.086,
+     "end": 80.574
+    },
+    {
+     "w": "built",
+     "start": 80.644,
+     "end": 80.899
+    },
+    {
+     "w": "by",
+     "start": 80.945,
+     "end": 81.085
+    },
+    {
+     "w": "N",
+     "start": 81.178,
+     "end": 81.352
+    },
+    {
+     "w": "P",
+     "start": 81.468,
+     "end": 81.549
+    },
+    {
+     "w": "C",
+     "start": 81.7,
+     "end": 81.793
+    },
+    {
+     "w": "I,",
+     "start": 81.967,
+     "end": 82.327
+    },
+    {
+     "w": "the",
+     "start": 82.71,
+     "end": 82.838
+    },
+    {
+     "w": "organisation",
+     "start": 82.919,
+     "end": 83.674
+    },
+    {
+     "w": "that",
+     "start": 83.732,
+     "end": 83.871
+    },
+    {
+     "w": "runs",
+     "start": 83.952,
+     "end": 84.254
+    },
+    {
+     "w": "U",
+     "start": 84.382,
+     "end": 84.51
+    },
+    {
+     "w": "P",
+     "start": 84.591,
+     "end": 84.637
+    },
+    {
+     "w": "I.",
+     "start": 84.788,
+     "end": 85.079
+    },
+    {
+     "w": "The",
+     "start": 85.589,
+     "end": 85.717
+    },
+    {
+     "w": "payment",
+     "start": 85.787,
+     "end": 86.158
+    },
+    {
+     "w": "app",
+     "start": 86.228,
+     "end": 86.425
+    },
+    {
+     "w": "you're",
+     "start": 86.507,
+     "end": 86.727
+    },
+    {
+     "w": "using",
+     "start": 86.785,
+     "end": 87.11
+    },
+    {
+     "w": "can't",
+     "start": 87.203,
+     "end": 87.505
+    },
+    {
+     "w": "read",
+     "start": 87.598,
+     "end": 87.807
+    },
+    {
+     "w": "it.",
+     "start": 87.865,
+     "end": 88.144
+    },
+    {
+     "w": "The",
+     "start": 88.353,
+     "end": 88.48
+    },
+    {
+     "w": "networks",
+     "start": 88.538,
+     "end": 89.003
+    },
+    {
+     "w": "in",
+     "start": 89.049,
+     "end": 89.119
+    },
+    {
+     "w": "between",
+     "start": 89.189,
+     "end": 89.56
+    },
+    {
+     "w": "can't",
+     "start": 89.641,
+     "end": 89.932
+    },
+    {
+     "w": "read",
+     "start": 90.001,
+     "end": 90.199
+    },
+    {
+     "w": "it.",
+     "start": 90.245,
+     "end": 90.5
+    },
+    {
+     "w": "Only",
+     "start": 90.884,
+     "end": 91.185
+    },
+    {
+     "w": "one",
+     "start": 91.255,
+     "end": 91.429
+    },
+    {
+     "w": "place",
+     "start": 91.476,
+     "end": 91.743
+    },
+    {
+     "w": "in",
+     "start": 91.789,
+     "end": 91.847
+    },
+    {
+     "w": "the",
+     "start": 91.894,
+     "end": 91.963
+    },
+    {
+     "w": "world",
+     "start": 92.021,
+     "end": 92.254
+    },
+    {
+     "w": "can",
+     "start": 92.312,
+     "end": 92.474
+    },
+    {
+     "w": "unlock",
+     "start": 92.567,
+     "end": 92.962
+    },
+    {
+     "w": "it:",
+     "start": 93.031,
+     "end": 93.264
+    },
+    {
+     "w": "your",
+     "start": 93.333,
+     "end": 93.507
+    },
+    {
+     "w": "own",
+     "start": 93.577,
+     "end": 93.763
+    },
+    {
+     "w": "bank.",
+     "start": 93.833,
+     "end": 94.483
+    }
+   ]
+  },
+  {
+   "beat": "p7",
+   "text": "Keep that in mind. It'll matter later.",
+   "script": "Keep that in mind. It'll matter later.",
+   "chapter": "ch2",
+   "clipStart": 94.833,
+   "clipDuration": 2.229,
+   "start": 94.833,
+   "end": 97.062,
+   "spoken": 2.229,
+   "words": [
+    {
+     "w": "Keep",
+     "start": 94.833,
+     "end": 95.077
+    },
+    {
+     "w": "that",
+     "start": 95.123,
+     "end": 95.251
+    },
+    {
+     "w": "in",
+     "start": 95.297,
+     "end": 95.367
+    },
+    {
+     "w": "mind.",
+     "start": 95.425,
+     "end": 95.82
+    },
+    {
+     "w": "It'll",
+     "start": 95.971,
+     "end": 96.215
+    },
+    {
+     "w": "matter",
+     "start": 96.249,
+     "end": 96.482
+    },
+    {
+     "w": "later.",
+     "start": 96.528,
+     "end": 97.062
+    }
+   ]
+  },
+  {
+   "beat": "p8",
+   "text": "Now your request leaves the phone. It goes out as radio waves to a mobile tower, usually just a few hundred metres away. At the tower, it becomes pulses of light and races through fibre-optic cable, glass strands thinner than a hair, across the city.",
+   "script": "Now your request leaves the phone. It goes out as radio waves to a mobile tower, usually just a few hundred metres away. At the tower, it becomes pulses of light and races through fibre-optic cable, glass strands thinner than a hair, across the city.",
+   "chapter": "ch3",
+   "clipStart": 97.862,
+   "clipDuration": 16.208,
+   "start": 97.862,
+   "end": 114.07,
+   "spoken": 16.208,
+   "words": [
+    {
+     "w": "Now",
+     "start": 97.862,
+     "end": 98.152
+    },
+    {
+     "w": "your",
+     "start": 98.268,
+     "end": 98.396
+    },
+    {
+     "w": "request",
+     "start": 98.442,
+     "end": 98.86
+    },
+    {
+     "w": "leaves",
+     "start": 98.977,
+     "end": 99.255
+    },
+    {
+     "w": "the",
+     "start": 99.29,
+     "end": 99.36
+    },
+    {
+     "w": "phone.",
+     "start": 99.406,
+     "end": 99.859
+    },
+    {
+     "w": "It",
+     "start": 100.184,
+     "end": 100.323
+    },
+    {
+     "w": "goes",
+     "start": 100.381,
+     "end": 100.614
+    },
+    {
+     "w": "out",
+     "start": 100.683,
+     "end": 100.915
+    },
+    {
+     "w": "as",
+     "start": 100.973,
+     "end": 101.055
+    },
+    {
+     "w": "radio",
+     "start": 101.124,
+     "end": 101.403
+    },
+    {
+     "w": "waves",
+     "start": 101.449,
+     "end": 101.717
+    },
+    {
+     "w": "to",
+     "start": 101.751,
+     "end": 101.821
+    },
+    {
+     "w": "a",
+     "start": 101.891,
+     "end": 101.914
+    },
+    {
+     "w": "mobile",
+     "start": 101.972,
+     "end": 102.32
+    },
+    {
+     "w": "tower,",
+     "start": 102.355,
+     "end": 102.947
+    },
+    {
+     "w": "usually",
+     "start": 103.121,
+     "end": 103.504
+    },
+    {
+     "w": "just",
+     "start": 103.551,
+     "end": 103.713
+    },
+    {
+     "w": "a",
+     "start": 103.76,
+     "end": 103.783
+    },
+    {
+     "w": "few",
+     "start": 103.853,
+     "end": 104.027
+    },
+    {
+     "w": "hundred",
+     "start": 104.085,
+     "end": 104.364
+    },
+    {
+     "w": "metres",
+     "start": 104.422,
+     "end": 104.712
+    },
+    {
+     "w": "away.",
+     "start": 104.758,
+     "end": 105.188
+    },
+    {
+     "w": "At",
+     "start": 105.629,
+     "end": 105.803
+    },
+    {
+     "w": "the",
+     "start": 105.85,
+     "end": 105.931
+    },
+    {
+     "w": "tower,",
+     "start": 105.989,
+     "end": 106.477
+    },
+    {
+     "w": "it",
+     "start": 106.651,
+     "end": 106.767
+    },
+    {
+     "w": "becomes",
+     "start": 106.813,
+     "end": 107.127
+    },
+    {
+     "w": "pulses",
+     "start": 107.208,
+     "end": 107.556
+    },
+    {
+     "w": "of",
+     "start": 107.603,
+     "end": 107.672
+    },
+    {
+     "w": "light",
+     "start": 107.789,
+     "end": 108.044
+    },
+    {
+     "w": "and",
+     "start": 108.114,
+     "end": 108.241
+    },
+    {
+     "w": "races",
+     "start": 108.311,
+     "end": 108.682
+    },
+    {
+     "w": "through",
+     "start": 108.741,
+     "end": 108.961
+    },
+    {
+     "w": "fibre-optic",
+     "start": 109.008,
+     "end": 109.693
+    },
+    {
+     "w": "cable,",
+     "start": 109.739,
+     "end": 110.296
+    },
+    {
+     "w": "glass",
+     "start": 110.621,
+     "end": 110.958
+    },
+    {
+     "w": "strands",
+     "start": 110.981,
+     "end": 111.446
+    },
+    {
+     "w": "thinner",
+     "start": 111.527,
+     "end": 111.829
+    },
+    {
+     "w": "than",
+     "start": 111.864,
+     "end": 112.003
+    },
+    {
+     "w": "a",
+     "start": 112.049,
+     "end": 112.084
+    },
+    {
+     "w": "hair,",
+     "start": 112.177,
+     "end": 112.676
+    },
+    {
+     "w": "across",
+     "start": 112.85,
+     "end": 113.245
+    },
+    {
+     "w": "the",
+     "start": 113.292,
+     "end": 113.361
+    },
+    {
+     "w": "city.",
+     "start": 113.408,
+     "end": 114.07
+    }
+   ]
+  },
+  {
+   "beat": "p9",
+   "text": "Its first stop is your payment app's bank. Every U P I app works through a partner bank. That bank checks that the request is properly formed and comes from your registered phone, then sends it on to the heart of the system.",
+   "script": "Its first stop is your payment app's bank. Every UPI app works through a partner bank. That bank checks that the request is properly formed and comes from your registered phone, then sends it on to the heart of the system.",
+   "chapter": "ch3",
+   "clipStart": 114.42,
+   "clipDuration": 15.882,
+   "start": 114.42,
+   "end": 130.302,
+   "spoken": 15.882,
+   "words": [
+    {
+     "w": "Its",
+     "start": 114.42,
+     "end": 114.641
+    },
+    {
+     "w": "first",
+     "start": 114.687,
+     "end": 114.942
+    },
+    {
+     "w": "stop",
+     "start": 114.977,
+     "end": 115.326
+    },
+    {
+     "w": "is",
+     "start": 115.569,
+     "end": 115.755
+    },
+    {
+     "w": "your",
+     "start": 115.813,
+     "end": 115.953
+    },
+    {
+     "w": "payment",
+     "start": 116.022,
+     "end": 116.44
+    },
+    {
+     "w": "app's",
+     "start": 116.521,
+     "end": 116.823
+    },
+    {
+     "w": "bank.",
+     "start": 116.939,
+     "end": 117.45
+    },
+    {
+     "w": "Every",
+     "start": 117.891,
+     "end": 118.216
+    },
+    {
+     "w": "U",
+     "start": 118.298,
+     "end": 118.414
+    },
+    {
+     "w": "P",
+     "start": 118.53,
+     "end": 118.553
+    },
+    {
+     "w": "I",
+     "start": 118.762,
+     "end": 118.832
+    },
+    {
+     "w": "app",
+     "start": 119.006,
+     "end": 119.296
+    },
+    {
+     "w": "works",
+     "start": 119.737,
+     "end": 120.051
+    },
+    {
+     "w": "through",
+     "start": 120.097,
+     "end": 120.364
+    },
+    {
+     "w": "a",
+     "start": 120.434,
+     "end": 120.492
+    },
+    {
+     "w": "partner",
+     "start": 120.608,
+     "end": 121.014
+    },
+    {
+     "w": "bank.",
+     "start": 121.073,
+     "end": 121.537
+    },
+    {
+     "w": "That",
+     "start": 122.234,
+     "end": 122.466
+    },
+    {
+     "w": "bank",
+     "start": 122.535,
+     "end": 122.907
+    },
+    {
+     "w": "checks",
+     "start": 123.081,
+     "end": 123.464
+    },
+    {
+     "w": "that",
+     "start": 123.511,
+     "end": 123.662
+    },
+    {
+     "w": "the",
+     "start": 123.708,
+     "end": 123.778
+    },
+    {
+     "w": "request",
+     "start": 123.847,
+     "end": 124.23
+    },
+    {
+     "w": "is",
+     "start": 124.288,
+     "end": 124.381
+    },
+    {
+     "w": "properly",
+     "start": 124.463,
+     "end": 124.857
+    },
+    {
+     "w": "formed",
+     "start": 124.915,
+     "end": 125.252
+    },
+    {
+     "w": "and",
+     "start": 125.496,
+     "end": 125.751
+    },
+    {
+     "w": "comes",
+     "start": 125.833,
+     "end": 126.088
+    },
+    {
+     "w": "from",
+     "start": 126.134,
+     "end": 126.274
+    },
+    {
+     "w": "your",
+     "start": 126.32,
+     "end": 126.425
+    },
+    {
+     "w": "registered",
+     "start": 126.46,
+     "end": 126.912
+    },
+    {
+     "w": "phone,",
+     "start": 126.97,
+     "end": 127.516
+    },
+    {
+     "w": "then",
+     "start": 127.899,
+     "end": 128.085
+    },
+    {
+     "w": "sends",
+     "start": 128.155,
+     "end": 128.422
+    },
+    {
+     "w": "it",
+     "start": 128.456,
+     "end": 128.538
+    },
+    {
+     "w": "on",
+     "start": 128.607,
+     "end": 128.723
+    },
+    {
+     "w": "to",
+     "start": 128.77,
+     "end": 128.828
+    },
+    {
+     "w": "the",
+     "start": 128.898,
+     "end": 128.967
+    },
+    {
+     "w": "heart",
+     "start": 129.037,
+     "end": 129.292
+    },
+    {
+     "w": "of",
+     "start": 129.35,
+     "end": 129.42
+    },
+    {
+     "w": "the",
+     "start": 129.467,
+     "end": 129.536
+    },
+    {
+     "w": "system.",
+     "start": 129.583,
+     "end": 130.302
+    }
+   ]
+  },
+  {
+   "beat": "p10",
+   "text": "That heart is N P C I's central switch. N P C I, the National Payments Corporation of India, isn't a bank, and it doesn't hold anyone's money. It was set up by the Reserve Bank and India's banks as a not-for-profit, to run the rails that money moves on.",
+   "script": "That heart is NPCI's central switch. NPCI, the National Payments Corporation of India, isn't a bank, and it doesn't hold anyone's money. It was set up by the Reserve Bank and India's banks as a not-for-profit, to run the rails that money moves on.",
+   "chapter": "ch4",
+   "clipStart": 131.102,
+   "clipDuration": 18.019,
+   "start": 131.102,
+   "end": 149.121,
+   "spoken": 18.019,
+   "words": [
+    {
+     "w": "That",
+     "start": 131.102,
+     "end": 131.334
+    },
+    {
+     "w": "heart",
+     "start": 131.404,
+     "end": 131.682
+    },
+    {
+     "w": "is",
+     "start": 131.752,
+     "end": 132.019
+    },
+    {
+     "w": "N",
+     "start": 132.344,
+     "end": 132.553
+    },
+    {
+     "w": "P",
+     "start": 132.646,
+     "end": 132.727
+    },
+    {
+     "w": "C",
+     "start": 133.052,
+     "end": 133.203
+    },
+    {
+     "w": "I's",
+     "start": 133.378,
+     "end": 133.621
+    },
+    {
+     "w": "central",
+     "start": 133.714,
+     "end": 134.121
+    },
+    {
+     "w": "switch.",
+     "start": 134.167,
+     "end": 134.597
+    },
+    {
+     "w": "N",
+     "start": 135.409,
+     "end": 135.618
+    },
+    {
+     "w": "P",
+     "start": 135.734,
+     "end": 135.804
+    },
+    {
+     "w": "C",
+     "start": 135.92,
+     "end": 136.001
+    },
+    {
+     "w": "I,",
+     "start": 136.245,
+     "end": 136.535
+    },
+    {
+     "w": "the",
+     "start": 136.594,
+     "end": 136.71
+    },
+    {
+     "w": "National",
+     "start": 136.779,
+     "end": 137.139
+    },
+    {
+     "w": "Payments",
+     "start": 137.197,
+     "end": 137.511
+    },
+    {
+     "w": "Corporation",
+     "start": 137.557,
+     "end": 138.045
+    },
+    {
+     "w": "of",
+     "start": 138.091,
+     "end": 138.161
+    },
+    {
+     "w": "India,",
+     "start": 138.254,
+     "end": 138.776
+    },
+    {
+     "w": "isn't",
+     "start": 139.02,
+     "end": 139.322
+    },
+    {
+     "w": "a",
+     "start": 139.368,
+     "end": 139.403
+    },
+    {
+     "w": "bank,",
+     "start": 139.484,
+     "end": 139.949
+    },
+    {
+     "w": "and",
+     "start": 139.995,
+     "end": 140.169
+    },
+    {
+     "w": "it",
+     "start": 140.239,
+     "end": 140.32
+    },
+    {
+     "w": "doesn't",
+     "start": 140.39,
+     "end": 140.703
+    },
+    {
+     "w": "hold",
+     "start": 140.75,
+     "end": 140.947
+    },
+    {
+     "w": "anyone's",
+     "start": 141.017,
+     "end": 141.47
+    },
+    {
+     "w": "money.",
+     "start": 141.528,
+     "end": 142.004
+    },
+    {
+     "w": "It",
+     "start": 142.329,
+     "end": 142.468
+    },
+    {
+     "w": "was",
+     "start": 142.515,
+     "end": 142.619
+    },
+    {
+     "w": "set",
+     "start": 142.666,
+     "end": 142.863
+    },
+    {
+     "w": "up",
+     "start": 142.933,
+     "end": 143.083
+    },
+    {
+     "w": "by",
+     "start": 143.2,
+     "end": 143.351
+    },
+    {
+     "w": "the",
+     "start": 143.42,
+     "end": 143.49
+    },
+    {
+     "w": "Reserve",
+     "start": 143.548,
+     "end": 143.919
+    },
+    {
+     "w": "Bank",
+     "start": 143.966,
+     "end": 144.186
+    },
+    {
+     "w": "and",
+     "start": 144.244,
+     "end": 144.326
+    },
+    {
+     "w": "India's",
+     "start": 144.395,
+     "end": 144.744
+    },
+    {
+     "w": "banks",
+     "start": 144.825,
+     "end": 145.162
+    },
+    {
+     "w": "as",
+     "start": 145.278,
+     "end": 145.51
+    },
+    {
+     "w": "a",
+     "start": 145.58,
+     "end": 145.603
+    },
+    {
+     "w": "not-for-profit,",
+     "start": 145.673,
+     "end": 146.717
+    },
+    {
+     "w": "to",
+     "start": 146.926,
+     "end": 147.031
+    },
+    {
+     "w": "run",
+     "start": 147.101,
+     "end": 147.275
+    },
+    {
+     "w": "the",
+     "start": 147.321,
+     "end": 147.391
+    },
+    {
+     "w": "rails",
+     "start": 147.46,
+     "end": 147.739
+    },
+    {
+     "w": "that",
+     "start": 147.774,
+     "end": 147.913
+    },
+    {
+     "w": "money",
+     "start": 147.994,
+     "end": 148.227
+    },
+    {
+     "w": "moves",
+     "start": 148.296,
+     "end": 148.552
+    },
+    {
+     "w": "on.",
+     "start": 148.61,
+     "end": 149.121
+    }
+   ]
+  },
+  {
+   "beat": "p11",
+   "text": "Its switch is like a giant traffic junction. Requests from every app and every bank in the country pour into it, and each one has to be routed correctly.",
+   "script": "Its switch is like a giant traffic junction. Requests from every app and every bank in the country pour into it, and each one has to be routed correctly.",
+   "chapter": "ch4",
+   "clipStart": 149.471,
+   "clipDuration": 9.288,
+   "start": 149.471,
+   "end": 158.759,
+   "spoken": 9.288,
+   "words": [
+    {
+     "w": "Its",
+     "start": 149.471,
+     "end": 149.692
+    },
+    {
+     "w": "switch",
+     "start": 149.726,
+     "end": 150.005
+    },
+    {
+     "w": "is",
+     "start": 150.075,
+     "end": 150.202
+    },
+    {
+     "w": "like",
+     "start": 150.249,
+     "end": 150.423
+    },
+    {
+     "w": "a",
+     "start": 150.446,
+     "end": 150.481
+    },
+    {
+     "w": "giant",
+     "start": 150.551,
+     "end": 150.864
+    },
+    {
+     "w": "traffic",
+     "start": 150.887,
+     "end": 151.212
+    },
+    {
+     "w": "junction.",
+     "start": 151.259,
+     "end": 151.851
+    },
+    {
+     "w": "Requests",
+     "start": 152.176,
+     "end": 152.675
+    },
+    {
+     "w": "from",
+     "start": 152.722,
+     "end": 152.908
+    },
+    {
+     "w": "every",
+     "start": 152.977,
+     "end": 153.198
+    },
+    {
+     "w": "app",
+     "start": 153.314,
+     "end": 153.593
+    },
+    {
+     "w": "and",
+     "start": 153.674,
+     "end": 153.848
+    },
+    {
+     "w": "every",
+     "start": 153.918,
+     "end": 154.15
+    },
+    {
+     "w": "bank",
+     "start": 154.208,
+     "end": 154.417
+    },
+    {
+     "w": "in",
+     "start": 154.463,
+     "end": 154.521
+    },
+    {
+     "w": "the",
+     "start": 154.568,
+     "end": 154.637
+    },
+    {
+     "w": "country",
+     "start": 154.695,
+     "end": 155.044
+    },
+    {
+     "w": "pour",
+     "start": 155.137,
+     "end": 155.369
+    },
+    {
+     "w": "into",
+     "start": 155.45,
+     "end": 155.671
+    },
+    {
+     "w": "it,",
+     "start": 155.764,
+     "end": 156.019
+    },
+    {
+     "w": "and",
+     "start": 156.263,
+     "end": 156.449
+    },
+    {
+     "w": "each",
+     "start": 156.53,
+     "end": 156.739
+    },
+    {
+     "w": "one",
+     "start": 156.797,
+     "end": 156.971
+    },
+    {
+     "w": "has",
+     "start": 157.029,
+     "end": 157.215
+    },
+    {
+     "w": "to",
+     "start": 157.285,
+     "end": 157.354
+    },
+    {
+     "w": "be",
+     "start": 157.412,
+     "end": 157.482
+    },
+    {
+     "w": "routed",
+     "start": 157.528,
+     "end": 157.853
+    },
+    {
+     "w": "correctly.",
+     "start": 157.935,
+     "end": 158.759
+    }
+   ]
+  },
+  {
+   "beat": "p12",
+   "text": "First, it looks up the shopkeeper's U P I ID in a directory and finds out which bank he uses. Now it knows both ends of the journey: your bank, and his.",
+   "script": "First, it looks up the shopkeeper's UPI ID in a directory and finds out which bank he uses. Now it knows both ends of the journey: your bank, and his.",
+   "chapter": "ch4",
+   "clipStart": 159.109,
+   "clipDuration": 11.471,
+   "start": 159.109,
+   "end": 170.58,
+   "spoken": 11.471,
+   "words": [
+    {
+     "w": "First,",
+     "start": 159.109,
+     "end": 159.585
+    },
+    {
+     "w": "it",
+     "start": 159.666,
+     "end": 159.794
+    },
+    {
+     "w": "looks",
+     "start": 159.84,
+     "end": 160.049
+    },
+    {
+     "w": "up",
+     "start": 160.084,
+     "end": 160.177
+    },
+    {
+     "w": "the",
+     "start": 160.212,
+     "end": 160.282
+    },
+    {
+     "w": "shopkeeper's",
+     "start": 160.316,
+     "end": 160.978
+    },
+    {
+     "w": "U",
+     "start": 161.094,
+     "end": 161.21
+    },
+    {
+     "w": "P",
+     "start": 161.292,
+     "end": 161.327
+    },
+    {
+     "w": "I",
+     "start": 161.501,
+     "end": 161.617
+    },
+    {
+     "w": "ID",
+     "start": 161.791,
+     "end": 162.011
+    },
+    {
+     "w": "in",
+     "start": 162.395,
+     "end": 162.546
+    },
+    {
+     "w": "a",
+     "start": 162.592,
+     "end": 162.615
+    },
+    {
+     "w": "directory",
+     "start": 162.673,
+     "end": 163.207
+    },
+    {
+     "w": "and",
+     "start": 163.532,
+     "end": 163.753
+    },
+    {
+     "w": "finds",
+     "start": 163.834,
+     "end": 164.159
+    },
+    {
+     "w": "out",
+     "start": 164.206,
+     "end": 164.392
+    },
+    {
+     "w": "which",
+     "start": 164.45,
+     "end": 164.67
+    },
+    {
+     "w": "bank",
+     "start": 164.751,
+     "end": 165.007
+    },
+    {
+     "w": "he",
+     "start": 165.053,
+     "end": 165.135
+    },
+    {
+     "w": "uses.",
+     "start": 165.204,
+     "end": 165.843
+    },
+    {
+     "w": "Now",
+     "start": 166.447,
+     "end": 166.644
+    },
+    {
+     "w": "it",
+     "start": 166.714,
+     "end": 166.795
+    },
+    {
+     "w": "knows",
+     "start": 166.841,
+     "end": 167.108
+    },
+    {
+     "w": "both",
+     "start": 167.19,
+     "end": 167.433
+    },
+    {
+     "w": "ends",
+     "start": 167.561,
+     "end": 167.828
+    },
+    {
+     "w": "of",
+     "start": 167.875,
+     "end": 167.944
+    },
+    {
+     "w": "the",
+     "start": 168.002,
+     "end": 168.072
+    },
+    {
+     "w": "journey:",
+     "start": 168.142,
+     "end": 168.676
+    },
+    {
+     "w": "your",
+     "start": 168.919,
+     "end": 169.14
+    },
+    {
+     "w": "bank,",
+     "start": 169.21,
+     "end": 169.57
+    },
+    {
+     "w": "and",
+     "start": 169.662,
+     "end": 169.918
+    },
+    {
+     "w": "his.",
+     "start": 169.999,
+     "end": 170.58
+    }
+   ]
+  },
+  {
+   "beat": "p13",
+   "text": "Here's where the order matters. The switch doesn't touch the shopkeeper's account yet. First it goes to your bank and asks two questions: is this really you, and do you have twenty rupees?",
+   "script": "Here's where the order matters. The switch doesn't touch the shopkeeper's account yet. First it goes to your bank and asks two questions: is this really you, and do you have twenty rupees?",
+   "chapter": "ch5",
+   "clipStart": 171.38,
+   "clipDuration": 11.703,
+   "start": 171.38,
+   "end": 183.083,
+   "spoken": 11.703,
+   "words": [
+    {
+     "w": "Here's",
+     "start": 171.38,
+     "end": 171.647
+    },
+    {
+     "w": "where",
+     "start": 171.67,
+     "end": 171.81
+    },
+    {
+     "w": "the",
+     "start": 171.844,
+     "end": 171.914
+    },
+    {
+     "w": "order",
+     "start": 171.984,
+     "end": 172.216
+    },
+    {
+     "w": "matters.",
+     "start": 172.262,
+     "end": 172.738
+    },
+    {
+     "w": "The",
+     "start": 172.796,
+     "end": 172.901
+    },
+    {
+     "w": "switch",
+     "start": 172.947,
+     "end": 173.18
+    },
+    {
+     "w": "doesn't",
+     "start": 173.238,
+     "end": 173.516
+    },
+    {
+     "w": "touch",
+     "start": 173.563,
+     "end": 173.76
+    },
+    {
+     "w": "the",
+     "start": 173.806,
+     "end": 173.876
+    },
+    {
+     "w": "shopkeeper's",
+     "start": 173.923,
+     "end": 174.526
+    },
+    {
+     "w": "account",
+     "start": 174.573,
+     "end": 174.933
+    },
+    {
+     "w": "yet.",
+     "start": 175.002,
+     "end": 175.443
+    },
+    {
+     "w": "First",
+     "start": 176.256,
+     "end": 176.593
+    },
+    {
+     "w": "it",
+     "start": 176.709,
+     "end": 176.848
+    },
+    {
+     "w": "goes",
+     "start": 176.918,
+     "end": 177.127
+    },
+    {
+     "w": "to",
+     "start": 177.173,
+     "end": 177.231
+    },
+    {
+     "w": "your",
+     "start": 177.301,
+     "end": 177.417
+    },
+    {
+     "w": "bank",
+     "start": 177.464,
+     "end": 177.707
+    },
+    {
+     "w": "and",
+     "start": 177.765,
+     "end": 177.847
+    },
+    {
+     "w": "asks",
+     "start": 177.928,
+     "end": 178.276
+    },
+    {
+     "w": "two",
+     "start": 178.392,
+     "end": 178.59
+    },
+    {
+     "w": "questions:",
+     "start": 178.659,
+     "end": 179.321
+    },
+    {
+     "w": "is",
+     "start": 180.018,
+     "end": 180.18
+    },
+    {
+     "w": "this",
+     "start": 180.227,
+     "end": 180.366
+    },
+    {
+     "w": "really",
+     "start": 180.436,
+     "end": 180.714
+    },
+    {
+     "w": "you,",
+     "start": 180.784,
+     "end": 181.063
+    },
+    {
+     "w": "and",
+     "start": 181.098,
+     "end": 181.295
+    },
+    {
+     "w": "do",
+     "start": 181.353,
+     "end": 181.423
+    },
+    {
+     "w": "you",
+     "start": 181.481,
+     "end": 181.55
+    },
+    {
+     "w": "have",
+     "start": 181.62,
+     "end": 181.783
+    },
+    {
+     "w": "twenty",
+     "start": 181.806,
+     "end": 182.131
+    },
+    {
+     "w": "rupees?",
+     "start": 182.189,
+     "end": 183.083
+    }
+   ]
+  },
+  {
+   "beat": "p14",
+   "text": "Your bank unlocks your PIN, the only place that can, and checks it. It checks your balance. Then it takes out twenty rupees.",
+   "script": "Your bank unlocks your PIN, the only place that can, and checks it. It checks your balance. Then it takes out twenty rupees.",
+   "chapter": "ch5",
+   "clipStart": 183.432,
+   "clipDuration": 8.313,
+   "start": 183.432,
+   "end": 191.745,
+   "spoken": 8.313,
+   "words": [
+    {
+     "w": "Your",
+     "start": 183.432,
+     "end": 183.653
+    },
+    {
+     "w": "bank",
+     "start": 183.711,
+     "end": 183.966
+    },
+    {
+     "w": "unlocks",
+     "start": 184.082,
+     "end": 184.512
+    },
+    {
+     "w": "your",
+     "start": 184.558,
+     "end": 184.697
+    },
+    {
+     "w": "PIN,",
+     "start": 184.767,
+     "end": 185.173
+    },
+    {
+     "w": "the",
+     "start": 185.324,
+     "end": 185.441
+    },
+    {
+     "w": "only",
+     "start": 185.533,
+     "end": 185.754
+    },
+    {
+     "w": "place",
+     "start": 185.824,
+     "end": 186.079
+    },
+    {
+     "w": "that",
+     "start": 186.114,
+     "end": 186.253
+    },
+    {
+     "w": "can,",
+     "start": 186.323,
+     "end": 186.776
+    },
+    {
+     "w": "and",
+     "start": 186.927,
+     "end": 187.124
+    },
+    {
+     "w": "checks",
+     "start": 187.17,
+     "end": 187.449
+    },
+    {
+     "w": "it.",
+     "start": 187.507,
+     "end": 187.739
+    },
+    {
+     "w": "It",
+     "start": 188.064,
+     "end": 188.227
+    },
+    {
+     "w": "checks",
+     "start": 188.273,
+     "end": 188.552
+    },
+    {
+     "w": "your",
+     "start": 188.598,
+     "end": 188.726
+    },
+    {
+     "w": "balance.",
+     "start": 188.784,
+     "end": 189.33
+    },
+    {
+     "w": "Then",
+     "start": 189.446,
+     "end": 189.643
+    },
+    {
+     "w": "it",
+     "start": 189.701,
+     "end": 189.783
+    },
+    {
+     "w": "takes",
+     "start": 189.829,
+     "end": 190.119
+    },
+    {
+     "w": "out",
+     "start": 190.212,
+     "end": 190.526
+    },
+    {
+     "w": "twenty",
+     "start": 190.619,
+     "end": 190.955
+    },
+    {
+     "w": "rupees.",
+     "start": 191.013,
+     "end": 191.745
+    }
+   ]
+  },
+  {
+   "beat": "p15",
+   "text": "Only after your bank confirms the debit does the switch go to the shopkeeper's bank and say: add twenty rupees.",
+   "script": "Only after your bank confirms the debit does the switch go to the shopkeeper's bank and say: add twenty rupees.",
+   "chapter": "ch5",
+   "clipStart": 192.095,
+   "clipDuration": 6.269,
+   "start": 192.095,
+   "end": 198.364,
+   "spoken": 6.269,
+   "words": [
+    {
+     "w": "Only",
+     "start": 192.095,
+     "end": 192.339
+    },
+    {
+     "w": "after",
+     "start": 192.385,
+     "end": 192.559
+    },
+    {
+     "w": "your",
+     "start": 192.594,
+     "end": 192.71
+    },
+    {
+     "w": "bank",
+     "start": 192.757,
+     "end": 192.954
+    },
+    {
+     "w": "confirms",
+     "start": 192.977,
+     "end": 193.407
+    },
+    {
+     "w": "the",
+     "start": 193.465,
+     "end": 193.558
+    },
+    {
+     "w": "debit",
+     "start": 193.616,
+     "end": 193.976
+    },
+    {
+     "w": "does",
+     "start": 194.22,
+     "end": 194.452
+    },
+    {
+     "w": "the",
+     "start": 194.487,
+     "end": 194.556
+    },
+    {
+     "w": "switch",
+     "start": 194.603,
+     "end": 194.87
+    },
+    {
+     "w": "go",
+     "start": 194.939,
+     "end": 195.079
+    },
+    {
+     "w": "to",
+     "start": 195.137,
+     "end": 195.195
+    },
+    {
+     "w": "the",
+     "start": 195.265,
+     "end": 195.334
+    },
+    {
+     "w": "shopkeeper's",
+     "start": 195.369,
+     "end": 195.891
+    },
+    {
+     "w": "bank",
+     "start": 195.95,
+     "end": 196.182
+    },
+    {
+     "w": "and",
+     "start": 196.24,
+     "end": 196.333
+    },
+    {
+     "w": "say:",
+     "start": 196.391,
+     "end": 196.774
+    },
+    {
+     "w": "add",
+     "start": 196.983,
+     "end": 197.169
+    },
+    {
+     "w": "twenty",
+     "start": 197.203,
+     "end": 197.505
+    },
+    {
+     "w": "rupees.",
+     "start": 197.575,
+     "end": 198.364
+    }
+   ]
+  },
+  {
+   "beat": "p16",
+   "text": "Debit first, credit second. That order means money is never added on one side before it's actually taken from the other.",
+   "script": "Debit first, credit second. That order means money is never added on one side before it's actually taken from the other.",
+   "chapter": "ch5",
+   "clipStart": 198.715,
+   "clipDuration": 7.663,
+   "start": 198.715,
+   "end": 206.378,
+   "spoken": 7.663,
+   "words": [
+    {
+     "w": "Debit",
+     "start": 198.715,
+     "end": 199.133
+    },
+    {
+     "w": "first,",
+     "start": 199.191,
+     "end": 199.655
+    },
+    {
+     "w": "credit",
+     "start": 199.806,
+     "end": 200.143
+    },
+    {
+     "w": "second.",
+     "start": 200.213,
+     "end": 200.77
+    },
+    {
+     "w": "That",
+     "start": 201.153,
+     "end": 201.385
+    },
+    {
+     "w": "order",
+     "start": 201.455,
+     "end": 201.734
+    },
+    {
+     "w": "means",
+     "start": 201.78,
+     "end": 201.966
+    },
+    {
+     "w": "money",
+     "start": 202.035,
+     "end": 202.244
+    },
+    {
+     "w": "is",
+     "start": 202.279,
+     "end": 202.349
+    },
+    {
+     "w": "never",
+     "start": 202.419,
+     "end": 202.651
+    },
+    {
+     "w": "added",
+     "start": 202.732,
+     "end": 203.011
+    },
+    {
+     "w": "on",
+     "start": 203.057,
+     "end": 203.162
+    },
+    {
+     "w": "one",
+     "start": 203.243,
+     "end": 203.429
+    },
+    {
+     "w": "side",
+     "start": 203.463,
+     "end": 203.87
+    },
+    {
+     "w": "before",
+     "start": 204.079,
+     "end": 204.404
+    },
+    {
+     "w": "it's",
+     "start": 204.439,
+     "end": 204.59
+    },
+    {
+     "w": "actually",
+     "start": 204.624,
+     "end": 204.984
+    },
+    {
+     "w": "taken",
+     "start": 205.042,
+     "end": 205.321
+    },
+    {
+     "w": "from",
+     "start": 205.379,
+     "end": 205.53
+    },
+    {
+     "w": "the",
+     "start": 205.576,
+     "end": 205.658
+    },
+    {
+     "w": "other.",
+     "start": 205.727,
+     "end": 206.378
+    }
+   ]
+  },
+  {
+   "beat": "p17",
+   "text": "Now the confirmation races back along the same path. Your phone shows: payment successful.",
+   "script": "Now the confirmation races back along the same path. Your phone shows: payment successful.",
+   "chapter": "ch6",
+   "clipStart": 207.177,
+   "clipDuration": 5.851,
+   "start": 207.177,
+   "end": 213.028,
+   "spoken": 5.851,
+   "words": [
+    {
+     "w": "Now",
+     "start": 207.177,
+     "end": 207.49
+    },
+    {
+     "w": "the",
+     "start": 207.769,
+     "end": 207.885
+    },
+    {
+     "w": "confirmation",
+     "start": 207.943,
+     "end": 208.489
+    },
+    {
+     "w": "races",
+     "start": 208.547,
+     "end": 208.826
+    },
+    {
+     "w": "back",
+     "start": 208.884,
+     "end": 209.069
+    },
+    {
+     "w": "along",
+     "start": 209.151,
+     "end": 209.441
+    },
+    {
+     "w": "the",
+     "start": 209.499,
+     "end": 209.569
+    },
+    {
+     "w": "same",
+     "start": 209.615,
+     "end": 209.824
+    },
+    {
+     "w": "path.",
+     "start": 209.871,
+     "end": 210.288
+    },
+    {
+     "w": "Your",
+     "start": 210.439,
+     "end": 210.637
+    },
+    {
+     "w": "phone",
+     "start": 210.672,
+     "end": 210.915
+    },
+    {
+     "w": "shows:",
+     "start": 210.95,
+     "end": 211.368
+    },
+    {
+     "w": "payment",
+     "start": 211.542,
+     "end": 211.995
+    },
+    {
+     "w": "successful.",
+     "start": 212.076,
+     "end": 213.028
+    }
+   ]
+  },
+  {
+   "beat": "p18",
+   "text": "And the little speaker on the counter? It has its own SIM card. A message reaches it over the mobile network, and it reads it out loud:",
+   "script": "And the little speaker on the counter? It has its own SIM card. A message reaches it over the mobile network, and it reads it out loud:",
+   "chapter": "ch6",
+   "clipStart": 213.379,
+   "clipDuration": 8.777,
+   "start": 213.379,
+   "end": 222.156,
+   "spoken": 8.777,
+   "words": [
+    {
+     "w": "And",
+     "start": 213.379,
+     "end": 213.553
+    },
+    {
+     "w": "the",
+     "start": 213.611,
+     "end": 213.681
+    },
+    {
+     "w": "little",
+     "start": 213.727,
+     "end": 213.948
+    },
+    {
+     "w": "speaker",
+     "start": 213.971,
+     "end": 214.343
+    },
+    {
+     "w": "on",
+     "start": 214.412,
+     "end": 214.505
+    },
+    {
+     "w": "the",
+     "start": 214.54,
+     "end": 214.61
+    },
+    {
+     "w": "counter?",
+     "start": 214.668,
+     "end": 215.213
+    },
+    {
+     "w": "It",
+     "start": 215.597,
+     "end": 215.736
+    },
+    {
+     "w": "has",
+     "start": 215.794,
+     "end": 215.933
+    },
+    {
+     "w": "its",
+     "start": 215.991,
+     "end": 216.107
+    },
+    {
+     "w": "own",
+     "start": 216.165,
+     "end": 216.351
+    },
+    {
+     "w": "SIM",
+     "start": 216.409,
+     "end": 216.583
+    },
+    {
+     "w": "card.",
+     "start": 216.665,
+     "end": 217.071
+    },
+    {
+     "w": "A",
+     "start": 217.768,
+     "end": 217.837
+    },
+    {
+     "w": "message",
+     "start": 217.93,
+     "end": 218.29
+    },
+    {
+     "w": "reaches",
+     "start": 218.348,
+     "end": 218.662
+    },
+    {
+     "w": "it",
+     "start": 218.72,
+     "end": 218.824
+    },
+    {
+     "w": "over",
+     "start": 218.882,
+     "end": 219.079
+    },
+    {
+     "w": "the",
+     "start": 219.126,
+     "end": 219.196
+    },
+    {
+     "w": "mobile",
+     "start": 219.242,
+     "end": 219.567
+    },
+    {
+     "w": "network,",
+     "start": 219.602,
+     "end": 220.182
+    },
+    {
+     "w": "and",
+     "start": 220.391,
+     "end": 220.554
+    },
+    {
+     "w": "it",
+     "start": 220.612,
+     "end": 220.693
+    },
+    {
+     "w": "reads",
+     "start": 220.809,
+     "end": 221.088
+    },
+    {
+     "w": "it",
+     "start": 221.134,
+     "end": 221.204
+    },
+    {
+     "w": "out",
+     "start": 221.262,
+     "end": 221.425
+    },
+    {
+     "w": "loud:",
+     "start": 221.494,
+     "end": 222.156
+    }
+   ]
+  },
+  {
+   "beat": "p18b",
+   "text": "Twenty rupees received.",
+   "script": "Twenty rupees received.",
+   "chapter": "ch6",
+   "clipStart": 222.506,
+   "clipDuration": 1.486,
+   "start": 222.606,
+   "end": 223.686,
+   "spoken": 1.08,
+   "words": [
+    {
+     "w": "Twenty",
+     "start": 222.606,
+     "end": 222.846
+    },
+    {
+     "w": "rupees",
+     "start": 222.926,
+     "end": 223.226
+    },
+    {
+     "w": "received",
+     "start": 223.266,
+     "end": 223.686
+    }
+   ]
+  },
+  {
+   "beat": "p19",
+   "text": "That's the whole journey. Phone, tower, fibre, your app's bank, N P C I's switch, your bank, the shop's bank, and back. In about two seconds.",
+   "script": "That's the whole journey. Phone, tower, fibre, your app's bank, NPCI's switch, your bank, the shop's bank, and back. In about two seconds.",
+   "chapter": "ch6",
+   "clipStart": 224.342,
+   "clipDuration": 10.31,
+   "start": 224.342,
+   "end": 234.652,
+   "spoken": 10.31,
+   "words": [
+    {
+     "w": "That's",
+     "start": 224.342,
+     "end": 224.632
+    },
+    {
+     "w": "the",
+     "start": 224.667,
+     "end": 224.737
+    },
+    {
+     "w": "whole",
+     "start": 224.783,
+     "end": 224.969
+    },
+    {
+     "w": "journey.",
+     "start": 225.004,
+     "end": 225.468
+    },
+    {
+     "w": "Phone,",
+     "start": 225.642,
+     "end": 226.142
+    },
+    {
+     "w": "tower,",
+     "start": 226.292,
+     "end": 226.815
+    },
+    {
+     "w": "fibre,",
+     "start": 226.931,
+     "end": 227.523
+    },
+    {
+     "w": "your",
+     "start": 227.732,
+     "end": 227.871
+    },
+    {
+     "w": "app's",
+     "start": 227.918,
+     "end": 228.127
+    },
+    {
+     "w": "bank,",
+     "start": 228.185,
+     "end": 228.591
+    },
+    {
+     "w": "N",
+     "start": 229.032,
+     "end": 229.207
+    },
+    {
+     "w": "P",
+     "start": 229.323,
+     "end": 229.381
+    },
+    {
+     "w": "C",
+     "start": 229.532,
+     "end": 229.578
+    },
+    {
+     "w": "I's",
+     "start": 229.787,
+     "end": 230.008
+    },
+    {
+     "w": "switch,",
+     "start": 230.066,
+     "end": 230.507
+    },
+    {
+     "w": "your",
+     "start": 230.716,
+     "end": 230.855
+    },
+    {
+     "w": "bank,",
+     "start": 230.925,
+     "end": 231.285
+    },
+    {
+     "w": "the",
+     "start": 231.331,
+     "end": 231.424
+    },
+    {
+     "w": "shop's",
+     "start": 231.471,
+     "end": 231.772
+    },
+    {
+     "w": "bank,",
+     "start": 231.842,
+     "end": 232.121
+    },
+    {
+     "w": "and",
+     "start": 232.156,
+     "end": 232.295
+    },
+    {
+     "w": "back.",
+     "start": 232.364,
+     "end": 232.713
+    },
+    {
+     "w": "In",
+     "start": 233.317,
+     "end": 233.456
+    },
+    {
+     "w": "about",
+     "start": 233.491,
+     "end": 233.711
+    },
+    {
+     "w": "two",
+     "start": 233.734,
+     "end": 233.885
+    },
+    {
+     "w": "seconds.",
+     "start": 233.955,
+     "end": 234.652
+    }
+   ]
+  },
+  {
+   "beat": "p20",
+   "text": "But sometimes it doesn't work. You've probably seen it: money cut from your account, but the shop never got it.",
+   "script": "But sometimes it doesn't work. You've probably seen it: money cut from your account, but the shop never got it.",
+   "chapter": "ch7",
+   "clipStart": 235.452,
+   "clipDuration": 6.92,
+   "start": 235.452,
+   "end": 242.372,
+   "spoken": 6.92,
+   "words": [
+    {
+     "w": "But",
+     "start": 235.452,
+     "end": 235.638
+    },
+    {
+     "w": "sometimes",
+     "start": 235.673,
+     "end": 236.207
+    },
+    {
+     "w": "it",
+     "start": 236.265,
+     "end": 236.334
+    },
+    {
+     "w": "doesn't",
+     "start": 236.381,
+     "end": 236.648
+    },
+    {
+     "w": "work.",
+     "start": 236.683,
+     "end": 237.089
+    },
+    {
+     "w": "You've",
+     "start": 237.472,
+     "end": 237.716
+    },
+    {
+     "w": "probably",
+     "start": 237.739,
+     "end": 238.146
+    },
+    {
+     "w": "seen",
+     "start": 238.192,
+     "end": 238.401
+    },
+    {
+     "w": "it:",
+     "start": 238.471,
+     "end": 238.738
+    },
+    {
+     "w": "money",
+     "start": 238.912,
+     "end": 239.156
+    },
+    {
+     "w": "cut",
+     "start": 239.225,
+     "end": 239.388
+    },
+    {
+     "w": "from",
+     "start": 239.434,
+     "end": 239.562
+    },
+    {
+     "w": "your",
+     "start": 239.608,
+     "end": 239.759
+    },
+    {
+     "w": "account,",
+     "start": 239.806,
+     "end": 240.398
+    },
+    {
+     "w": "but",
+     "start": 240.607,
+     "end": 240.769
+    },
+    {
+     "w": "the",
+     "start": 240.804,
+     "end": 240.874
+    },
+    {
+     "w": "shop",
+     "start": 240.932,
+     "end": 241.211
+    },
+    {
+     "w": "never",
+     "start": 241.303,
+     "end": 241.524
+    },
+    {
+     "w": "got",
+     "start": 241.594,
+     "end": 241.837
+    },
+    {
+     "w": "it.",
+     "start": 241.907,
+     "end": 242.372
+    }
+   ]
+  },
+  {
+   "beat": "p21",
+   "text": "Remember the order: debit first, credit second. A failure in between is exactly when this happens. Your bank took the money out, but the credit on the other side failed or timed out.",
+   "script": "Remember the order: debit first, credit second. A failure in between is exactly when this happens. Your bank took the money out, but the credit on the other side failed or timed out.",
+   "chapter": "ch7",
+   "clipStart": 242.721,
+   "clipDuration": 11.982,
+   "start": 242.721,
+   "end": 254.702,
+   "spoken": 11.981,
+   "words": [
+    {
+     "w": "Remember",
+     "start": 242.721,
+     "end": 243.243
+    },
+    {
+     "w": "the",
+     "start": 243.301,
+     "end": 243.383
+    },
+    {
+     "w": "order:",
+     "start": 243.464,
+     "end": 244.01
+    },
+    {
+     "w": "debit",
+     "start": 244.335,
+     "end": 244.671
+    },
+    {
+     "w": "first,",
+     "start": 244.741,
+     "end": 245.322
+    },
+    {
+     "w": "credit",
+     "start": 245.473,
+     "end": 245.809
+    },
+    {
+     "w": "second.",
+     "start": 245.879,
+     "end": 246.425
+    },
+    {
+     "w": "A",
+     "start": 246.75,
+     "end": 246.819
+    },
+    {
+     "w": "failure",
+     "start": 246.935,
+     "end": 247.4
+    },
+    {
+     "w": "in",
+     "start": 247.481,
+     "end": 247.574
+    },
+    {
+     "w": "between",
+     "start": 247.644,
+     "end": 247.969
+    },
+    {
+     "w": "is",
+     "start": 248.038,
+     "end": 248.12
+    },
+    {
+     "w": "exactly",
+     "start": 248.189,
+     "end": 248.619
+    },
+    {
+     "w": "when",
+     "start": 248.654,
+     "end": 248.77
+    },
+    {
+     "w": "this",
+     "start": 248.816,
+     "end": 248.944
+    },
+    {
+     "w": "happens.",
+     "start": 249.002,
+     "end": 249.571
+    },
+    {
+     "w": "Your",
+     "start": 250.175,
+     "end": 250.36
+    },
+    {
+     "w": "bank",
+     "start": 250.418,
+     "end": 250.627
+    },
+    {
+     "w": "took",
+     "start": 250.674,
+     "end": 250.825
+    },
+    {
+     "w": "the",
+     "start": 250.871,
+     "end": 250.941
+    },
+    {
+     "w": "money",
+     "start": 251.011,
+     "end": 251.243
+    },
+    {
+     "w": "out,",
+     "start": 251.312,
+     "end": 251.603
+    },
+    {
+     "w": "but",
+     "start": 251.684,
+     "end": 251.858
+    },
+    {
+     "w": "the",
+     "start": 251.893,
+     "end": 251.963
+    },
+    {
+     "w": "credit",
+     "start": 252.009,
+     "end": 252.322
+    },
+    {
+     "w": "on",
+     "start": 252.38,
+     "end": 252.473
+    },
+    {
+     "w": "the",
+     "start": 252.508,
+     "end": 252.578
+    },
+    {
+     "w": "other",
+     "start": 252.659,
+     "end": 252.88
+    },
+    {
+     "w": "side",
+     "start": 252.926,
+     "end": 253.147
+    },
+    {
+     "w": "failed",
+     "start": 253.205,
+     "end": 253.518
+    },
+    {
+     "w": "or",
+     "start": 253.588,
+     "end": 253.704
+    },
+    {
+     "w": "timed",
+     "start": 253.762,
+     "end": 254.076
+    },
+    {
+     "w": "out.",
+     "start": 254.122,
+     "end": 254.702
+    }
+   ]
+  },
+  {
+   "beat": "p22",
+   "text": "Your money isn't lost. It's stuck in the middle, and the rules say it has to come back. Under the Reserve Bank's rules, a failed U P I payment like this must be reversed automatically by the next day. If it isn't, the bank has to pay you one hundred rupees for every extra day of delay.",
+   "script": "Your money isn't lost. It's stuck in the middle, and the rules say it has to come back. Under the Reserve Bank's rules, a failed UPI payment like this must be reversed automatically by the next day. If it isn't, the bank has to pay you one hundred rupees for every extra day of delay.",
+   "chapter": "ch7",
+   "clipStart": 255.053,
+   "clipDuration": 15.975,
+   "start": 255.053,
+   "end": 271.028,
+   "spoken": 15.975,
+   "words": [
+    {
+     "w": "Your",
+     "start": 255.053,
+     "end": 255.274
+    },
+    {
+     "w": "money",
+     "start": 255.332,
+     "end": 255.564
+    },
+    {
+     "w": "isn't",
+     "start": 255.622,
+     "end": 255.842
+    },
+    {
+     "w": "lost.",
+     "start": 255.877,
+     "end": 256.237
+    },
+    {
+     "w": "It's",
+     "start": 256.33,
+     "end": 256.551
+    },
+    {
+     "w": "stuck",
+     "start": 256.574,
+     "end": 256.794
+    },
+    {
+     "w": "in",
+     "start": 256.853,
+     "end": 256.922
+    },
+    {
+     "w": "the",
+     "start": 256.957,
+     "end": 257.027
+    },
+    {
+     "w": "middle,",
+     "start": 257.073,
+     "end": 257.456
+    },
+    {
+     "w": "and",
+     "start": 257.572,
+     "end": 257.735
+    },
+    {
+     "w": "the",
+     "start": 257.781,
+     "end": 257.851
+    },
+    {
+     "w": "rules",
+     "start": 257.897,
+     "end": 258.164
+    },
+    {
+     "w": "say",
+     "start": 258.199,
+     "end": 258.385
+    },
+    {
+     "w": "it",
+     "start": 258.443,
+     "end": 258.524
+    },
+    {
+     "w": "has",
+     "start": 258.582,
+     "end": 258.71
+    },
+    {
+     "w": "to",
+     "start": 258.768,
+     "end": 258.826
+    },
+    {
+     "w": "come",
+     "start": 258.896,
+     "end": 259.058
+    },
+    {
+     "w": "back.",
+     "start": 259.082,
+     "end": 259.476
+    },
+    {
+     "w": "Under",
+     "start": 260.289,
+     "end": 260.533
+    },
+    {
+     "w": "the",
+     "start": 260.579,
+     "end": 260.649
+    },
+    {
+     "w": "Reserve",
+     "start": 260.707,
+     "end": 261.044
+    },
+    {
+     "w": "Bank's",
+     "start": 261.067,
+     "end": 261.311
+    },
+    {
+     "w": "rules,",
+     "start": 261.369,
+     "end": 261.694
+    },
+    {
+     "w": "a",
+     "start": 261.74,
+     "end": 261.798
+    },
+    {
+     "w": "failed",
+     "start": 261.891,
+     "end": 262.216
+    },
+    {
+     "w": "U",
+     "start": 262.298,
+     "end": 262.414
+    },
+    {
+     "w": "P",
+     "start": 262.472,
+     "end": 262.507
+    },
+    {
+     "w": "I",
+     "start": 262.658,
+     "end": 262.681
+    },
+    {
+     "w": "payment",
+     "start": 262.762,
+     "end": 263.087
+    },
+    {
+     "w": "like",
+     "start": 263.134,
+     "end": 263.331
+    },
+    {
+     "w": "this",
+     "start": 263.366,
+     "end": 263.575
+    },
+    {
+     "w": "must",
+     "start": 263.644,
+     "end": 263.842
+    },
+    {
+     "w": "be",
+     "start": 263.888,
+     "end": 263.969
+    },
+    {
+     "w": "reversed",
+     "start": 264.016,
+     "end": 264.341
+    },
+    {
+     "w": "automatically",
+     "start": 264.387,
+     "end": 265.061
+    },
+    {
+     "w": "by",
+     "start": 265.107,
+     "end": 265.212
+    },
+    {
+     "w": "the",
+     "start": 265.258,
+     "end": 265.328
+    },
+    {
+     "w": "next",
+     "start": 265.386,
+     "end": 265.63
+    },
+    {
+     "w": "day.",
+     "start": 265.688,
+     "end": 266.013
+    },
+    {
+     "w": "If",
+     "start": 266.291,
+     "end": 266.419
+    },
+    {
+     "w": "it",
+     "start": 266.477,
+     "end": 266.558
+    },
+    {
+     "w": "isn't,",
+     "start": 266.617,
+     "end": 267.081
+    },
+    {
+     "w": "the",
+     "start": 267.197,
+     "end": 267.302
+    },
+    {
+     "w": "bank",
+     "start": 267.36,
+     "end": 267.557
+    },
+    {
+     "w": "has",
+     "start": 267.615,
+     "end": 267.754
+    },
+    {
+     "w": "to",
+     "start": 267.812,
+     "end": 267.87
+    },
+    {
+     "w": "pay",
+     "start": 267.952,
+     "end": 268.091
+    },
+    {
+     "w": "you",
+     "start": 268.137,
+     "end": 268.219
+    },
+    {
+     "w": "one",
+     "start": 268.3,
+     "end": 268.451
+    },
+    {
+     "w": "hundred",
+     "start": 268.509,
+     "end": 268.822
+    },
+    {
+     "w": "rupees",
+     "start": 268.892,
+     "end": 269.252
+    },
+    {
+     "w": "for",
+     "start": 269.31,
+     "end": 269.438
+    },
+    {
+     "w": "every",
+     "start": 269.507,
+     "end": 269.74
+    },
+    {
+     "w": "extra",
+     "start": 269.798,
+     "end": 270.053
+    },
+    {
+     "w": "day",
+     "start": 270.111,
+     "end": 270.216
+    },
+    {
+     "w": "of",
+     "start": 270.262,
+     "end": 270.32
+    },
+    {
+     "w": "delay.",
+     "start": 270.39,
+     "end": 271.028
+    }
+   ]
+  },
+  {
+   "beat": "p23",
+   "text": "So if it happens, don't panic. If the shop didn't get the money, you may need to pay again, but the first twenty rupees will come back to you. Check the status in your app, and if it hasn't returned by the next day, raise a complaint right there in the app.",
+   "script": "So if it happens, don't panic. If the shop didn't get the money, you may need to pay again, but the first twenty rupees will come back to you. Check the status in your app, and if it hasn't returned by the next day, raise a complaint right there in the app.",
+   "chapter": "ch7",
+   "clipStart": 271.378,
+   "clipDuration": 15.697,
+   "start": 271.378,
+   "end": 287.075,
+   "spoken": 15.697,
+   "words": [
+    {
+     "w": "So",
+     "start": 271.378,
+     "end": 271.552
+    },
+    {
+     "w": "if",
+     "start": 271.599,
+     "end": 271.668
+    },
+    {
+     "w": "it",
+     "start": 271.715,
+     "end": 271.784
+    },
+    {
+     "w": "happens,",
+     "start": 271.842,
+     "end": 272.458
+    },
+    {
+     "w": "don't",
+     "start": 272.632,
+     "end": 272.852
+    },
+    {
+     "w": "panic.",
+     "start": 272.911,
+     "end": 273.398
+    },
+    {
+     "w": "If",
+     "start": 273.677,
+     "end": 273.816
+    },
+    {
+     "w": "the",
+     "start": 273.863,
+     "end": 273.932
+    },
+    {
+     "w": "shop",
+     "start": 273.979,
+     "end": 274.199
+    },
+    {
+     "w": "didn't",
+     "start": 274.269,
+     "end": 274.478
+    },
+    {
+     "w": "get",
+     "start": 274.513,
+     "end": 274.652
+    },
+    {
+     "w": "the",
+     "start": 274.698,
+     "end": 274.768
+    },
+    {
+     "w": "money,",
+     "start": 274.815,
+     "end": 275.14
+    },
+    {
+     "w": "you",
+     "start": 275.198,
+     "end": 275.302
+    },
+    {
+     "w": "may",
+     "start": 275.349,
+     "end": 275.465
+    },
+    {
+     "w": "need",
+     "start": 275.511,
+     "end": 275.685
+    },
+    {
+     "w": "to",
+     "start": 275.732,
+     "end": 275.801
+    },
+    {
+     "w": "pay",
+     "start": 275.871,
+     "end": 276.034
+    },
+    {
+     "w": "again,",
+     "start": 276.115,
+     "end": 276.637
+    },
+    {
+     "w": "but",
+     "start": 277.148,
+     "end": 277.311
+    },
+    {
+     "w": "the",
+     "start": 277.346,
+     "end": 277.415
+    },
+    {
+     "w": "first",
+     "start": 277.473,
+     "end": 277.729
+    },
+    {
+     "w": "twenty",
+     "start": 277.787,
+     "end": 278.1
+    },
+    {
+     "w": "rupees",
+     "start": 278.147,
+     "end": 278.623
+    },
+    {
+     "w": "will",
+     "start": 278.739,
+     "end": 278.948
+    },
+    {
+     "w": "come",
+     "start": 279.006,
+     "end": 279.18
+    },
+    {
+     "w": "back",
+     "start": 279.203,
+     "end": 279.389
+    },
+    {
+     "w": "to",
+     "start": 279.447,
+     "end": 279.505
+    },
+    {
+     "w": "you.",
+     "start": 279.575,
+     "end": 279.9
+    },
+    {
+     "w": "Check",
+     "start": 280.411,
+     "end": 280.631
+    },
+    {
+     "w": "the",
+     "start": 280.678,
+     "end": 280.747
+    },
+    {
+     "w": "status",
+     "start": 280.794,
+     "end": 281.258
+    },
+    {
+     "w": "in",
+     "start": 281.305,
+     "end": 281.374
+    },
+    {
+     "w": "your",
+     "start": 281.421,
+     "end": 281.548
+    },
+    {
+     "w": "app,",
+     "start": 281.63,
+     "end": 282.024
+    },
+    {
+     "w": "and",
+     "start": 282.094,
+     "end": 282.268
+    },
+    {
+     "w": "if",
+     "start": 282.326,
+     "end": 282.396
+    },
+    {
+     "w": "it",
+     "start": 282.442,
+     "end": 282.512
+    },
+    {
+     "w": "hasn't",
+     "start": 282.57,
+     "end": 282.872
+    },
+    {
+     "w": "returned",
+     "start": 282.93,
+     "end": 283.313
+    },
+    {
+     "w": "by",
+     "start": 283.348,
+     "end": 283.452
+    },
+    {
+     "w": "the",
+     "start": 283.522,
+     "end": 283.592
+    },
+    {
+     "w": "next",
+     "start": 283.65,
+     "end": 283.882
+    },
+    {
+     "w": "day,",
+     "start": 283.94,
+     "end": 284.37
+    },
+    {
+     "w": "raise",
+     "start": 284.613,
+     "end": 284.846
+    },
+    {
+     "w": "a",
+     "start": 284.869,
+     "end": 284.904
+    },
+    {
+     "w": "complaint",
+     "start": 284.962,
+     "end": 285.531
+    },
+    {
+     "w": "right",
+     "start": 285.681,
+     "end": 285.914
+    },
+    {
+     "w": "there",
+     "start": 285.96,
+     "end": 286.157
+    },
+    {
+     "w": "in",
+     "start": 286.192,
+     "end": 286.25
+    },
+    {
+     "w": "the",
+     "start": 286.297,
+     "end": 286.378
+    },
+    {
+     "w": "app.",
+     "start": 286.459,
+     "end": 287.075
+    }
+   ]
+  },
+  {
+   "beat": "p24",
+   "text": "Now, back to the PIN. Remember: it only unlocks your bank to take money out.",
+   "script": "Now, back to the PIN. Remember: it only unlocks your bank to take money out.",
+   "chapter": "ch8",
+   "clipStart": 287.875,
+   "clipDuration": 4.505,
+   "start": 287.875,
+   "end": 292.38,
+   "spoken": 4.505,
+   "words": [
+    {
+     "w": "Now,",
+     "start": 287.875,
+     "end": 288.142
+    },
+    {
+     "w": "back",
+     "start": 288.165,
+     "end": 288.339
+    },
+    {
+     "w": "to",
+     "start": 288.386,
+     "end": 288.432
+    },
+    {
+     "w": "the",
+     "start": 288.502,
+     "end": 288.572
+    },
+    {
+     "w": "PIN.",
+     "start": 288.63,
+     "end": 288.99
+    },
+    {
+     "w": "Remember:",
+     "start": 289.14,
+     "end": 289.721
+    },
+    {
+     "w": "it",
+     "start": 289.802,
+     "end": 289.942
+    },
+    {
+     "w": "only",
+     "start": 290,
+     "end": 290.197
+    },
+    {
+     "w": "unlocks",
+     "start": 290.278,
+     "end": 290.638
+    },
+    {
+     "w": "your",
+     "start": 290.673,
+     "end": 290.789
+    },
+    {
+     "w": "bank",
+     "start": 290.847,
+     "end": 291.056
+    },
+    {
+     "w": "to",
+     "start": 291.103,
+     "end": 291.161
+    },
+    {
+     "w": "take",
+     "start": 291.219,
+     "end": 291.416
+    },
+    {
+     "w": "money",
+     "start": 291.451,
+     "end": 291.671
+    },
+    {
+     "w": "out.",
+     "start": 291.741,
+     "end": 292.38
+    }
+   ]
+  },
+  {
+   "beat": "p25",
+   "text": "That gives you one simple rule. You never need to enter your U P I PIN to receive money. Never. If anyone asks you to enter your PIN, or scan a QR code, so they can send you money, a refund, a prize, or cashback, it's a scam. Entering your PIN sends money from your account.",
+   "script": "That gives you one simple rule. You never need to enter your UPI PIN to receive money. Never. If anyone asks you to enter your PIN, or scan a QR code, so they can send you money, a refund, a prize, or cashback, it's a scam. Entering your PIN sends money from your account.",
+   "chapter": "ch8",
+   "clipStart": 292.729,
+   "clipDuration": 18.808,
+   "start": 292.729,
+   "end": 311.537,
+   "spoken": 18.808,
+   "words": [
+    {
+     "w": "That",
+     "start": 292.729,
+     "end": 292.984
+    },
+    {
+     "w": "gives",
+     "start": 293.042,
+     "end": 293.298
+    },
+    {
+     "w": "you",
+     "start": 293.356,
+     "end": 293.46
+    },
+    {
+     "w": "one",
+     "start": 293.542,
+     "end": 293.727
+    },
+    {
+     "w": "simple",
+     "start": 293.762,
+     "end": 294.111
+    },
+    {
+     "w": "rule.",
+     "start": 294.157,
+     "end": 294.54
+    },
+    {
+     "w": "You",
+     "start": 294.923,
+     "end": 295.074
+    },
+    {
+     "w": "never",
+     "start": 295.144,
+     "end": 295.353
+    },
+    {
+     "w": "need",
+     "start": 295.411,
+     "end": 295.597
+    },
+    {
+     "w": "to",
+     "start": 295.631,
+     "end": 295.69
+    },
+    {
+     "w": "enter",
+     "start": 295.782,
+     "end": 296.026
+    },
+    {
+     "w": "your",
+     "start": 296.084,
+     "end": 296.189
+    },
+    {
+     "w": "U",
+     "start": 296.258,
+     "end": 296.375
+    },
+    {
+     "w": "P",
+     "start": 296.444,
+     "end": 296.479
+    },
+    {
+     "w": "I",
+     "start": 296.595,
+     "end": 296.618
+    },
+    {
+     "w": "PIN",
+     "start": 296.734,
+     "end": 296.943
+    },
+    {
+     "w": "to",
+     "start": 297.025,
+     "end": 297.094
+    },
+    {
+     "w": "receive",
+     "start": 297.164,
+     "end": 297.501
+    },
+    {
+     "w": "money.",
+     "start": 297.559,
+     "end": 298.046
+    },
+    {
+     "w": "Never.",
+     "start": 298.743,
+     "end": 299.207
+    },
+    {
+     "w": "If",
+     "start": 299.649,
+     "end": 299.799
+    },
+    {
+     "w": "anyone",
+     "start": 299.858,
+     "end": 300.171
+    },
+    {
+     "w": "asks",
+     "start": 300.217,
+     "end": 300.531
+    },
+    {
+     "w": "you",
+     "start": 300.601,
+     "end": 300.705
+    },
+    {
+     "w": "to",
+     "start": 300.775,
+     "end": 300.833
+    },
+    {
+     "w": "enter",
+     "start": 300.914,
+     "end": 301.111
+    },
+    {
+     "w": "your",
+     "start": 301.146,
+     "end": 301.262
+    },
+    {
+     "w": "PIN,",
+     "start": 301.32,
+     "end": 301.611
+    },
+    {
+     "w": "or",
+     "start": 301.68,
+     "end": 301.831
+    },
+    {
+     "w": "scan",
+     "start": 301.889,
+     "end": 302.18
+    },
+    {
+     "w": "a",
+     "start": 302.238,
+     "end": 302.261
+    },
+    {
+     "w": "QR",
+     "start": 302.342,
+     "end": 302.632
+    },
+    {
+     "w": "code,",
+     "start": 302.748,
+     "end": 303.097
+    },
+    {
+     "w": "so",
+     "start": 303.12,
+     "end": 303.259
+    },
+    {
+     "w": "they",
+     "start": 303.317,
+     "end": 303.433
+    },
+    {
+     "w": "can",
+     "start": 303.468,
+     "end": 303.596
+    },
+    {
+     "w": "send",
+     "start": 303.666,
+     "end": 303.875
+    },
+    {
+     "w": "you",
+     "start": 303.921,
+     "end": 304.002
+    },
+    {
+     "w": "money,",
+     "start": 304.072,
+     "end": 304.583
+    },
+    {
+     "w": "a",
+     "start": 304.827,
+     "end": 304.885
+    },
+    {
+     "w": "refund,",
+     "start": 304.978,
+     "end": 305.523
+    },
+    {
+     "w": "a",
+     "start": 305.604,
+     "end": 305.663
+    },
+    {
+     "w": "prize,",
+     "start": 305.779,
+     "end": 306.255
+    },
+    {
+     "w": "or",
+     "start": 306.313,
+     "end": 306.44
+    },
+    {
+     "w": "cashback,",
+     "start": 306.498,
+     "end": 307.172
+    },
+    {
+     "w": "it's",
+     "start": 307.381,
+     "end": 307.59
+    },
+    {
+     "w": "a",
+     "start": 307.625,
+     "end": 307.648
+    },
+    {
+     "w": "scam.",
+     "start": 307.694,
+     "end": 308.193
+    },
+    {
+     "w": "Entering",
+     "start": 308.797,
+     "end": 309.227
+    },
+    {
+     "w": "your",
+     "start": 309.285,
+     "end": 309.413
+    },
+    {
+     "w": "PIN",
+     "start": 309.482,
+     "end": 309.691
+    },
+    {
+     "w": "sends",
+     "start": 309.819,
+     "end": 310.109
+    },
+    {
+     "w": "money",
+     "start": 310.179,
+     "end": 310.399
+    },
+    {
+     "w": "from",
+     "start": 310.457,
+     "end": 310.597
+    },
+    {
+     "w": "your",
+     "start": 310.643,
+     "end": 310.759
+    },
+    {
+     "w": "account.",
+     "start": 310.817,
+     "end": 311.537
+    }
+   ]
+  },
+  {
+   "beat": "p26",
+   "text": "This trick was so common that in October 2025, N P C I shut down person-to-person collect requests, the feature scammers used to send fake payment requests.",
+   "script": "This trick was so common that in October 2025, NPCI shut down person-to-person collect requests, the feature scammers used to send fake payment requests.",
+   "chapter": "ch8",
+   "clipStart": 311.888,
+   "clipDuration": 11.099,
+   "start": 311.888,
+   "end": 322.987,
+   "spoken": 11.099,
+   "words": [
+    {
+     "w": "This",
+     "start": 311.888,
+     "end": 312.109
+    },
+    {
+     "w": "trick",
+     "start": 312.167,
+     "end": 312.41
+    },
+    {
+     "w": "was",
+     "start": 312.468,
+     "end": 312.585
+    },
+    {
+     "w": "so",
+     "start": 312.643,
+     "end": 312.782
+    },
+    {
+     "w": "common",
+     "start": 312.863,
+     "end": 313.235
+    },
+    {
+     "w": "that",
+     "start": 313.293,
+     "end": 313.479
+    },
+    {
+     "w": "in",
+     "start": 313.525,
+     "end": 313.595
+    },
+    {
+     "w": "October",
+     "start": 313.653,
+     "end": 314.117
+    },
+    {
+     "w": "2025,",
+     "start": 314.187,
+     "end": 315.185
+    },
+    {
+     "w": "N",
+     "start": 315.464,
+     "end": 315.615
+    },
+    {
+     "w": "P",
+     "start": 315.731,
+     "end": 315.812
+    },
+    {
+     "w": "C",
+     "start": 315.963,
+     "end": 316.079
+    },
+    {
+     "w": "I",
+     "start": 316.323,
+     "end": 316.474
+    },
+    {
+     "w": "shut",
+     "start": 316.915,
+     "end": 317.194
+    },
+    {
+     "w": "down",
+     "start": 317.263,
+     "end": 317.461
+    },
+    {
+     "w": "person-to-person",
+     "start": 317.542,
+     "end": 318.459
+    },
+    {
+     "w": "collect",
+     "start": 318.541,
+     "end": 318.854
+    },
+    {
+     "w": "requests,",
+     "start": 318.9,
+     "end": 319.458
+    },
+    {
+     "w": "the",
+     "start": 319.899,
+     "end": 320.003
+    },
+    {
+     "w": "feature",
+     "start": 320.073,
+     "end": 320.387
+    },
+    {
+     "w": "scammers",
+     "start": 320.41,
+     "end": 320.863
+    },
+    {
+     "w": "used",
+     "start": 320.955,
+     "end": 321.188
+    },
+    {
+     "w": "to",
+     "start": 321.222,
+     "end": 321.28
+    },
+    {
+     "w": "send",
+     "start": 321.35,
+     "end": 321.536
+    },
+    {
+     "w": "fake",
+     "start": 321.606,
+     "end": 321.838
+    },
+    {
+     "w": "payment",
+     "start": 321.884,
+     "end": 322.186
+    },
+    {
+     "w": "requests.",
+     "start": 322.232,
+     "end": 322.987
+    }
+   ]
+  },
+  {
+   "beat": "p27",
+   "text": "PIN means paying. Always.",
+   "script": "PIN means paying. Always.",
+   "chapter": "ch8",
+   "clipStart": 323.337,
+   "clipDuration": 1.858,
+   "start": 323.337,
+   "end": 325.195,
+   "spoken": 1.858,
+   "words": [
+    {
+     "w": "PIN",
+     "start": 323.337,
+     "end": 323.569
+    },
+    {
+     "w": "means",
+     "start": 323.65,
+     "end": 323.825
+    },
+    {
+     "w": "paying.",
+     "start": 323.894,
+     "end": 324.301
+    },
+    {
+     "w": "Always.",
+     "start": 324.335,
+     "end": 325.195
+    }
+   ]
+  },
+  {
+   "beat": "p28",
+   "text": "And this happens at an unbelievable scale. In September 2026, India made more than eight hundred million U P I payments every single day. That's over nine thousand every second, each one making that same journey.",
+   "script": "And this happens at an unbelievable scale. In September 2026, India made more than eight hundred million UPI payments every single day. That's over nine thousand every second, each one making that same journey.",
+   "chapter": "ch9",
+   "clipStart": 325.994,
+   "clipDuration": 16.161,
+   "start": 325.994,
+   "end": 342.155,
+   "spoken": 16.161,
+   "words": [
+    {
+     "w": "And",
+     "start": 325.994,
+     "end": 326.145
+    },
+    {
+     "w": "this",
+     "start": 326.191,
+     "end": 326.319
+    },
+    {
+     "w": "happens",
+     "start": 326.377,
+     "end": 326.83
+    },
+    {
+     "w": "at",
+     "start": 326.981,
+     "end": 327.248
+    },
+    {
+     "w": "an",
+     "start": 327.329,
+     "end": 327.445
+    },
+    {
+     "w": "unbelievable",
+     "start": 327.515,
+     "end": 328.153
+    },
+    {
+     "w": "scale.",
+     "start": 328.177,
+     "end": 328.676
+    },
+    {
+     "w": "In",
+     "start": 329.117,
+     "end": 329.233
+    },
+    {
+     "w": "September",
+     "start": 329.28,
+     "end": 329.721
+    },
+    {
+     "w": "2026,",
+     "start": 329.79,
+     "end": 330.882
+    },
+    {
+     "w": "India",
+     "start": 331.056,
+     "end": 331.358
+    },
+    {
+     "w": "made",
+     "start": 331.427,
+     "end": 331.648
+    },
+    {
+     "w": "more",
+     "start": 331.706,
+     "end": 331.892
+    },
+    {
+     "w": "than",
+     "start": 331.927,
+     "end": 332.078
+    },
+    {
+     "w": "eight",
+     "start": 332.171,
+     "end": 332.414
+    },
+    {
+     "w": "hundred",
+     "start": 332.496,
+     "end": 332.925
+    },
+    {
+     "w": "million",
+     "start": 333.006,
+     "end": 333.424
+    },
+    {
+     "w": "U",
+     "start": 333.703,
+     "end": 333.877
+    },
+    {
+     "w": "P",
+     "start": 333.958,
+     "end": 334.016
+    },
+    {
+     "w": "I",
+     "start": 334.191,
+     "end": 334.342
+    },
+    {
+     "w": "payments",
+     "start": 334.469,
+     "end": 335.015
+    },
+    {
+     "w": "every",
+     "start": 335.166,
+     "end": 335.526
+    },
+    {
+     "w": "single",
+     "start": 335.572,
+     "end": 335.932
+    },
+    {
+     "w": "day.",
+     "start": 335.967,
+     "end": 336.338
+    },
+    {
+     "w": "That's",
+     "start": 336.78,
+     "end": 337.093
+    },
+    {
+     "w": "over",
+     "start": 337.186,
+     "end": 337.558
+    },
+    {
+     "w": "nine",
+     "start": 337.801,
+     "end": 338.08
+    },
+    {
+     "w": "thousand",
+     "start": 338.126,
+     "end": 338.556
+    },
+    {
+     "w": "every",
+     "start": 338.637,
+     "end": 338.881
+    },
+    {
+     "w": "second,",
+     "start": 338.939,
+     "end": 339.52
+    },
+    {
+     "w": "each",
+     "start": 339.845,
+     "end": 340.089
+    },
+    {
+     "w": "one",
+     "start": 340.17,
+     "end": 340.379
+    },
+    {
+     "w": "making",
+     "start": 340.437,
+     "end": 340.785
+    },
+    {
+     "w": "that",
+     "start": 340.843,
+     "end": 341.006
+    },
+    {
+     "w": "same",
+     "start": 341.075,
+     "end": 341.342
+    },
+    {
+     "w": "journey.",
+     "start": 341.4,
+     "end": 342.155
+    }
+   ]
+  },
+  {
+   "beat": "p29",
+   "text": "In its first year, 2016 to 2017, U P I handled under two crore payments in total. Today, it handles that many in about half an hour.",
+   "script": "In its first year, 2016 to 2017, UPI handled under two crore payments in total. Today, it handles that many in about half an hour.",
+   "chapter": "ch9",
+   "clipStart": 342.505,
+   "clipDuration": 10.867,
+   "start": 342.505,
+   "end": 353.372,
+   "spoken": 10.867,
+   "words": [
+    {
+     "w": "In",
+     "start": 342.505,
+     "end": 342.644
+    },
+    {
+     "w": "its",
+     "start": 342.702,
+     "end": 342.818
+    },
+    {
+     "w": "first",
+     "start": 342.877,
+     "end": 343.144
+    },
+    {
+     "w": "year,",
+     "start": 343.202,
+     "end": 343.434
+    },
+    {
+     "w": "2016",
+     "start": 343.48,
+     "end": 344.444
+    },
+    {
+     "w": "to",
+     "start": 344.514,
+     "end": 344.572
+    },
+    {
+     "w": "2017,",
+     "start": 344.664,
+     "end": 345.872
+    },
+    {
+     "w": "U",
+     "start": 346.255,
+     "end": 346.429
+    },
+    {
+     "w": "P",
+     "start": 346.545,
+     "end": 346.615
+    },
+    {
+     "w": "I",
+     "start": 346.789,
+     "end": 346.94
+    },
+    {
+     "w": "handled",
+     "start": 347.114,
+     "end": 347.602
+    },
+    {
+     "w": "under",
+     "start": 347.683,
+     "end": 347.904
+    },
+    {
+     "w": "two",
+     "start": 347.95,
+     "end": 348.101
+    },
+    {
+     "w": "crore",
+     "start": 348.182,
+     "end": 348.484
+    },
+    {
+     "w": "payments",
+     "start": 348.519,
+     "end": 348.949
+    },
+    {
+     "w": "in",
+     "start": 348.983,
+     "end": 349.053
+    },
+    {
+     "w": "total.",
+     "start": 349.123,
+     "end": 349.634
+    },
+    {
+     "w": "Today,",
+     "start": 350.017,
+     "end": 350.527
+    },
+    {
+     "w": "it",
+     "start": 350.574,
+     "end": 350.713
+    },
+    {
+     "w": "handles",
+     "start": 350.783,
+     "end": 351.236
+    },
+    {
+     "w": "that",
+     "start": 351.294,
+     "end": 351.456
+    },
+    {
+     "w": "many",
+     "start": 351.549,
+     "end": 351.793
+    },
+    {
+     "w": "in",
+     "start": 351.851,
+     "end": 351.921
+    },
+    {
+     "w": "about",
+     "start": 351.979,
+     "end": 352.269
+    },
+    {
+     "w": "half",
+     "start": 352.339,
+     "end": 352.559
+    },
+    {
+     "w": "an",
+     "start": 352.617,
+     "end": 352.675
+    },
+    {
+     "w": "hour.",
+     "start": 352.733,
+     "end": 353.372
+    }
+   ]
+  },
+  {
+   "beat": "p30",
+   "text": "So the next time you pay twenty rupees for chai, remember: your money just crossed the city as light, passed through a giant switch, got checked by your bank, and landed in the shop's account, all before you put your phone back in your pocket.",
+   "script": "So the next time you pay twenty rupees for chai, remember: your money just crossed the city as light, passed through a giant switch, got checked by your bank, and landed in the shop's account, all before you put your phone back in your pocket.",
+   "chapter": "outro",
+   "clipStart": 354.172,
+   "clipDuration": 14.35,
+   "start": 354.172,
+   "end": 368.522,
+   "spoken": 14.35,
+   "words": [
+    {
+     "w": "So",
+     "start": 354.172,
+     "end": 354.369
+    },
+    {
+     "w": "the",
+     "start": 354.404,
+     "end": 354.474
+    },
+    {
+     "w": "next",
+     "start": 354.532,
+     "end": 354.741
+    },
+    {
+     "w": "time",
+     "start": 354.776,
+     "end": 354.961
+    },
+    {
+     "w": "you",
+     "start": 354.996,
+     "end": 355.078
+    },
+    {
+     "w": "pay",
+     "start": 355.147,
+     "end": 355.287
+    },
+    {
+     "w": "twenty",
+     "start": 355.345,
+     "end": 355.612
+    },
+    {
+     "w": "rupees",
+     "start": 355.67,
+     "end": 356.006
+    },
+    {
+     "w": "for",
+     "start": 356.053,
+     "end": 356.157
+    },
+    {
+     "w": "chai,",
+     "start": 356.215,
+     "end": 356.68
+    },
+    {
+     "w": "remember:",
+     "start": 356.796,
+     "end": 357.504
+    },
+    {
+     "w": "your",
+     "start": 358.015,
+     "end": 358.166
+    },
+    {
+     "w": "money",
+     "start": 358.224,
+     "end": 358.421
+    },
+    {
+     "w": "just",
+     "start": 358.479,
+     "end": 358.665
+    },
+    {
+     "w": "crossed",
+     "start": 358.723,
+     "end": 359.013
+    },
+    {
+     "w": "the",
+     "start": 359.037,
+     "end": 359.106
+    },
+    {
+     "w": "city",
+     "start": 359.153,
+     "end": 359.408
+    },
+    {
+     "w": "as",
+     "start": 359.466,
+     "end": 359.547
+    },
+    {
+     "w": "light,",
+     "start": 359.64,
+     "end": 360.116
+    },
+    {
+     "w": "passed",
+     "start": 360.267,
+     "end": 360.604
+    },
+    {
+     "w": "through",
+     "start": 360.639,
+     "end": 360.917
+    },
+    {
+     "w": "a",
+     "start": 360.975,
+     "end": 361.022
+    },
+    {
+     "w": "giant",
+     "start": 361.103,
+     "end": 361.428
+    },
+    {
+     "w": "switch,",
+     "start": 361.463,
+     "end": 361.951
+    },
+    {
+     "w": "got",
+     "start": 362.229,
+     "end": 362.45
+    },
+    {
+     "w": "checked",
+     "start": 362.496,
+     "end": 362.798
+    },
+    {
+     "w": "by",
+     "start": 362.845,
+     "end": 362.949
+    },
+    {
+     "w": "your",
+     "start": 362.996,
+     "end": 363.123
+    },
+    {
+     "w": "bank,",
+     "start": 363.181,
+     "end": 363.564
+    },
+    {
+     "w": "and",
+     "start": 363.681,
+     "end": 363.843
+    },
+    {
+     "w": "landed",
+     "start": 363.924,
+     "end": 364.284
+    },
+    {
+     "w": "in",
+     "start": 364.331,
+     "end": 364.389
+    },
+    {
+     "w": "the",
+     "start": 364.424,
+     "end": 364.493
+    },
+    {
+     "w": "shop's",
+     "start": 364.528,
+     "end": 364.853
+    },
+    {
+     "w": "account,",
+     "start": 364.888,
+     "end": 365.468
+    },
+    {
+     "w": "all",
+     "start": 365.747,
+     "end": 365.968
+    },
+    {
+     "w": "before",
+     "start": 366.026,
+     "end": 366.339
+    },
+    {
+     "w": "you",
+     "start": 366.397,
+     "end": 366.479
+    },
+    {
+     "w": "put",
+     "start": 366.56,
+     "end": 366.722
+    },
+    {
+     "w": "your",
+     "start": 366.769,
+     "end": 366.897
+    },
+    {
+     "w": "phone",
+     "start": 366.943,
+     "end": 367.198
+    },
+    {
+     "w": "back",
+     "start": 367.245,
+     "end": 367.431
+    },
+    {
+     "w": "in",
+     "start": 367.489,
+     "end": 367.558
+    },
+    {
+     "w": "your",
+     "start": 367.605,
+     "end": 367.721
+    },
+    {
+     "w": "pocket.",
+     "start": 367.779,
+     "end": 368.522
+    }
+   ]
+  },
+  {
+   "beat": "p31",
+   "text": "There's a whole world inside your phone. Subscribe, and we'll open up the next part of it.",
+   "script": "There's a whole world inside your phone. Subscribe, and we'll open up the next part of it.",
+   "chapter": "outro",
+   "clipStart": 368.872,
+   "clipDuration": 5.108,
+   "start": 368.872,
+   "end": 373.98,
+   "spoken": 5.108,
+   "words": [
+    {
+     "w": "There's",
+     "start": 368.872,
+     "end": 369.151
+    },
+    {
+     "w": "a",
+     "start": 369.174,
+     "end": 369.197
+    },
+    {
+     "w": "whole",
+     "start": 369.244,
+     "end": 369.464
+    },
+    {
+     "w": "world",
+     "start": 369.511,
+     "end": 369.743
+    },
+    {
+     "w": "inside",
+     "start": 369.789,
+     "end": 370.103
+    },
+    {
+     "w": "your",
+     "start": 370.149,
+     "end": 370.265
+    },
+    {
+     "w": "phone.",
+     "start": 370.3,
+     "end": 370.683
+    },
+    {
+     "w": "Subscribe,",
+     "start": 370.962,
+     "end": 371.647
+    },
+    {
+     "w": "and",
+     "start": 371.67,
+     "end": 371.798
+    },
+    {
+     "w": "we'll",
+     "start": 371.844,
+     "end": 372.018
+    },
+    {
+     "w": "open",
+     "start": 372.088,
+     "end": 372.332
+    },
+    {
+     "w": "up",
+     "start": 372.39,
+     "end": 372.518
+    },
+    {
+     "w": "the",
+     "start": 372.599,
+     "end": 372.68
+    },
+    {
+     "w": "next",
+     "start": 372.738,
+     "end": 372.959
+    },
+    {
+     "w": "part",
+     "start": 373.028,
+     "end": 373.261
+    },
+    {
+     "w": "of",
+     "start": 373.307,
+     "end": 373.388
+    },
+    {
+     "w": "it.",
+     "start": 373.481,
+     "end": 373.98
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "key": "pexels:7669652",
+  "source": "pexels",
+  "kind": "video",
+  "id": 7669652,
+  "sourceUrl": "https://www.pexels.com/video/a-person-paying-bill-using-his-card-7669652/",
+  "downloadUrl": "https://videos.pexels.com/video-files/7669652/7669652-hd_1080_1920_25fps.mp4",
+  "author": "Ivan S",
+  "authorUrl": "https://www.pexels.com/@ivan-s",
+  "licence": "Pexels License",
+  "licenceUrl": "https://www.pexels.com/license/",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "duration": 12.32,
+  "searchQueries": [
+    "A: contactless payment card terminal",
+    "A: tap card payment",
+    "A: card payment cafe",
+    "A: paying with card terminal close up",
+    "A: contactless card payment coffee shop",
+    "B: paying with phone contactless terminal",
+    "B: smartphone payment terminal"
+  ],
+  "shot": "A",
+  "file": "assets/footage/hidden-02/pexels-7669652.mp4",
+  "sha256": "bc9b82c15bbbc083ecc6ff48241675c61dfe8382aeea1adffa35643b425eb7bd",
+  "downloaded": "2026-11-12"
+}
